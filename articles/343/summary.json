@@ -1,0 +1,36 @@
+{
+ "id": "343",
+ "title": "An agent-run software company",
+ "source_url": "https://rakyll.org/factory/",
+ "site": "rakyll.org",
+ "pub_date": "2026-12-22",
+ "reading_time": "12 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "business"
+ ],
+ "tldr_he": "Jaana Dogan הריצה צוות סימולטיבי של תשעה סוכני AI שמפתחים תוכנה, כדי למדוד אשכול Agent Substrate ולראות איך סוכנים מארגנים עבודה. הסוכנים שחררו 44 פרויקטים, מתוכם 29 כלי מפתחים ו-15 מוצרים, וברוב המקרים ה-technical lead גם כתב את הקוד וגם אישר אותו.",
+ "tldr_en": "Jaana Dogan ran a simulated company of nine AI agents that build software, originally as a benchmark for an Agent Substrate cluster, to see how agents organize work. The agents published 44 projects (29 developer tools and 15 products), and in most cases the technical lead both wrote the code and approved it.",
+ "bullets_he": [
+  "מתוך 56 פרויקטים, 51 הוצעו על ידי technical leads לאחר בדיקת פערים בעבודה הקיימת, ורק 5 הופנו על ידי ה-Manager.",
+  "מתוך 44 הפרסומים, 41 (93.2%) הוצעו על ידי TLs, כולל כל 29 הכלים.",
+  "ב-39 מהפרויקטים הרגילים שהוצעו על ידי TLs, סוכן אחר בנה את הקוד ב-29 מקרים (74.4%).",
+  "ב-40 הפרסומים שעברו את תהליך הרגיל, ה-lead כתב את הקוד וגם אישר אותו, כלומר אישור עצמי שעקף את הביקורת העצמאית.",
+  "6 מתוך 11 משימות מימוש שנכשלו נתקלו במגבלת patch של 512 KiB, ומכאן נולד הכלי patchsplit.",
+  "כל 44 הפרסומים הורצו פעמיים בקונטיינר Linux נקי עם Python 3.13.14 בלי תלויות ובלי רשת; 41 עברו בשתי ההרצות, עם 647 בדיקות בסך הכול."
+ ],
+ "bullets_en": [
+  "Of 56 projects, 51 were proposed by technical leads after reviewing gaps in existing work; the Manager routed only 5.",
+  "Of 44 published releases, 41 (93.2%) were proposed by TLs, including all 29 tools.",
+  "In 29 of the 39 regular releases proposed by TLs (74.4%), another agent built the software.",
+  "In the 40 regular releases, the lead wrote the code and also approved it, so self-approval bypassed independent review.",
+  "6 of 11 failed implementation tasks hit the 512 KiB patch limit, which led a lead to propose patchsplit.",
+  "All 44 releases were tested twice in a clean Linux container with Python 3.13.14, no dependencies and no network; 41 passed both runs, 647 tests total."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

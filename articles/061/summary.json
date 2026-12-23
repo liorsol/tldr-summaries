@@ -1,31 +1,31 @@
 {
- "id": "061",
- "title": "Release v1.0.0 · longbridge/gpui-kit",
- "source_url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
- "site": "github.com",
- "pub_date": "2026-12-14",
- "reading_time": "",
- "tags": [
-  "lang",
-  "devtools"
- ],
- "tldr_he": "גרסה 1.0.0 של GPUI Kit, ספריית רכיבי GUI ב-Rust לאפליקציות שולחן עבודה, היא הגרסה היציבה הראשונה שלה, עם הבטחה ל-semantic versioning על ה-API שלה.",
- "tldr_en": "GPUI Kit 1.0.0, a Rust GUI component library for cross-platform desktop apps, is its first stable release with semantic versioning promised for its public API.",
- "bullets_he": [
-  "מכאן ואילך, שדרוגים מתוך 1.x מוסיפים פיצ'רים ותיקוני באגים בלי לשבור API; שינויים ב-GPUI עצמה יגיעו רק בגרסאות מינור.",
-  "הספרייה עברה לבנות מול הקראטים הרשמיים של GPUI 0.3.0 במקום snapshots מותאמים, ובקצה השני מקדמת את ה-backend האופציונלי GPUI Fast ל-0.1.23.",
-  "נוסף gpui_kit::driver שמאפשר להפעיל חלונות של אפליקציה מסקריפט או מ-socket, מה שמקל על בדיקות אוטומטיות.",
-  "תוספות נוספות: חיפוש במילה שלמה, TextView::on_selection_change, מצב שגיאה לשדות טופס, סגנונות לחיצה מותאמים לכפתורים ופיצ'ר bundled לנתוני אייקונים."
- ],
- "bullets_en": [
-  "From 1.x on, upgrades add features and fix bugs without breaking the API; changes to GPUI itself arrive only in minor releases.",
-  "The GPUI snapshots were replaced by the official GPUI 0.3.0 crates, and the optional GPUI Fast backend moved to 0.1.23.",
-  "A new gpui_kit::driver can drive an application's real windows from a script or socket, which eases automated testing.",
-  "Smaller additions: whole-word search, TextView::on_selection_change, an error state for form fields, custom pressed styles for buttons, and a bundled feature for icon data."
- ],
- "logo_file": "",
- "hero_file": "hero.webp",
- "hero_caption_he": "כרטיס התצוגה המקדימה של הרליס v1.0.0",
- "hero_caption_en": "Open Graph card for the v1.0.0 release",
- "status": "not an article: GitHub release page"
+  "id": "061",
+  "title": "Release v1.0.0 · longbridge/gpui-kit",
+  "source_url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+  "site": "github.com",
+  "pub_date": "2026-12-14",
+  "reading_time": "",
+  "tags": [
+    "lang",
+    "devtools"
+  ],
+  "tldr_he": "גרסה 1.0.0 של GPUI Kit, ספריית רכיבי GUI ב-Rust לאפליקציות שולחן עבודה, היא הגרסה היציבה הראשונה שלה, עם הבטחה ל-semantic versioning על ה-API שלה.",
+  "tldr_en": "GPUI Kit 1.0.0, a Rust GUI component library for cross-platform desktop apps, is its first stable release with semantic versioning promised for its public API.",
+  "bullets_he": [
+    "מכאן ואילך, שדרוגים מתוך 1.x מוסיפים פיצ'רים ותיקוני באגים בלי לשבור API; שינויים ב-GPUI עצמה יגיעו רק בגרסאות מינור.",
+    "הספרייה עברה לבנות מול הקראטים הרשמיים של GPUI 0.3.0 במקום snapshots מותאמים, ובקצה השני מקדמת את ה-backend האופציונלי GPUI Fast ל-0.1.23.",
+    "נוסף gpui_kit::driver שמאפשר להפעיל חלונות של אפליקציה מסקריפט או מ-socket, מה שמקל על בדיקות אוטומטיות.",
+    "תוספות נוספות: חיפוש במילה שלמה, TextView::on_selection_change, מצב שגיאה לשדות טופס, סגנונות לחיצה מותאמים לכפתורים ופיצ'ר bundled לנתוני אייקונים."
+  ],
+  "bullets_en": [
+    "From 1.x on, upgrades add features and fix bugs without breaking the API; changes to GPUI itself arrive only in minor releases.",
+    "The GPUI snapshots were replaced by the official GPUI 0.3.0 crates, and the optional GPUI Fast backend moved to 0.1.23.",
+    "A new gpui_kit::driver can drive an application's real windows from a script or socket, which eases automated testing.",
+    "Smaller additions: whole-word search, TextView::on_selection_change, an error state for form fields, custom pressed styles for buttons, and a bundled feature for icon data."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "hero.webp",
+  "hero_caption_he": "כרטיס התצוגה המקדימה של הרליס v1.0.0",
+  "hero_caption_en": "Open Graph card for the v1.0.0 release",
+  "status": "not an article: GitHub release page"
 }

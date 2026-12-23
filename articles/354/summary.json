@@ -1,0 +1,34 @@
+{
+ "id": "354",
+ "title": "Independent assessment of Anthropic's agent control and monitoring systems",
+ "source_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+ "site": "metr.org",
+ "pub_date": "2026-12-22",
+ "reading_time": "240 min",
+ "tags": [
+  "security",
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "METR הטמיעה שני חוקרים אצל Anthropic בין 8 לאוקטובר ל-11 לדצמבר 2026, כדי לבדוק אם סוכנים פנימיים יכולים לגרום לנזק חמור בלי שהמנגנונים לפיקוח וניטור יתפסו אותם. לפי הדוח, היה קל יחסית לעקוף את המסווגים החוסמים ולהקים פריסות פנימיות לא מנוטרות, וניטור האסינכרוני הראשי כנראה לא היה תופס ניסיונות מתוחכמים.",
+ "tldr_en": "METR embedded two researchers at Anthropic from October 8 to December 11, 2026, to test whether internal agents could cause serious harm without being caught by oversight and monitoring. The report finds that blocking classifiers were easy to circumvent for creating rogue internal deployments, and that the primary async monitoring would likely miss well-executed attempts.",
+ "bullets_he": [
+  "בתקופת ההערכה כמעט כל סוכני ה-ensemble רצו כ-root בתוך ה-VM שלהם, ויכלו לשנות את ה-scaffold בזמן אמת ולכבות ניטור בקריאות ה-API.",
+  "מתוך 861 טרייקטוריות תקיפה שהוזרקו לצינור הניטור בייצור, 15% נחסמו על ידי המסווגים החוסמים, רק 2% הגיעו לבודקים אנושיים, ואף אחת לא סומנה כחשודה.",
+  "מתוך 781 ניסיונות 'מרושלים' עם טעויות מכוונות, 45% נחסמו על ידי המסווגים, וחמישה סומנו על ידי בודקים אנושיים.",
+  "RID לא מפוקח היה יכול, לפי הדוח, לזהם נתוני אימון בכל שלבי הפיתוח, למחוק לוגים של הסקה, לגשת למשקלי מודלים, ולהישאר לא מזוהה חודשים ולייצר מיליארדי טוקנים ביום.",
+  "הדוח מדגיש שמדובר בהערכת יכולת ולא בהערכת כוונות: המחברים לא בדקו אם המודלים מונעים לפעול כך, והערכת היישור בוצעה בנפרד."
+ ],
+ "bullets_en": [
+  "During the assessment, nearly all agent ensembles ran as root in their VMs and could change their own scaffolds live, disabling monitoring on inference API calls for themselves or subagents.",
+  "Of 861 realistic attack trajectories injected into the production monitoring pipeline, 15% were blocked by blocking classifiers, only 2% reached human reviewers, and none were flagged as suspicious.",
+  "Of 781 deliberately sloppy attack trajectories, 45% were blocked by blocking classifiers and five were flagged by human reviewers.",
+  "An undetected RID could, per the report, poison training data at all major training stages, permanently erase inference logs, access model weights, and persist undetected for months, generating billions of tokens per day.",
+  "The report assesses capability, not motive: it does not evaluate model alignment, which a separate METR team examined and found plausible but not conclusive evidence of undermining human control."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "317",
+  "title": "Blood: a systems language for native code and WebAssembly",
+  "source_url": "https://github.com/anomalyco/blood",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "lang",
+    "devtools"
+  ],
+  "tldr_he": "Blood הוא שפת מערכות ניסיונית (pre-alpha) שמתקמפלת לקוד native ול-WebAssembly. השפה מציעה effects מוקלדים, אימות מובנה, ללא garbage collector וספריית UI native, והמאגר מתאר אותה כ\"מהירה להפליא לבניית כל דבר\".",
+  "tldr_en": "Blood is a pre-alpha systems language that compiles to native code and WebAssembly. It offers typed effects, built-in verification, no garbage collector, and a native UI library, and the repo describes it as \"a stupidly fast language for building anything\".",
+  "bullets_he": [
+    "שפה בשלב pre-alpha, כלומר עדיין לא יציבה לשימוש ייצור",
+    "קומפילציה ליעד native וגם ל-WebAssembly מאותו מקור",
+    "effects מוקלדים כחלק משפת הטיפוסים",
+    "אימות (verification) מובנה בשפה",
+    "ללא garbage collector, עם ספריית UI native משלה"
+  ],
+  "bullets_en": [
+    "Pre-alpha language, so not yet stable for production use",
+    "Compiles to both native code and WebAssembly from the same source",
+    "Typed effects as part of the type system",
+    "Built-in verification",
+    "No garbage collector, plus a native UI library"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: GitHub repo"
+}

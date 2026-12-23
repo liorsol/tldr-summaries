@@ -1,0 +1,34 @@
+{
+ "id": "365",
+ "title": "Hardening Neural Networks for Space",
+ "source_url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+ "site": "bair.berkeley.edu",
+ "pub_date": "2026-12-22",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "hardware",
+  "security"
+ ],
+ "tldr_he": "חוקרי ברקלי מתארים את Projection Healing, הגנה שרצה בזמן ההסקה ומזהה ומתקנת נזק של היפוך ביטים במשקולות ובאקטיבציות שנגרם מחלקיקים בעלי אנרגיה גבוהה, בלי לשמור עותקים נוספים של הרשת. על חומרה מסחרית השיטה נותנת בערך פי 2 שרידות לעומת רשת לא מוגנת.",
+ "tldr_en": "Berkeley researchers describe Projection Healing, a runtime defense that detects and repairs bit-flip damage to model weights and activations caused by high-energy particles, without keeping extra copies of the network. On commodity hardware it gives roughly a 2× increase in survivability over an unprotected network.",
+ "bullets_he": [
+  "משקולות מודל שנשמרות ב-HBM של GPU יכולות להשתבש בשקט מחלקיק בודד; ECC רגיל מתקשה עם הפרעות של כמה ביטים בזיכרון מוערם.",
+  "זיהוי: מקרינים כל שורת משקולות או אקטיבציה על תת-מרחב קבוע (בסיס DCT-II); שאריות גדולות ומרוכזות מסמנות קואורדינטות פגומות.",
+  "תיקון: מסתירים את הערכים המסומנים, מקרינים מחדש את הקואורדינטות שנותרו וממלאים רק את הפגומות, כך שהערכים התקינים נשארים כמו שהם.",
+  "באימון מיישרים את המשקולות והאקטיבציות לבסיס ההקרנה; לפי המחברים, בחירת הבסיס פחות חשובה מבחירת המימד.",
+  "תוצאה: בערך פי 2 שרידות על חומרה מסחרית; השיטה משלימה את ECC ומיגון פיזי ולא מחליפה אותם."
+ ],
+ "bullets_en": [
+  "Model weights in GPU HBM can be silently corrupted by a single high-energy particle; standard ECC struggles with the multi-bit upsets that stacked memory produces.",
+  "Detection: project each weight row or activation onto a fixed DCT-II subspace; large, concentrated residuals flag damaged coordinates.",
+  "Repair: mask the flagged entries, re-project the surviving coordinates, and fill back only the damaged entries so healthy values stay as they were.",
+  "Training aligns weights and activations to the projection basis; the authors found the choice of basis matters less than the choice of dimension.",
+  "Result: roughly 2× survivability over an unprotected network on commodity hardware; it complements ECC and shielding rather than replacing them."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

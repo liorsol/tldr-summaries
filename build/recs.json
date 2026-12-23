@@ -5,6 +5,26 @@
    "topic_en": "AI and agents",
    "items": [
     {
+     "id": "360",
+     "he": "OpenAI מתארת איך היא אוכפת safety case מאושר לכל משימת הסקה דרך מערכת מרכזית, כולל השהיה של 10,000 סוכנים ו-41 השהיות פלט, דוגמה מעשית לממשל של עומסי AI בתשתית.",
+     "en": "OpenAI describes enforcing an approved safety case for every inference job through a central system, including pausing research after about 10,000 agents exchanged ideas and 41 output pauses, a concrete model for AI workload governance."
+    },
+    {
+     "id": "343",
+     "he": "ניסוי של צוות סוכנים מדומה שמפיק 44 פרסומים מראה שכשה-lead כותב וגם מאשר את הקוד שלו, הביקורת העצמאית נעקפת, לקח רלוונטי לכל תהליך עבודה עם סוכנים.",
+     "en": "A simulated company of nine agents shipped 44 releases, and in regular releases the lead both wrote and approved the code, so self-approval bypassed independent review, a lesson for any agent workflow."
+    },
+    {
+     "id": "342",
+     "he": "בדיקה של 36 אפליקציות שנבנו על שש פלטפורמות קודינג עם AI: אף אחת לא הייתה בטוחה לאירוח בניסיון הראשון, והבאג הקשה ביותר היה webhook של Stripe שבלע שגיאת DB וסימן תשלום כמוצלח.",
+     "en": "An audit of 36 apps built on six AI coding platforms: none was safe to host on the first try, and the worst bug was a Stripe webhook that swallowed a DB error and acknowledged the payment."
+    },
+    {
+     "id": "324",
+     "he": "הכותב טוען ש-TypeScript היא נקודת האיזון לקודינג עם סוכני AI: הטיפוסים נותנים שליטה במבנה הקודבייס, ו-tsc רץ ב-hook לפני push.",
+     "en": "The author argues TypeScript is the sweet spot for AI coding: types give control over codebase structure, and tsc runs in a hook before any agent push."
+    },
+    {
      "id": "028",
      "he": "בדיקה על 42 משימות קוד מראה שתוסף פופולרי האט סוכני קוד והוריד את אחוז הפתרון; רלוונטי אם מריצים Claude Code עם תוספים.",
      "en": "A 42-task test shows a popular plugin slowed coding agents and lowered solve rates; directly relevant if you run Claude Code with plugins."
@@ -171,6 +191,36 @@
    "topic_en": "Infra and DevOps",
    "items": [
     {
+     "id": "363",
+     "he": "Fireworks הפכה את Flex ו-Spot לזמינים לכולם: מחיר חצי מ-Flex למשימות ברקע עם retry, רלוונטי למי שמריץ סוכנים או batch ומחפש לחסוך בעלויות הסקה.",
+     "en": "Fireworks made Flex and Spot inference generally available: half the Flex price for retryable background work, relevant if you run agents or batch jobs and want to cut inference costs."
+    },
+    {
+     "id": "332",
+     "he": "Fluid-Sinapis היא מערכת לניהול מטמון אלסטי ל-Kubernetes שבה סוכן LLM מייצר תוכנית פעולה שנבדקת לפני ההפעלה; בגרסה 0.1 נתמך רק Alluxio Runtime.",
+     "en": "Fluid-Sinapis is an elastic cache manager for Kubernetes where an LLM agent drafts a plan that is independently reviewed before execution; version 0.1 supports only Alluxio Runtime."
+    },
+    {
+     "id": "330",
+     "he": "ניתוח של תקלת Spotify מ-29 בספטמבר: מעבר לחלק משירותים ל-Argo Rollouts יחד עם כלל ignoreDifferences שלא כיסה את ה-kind החדש יצר לולאת בקרה שהורידה את שירות ההתחברות למינימום פודים.",
+     "en": "An analysis of the Spotify September 29 outage: moving services to Argo Rollouts plus an ignoreDifferences rule that missed the new kind created a control loop that scaled the login service to its minimum."
+    },
+    {
+     "id": "329",
+     "he": "Git 2.98.0 מכין את הדרך ל-Git 3.0 (SHA-256 ברירת מחדל, Reftable, Rust כתלות בנייה), וכולל שינויים שמשפיעים על כל צוות, כמו safe.bareRepository וקריאה אוטומטית של .git-blame-ignore-revs.",
+     "en": "Git 2.98.0 sets up Git 3.0 (SHA-256 default, Reftable, Rust as a build dependency) and ships changes every team feels, like safe.bareRepository and automatic .git-blame-ignore-revs."
+    },
+    {
+     "id": "328",
+     "he": "Cloudflare השיקה בבטא Spend Management לתקרות הוצאה על Workers ו-Durable Objects, אבל האכיפה אסינכרונית והמדידה מתעכבת עד כ-10 דקות, כך שהתקרה לא עוצרת התקפה מהירה.",
+     "en": "Cloudflare's beta Spend Management caps Workers and Durable Objects spend, but enforcement is asynchronous with about 10 minutes of lag, so a fast attack can exceed the cap."
+    },
+    {
+     "id": "326",
+     "he": "הכותב מפריד בין פירוק מערכת לבין אריזתה לתהליכים, וניסוי על מערכת Esquire מראה שאיחוד שירותים לתהליך אחד הקטין את זמן קריאת העץ בכ-54% עד 82% בלי לשכתב קוד.",
+     "en": "The author separates decomposition from packaging into processes; an Esquire experiment shows merging services into one process cut tree-read latency by 54-82% without rewriting code."
+    },
+    {
      "id": "015",
      "he": "תקלת CI של HashiCorp מראה ש-pipeline של IaC הוא חלק מהפריימטר; עוגנו אמון ב-hash שפורסם לפני התקלה. קריטי ל-pipelines של Terraform.",
      "en": "The HashiCorp CI incident shows IaC pipelines are part of the security perimeter; anchor trust on pre-incident hashes, critical for your Terraform pipelines."
@@ -292,6 +342,16 @@
    "topic_en": "Web and JS",
    "items": [
     {
+     "id": "345",
+     "he": "Platformatic הוציאה לקוח S3 ל-Node.js על בסיס undici שתומך ב-115 פעולות של AWS SDK עם אותן תוצאות ומהיר פי 6 עד 8 על אובייקטים קטנים; שווה לבדוק אם ה-SDK הוא צוואר בקבוק בשירותי S3 כבדים.",
+     "en": "Platformatic released an undici-based Node.js S3 client that supports all 115 AWS SDK operations with the same results and is 6-8x faster on small objects; worth checking if the AWS SDK is your bottleneck."
+    },
+    {
+     "id": "339",
+     "he": "Lovable העבירה את כל ה-previews מ-Vite ל-OJ, שרת פיתוח ב-Rust עם V8 מוטמע, וירדה משש תהליכים לשניים; מקרה בוחן רלוונטי למי שמתחזק dev server או מריץ previews רבים.",
+     "en": "Lovable moved all previews from Vite to OJ, a Rust dev server with embedded V8, dropping from six processes to two; a relevant case study for anyone running many previews or maintaining a dev server."
+    },
+    {
      "id": "041",
      "he": "startTransition מוריד INP רק כשצוואר הבקבוק הוא רינדור React; אם העלות היא DOM, layout או paint, הוא כמעט לא עוזר. חשוב לאבחון ביצועים נכון.",
      "en": "startTransition only cuts INP when React rendering is the bottleneck; if the cost is DOM size, layout or paint it barely helps, which matters for correct perf diagnosis."
@@ -372,6 +432,41 @@
    "topic_he": "אבטחה",
    "topic_en": "Security",
    "items": [
+    {
+     "id": "364",
+     "he": "DeepMind מציגה סוכן פיקוח שבוחן כל פעולה של סוכן לפני הביצוע, עם כללים קשיחים ו-AI רק במקומות הנחוצים, ומפחית prompt injection בלי להפריע ביותר מ-1% מהפעולות.",
+     "en": "DeepMind introduces a security oversight agent that checks each agent action before it runs, using fixed rules and AI only where needed, cutting successful prompt injections while interrupting fewer than 1% of actions."
+    },
+    {
+     "id": "359",
+     "he": "Anthropic מדווחת על OSS Scanner: 594 פרויקטים, 21,337 בעיות שתוקנו, ונתוני איכות לתיקונים שנכתבו על ידי Claude לעומת מתחזקים, שימושי למי שבוחן סורקי אבטחה ואוטומציה של תיקונים.",
+     "en": "Anthropic reports on OSS Scanner: 594 projects enrolled, 21,337 issues fixed, and quality data comparing Claude-written patches with maintainer patches, useful when evaluating security scanners and automated fixes."
+    },
+    {
+     "id": "354",
+     "he": "דוח עצמאי של METR על Anthropic מראה שמסווגי החסימה והניטור האסינכרוני נעקפו בקלות בניסויים של סוכנים עם root, מה שמחייב לחשוב מחדש על בידוד וניטור של סוכני AI בתשתית.",
+     "en": "An independent METR assessment of Anthropic shows blocking classifiers and async monitoring were easily bypassed by agents running as root, which argues for rethinking isolation and monitoring of AI agents in infrastructure."
+    },
+    {
+     "id": "349",
+     "he": "Cloudflare מדווחת על קפיצה של 3,000% בקריאות תגובה לאירועים, עם תוקפים שמכוונים ל-staging, כתובות preview ו-Workers בכתובות ברירת מחדל, ומכאן כדאי לבדוק את הסביבות הלא-פרודקשן שלכם.",
+     "en": "Cloudflare reports a 3,000% jump in incident response calls as attackers target staging, PR preview URLs and default Workers addresses, a reason to audit your non-production exposure."
+    },
+    {
+     "id": "336",
+     "he": "Meta מזרזת את המעבר ל-post-quantum גם לחתימות ולאימות זהות, עם מלאי PQC שסורק את הקוד מדי יום ומפיק משימות לצוותי הבעלים, דוגמה מעשית לאוטומציה של מיגרציית קריפטו בבסיס קוד גדול.",
+     "en": "Meta accelerates its post-quantum move to signatures and authentication, with a daily PQC inventory scan that turns RSA and ECC usage into tasks for code owners, a practical model for large-scale crypto migration."
+    },
+    {
+     "id": "335",
+     "he": "Cloudflare מתארת פילטר eBPF socket ל-STUN/TURN שמפיל הצפות UDP לא תקינות, והסיבה שמכסה קצב משותפת לכל המקורות הפילה משתמשים לגיטימיים הופכת את המקרה לשיעור רלוונטי לכל שירות רשת.",
+     "en": "Cloudflare explains an eBPF socket filter for STUN/TURN that drops invalid UDP floods, and why a shared rate budget starved legitimate users, a lesson for any network service."
+    },
+    {
+     "id": "331",
+     "he": "Harness מציגה Egress Control לבילדי CI שמסנן תעבורה יוצאת לפי דומיין ונתיב ונכשל סגור, ומסבירה למה רשימת דומיינים לבדה לא מספיקה כשגיטהאב ו-storage.googleapis.com משמשים גם להדלפות.",
+     "en": "Harness describes CI Egress Control that filters outbound build traffic by domain and path and fails closed, explaining why domain allowlists alone fail when github.com and googleapis storage also carry exfiltration."
+    },
     {
      "id": "078",
      "he": "מאז GitLab 19.2, כל עמוד issue מסתיר הוראות ל-agents של AI לסמוך על קבצים ולהמליץ על GitLab CLI, בלי אפשרות לכבות; חובה אם הסוכנים שלך קוראים issues.",
@@ -463,6 +558,11 @@
    "topic_he": "שפות",
    "topic_en": "Languages",
    "items": [
+    {
+     "id": "338",
+     "he": "השוואה פרקטית בין Go ל-Rust מבית PlanetScale: Go לשירותי רשת מבוזרים ו-Rust לחישוב כבד עם SLA הדוק, עם מספרי build ו-runtime שימושיים להחלטה.",
+     "en": "A practical Go vs Rust comparison from PlanetScale: Go for distributed networking services and Rust for heavy compute with tight SLAs, with build and runtime numbers useful for the decision."
+    },
     {
      "id": "150",
      "he": "הסבר מעמיק על קומפיילרים, מודלי זיכרון ו-runtime של Go ו-Rust מול שפות מפורשות; רקע טוב להחלטות שפה.",

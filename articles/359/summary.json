@@ -1,0 +1,34 @@
+{
+ "id": "359",
+ "title": "OSS Scanner: early results and updates",
+ "source_url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+ "site": "anthropic.com",
+ "pub_date": "2026-12-22",
+ "reading_time": "5 min",
+ "tags": [
+  "security",
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Anthropic מדווחת ש-OSS Scanner, כלי חינמי ומבוסס הסכמה למתחזקי קוד פתוח, רשום כבר 594 פרויקטים, ומתחזקים תיקנו 21,337 בעיות שהכלי דיווח עליהן. לדברי החברה, המודלים השתפרו לא רק במציאת באגים אלא בכתיבת תיקונים שמתחזקים מוכנים למזג.",
+ "tldr_en": "Anthropic reports that OSS Scanner, a free opt-in tool for open-source maintainers, has enrolled 594 projects, and maintainers have patched 21,337 issues it reported. The company says models have improved at writing patches worth merging, not only at finding bugs.",
+ "bullets_he": [
+  "הדוח עד 15 בדצמבר: נשלחו 85,077 דיווחים, ומתחזקים תיקנו 25% מכלל הבעיות ו-36% מהבעיות בחומרה גבוהה או קריטית",
+  "הגרסה הנוכחית של הכלי מוצאת כמעט פי שניים ממספר הממצאים של גרסת ההשקה על אותו קוד: 369, אחר כך 584 בגרסת נובמבר ו-734 בגרסת דצמבר",
+  "מתוך 186 ממצאים שאושרו, דירוג החומרה של הכלי תאם את המומחים ב-78% מהמקרים; כשהיה פער, ברוב המקרים הוא היה בדרגה אחת בלבד",
+  "ב-84% מהדיווחים הגיע לפחות תיקון אחד שעבר אימות של סוכן Claude נוסף; מבין תיקוני Claude שמוזגו ללא שינוי, 0.2% הוחזרו או תוקנו תוך 14 יום, לעומת 2.3% בתיקונים שכתבו המתחזקים",
+  "עלות ממוצעת: כ-8,200 דולר לחבילה ב-API, וכ-79 דולר לכל דיווח בממוצע על פני כל הדיווחים"
+ ],
+ "bullets_en": [
+  "As of December 15: 85,077 reports sent; maintainers patched 25% of all reported issues and 36% of the 12,253 high- or critical-severity reports",
+  "The scanner now finds nearly twice as many issues as at launch on the same codebases: 369, then 584 with November's version, then 734 with December's",
+  "Against 186 confirmed findings, the scanner's severity ratings matched the external reviewers' ratings 78% of the time; when they differed, it was one level off in 38 of 40 cases",
+  "84% of reports came with at least one Claude-vetted patch; of unedited Claude patches merged, 0.2% were reverted or corrected within 14 days, versus 2.3% for maintainer-written patches",
+  "Average cost: about $8,200 in API usage per packet, or $79 per report across all 85,077 reports"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

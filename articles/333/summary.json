@@ -1,0 +1,36 @@
+{
+ "id": "333",
+ "title": "NOCA: NVIDIA's toolkit for studying secure computer use by AI agents",
+ "source_url": "https://github.com/NVIDIA/NOCA",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "security",
+  "devtools"
+ ],
+ "tldr_he": "NOCA הוא כלי ניסיוני מבית NVIDIA לחוקרים שבודקים שימוש מאובטח של סוכני AI במחשב שולחני, בדפדפנים ובטרמינלים. הוא מריץ משימות על מכונות יעד מבודדות, מאפשר מודל נפרד לתכנון ולביצוע, ומתעד אישורי כלים, פעולות ותוצאות לבדיקה.",
+ "tldr_en": "NOCA is NVIDIA's experimental toolkit for researchers studying how AI agents can use desktop apps, browsers and terminals securely. It runs tasks on isolated target machines, allows separate planning and execution models, and records tool approvals, actions and outcomes for inspection.",
+ "bullets_he": [
+  "הסוכן רץ בתוך sandbox של NVIDIA OpenShell עם בקרות גישה לקבצים ולרשת; מכונת היעד נפרדת ממנו.",
+  "תפקידים: מתכנן מציע צעדים, מבצעים מפעילים כלי מחשב, דפדפן או טרמינל, ומעריך בודק את התוצאות מול דרישות המשימה.",
+  "ה-CLI מנותב את אישורי ספקי המודל כך שהם לא נחשפים בתוך ה-sandbox.",
+  "מודל התכנון ומודל הביצוע יכולים להיות מסוגים שונים, כל אחד דרך נקודת קצה תואמת OpenAI.",
+  "התוצאות המדווחות: OSWorld 1.0 עם Claude Opus 5.5 — 88.1% הצלחה מלאה (90.8% כולל קרדיט חלקי); WebArena-Verified — 76.4%.",
+  "המאגר אינו כולל משקלי מודלים; הוא מפרסם תמונת agent ב-ghcr.io/nvidia/noca ודוקומנטציה ב-hosted_docs/."
+ ],
+ "bullets_en": [
+  "The agent runs inside an NVIDIA OpenShell sandbox with runtime controls for filesystem and network access; the target machine is separate from it.",
+  "Roles: a planner proposes steps, executors act through computer, browser or terminal tools, and an assessor checks results against task requirements.",
+  "The CLI's router keeps provider credentials out of the sandbox.",
+  "Planning and execution can use different OpenAI-compatible model endpoints.",
+  "Reported results: OSWorld 1.0 with Claude Opus 5.5 — 88.1% full success (90.8% with partial credit); WebArena-Verified — 76.4% pass rate.",
+  "No model weights are bundled; the agent image is published at ghcr.io/nvidia/noca and docs live in hosted_docs/."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: GitHub repo"
+}

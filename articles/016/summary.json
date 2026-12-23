@@ -25,7 +25,7 @@
   "It is one part of an agent setup, not a standalone app: you need a model server, an MCP-capable agent, the Grafana MCP server and a narrowly scoped service account.",
   "The authors advise treating outputs as drafts to verify, since the model can write wrong queries or draw unsupported conclusions."
  ],
- "logo_file": "",
+ "logo_file": "logo.webp",
  "hero_file": "hero.webp",
  "hero_caption_he": "תמונת הכותרת של ההכרזה על Grafana O11y-1 Flash",
  "hero_caption_en": "Header image for the Grafana O11y-1 Flash announcement",

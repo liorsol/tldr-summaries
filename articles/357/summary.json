@@ -1,0 +1,33 @@
+{
+ "id": "357",
+ "title": "A Language Model Built by Hand",
+ "source_url": "https://www.vals.ai/research/hand-built-language-model",
+ "site": "vals.ai",
+ "pub_date": "2026-12-21",
+ "reading_time": "14 min",
+ "tags": [
+  "ai",
+  "lang"
+ ],
+ "tldr_he": "200 סוכני AI כתבו ב-73 שעות מודל שפה בן 100 מיליון פרמטרים ביד, בלי אימון וללא גרדיאנטים. המודל חוזה טקסט מ-Wikipedia טוב יותר מתוכניות דחיסה נפוצות ופתר חיבור של מספרים עד 120 ספרות.",
+ "tldr_en": "200 AI agents hand-built a 100-million-parameter language model in 73 hours, with no training and no gradient descent. The model predicts Wikipedia text better than common compression programs and handles long arithmetic correctly.",
+ "bullets_he": [
+  "המודל הושג ב-1.54 bits per byte על 5 MB האחרונים של enwik8, ובטקסט הזה הוא דחס טוב יותר מ-7-Zip (PPMd).",
+  "הוא מחשב חיבור מספרים עד 120 ספרות, כפל עד 50 ספרות וחיסור עד 60 ספרות, עם 100/100 תשובות נכונות בכל מבחן הטווחים שהוגדרו.",
+  "על 40 שאלות מילוליות חדשות שהמחבר כתב אחרי הריצה הוא פתר 32, ועל 300 שאלות לוגיקה שנוצרו אקראית הוא פתר את כולן.",
+  "בתוך המשקלים רץ תוכנית פותר של 429 צעדים עם כ-15,595 רגיסטרים וירטואליים, ויש בו 4,862 ראשי תשומת לב (attention heads), רובם ברוחב 1 או 2.",
+  "חלק מהידע הלשוני נשמר בטבלאות מחירים שנקבעו ביד, ואחת מהן מכילה 242,081 ערכים; המודל גם נותן 464 טוקנים פנימיים שאינם מופיעים בטקסט רגיל."
+ ],
+ "bullets_en": [
+  "The model reaches 1.54 bits per byte on the last 5 MB of enwik8, and on that text it compresses better than 7-Zip's PPMd.",
+  "It adds numbers up to 120 digits, multiplies up to 50 digits and subtracts up to 60 digits, getting 100/100 right across those tests.",
+  "It solved 32 of 40 new grade-school word problems the author wrote after the run, and all 300 randomly generated logic questions.",
+  "Inside the weights runs a 429-step solver program with about 15,595 virtual registers, built from 4,862 attention heads, most of width 1 or 2.",
+  "Part of the language knowledge sits in hand-set price tables, one with 242,081 entries, and the model uses 464 internal tokens that never appear in normal text."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

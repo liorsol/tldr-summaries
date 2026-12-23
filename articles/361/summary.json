@@ -1,0 +1,33 @@
+{
+ "id": "361",
+ "title": "Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's",
+ "source_url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
+ "site": "rameznaam.com",
+ "pub_date": "2026-12-23",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "Anthropic פרסמה דוח על האופן שבו AI משנה מחקר, והנתונים שלה על אורך המשימות שמודלים מסוגלים לבצע דומים מאוד לנתונים של OpenAI ו-Google DeepMind. לפי הכותב, כל שלוש החברות מוצאות שמודלים מצליחים ב-80% ממשימות שלוקחות לחוקר אנושי דקות, והנתונים שונים מאוד מבנצ'מרקים של METR ומתחזיות כמו AI 2027.",
+ "tldr_en": "Anthropic published a report on how AI is changing research, and its task-length data closely matches what OpenAI and Google DeepMind have published. The author finds that all three labs see models succeed on 80% of tasks that take a human researcher minutes, a pattern very different from METR benchmarks and forecasts like AI 2027.",
+ "bullets_he": [
+  "Anthropic מדדה הצלחה של 80% במשימות שלוקחות לחוקר אנושי דקות; OpenAI, Google DeepMind ו-Anthropic מציגות עקומות הצלחה דומות, פרט למשימות הקצרות ביותר שבהן Anthropic מחמירה יותר בהגדרת אוטונומיה.",
+  "מעבר לשעה אחת של אורך משימה, הקשר בין אורך המשימה לשיעור ההצלחה כמעט זהה בין שלוש החברות.",
+  "בתוך OpenAI וב-Anthropic נמדד כ-3.5% שיפור בפרודוקטיביות לכל נקודת ECI, כאשר הפרודוקטיביות נמדדת במספר ניסויים (OpenAI) או ריצות אימון (Anthropic) לחוקר.",
+  "הכותב מעריך שהסף לולאת שיפור עצמי מתמשכת (RSI) הוא כ-19% לנקודת ECI, ולכן לולאת ה-AI הנוכחית חלשה פי 4-5 מהנדרש כדי להיות מתמשכת.",
+  "הנתונים של Anthropic מתפרסמים לאחר דוח של OpenAI מספטמבר ונובמבר (\"Research Acceleration: The Jagged Frontier\"), והכותב רואה בכך צעד ל\"מירוץ לראש\" בשקיפות AI."
+ ],
+ "bullets_en": [
+  "Anthropic measures 80% success on tasks that take a human researcher minutes; OpenAI, Google DeepMind and Anthropic show similar success curves, except Anthropic is harsher on the shortest tasks due to a stricter autonomy definition.",
+  "Above one-hour task lengths, the task-length vs. success-rate slope is nearly identical across the three companies.",
+  "Inside OpenAI and Anthropic, the author measures about 3.5% productivity gain per ECI point, using experiments per researcher (OpenAI) and training runs per researcher (Anthropic).",
+  "The author estimates the self-sustaining RSI threshold at about 19% productivity gain per ECI point, so the current AI feedback loop would need to be 4-5x stronger.",
+  "Anthropic's report follows OpenAI's September data and its November \"Research Acceleration: The Jagged Frontier\" report, which the author sees as early steps in a race to the top on AI transparency."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

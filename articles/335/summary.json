@@ -1,0 +1,33 @@
+{
+ "id": "335",
+ "title": "How we built UDP flood protection for Cloudflare Realtime",
+ "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+ "site": "blog.cloudflare.com",
+ "pub_date": "2026-12-22",
+ "reading_time": "13 min",
+ "tags": [
+  "security",
+  "infra"
+ ],
+ "tldr_he": "Cloudflare בנתה הגנה ייעודית מפני הצפות UDP לשירותי STUN ו-TURN של Cloudflare Realtime, באמצעות תוכנית eBPF מסוג socket filter שמסננת חבילות שאינן STUN/TURN תקינות ומאמתת הקצאות TURN. ההגנה הקודמת, מכסת קצב משותפת לכל המקורות, גרמה לאיבוד חבילות של משתמשים לגיטימיים באירוע ב-2025.",
+ "tldr_en": "Cloudflare built a protocol-specific UDP flood protection for its Realtime STUN and TURN services, using an eBPF socket filter that drops packets not matching STUN/TURN and validates TURN allocations. The previous shared egress rate limit had dropped legitimate video traffic during a 2025 incident.",
+ "bullets_he": [
+  "השירותים מאזינים ל-UDP בפורט 3478 ובפורט 443, והרבה סורקי אינטרנט שולחים להם תעבורה שאינה STUN ואינה TURN תקינה.",
+  "הפילטר רץ כ-socket filter של BPF ולא כ-XDP, כי XDP היה מסנן לפני ניתוב Linux ומוסיף השהיה לכל התעבורה לכל ה-edge.",
+  "ב-TURN, ההקצאות מנוהלות במרחב המשתמש ומשוכפלות ל-eBPF map, כך שהפילטר בודק שכל חבילת מדיה שייכת להקצאה קיימת.",
+  "ההגנה הכללית הקודמת הייתה מכסת קצב משותפת לכל המקורות, ולכן משתמש בודד יכול היה לפגוע בכולם; לכן נוסף rate limiter פר-משתמש לכל בקשת STUN/TURN.",
+  "בין 18 ל-21 בנובמבר 2026 stun.cloudflare.com קיבל מאות אלפי חבילות לא תקינות לאורך 72 שעות, לעומת כ-20,000 לשנייה בדרך כלל."
+ ],
+ "bullets_en": [
+  "The services listen for UDP on port 3478 and port 443, and internet scanners send them large volumes of traffic that is neither valid STUN nor valid TURN.",
+  "The filter runs as a BPF socket filter rather than XDP, because XDP would filter before Linux routing and add latency to all edge traffic.",
+  "For TURN, allocations are tracked in userspace and replicated into an eBPF map, so the filter drops any media packet that does not belong to an existing allocation.",
+  "The old generic UDP limit was one budget shared by all sources, so a single abusive client could starve everyone; a per-user rate limiter on each STUN/TURN request fixes that.",
+  "Between November 18 and 21, 2026, stun.cloudflare.com received hundreds of thousands of invalid packets over 72 hours, versus roughly 20,000 per second normally."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

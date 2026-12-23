@@ -25,7 +25,7 @@
   "Agent access: built-in MCP server and query guidance, so agents run joins and aggregations in the database instead of pulling raw data into context.",
   "Compatibility: SQL, ClickHouse wire protocol and OTel support, plus a way to tie software behavior to business outcomes. Available in private preview to select customers."
  ],
- "logo_file": "",
+ "logo_file": "logo.webp",
  "hero_file": "hero.webp",
  "hero_caption_he": "תמונת הכותרת של הכתבה",
  "hero_caption_en": "Article hero image",

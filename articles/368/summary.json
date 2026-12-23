@@ -1,0 +1,36 @@
+{
+ "id": "368",
+ "title": "Batch processing now available in beta on AI Gateway",
+ "source_url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+ "site": "vercel.com",
+ "pub_date": "2026-12-22",
+ "reading_time": "2 min",
+ "tags": [
+  "ai",
+  "infra",
+  "devtools"
+ ],
+ "tldr_he": "Vercel AI Gateway הוסיף בטא של עיבוד באצ'ים לעבודות טקסט אסינכרוניות כמו הערכות, סיווג וחילוץ נתונים בכמות גדולה. הבאצ'ים רצים במחירי הבאצ' המוזלים של כל ספק, והגייטוויי מעביר אותם ישירות ל-API של הספק בלי לשמור את הפרומפטים או התשובות.",
+ "tldr_en": "Vercel AI Gateway added batch processing in beta for asynchronous text jobs such as evaluations, classification, and bulk extraction. Batches run at each provider's discounted batch prices, and the gateway streams jobs straight to the provider's batch API without storing prompts or responses.",
+ "bullets_he": [
+  "הבאצ'ים מעובדים לפי מחירי הבאצ' המוזלים של כל ספק, ללא תוספת מחיר מצד Vercel.",
+  "Vercel לא שומרת payload: הפרומפטים והתשובות עוברים ישירות ל-API הבאצ' של הספק.",
+  "אפשר להפנות קוד קיים של OpenAI Batch או Anthropic Message Batches ל-AI Gateway על ידי שינוי baseURL בלבד.",
+  "הבאצ'ים מסתיימים תוך 24 שעות; אפשר לקבל webhooks או לבדוק סטטוס ולקרוא תוצאות מאוחר יותר.",
+  "כל בקשה בבאצ' משתמשת במודל אחד, והתוצאות עשויות לחזור בסדר אחר, ולכן יש להתאים לפי id.",
+  "באצ'ים אינם עומדים בדרישות Zero Data Retention, ובקשות נכשלות בהגשה אם אחת ההגדרות הללו פעילה."
+ ],
+ "bullets_en": [
+  "Batches are priced at each provider's discounted batch rates, with zero markup from Vercel.",
+  "Vercel stores no payloads: prompts and responses stream straight to the provider's batch API.",
+  "Existing OpenAI Batch or Anthropic Message Batches code works by changing only the baseURL.",
+  "Batches finish within 24 hours; you can receive webhooks or poll status and read results later.",
+  "Every request in a batch uses one model, and results can return out of order, so match them by id.",
+  "Batches don't qualify for Zero Data Retention, and requests fail at submission if either ZDR setting is active."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

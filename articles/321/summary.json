@@ -1,0 +1,34 @@
+{
+ "id": "321",
+ "title": "Slop Sans: a font that underlines AI cliches as you type",
+ "source_url": "https://github.com/context-dot-dev/slopsans",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "web",
+  "lang"
+ ],
+ "tldr_he": "Slop Sans הוא פונט OpenType שמסמן בקו תחתון ביטויי קלישאה של AI בזמן ההקלדה, באמצעות contextual alternates. הריפו כולל עורך אופליין בדפדפן, התקנה לשימוש במערכת ובאתרים, ומדדי בדיקה על 432 משפטים סינתטיים.",
+ "tldr_en": "Slop Sans is an OpenType font that underlines AI cliches as you type, using contextual alternates. The repo includes an offline browser editor, install instructions for desktop and web, and benchmarks on 432 synthetic sentences.",
+ "bullets_he": [
+  "הקו התחתון נעלם ברגע ש\"in\" הופך ל\"into\" בדוגמת העורך; הפונט עובד עם OpenType contextual alternates.",
+  "בבדיקה על 432 משפטים סינתטיים, 165 מתוך 215 יעדים סומנו במלואם, 12 סומנו חלקית, ו-38 לא זוהו כלל.",
+  "שני מסמכי בדיקה: בסט של 100 יעדים הייתה התאמה מלאה ב-55 מקרים, עם שני אזעקות שווא מתוך 100 משפטי ביקורת.",
+  "סורק הקטעים הארוכים נבדק מול EcoGPT: על סט הרזרבה Slop Sans תפס 91.3% מהקטעים שנכתבו במכונה לעומת 33.8% של EcoGPT, בהגדרה של עד 1% דגלים על קטעים אנושיים.",
+  "הטקסט נשאר בדפדפן; העורך שומר טיוטות מקומית, סופר מילים, מייבא Markdown או טקסט פשוט, ומייצא עותק או PDF דרך דיאלוג ההדפסה."
+ ],
+ "bullets_en": [
+  "The underline disappears once \"in\" becomes \"into\" in the editor's example; the font works via OpenType contextual alternates.",
+  "On 432 synthetic sentences, 165 of 215 targets were fully underlined, 12 partially, and 38 missed entirely.",
+  "On a separate 100-target set, full matches stayed at 55, with two false alarms on 100 control sentences.",
+  "For longer passages, against EcoGPT on the reserve set Slop Sans caught 91.3% of machine-written passages vs 33.8% for EcoGPT, at a 1% human false-flag cap.",
+  "Text stays in the browser; the editor saves drafts locally, counts words, imports Markdown or plain text, and exports a copy or PDF via the print dialog."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: GitHub repo"
+}

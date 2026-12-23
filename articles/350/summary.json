@@ -1,0 +1,34 @@
+{
+ "id": "350",
+ "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+ "source_url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+ "site": "eff.org",
+ "pub_date": "2026-12-21",
+ "reading_time": "3 min",
+ "tags": [
+  "web",
+  "security",
+  "other"
+ ],
+ "tldr_he": "מושל ניו יורק קתי הוכול הטיל וטו על חוק הגנה מפני \"סטלת' קרולרים\", שהיה מחייב לחשוף את זהותם ואת מטרתם של מי שמפעיל כלים אוטומטיים לאיסוף מידע ציבורי ברשת. EFF ו-17 ארגוני זכויות אזרח אחרים טענו כי החוק פגע בפרטיות, בארכיטקטורה של האינטרנט ובעיתונות עצמה.",
+ "tldr_en": "New York Governor Kathy Hochul vetoed the Stealth Crawler Protection Act, which would have required anyone running automated tools that gather public web data to disclose their identity and purpose. EFF and 17 other civil rights groups argued the bill would harm privacy, the internet's architecture and independent journalism.",
+ "bullets_he": [
+  "החוק כוון ל\"stealth crawlers\" - כלי איסוף אוטומטיים שמזוהים בדרך כלל עם AI, אך משמשים גם חוקרים, עיתונאים ואנשי סייבר",
+  "EFF ו-17 ארגוני זכויות אזרח שלחו מכתב להוכול ותיארו את החוק כמאיים על פרטיות דיגיטלית ועל העיתונות העצמאית",
+  "לפי EFF, החוק היה מאפשר למפרסמים לחסום גישה ציבורית חוקית, גם לאנשי אבטחה, חוקרים ואנשים שאינם משלמים על רישיון צפייה בטקסט ציבורי",
+  "EFF טוענת שהחוק חורג הרבה מעבר לסקרפינג של AI ואינו מתייחס באופן משמעותי לנזקים הייחודיים של סקרפינג הקשור ל-AI",
+  "EFF ממשיכה לפעול למציאת פתרונות שמכוונים במדויק לנזקי הזחילה הקשורה ל-AI, בלי לפגוע בחופש הביטוי ובאינטרנט הפתוח"
+ ],
+ "bullets_en": [
+  "The bill targeted \"stealth crawlers\", automated tools usually associated with AI but also used by researchers, journalists, security professionals and privacy advocates",
+  "EFF and 17 other civil rights organizations wrote to Governor Hochul, calling the bill a threat to digital privacy and to independent journalism",
+  "According to EFF, the bill would let publishers block lawful public access, including by security professionals and researchers, unless the visitor paid for a license to view public text",
+  "EFF argues the bill reaches far beyond AI scraping and does not meaningfully address the harms specific to AI-related scraping",
+  "EFF says it will keep pushing for solutions that narrowly target harms from AI-related crawling without undermining free expression and the open web"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

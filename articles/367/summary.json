@@ -1,0 +1,31 @@
+{
+ "id": "367",
+ "title": "Claude projects can now message each other",
+ "source_url": "https://claude.com/changelog/projects-can-message-each-other",
+ "site": "claude.com",
+ "pub_date": "2026-12-22",
+ "reading_time": "1 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "ב-Claude אפשר כעת לתת לפרויקט אחד לשלוח הודעות לפרויקטים אחרים שלך. הפיצ'ר זמין בגרסת בטא בתוכניות Pro, Max ו-Ultra באפליקציות Claude, ועשוי להשתנות במהלך הבטא.",
+ "tldr_en": "Claude projects can now message each other: one project can send messages to your other projects. The feature is in beta on Pro, Max and Ultra plans in the Claude apps, and may change during the beta.",
+ "bullets_he": [
+  "הפיצ'ר זמין בתוכניות Pro, Max ו-Ultra באפליקציות Claude בלבד, בגרסת בטא",
+  "בפעם הראשונה שפרויקט שולח הודעה לפרויקט אחר, Claude מבקש הרשאה: 'אפשר פעם אחת' או 'אפשר תמיד'",
+  "ניתן לכבות את המסרים לכל פרויקט דרך הגדרות הפרויקט",
+  "לפי ההודעה, הפיצ'ר עשוי להשתנות במהלך תקופת הבטא"
+ ],
+ "bullets_en": [
+  "The feature is available on Pro, Max and Ultra plans in the Claude apps, in beta",
+  "The first time a project messages another, you are asked for permission, with 'Allow once' or 'Always allow'",
+  "Messaging can be turned off per project in its settings",
+  "The feature may change during the beta"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

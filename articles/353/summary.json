@@ -1,0 +1,36 @@
+{
+  "id": "353",
+  "title": "OpenHack: open-source AI pentest harness",
+  "source_url": "https://github.com/openhackai/OpenHack",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "security",
+    "devtools",
+    "ai"
+  ],
+  "tldr_he": "OpenHack הוא סורק אבטחה מקומי מבוסס AI שסורק קוד מקור ומבצע פנטסטים על אפליקציות web רצות שיש הרשאה לבדוק. הכלי מופעל דרך לוח בקרה בדפדפן או מהטרמינל, ודורש ספק AI משלך (API key או התחברות ל-CLI של Codex או Claude Code).",
+  "tldr_en": "OpenHack is a local AI security scanner that reviews source code and pentests running web apps you are authorized to test. It runs from a browser dashboard or the terminal and requires your own AI provider (an API key or a Codex or Claude Code CLI login).",
+  "bullets_he": [
+    "שני מצבי עבודה: סריקת קוד מקור ובדיקת חדירות (pentest) על אפליקציה רצה מבחוץ",
+    "בדיקות החדירות רצות בסנדבוקס של Docker, וכל ממצא נבדק מחדש על ידי סוכן נפרד שכותב ומריץ הוכחת היתכנות (PoC)",
+    "סריקת קוד מקור מזהה מועמדים לממצאים, מאתגרת כל אחד מהם ושופטת את הראיות; ממצא מאושר מגיע עם PoC להרצה עצמאית",
+    "התקנה בשורה אחת דרך סקריפט curl; הגרסה המותקנת כרגע היא v2.1.1, ובבניות macOS יש חתימת Developer ID ו-notarization",
+    "אין צורך בחשבון; היסטוריית הסריקות והממצאים נשמרים מקומית, והספק שנבחר מעבד רק את קטעי הקוד או הבקשות הנדרשים לכל בדיקה",
+    "תמיכה בספקים רבים: OpenAI, Anthropic, Morph, שירותים מתארחים תואמי OpenAI וכל endpoint מותאם אישית; Windows עדיין לא זמין"
+  ],
+  "bullets_en": [
+    "Two modes: source-code scans, and pentests that attack a running web app from the outside",
+    "Pentests run in a Docker sandbox; each finding is reproduced by a separate agent, which writes and runs a proof of concept",
+    "Source scans map the codebase, assign focused reviews, challenge each candidate finding and judge the evidence; confirmed findings ship with a PoC you can run yourself",
+    "One-line install via a curl script; the installer currently selects v2.1.1, and the macOS builds are Developer ID signed and notarized",
+    "No account needed; scan history and findings stay local, and the chosen AI provider only processes the excerpts or requests each review needs",
+    "Many providers supported: OpenAI, Anthropic, Morph, OpenAI-compatible hosted services and custom endpoints; Windows downloads are deferred"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: GitHub repo"
+}

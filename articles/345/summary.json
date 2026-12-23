@@ -1,0 +1,34 @@
+{
+ "id": "345",
+ "title": "Introducing @platformatic/fast-s3",
+ "source_url": "https://blog.platformatic.dev/platformatic-fast-s3-nodejs-client",
+ "site": "blog.platformatic.dev",
+ "pub_date": "2026-12-22",
+ "reading_time": "9 min",
+ "tags": [
+  "web",
+  "infra",
+  "lang"
+ ],
+ "tldr_he": "Platformatic הוציאה את @platformatic/fast-s3, לקוח S3 ל-Node.js שנבנה על undici ותומך בכל 115 הפעולות של @aws-sdk/client-s3 עם אותם פרמטרים ותוצאות. הוא מהיר פי 6 עד 8 על אובייקטים קטנים ודורש פי 5 עד 8 פחות CPU, גם כשהשרת הוא צוואר הבקבוק.",
+ "tldr_en": "Platformatic released @platformatic/fast-s3, an S3 client for Node.js built on undici that supports all 115 operations of @aws-sdk/client-s3 with the same parameters and results. It is 6-8 times faster on small objects and uses 5-8 times less CPU, even when the server is the bottleneck.",
+ "bullets_he": [
+  "קריאה ל-S3 דורשת בערך 125 מיקרושניות CPU בלקוח של AWS SDK, לעומת כ-15 שהן נדרשות בפועל לפי המחברים.",
+  "ב-headObject, שאינו שולח או מקבל גוף, נעלמים כ-7 מכל 8 מחזורי ה-CPU שהלקוח של AWS SDK צורך.",
+  "ליסט של 1,000 מפתחות עולה יותר מ-5 מילישניות CPU; פענוח XML ייעודי מהיר פי 7.",
+  "Presign של URL לוקח 81 מיקרושניות ב-SDK, והמימוש החדש מהיר כ-30 פעמים; החבילה כוללת multipart upload, paginators ו-waiters כמתודות.",
+  "דורש Node.js 22.19 ומעלה, זמין כ-ES module בלבד, ותלויות runtime של שתיים בלבד: undici ו-credential-provider-node. ההבדלים: אין Expect: 100-continue, ובקשות עם stream לא נשלחות מחדש."
+ ],
+ "bullets_en": [
+  "A small request costs about 125 microseconds of CPU in the AWS SDK, versus roughly 15 the authors estimate it should take.",
+  "For headObject, which sends and receives no body, about seven of every eight CPU cycles the AWS SDK uses are unnecessary.",
+  "Listing a page of 1,000 keys takes over 5 ms of CPU; the purpose-built XML parser is seven times faster on that path.",
+  "Presigning takes 81 µs in the SDK, and the new client is roughly 30x faster there; multipart upload, paginators and waiters are built in as methods.",
+  "Requires Node.js 22.19+, ships as ES module only, with two runtime deps (undici and @aws-sdk/credential-provider-node). Differences: no Expect: 100-continue, and stream bodies are not retried."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

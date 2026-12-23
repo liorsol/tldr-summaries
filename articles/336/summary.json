@@ -1,0 +1,33 @@
+{
+ "id": "336",
+ "title": "Accelerating Meta's Migration to Post-Quantum Cryptography",
+ "source_url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+ "site": "engineering.fb.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "7 min",
+ "tags": [
+  "security",
+  "infra"
+ ],
+ "tldr_he": "Meta מאיצה את המעבר מקריפטוגרפיית מפתח ציבורי קלאסית לאלגוריתמים פוסט-קוונטיים מאומתים, ומתכננת להשלים את ההגנות המתוכננות עד סוף 2027. הפעם המעבר כולל גם אימות זהויות וחתימות, ולא רק הצפנה, בשל התקדמות בקריפטואנליזה בעזרת AI.",
+ "tldr_en": "Meta is accelerating its move from classical-only public-key cryptography to vetted post-quantum protection, aiming to finish its planned mitigations by the end of 2027. This time the migration covers authentication and signatures alongside encryption, following recent AI-assisted cryptanalysis progress.",
+ "bullets_he": [
+  "הסיבה המיידית: התקדמות בקריפטואנליזה בעזרת AI צמצמה את מרווח הביטחון המוערך של תקני ההצפנה הקיימים, ולכן Meta מקדימה את לוחות הזמנים.",
+  "WhatsApp: החיבור בין האפליקציות לשרתי ההודעות משתמש כבר בהגנה היברידית פוסט-קוונטית בשכבת ההובלה, וההצפנה מקצה לקצה נמצאת בהטמעה.",
+  "מפתחות חדשים ב-key store הפנימי נוצרים כברירת מחדל עם היברידי פוסט-קוונטי, בלי שהצוותים יבחרו אלגוריתם בעצמם.",
+  "מלאי PQC סורק את בסיס הקוד מדי יום לשימושים חדשים ב-RSA ו-elliptic-curve, ומפיק משימות מיגרציה לצוותי הבעלים של הקוד.",
+  "מערכות שלא יכולות לעבור להיברידי מיד עוברות מעקומות קטנות כמו P-256 לגדולות כמו P-384, שנחשב לפתרון זמני בלבד."
+ ],
+ "bullets_en": [
+  "Immediate driver: AI-assisted cryptanalysis reduced the estimated security margin of deployed standards, so Meta is pulling its timeline forward.",
+  "WhatsApp: the app-to-messaging-server connection already uses hybrid post-quantum protection at the transport layer, and end-to-end encryption rollout has begun.",
+  "New asymmetric keys in the internal key store default to a reviewed hybrid, so teams don't pick an algorithm themselves.",
+  "The PQC inventory scans the codebase daily for new RSA and elliptic-curve usage and turns findings into migration tasks for code owners.",
+  "Systems that can't go hybrid yet move from P-256 to P-384. Meta calls this raising attack cost, not a long-term fix."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

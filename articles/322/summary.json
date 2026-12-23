@@ -1,0 +1,34 @@
+{
+ "id": "322",
+ "title": "Robotics Needs a Long Lake",
+ "source_url": "https://josef.cn/blog/robot-diffusion",
+ "site": "josef.cn",
+ "pub_date": "2026-12-22",
+ "reading_time": "6 min",
+ "tags": [
+  "business",
+  "ai",
+  "hardware"
+ ],
+ "tldr_he": "הכותב טוען שהעסקים הגדולים ברובוטיקה של שנות ה-2030 יעסיקו יותר אנשי מקצוע מיומנים, כמו אינסטלטורים, מאשר מהנדסי רובוטיקה, כי מישהו יצטרך ללמד את הרובוטים. לכן הוא ממליץ לרכוש עסקי שירותים ו-trades לפני שבעלי המקצוע הוותיקים פורשים ולפני שהרובוטים מגיעים.",
+ "tldr_en": "The author argues the largest robotics businesses of the 2030s will employ more skilled tradespeople, like plumbers, than roboticists, because someone has to teach the robots. He suggests buying trades businesses now, before the veteran workers retire and before the robots arrive.",
+ "bullets_he": [
+  "Physical Intelligence, יצרנית 'מוחות' לרובוטים, הוערכה לאחרונה ב-20.6 מיליארד דולר, ובאוקטובר לא הייתה לה הכנסה בכלל.",
+  "Thrive Holdings הסכימה לרכוש את ADT ב-15.3 מיליארד דולר כולל חוב, עם כ-3,100 טכנאים וכ-6 מיליון לקוחות.",
+  "Long Lake, שנרכשה לפני שלוש שנים, רכשה 40 חברות שמעסיקות כמעט 30,000 איש, ולדבריה החברות הראשונות הכפילו את ה-EBITDA שלהן בפחות משנתיים.",
+  "כמעט רבע מעובדי המקצועות המיומנים בארה\"ב הם בני 55 ומעלה, ולכן צריך זמן חפיפה בין הוותיקים לצעירים שילמדו את הרובוטים.",
+  "לפי Anthropic, רובוטים עולים פחות מעובדים רק ב-0.3% מהעבודה בארה\"ב; המודל הטוב ביותר של Physical Intelligence מסיים כחצי מהמשימות שנמשכות פחות משבע דקות."
+ ],
+ "bullets_en": [
+  "Physical Intelligence, which makes robot brains, was valued at $20.6 billion last week, and in October it had no revenue.",
+  "Thrive Holdings agreed to buy ADT for $15.3 billion including debt, with about 3,100 technicians and roughly 6 million customers.",
+  "Long Lake, three years old, has bought 40 companies employing nearly 30,000 people, and says its first acquisitions doubled EBITDA in under two years.",
+  "Close to a quarter of US skilled-trades workers are aged 55 or over, so the author argues the veterans need to overlap with apprentices who teach the robots.",
+  "Anthropic estimates robots are cheaper than people for just 0.3% of work done in America; Physical Intelligence's best robot gets about halfway through jobs of just under seven minutes."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

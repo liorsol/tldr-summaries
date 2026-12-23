@@ -25,7 +25,7 @@
   "The example limits the agent to port 80 on one connector and two tools; policy tests stop later edits from widening that access",
   "Device approval keeps a new device without access until an admin tags and approves it"
  ],
- "logo_file": "",
+ "logo_file": "logo.webp",
  "hero_file": "hero.webp",
  "hero_caption_he": "",
  "hero_caption_en": "",

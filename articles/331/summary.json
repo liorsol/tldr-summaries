@@ -1,0 +1,34 @@
+{
+ "id": "331",
+ "title": "CI Egress Control: Domain and Path Security",
+ "source_url": "https://www.harness.io/blog/your-ci-build-can-reach-the-entire-internet-it-shouldnt",
+ "site": "harness.io",
+ "pub_date": "2026-12-19",
+ "reading_time": "11 min",
+ "tags": [
+  "infra",
+  "security",
+  "devtools"
+ ],
+ "tldr_he": "CI build machines מריצים קוד צד שלישי עם סודות של פרודקשן, ולרוב יכולים לשלוח מידע לכל כתובת באינטרנט. הרשמה של Harness, Egress Control, מנתבת את כל התעבורה היוצאת דרך שער שמסנן לפי דומיין ולפי נתיב (path), ונכשל בחסימה כשמנוע המדיניות לא זמין.",
+ "tldr_en": "CI build machines run third-party code holding production-grade secrets, and by default they can send data to any host on the internet. Harness's Egress Control routes all outbound build traffic through a gateway that filters by domain and by path, and fails closed when its policy engine is unreachable.",
+ "bullets_he": [
+  "המקרים Codecov (2021), tj-actions/changed-files (2025, יותר מ-23,000 repositories) ו-Shai-Hulud (npm) כולם הסתיימו באותו אופן: מידע שנגנב יצא ברשת מבילד שהורשה לדבר עם הכול.",
+  "רשימת דומיינים לא מספיקה: github.com ו-storage.googleapis.com משמשים גם לתעבורה לגיטימית וגם להדלפה, ולכן הכלי בודק גם את הנתיב, למשל github.com/acme-corp/* במקום github.com/*.",
+  "השער רץ מחוץ למכונת הבילד ומטפל ב-TLS עם CA של Harness. הוא בודק method, host, path ו-headers, ולא את ה-body, ורושם כל בקשה.",
+  "מנוע המדיניות הוא Traceable של Harness. בחירה זו נותנת מודל מדיניות אחד ונראות לכל שירות חיצוני שה-pipelines נשענים עליו.",
+  "בבדיקת עומס של כ-1,000 מכונות בילד במקביל, עם יותר מ-1.3 מיליון בקשות בחצי שעה, שיעור הכשלים נשאר מתחת ל-0.1% ואף רכיב לא הופעל מחדש."
+ ],
+ "bullets_en": [
+  "The Codecov (2021), tj-actions/changed-files (2025, 23,000+ repositories) and Shai-Hulud (npm) incidents all ended the same way: stolen data left over the network from a build allowed to reach anywhere.",
+  "Domain allowlists are not enough: github.com and storage.googleapis.com host both legitimate and exfiltration traffic, so the gateway also matches the path, e.g. github.com/acme-corp/* allowed while github.com/* is denied.",
+  "The gateway runs outside the build machine and terminates TLS with a Harness CA trusted by the build. It inspects method, host, path and headers, not bodies, and logs every request.",
+  "Allow/deny decisions are made by Traceable by Harness, giving one policy model and an inventory of every external dependency a pipeline has.",
+  "In a load test of about 1,000 concurrent build machines, with more than 1.3 million requests over half an hour, the failure rate stayed below 0.1% and no component restarted."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

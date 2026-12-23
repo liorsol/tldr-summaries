@@ -1,0 +1,33 @@
+{
+ "id": "315",
+ "title": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+ "source_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+ "site": "figure.ai",
+ "pub_date": "2026-12-22",
+ "reading_time": "3 min",
+ "tags": [
+  "ai",
+  "hardware"
+ ],
+ "tldr_he": "Figure AI פתחה את The Loop, מתקן מחקר של 400 רובוטים הומנואידים שלומדים באופן רציף מניסוי וטעייה בתרחיש שטיפת כלים וטעינת מדיח. כל חמש דקות כל הרובוטים מעלים את החוויה שלהם למקום אחד, החברה מכווננת את המודלים הגדולים שלה ושולחת מדיניות מעודכנת לצי דרך עדכון אוויר.",
+ "tldr_en": "Figure AI has opened The Loop, a research facility with 400 humanoid robots that learn continuously from trial and error on a dishwashing and dishwasher-loading task. Every five minutes all robots upload their experience, the company fine-tunes its largest models on it, and sends updated policies back to the fleet over the air.",
+ "bullets_he": [
+  "המתקן כולל 400 רובוטים שפועלים ברציפות במטבחי כיור ומדיח בסגנון ביתי",
+  "כל חמש דקות כל הרובוטים מעלים הצלחות וכישלונות לאותו מקום משותף",
+  "העדכונים למדיניות נשלחים בחזרה לצי דרך עדכון אוויר (OTA) ואז המחזור חוזר על עצמו",
+  "אפשר לחלק את הצי לקבוצות ולבדוק אלגוריתמי למידה שונים במקביל, ולשנות את אופן התגמול להתנהגויות מסוימות",
+  "החברה טוענת שבצי גדול מספיק אפשר להבחין בין שיפורים אמיתיים לרעש סטטיסטי; המטרה לטווח ארוך היא צי עולמי שלומד מהניסיון של כל רובוט"
+ ],
+ "bullets_en": [
+  "The facility has 400 robots running continuously on a home-style sink and dishwasher task",
+  "Every five minutes, all robots upload their successes and failures to one shared location",
+  "Updated policies are sent back to the fleet over the air (OTA), and the cycle repeats",
+  "The fleet can be split into groups to test different learning algorithms in parallel and vary how specific behaviors are rewarded",
+  "The company says a fleet this size gives enough statistical power to separate real improvements from noise; the long-term goal is a global fleet that learns from every robot's experience"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

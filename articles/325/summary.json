@@ -1,0 +1,34 @@
+{
+ "id": "325",
+ "title": "Making Sense of Stablecoins in 2027",
+ "source_url": "https://liamhorne.com/stablecoins-2027",
+ "site": "liamhorne.com",
+ "pub_date": "2026-12-22",
+ "reading_time": "26 min",
+ "tags": [
+  "business",
+  "infra",
+  "ai"
+ ],
+ "tldr_he": "היקף הסטייבלקוינים כמעט הכפיל את עצמו מאז 2023, ותשלומי הסטייבלקוינים מתקרבים לשימוש המוני בהעברות בין-לאומיות, בהסדרה בין חברות ובנכסים מטוקנזים. הכותב, שעובד ב-Tempo, רואה את הצעד הבא בתשלומים של סוכני AI ובחשבונות על בסיס סטייבלקוין.",
+ "tldr_en": "Stablecoin supply has roughly doubled since 2023, and payments now run at real scale across cross-border transfers, inter-company settlement and tokenized assets. The author, who works at Tempo, expects the next step to be agent-driven micropayments and stablecoin-based accounts.",
+ "bullets_he": [
+  "היקף הסטייבלקוינים הונפק כ-278 מיליארד דולר, יותר מפי 2 מ-125 מיליארד דולר בפוסט הקודם של הכותב",
+  "לפי Visa, תשלומי סטייבלקוין הגיעו לכ-59 מיליארד דולר בחודש האחרון, פי 4.5 מנובמבר 2023",
+  "Stripe רכשה את Bridge ב-1.1 מיליארד דולר, ו-Mastercard רכשה את BVNK בעד עד 1.8 מיליארד דולר",
+  "חוק GENIUS (יולי 2025) מחייב מנפיקים ברישיון ובגיבוי של כל סטייבלקוין ביחס 1:1 במזומן ובאג\"ח אוצר קצרות; Visa מסלקת כיום מעל 25 מיליארד דולר בשנה בסטייבלקוינים",
+  "אג\"ח אוצר מטוקנזות צמחו מפחות מ-1 מיליארד דולר ב-2023 לכ-14.7 מיליארד דולר; מניות מטוקנזות שוות כ-3.7 מיליארד דולר ל-5.2 מיליון מחזיקים"
+ ],
+ "bullets_en": [
+  "Stablecoin supply is about $278B, more than double the $125B in the author's previous post",
+  "Visa counts about $59B of stablecoin payments last month, about 4.5x November 2023",
+  "Stripe agreed to buy Bridge for $1.1B, and Mastercard bought BVNK for up to $1.8B",
+  "The GENIUS Act (July 2025) requires licensed issuers backing each stablecoin 1:1 with cash and short-term Treasuries; Visa settles over $25B a year in stablecoins",
+  "Tokenized Treasuries grew from under $1B in 2023 to about $14.7B; tokenized stocks are worth about $3.7B across 5.2M holders"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

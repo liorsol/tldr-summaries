@@ -1,0 +1,33 @@
+{
+  "id": "320",
+  "title": "Congress cracks down on US AI chips to China: what you need to know",
+  "source_url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?st=bYXNwh&reflink=desktopwebshare_permalink",
+  "site": "wsj.com",
+  "pub_date": "",
+  "reading_time": "4 min",
+  "tags": [
+    "hardware",
+    "business"
+  ],
+  "tldr_he": "הצעת החוק Export Controls Modernization Act תאסור על סין לייבא שבבי AI, לייצר שבבי AI משלה או לגשת מרחוק למשאבי מחשוב AI. החוק עדיין דורש את חתימת הנשיא, וסין איימה בתגמול.",
+  "tldr_en": "The Export Controls Modernization Act would bar China from importing AI chips, making its own, or remotely accessing AI compute. It still needs the President's signature, and China has threatened retaliation.",
+  "bullets_he": [
+    "הצעת החוק תאסור על סין לייבא שבבי AI.",
+    "היא תאסור על סין לייצר שבבי AI משלה.",
+    "היא תאסור על סין לגשת מרחוק למשאבי מחשוב AI.",
+    "החוק עדיין דורש את חתימת נשיא ארה\"ב.",
+    "סין איימה בתגמול על הצעד."
+  ],
+  "bullets_en": [
+    "The bill would block China from importing AI chips.",
+    "It would also block China from making its own AI chips.",
+    "It would block remote access to AI compute by China as well.",
+    "The bill still needs the President's signature.",
+    "China has threatened retaliation."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "fetch failed: bot challenge (wsj.com blocked both curl and WebFetch); summary from newsletter blurb only"
+}

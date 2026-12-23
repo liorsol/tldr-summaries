@@ -1,30 +1,30 @@
 {
- "id": "046",
- "title": "math/preprints/The-abc-conjecture-December-11-2026/paper.pdf at main · openai/math",
- "source_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
- "site": "github.com",
- "pub_date": "",
- "reading_time": "",
- "tags": [
-  "science"
- ],
- "tldr_he": "קישור לקובץ PDF של טיוטת מאמר (preprint) על השערת abc, שמתארחת במאגר openai/math ב-GitHub; תוכן המאמר עצמו לא נקרא.",
- "tldr_en": "A link to a PDF preprint on the abc conjecture hosted in the openai/math GitHub repository; the paper's content itself was not read.",
- "bullets_he": [
-  "סוג הדף: תצוגת GitHub של קובץ paper.pdf (כ-997 KB) בתיקייה preprints.",
-  "הנושא לפי שם התיקייה: השערת abc בתורת המספרים.",
-  "תאריך פרסום לא מופיע בדף, ולכן השדה נשאר ריק.",
-  "הדף עצמו לא מכיל טקסט מאמר; כדי לסכם את התוכן צריך לפתוח את ה-PDF."
- ],
- "bullets_en": [
-  "Page type: GitHub file view of paper.pdf (about 997 KB) in the preprints folder.",
-  "Topic from the folder name: the abc conjecture in number theory.",
-  "No publication date appears on the page, so the field is left empty.",
-  "The page has no article text; to summarize the content the PDF itself must be opened."
- ],
- "logo_file": "",
- "hero_file": "hero.webp",
- "hero_caption_he": "תמונת הכרטיס הכללית של המאגר ב-GitHub",
- "hero_caption_en": "Generic GitHub repository card for the file",
- "status": "not an article: GitHub file view of a PDF preprint"
+  "id": "046",
+  "title": "math/preprints/The-abc-conjecture-December-11-2026/paper.pdf at main · openai/math",
+  "source_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "science"
+  ],
+  "tldr_he": "קישור לקובץ PDF של טיוטת מאמר (preprint) על השערת abc, שמתארחת במאגר openai/math ב-GitHub; תוכן המאמר עצמו לא נקרא.",
+  "tldr_en": "A link to a PDF preprint on the abc conjecture hosted in the openai/math GitHub repository; the paper's content itself was not read.",
+  "bullets_he": [
+    "סוג הדף: תצוגת GitHub של קובץ paper.pdf (כ-997 KB) בתיקייה preprints.",
+    "הנושא לפי שם התיקייה: השערת abc בתורת המספרים.",
+    "תאריך פרסום לא מופיע בדף, ולכן השדה נשאר ריק.",
+    "הדף עצמו לא מכיל טקסט מאמר; כדי לסכם את התוכן צריך לפתוח את ה-PDF."
+  ],
+  "bullets_en": [
+    "Page type: GitHub file view of paper.pdf (about 997 KB) in the preprints folder.",
+    "Topic from the folder name: the abc conjecture in number theory.",
+    "No publication date appears on the page, so the field is left empty.",
+    "The page has no article text; to summarize the content the PDF itself must be opened."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "hero.webp",
+  "hero_caption_he": "תמונת הכרטיס הכללית של המאגר ב-GitHub",
+  "hero_caption_en": "Generic GitHub repository card for the file",
+  "status": "not an article: GitHub file view of a PDF preprint"
 }

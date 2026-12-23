@@ -1,0 +1,34 @@
+{
+ "id": "339",
+ "title": "Every Lovable preview now runs on OJ",
+ "source_url": "https://lovable.dev/blog/every-preview-runs-on-oj",
+ "site": "lovable.dev",
+ "pub_date": "2026-12-22",
+ "reading_time": "9 min",
+ "tags": [
+  "devtools",
+  "web",
+  "infra"
+ ],
+ "tldr_he": "Lovable העבירה את כל ה-previews של האפליקציות משרת הפיתוח Vite אל OJ, שרת פיתוח שנכתב ב-Rust, והמעבר הושלם. התהליך בוצע בהדרגה מאחורי flag, וכל תקלה שהופיעה (כמו previews עם קוד ישן או כשל ב-hydration של TanStack Start) גרמה להחזרת האחוז לאחור עד לתיקון.",
+ "tldr_en": "Lovable moved every app preview from the Vite dev server to OJ, its Rust-native dev server, and the migration is now complete. The rollout ran behind a flag in stages, and the percentage was lowered whenever a bug appeared, until fixes shipped.",
+ "bullets_he": [
+  "זמן טעינת מודול ב-production עומד על 0.2ms חציון ו-4.2ms ב-percentile ה-95.",
+  "הרצת אפליקציה מצטמצמת מ-6 תהליכים ל-2 (OJ ו-workerd של Cloudflare לאפליקציות שמיועדות ל-Workers); OJ מטמיע מנוע V8 ב-Rust ואינו דורש התקנת Node, Bun או Deno.",
+  "גודל הבינארי עלה מ-כ-30MB ל-כ-98MB בגלל V8 שמקושר סטטית.",
+  "lint מודע-טיפוסים לקח 22.4 שניות ו-3.9GB זיכרון לעומת 80.5 שניות ו-23.9GB עם tsgolint.",
+  "להשהיית hot update טיפוסית החציון נשאר כ-76ms בשני השרתים; ה-median של ה-90th percentile לפי שעה ירד מ-25.7 שניות ב-Vite ל-1.6 שניות ב-OJ."
+ ],
+ "bullets_en": [
+  "Module request latency in production: 0.2ms median, 4.2ms at the 95th percentile.",
+  "Running a Lovable app drops from 6 processes to 2 (OJ and Cloudflare's workerd for Workers-targeted apps); OJ embeds V8 in Rust, so no Node, Bun or Deno install is needed.",
+  "Binary size grew from about 30MB to about 98MB because V8 is statically linked.",
+  "A type-aware lint run took 22.4s and 3.9GB peak memory on OJ, versus 80.5s and 23.9GB with tsgolint.",
+  "For a typical project hot-update latency is about 76ms on both servers; the median of the hourly 90th percentiles fell from 25.7s on Vite to 1.6s on OJ."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,33 +1,33 @@
 {
- "id": "080",
- "title": "GitHub - jesdga95/basalt: Local inference engine optimized for NVIDIA Blackwell",
- "source_url": "https://github.com/jesdga95/basalt",
- "site": "github.com",
- "pub_date": "",
- "reading_time": "",
- "tags": [
-  "ai",
-  "devtools"
- ],
- "tldr_he": "Basalt הוא מנוע הסקה מקומי למודלי שפה גדולים, מותאם לכרטיסי NVIDIA Blackwell, ששומר את חלקי המודל שלא נכנסים ל-VRAM בזיכרון המערכת.",
- "tldr_en": "Basalt is a local inference engine for large language models, tuned for NVIDIA Blackwell GPUs, that keeps the model parts that do not fit in VRAM in system RAM.",
- "bullets_he": [
-  "הריצה נתמכת בלינוקס ובווינדוס x64, וגם ב-DGX Spark וב-RTX Spark עם מעבד ARM64.",
-  "במודלים מסוג Mixture-of-Experts, ה-experts שלא נכנסים לכרטיס נשארים בזיכרון RAM של המערכת.",
-  "השרת מדבר עם ממשקי OpenAI ו-Anthropic, כך שכלים קיימים יכולים להתחבר אליו בלי שינוי גדול.",
-  "הדרישות: כרטיס Blackwell, דרייבר NVIDIA מענף R580 ומעלה ו-CUDA 13 עם cuBLAS.",
-  "ההתקנה מתבצעת מארכיון מוכן או מבנייה מהמקור עם CMake, ו-basalt doctor בודק את המערכת."
- ],
- "bullets_en": [
-  "Runs on Linux and Windows x64, plus DGX Spark and RTX Spark machines with ARM64 CPUs.",
-  "For Mixture-of-Experts models, the experts that do not fit on the card stay in system RAM.",
-  "The server speaks the OpenAI and Anthropic APIs, so existing clients can connect with little change.",
-  "Requirements: a Blackwell GPU, an NVIDIA driver from the R580 branch or newer, and CUDA 13 with cuBLAS.",
-  "Install from a prebuilt archive or build from source with CMake; basalt doctor checks the machine."
- ],
- "logo_file": "",
- "hero_file": "hero.webp",
- "hero_caption_he": "תמונת התצוגה המקדימה של המאגר ב-GitHub",
- "hero_caption_en": "GitHub repository social preview image",
- "status": "not an article: GitHub repository"
+  "id": "080",
+  "title": "GitHub - jesdga95/basalt: Local inference engine optimized for NVIDIA Blackwell",
+  "source_url": "https://github.com/jesdga95/basalt",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "ai",
+    "devtools"
+  ],
+  "tldr_he": "Basalt הוא מנוע הסקה מקומי למודלי שפה גדולים, מותאם לכרטיסי NVIDIA Blackwell, ששומר את חלקי המודל שלא נכנסים ל-VRAM בזיכרון המערכת.",
+  "tldr_en": "Basalt is a local inference engine for large language models, tuned for NVIDIA Blackwell GPUs, that keeps the model parts that do not fit in VRAM in system RAM.",
+  "bullets_he": [
+    "הריצה נתמכת בלינוקס ובווינדוס x64, וגם ב-DGX Spark וב-RTX Spark עם מעבד ARM64.",
+    "במודלים מסוג Mixture-of-Experts, ה-experts שלא נכנסים לכרטיס נשארים בזיכרון RAM של המערכת.",
+    "השרת מדבר עם ממשקי OpenAI ו-Anthropic, כך שכלים קיימים יכולים להתחבר אליו בלי שינוי גדול.",
+    "הדרישות: כרטיס Blackwell, דרייבר NVIDIA מענף R580 ומעלה ו-CUDA 13 עם cuBLAS.",
+    "ההתקנה מתבצעת מארכיון מוכן או מבנייה מהמקור עם CMake, ו-basalt doctor בודק את המערכת."
+  ],
+  "bullets_en": [
+    "Runs on Linux and Windows x64, plus DGX Spark and RTX Spark machines with ARM64 CPUs.",
+    "For Mixture-of-Experts models, the experts that do not fit on the card stay in system RAM.",
+    "The server speaks the OpenAI and Anthropic APIs, so existing clients can connect with little change.",
+    "Requirements: a Blackwell GPU, an NVIDIA driver from the R580 branch or newer, and CUDA 13 with cuBLAS.",
+    "Install from a prebuilt archive or build from source with CMake; basalt doctor checks the machine."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "hero.webp",
+  "hero_caption_he": "תמונת התצוגה המקדימה של המאגר ב-GitHub",
+  "hero_caption_en": "GitHub repository social preview image",
+  "status": "not an article: GitHub repository"
 }

@@ -1,32 +1,32 @@
 {
- "id": "081",
- "title": "GitHub - LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
- "source_url": "https://github.com/LewisOrton/tailremote",
- "site": "github.com",
- "pub_date": "",
- "reading_time": "",
- "tags": [
-  "devtools"
- ],
- "tldr_he": "tailremote הוא כלי קוד פתוח לשיתוף מסך מרוחק עם מארח native קטן במיוחד (כ-0.5 MB) שמתחבר ישירות בין מכשירים דרך Tailscale או LAN.",
- "tldr_en": "tailremote is an open-source remote desktop tool with a tiny (about 0.5 MB) native host that connects peer-to-peer over Tailscale or LAN.",
- "bullets_he": [
-  "מארח native בגודל כ-0.5 MB עבור macOS, Windows ו-Omarchy (Arch Linux עם Hyprland).",
-  "חיבור עד 120fps בין מכשירים, עם דגש על השהיה נמוכה במיוחד.",
-  "הצטרפות דרך קישור או קוד QR מכל מחשב, iPad או טלפון, בלי צורך בשרת מרכזי.",
-  "תמיכה ב-Tailscale ורשת מקומית, כך שהתעבורה נשארת בין שני הקצוות.",
-  "הרשומה כוללת סקריפט התקנה שאפשר להעביר לסוכן AI, ובנצ'מרק 4K60 מתועד."
- ],
- "bullets_en": [
-  "Native host of about 0.5 MB for macOS, Windows and Omarchy (Arch Linux with Hyprland).",
-  "Streams at up to 120fps peer-to-peer, with a strong focus on ultra-low latency.",
-  "Connect by opening a link or scanning a QR code from any desktop, iPad or phone, with no central server.",
-  "Works over Tailscale or a local LAN, so traffic stays between the two endpoints.",
-  "The README includes an install prompt for an AI agent and a documented 4K60 benchmark."
- ],
- "logo_file": "",
- "hero_file": "hero.webp",
- "hero_caption_he": "כרטיס התצוגה המקדימה של המאגר ב-GitHub",
- "hero_caption_en": "The repository's GitHub social preview card",
- "status": "not an article: GitHub repository"
+  "id": "081",
+  "title": "GitHub - LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+  "source_url": "https://github.com/LewisOrton/tailremote",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "devtools"
+  ],
+  "tldr_he": "tailremote הוא כלי קוד פתוח לשיתוף מסך מרוחק עם מארח native קטן במיוחד (כ-0.5 MB) שמתחבר ישירות בין מכשירים דרך Tailscale או LAN.",
+  "tldr_en": "tailremote is an open-source remote desktop tool with a tiny (about 0.5 MB) native host that connects peer-to-peer over Tailscale or LAN.",
+  "bullets_he": [
+    "מארח native בגודל כ-0.5 MB עבור macOS, Windows ו-Omarchy (Arch Linux עם Hyprland).",
+    "חיבור עד 120fps בין מכשירים, עם דגש על השהיה נמוכה במיוחד.",
+    "הצטרפות דרך קישור או קוד QR מכל מחשב, iPad או טלפון, בלי צורך בשרת מרכזי.",
+    "תמיכה ב-Tailscale ורשת מקומית, כך שהתעבורה נשארת בין שני הקצוות.",
+    "הרשומה כוללת סקריפט התקנה שאפשר להעביר לסוכן AI, ובנצ'מרק 4K60 מתועד."
+  ],
+  "bullets_en": [
+    "Native host of about 0.5 MB for macOS, Windows and Omarchy (Arch Linux with Hyprland).",
+    "Streams at up to 120fps peer-to-peer, with a strong focus on ultra-low latency.",
+    "Connect by opening a link or scanning a QR code from any desktop, iPad or phone, with no central server.",
+    "Works over Tailscale or a local LAN, so traffic stays between the two endpoints.",
+    "The README includes an install prompt for an AI agent and a documented 4K60 benchmark."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "hero.webp",
+  "hero_caption_he": "כרטיס התצוגה המקדימה של המאגר ב-GitHub",
+  "hero_caption_en": "The repository's GitHub social preview card",
+  "status": "not an article: GitHub repository"
 }

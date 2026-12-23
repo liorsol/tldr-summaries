@@ -1,0 +1,34 @@
+{
+ "id": "341",
+ "title": "You probably want to train your own decision model",
+ "source_url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+ "site": "gradiated.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "7 min",
+ "tags": [
+  "ai",
+  "data",
+  "infra"
+ ],
+ "tldr_he": "מודלי החלטה (decision models), שמחזירים סיווג מובנה והסתברות לכל אפשרות במקום טקסט, כבר מהווים 21% מהבקשות ב-OpenRouter. הכותבים מראים שאפשר לאמן מודל החלטה משלך בזמן קצר וזול על בסיס linden-1, ולהוסיף עליו 'ראש מאומן' (trainable head) על מודל בסיס קפוא, עם מאות עד אלפי דוגמאות מתויגות בלבד.",
+ "tldr_en": "Decision models, which return a structured classification with a probability per option instead of free text, already handle 21% of OpenRouter requests. The authors show you can train your own quickly and cheaply on top of their linden-1 base, adding a trainable head on a frozen model with just hundreds to thousands of labeled examples.",
+ "bullets_he": [
+  "מודל החלטה מחזיר רשימת אפשרויות עם הסתברות לכל אחת, ולכן הוא משמש כמסווג מודרני במקום פלט טקסט חופשי.",
+  "הטריק: לא מקבלים טקסט, אלא נשארים רק עם הטוקנים A/B/C של האפשרויות ומנרמלים אותם לסכום 1, כך שאין צורך ב-decode.",
+  "linden-1 (מבוסס Gemma 4 31B) אומן בעזרת full fine-tune על נתונים פומביים עם רישיון מסחרי, וניצח את Jev ואת GPT-6 Luna במדד שנבחר, עם שיפור צנוע בדיוק ובכיול.",
+  "ראש מאומן על מודל קפוא דורש מ-500 דוגמאות מתויגות ואידיאלית כמה אלפים, ומונע overfitting שנוטה לקרות בכוונון מלא על דאטה קטן.",
+  "הפלטפורמה grad (קוד פתוח, רישיון MIT) כוללת מתכון מוכן לאימון ראש על linden-1; אפשר לאמן על ה-GPU של Gradiated או על שלכם."
+ ],
+ "bullets_en": [
+  "A decision model returns a list of outcomes with a probability for each, so it works as a modern classifier instead of free-text output.",
+  "The trick: skip decode entirely, keep only the option-letter tokens (A/B/C) and renormalize them to sum to 1, so no output tokens are generated.",
+  "linden-1 (based on Gemma 4 31B) got a full fine-tune on public, commercially licensed data and beat Jev and GPT-6 Luna on the chosen benchmark, with modest gains in accuracy and calibration.",
+  "A trainable head on a frozen decision model needs 500+ labeled examples to start and a few thousand ideally, avoiding the overfitting a full fine-tune risks on small data.",
+  "grad, the MIT-licensed open-source post-training stack, ships a recipe for training a head on linden-1; you can train on Gradiated GPUs or your own."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

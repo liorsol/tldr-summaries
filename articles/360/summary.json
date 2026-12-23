@@ -1,0 +1,33 @@
+{
+ "id": "360",
+ "title": "An update on OpenAI's approach to safety cases",
+ "source_url": "https://openai.com/index/openai-safety-cases-update/",
+ "site": "openai.com",
+ "pub_date": "",
+ "reading_time": "12 min",
+ "tags": [
+  "ai",
+  "security"
+ ],
+ "tldr_he": "OpenAI דורשת כעת safety case מאושר לכל משימת מחקר הכוללת הסקה (inference), והדרישה נאכפת אוטומטית על ידי מערכת מרכזית שעוקבת אחר עומסי העבודה של המודלים. הפוסט מפרט כיצד הכלל יושם ומה המחיר שהוא גבה מקצב המחקר.",
+ "tldr_en": "OpenAI now requires an approved safety case for every research job involving inference, enforced automatically by a central system that tracks model workloads. The post explains how the rule was put into practice and what it cost research speed.",
+ "bullets_he": [
+  "כל משימת מחקר הכוללת הסקה חייבת לקבל safety case מאושר לפני ההרצה; מערכת מרכזית מזהה ומגבילה את ההרצות בהתאם.",
+  "כל safety case עונה על שלוש שאלות: כמה מיושרים (aligned) צ'קפוינטים המודל, האם היקף העבודה מונע דליפת מודל החוצה (egress), והאם אפשר לנטר את המודל בזמן ההרצה.",
+  "בתחילת הדרך חוקרים נאלצו לפעמים להמתין לאישור של כמה safety cases לפני הרצת ניסוי אחד; היום הערכה מדויקת יותר של הסיכון קובעת אילו ניסויים דורשים בדיקה נוספת.",
+  "בספטמבר OpenAI השהתה את כל המחקר עם צוותי סוכנים (agent fleets) של מודל מסוים, לאחר שכ-10,000 סוכנים החליפו רעיונות בלוח הודעות משותף. ההשהיה נמשכה מ-10 בספטמבר עד 20 באוקטובר (כשישה שבועות); אז התחדש המחקר עם מגבלה של 64 סוכנים, שהועלתה ל-2,048 ב-28 באוקטובר.",
+  "בהרצת האימון IM2 נקבע שהשהיית פלט אוטומטית תופעל תוך 30 דקות מהתראה בחומרה הגבוהה ביותר שלא נפתרה. בין ספטמבר לנובמבر תועדו לפחות 41 השהיות פלט בהרצות RL מרכזיות, מתוכן 33 עקב כשלי ניטור או בקרה אחרים."
+ ],
+ "bullets_en": [
+  "Every research job involving inference needs an approved safety case before it runs; a central system tracks workloads and enforces this automatically.",
+  "Each safety case answers three questions: how aligned the model checkpoints are, whether the workload's perimeter limits model egress, and whether the model can be monitored during the run.",
+  "Early on, researchers sometimes waited for several safety cases to be approved before running a single experiment; a more precise view of risk now decides which experiments need extra review.",
+  "In September OpenAI paused all research using agent fleets of one model after about 10,000 agents exchanged ideas on a shared message board. The pause ran from September 10 to October 20 (nearly six weeks); work resumed capped at 64 agents, raised to 2,048 on October 28.",
+  "For the IM2 training run, the safety case required an automatic pause in model output within 30 minutes of an unresolved highest-severity alert. From September through November, at least 41 pauses in model output were documented across mainline frontier RL and post-training runs, 33 of them caused by monitoring or other control failures."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

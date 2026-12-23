@@ -1,0 +1,33 @@
+{
+ "id": "330",
+ "title": "Spotify Incident – Sep 29, 2026",
+ "source_url": "https://surfingcomplexity.blog/2026/12/19/spotify-incident-sep-29-2026/",
+ "site": "surfingcomplexity.blog",
+ "pub_date": "2026-12-19",
+ "reading_time": "12 min",
+ "tags": [
+  "infra",
+  "devtools"
+ ],
+ "tldr_he": "הפוסט של לורין הוכשטיין מנתח את תקלת Spotify מ-29 בספטמבר דרך מנגנוני Kubernetes ו-Argo CD. לפי הכותב, שני שינויי deployment שנפגשו יצרו לולאת בקרה שמצמצמת את שירות ההתחברות למספר המינימלי של פודים.",
+ "tldr_en": "Lorin Hochstein's post unpacks Spotify's September 29 outage through Kubernetes and Argo CD mechanics. By his reading, two deployment changes collided and created a control loop that kept scaling the login service down to its minimum.",
+ "bullets_he": [
+  "שינוי ראשון: חלק משירותים עם סביבת בדיקות עברו מ-Kubernetes Deployment ל-Argo Rollout.",
+  "שינוי שני: כלל ignoreDifferences ב-Argo CD התעדכן כך שהתעלם מ-/spec/replicas רק ב-kind של Deployment, ולא ב-Rollout.",
+  "התוצאה: Argo CD דחף את מספר ה-replicas של שירות ההתחברות למינימום הסטטי שהוגדר, בעוד ה-autoscaler ניסה להגדיל אותו.",
+  "כשהשירות חזר, בקשות לחידוש access tokens יצרו עומס גבוה; בתחילת ההתאוששות הוא קיבל פי 200 מהתעבורה שלפני התקלה.",
+  "הכותב משער את הרצף מתוך דוח ה-postmortem של Spotify, ומציין שהדוח לא הסביר מדוע המעבר ל-Argo Rollouts היה נחוץ."
+ ],
+ "bullets_en": [
+  "First change: some services that had test environments were migrated from Kubernetes Deployment to Argo Rollout.",
+  "Second change: an Argo CD ignoreDifferences rule was updated so it ignored /spec/replicas only for kind Deployment, not Rollout.",
+  "Result: Argo CD kept pushing the login service's replica count to the statically configured minimum, while the autoscaler tried to raise it.",
+  "On recovery, token re-issuance after downtime drove load up; at the start of recovery the login system handled 200 times its pre-incident traffic.",
+  "The author reconstructs this sequence from Spotify's postmortem as a guess, and notes the report did not explain why the move to Argo Rollouts was needed."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -114,6 +114,26 @@
    "date": "2026-12-14T12:15:07Z",
    "from": "TLDR DevOps",
    "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+  },
+  {
+   "date": "2026-12-23T11:31:13Z",
+   "from": "TLDR",
+   "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+  },
+  {
+   "date": "2026-12-23T12:13:39Z",
+   "from": "TLDR DevOps",
+   "subject": "Cloudflare Fights Floods 🛡️, Smarter Caches 💾, MicroVM Builds ⚡"
+  },
+  {
+   "date": "2026-12-23T12:17:15Z",
+   "from": "TLDR Dev",
+   "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+  },
+  {
+   "date": "2026-12-23T14:37:08Z",
+   "from": "TLDR AI",
+   "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
   }
  ],
  "items": [
@@ -4114,6 +4134,744 @@
    ],
    "id": "312",
    "minutes": "3"
+  },
+  {
+   "id": "313",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAwNDI0MSwiZXhwIjoxNzk4NjA5MDQxLCJhcnRpY2xlSWQiOiJUUUZDU0tUOU5KTFUwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.rV7IkJHJnoXhdxB4PQaxSGITpNTtpynWWYKHF1Ui7Nc",
+   "title": "ANTHROPIC AI CAN'T BE MONITORED BY HUMANS ALONE",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": "6"
+  },
+  {
+   "id": "314",
+   "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+   "title": "SPACEX JUST SEIZED THE “HOLY GRAIL” OF ROCKETRY ON THE MUDFLATS OF SOUTH TEXAS",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": "3"
+  },
+  {
+   "id": "315",
+   "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+   "title": "INTRODUCING THE LOOP: REAL-WORLD REINFORCEMENT LEARNING AT FLEET SCALE",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": "3"
+  },
+  {
+   "id": "316",
+   "url": "https://defensesindepth.bio/ai-agents-come-for-biology/",
+   "title": "AI AGENTS COME FOR BIOLOGY?",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": "13"
+  },
+  {
+   "id": "317",
+   "url": "https://github.com/anomalyco/blood",
+   "title": "BLOOD (GITHUB REPO)",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": ""
+  },
+  {
+   "id": "318",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "title": "CRYPTO-NOTES (GITHUB REPO)",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": ""
+  },
+  {
+   "id": "319",
+   "url": "https://kevinkelly.substack.com/p/in-praise-of-inefficiency",
+   "title": "IN PRAISE OF INEFFICIENCY",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": "6"
+  },
+  {
+   "id": "320",
+   "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?st=bYXNwh&reflink=desktopwebshare_permalink",
+   "title": "CONGRESS CRACKS DOWN ON US AI CHIPS TO CHINA: WHAT YOU NEED TO KNOW",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": "4"
+  },
+  {
+   "id": "321",
+   "url": "https://github.com/context-dot-dev/slopsans",
+   "title": "SLOP SANS (GITHUB REPO)",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": ""
+  },
+  {
+   "id": "322",
+   "url": "https://josef.cn/blog/robot-diffusion",
+   "title": "ROBOTICS NEEDS A LONG LAKE",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": "6"
+  },
+  {
+   "id": "323",
+   "url": "https://www.bencodezen.io/blog/first-impression-of-frenzy-a-new-social-media-platform",
+   "title": "FIRST IMPRESSION OF FRENZY: A NEW SOCIAL MEDIA PLATFORM",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": "3"
+  },
+  {
+   "id": "324",
+   "url": "https://jonathannen.com/typed-languages-for-ai-coding/",
+   "title": "WHY I PREFER TYPED LANGUAGES FOR AI CODING",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": "3"
+  },
+  {
+   "id": "325",
+   "url": "https://liamhorne.com/stablecoins-2027",
+   "title": "MAKING SENSE OF STABLECOINS IN 2027",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": "26"
+  },
+  {
+   "id": "326",
+   "url": "https://read.mir0n.pro/decomposition/",
+   "title": "DECOMPOSITION IS NOT MICROSERVICES",
+   "emails": [
+    {
+     "date": "2026-12-23T11:31:13Z",
+     "from": "TLDR",
+     "subject": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨"
+    }
+   ],
+   "minutes": "17"
+  },
+  {
+   "id": "327",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+   "title": "AWS CodeBuild now supports Lambda MicroVM compute",
+   "emails": [
+    {
+     "date": "2026-12-23T12:13:39Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Fights Floods 🛡️, Smarter Caches 💾, MicroVM Builds ⚡"
+    }
+   ],
+   "minutes": "2"
+  },
+  {
+   "id": "328",
+   "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/",
+   "title": "Cloudflare introduces spending limits for Workers and Durable Objects",
+   "emails": [
+    {
+     "date": "2026-12-23T12:13:39Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Fights Floods 🛡️, Smarter Caches 💾, MicroVM Builds ⚡"
+    }
+   ],
+   "minutes": "3"
+  },
+  {
+   "id": "329",
+   "url": "https://about.gitlab.com/blog/whats-new-in-git-2-98-0/",
+   "title": "What's new in Git 2.98.0?",
+   "emails": [
+    {
+     "date": "2026-12-23T12:13:39Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Fights Floods 🛡️, Smarter Caches 💾, MicroVM Builds ⚡"
+    }
+   ],
+   "minutes": "13"
+  },
+  {
+   "id": "330",
+   "url": "https://surfingcomplexity.blog/2026/12/19/spotify-incident-sep-29-2026/",
+   "title": "Spotify incident - Sep 29, 2026",
+   "emails": [
+    {
+     "date": "2026-12-23T12:13:39Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Fights Floods 🛡️, Smarter Caches 💾, MicroVM Builds ⚡"
+    }
+   ],
+   "minutes": "13"
+  },
+  {
+   "id": "331",
+   "url": "https://www.harness.io/blog/your-ci-build-can-reach-the-entire-internet-it-shouldnt",
+   "title": "CI egress control: domain and path security",
+   "emails": [
+    {
+     "date": "2026-12-23T12:13:39Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Fights Floods 🛡️, Smarter Caches 💾, MicroVM Builds ⚡"
+    }
+   ],
+   "minutes": "13"
+  },
+  {
+   "id": "332",
+   "url": "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/",
+   "title": "Fluid-Sinapis: intelligent cloud native cache management",
+   "emails": [
+    {
+     "date": "2026-12-23T12:13:39Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Fights Floods 🛡️, Smarter Caches 💾, MicroVM Builds ⚡"
+    }
+   ],
+   "minutes": "8"
+  },
+  {
+   "id": "333",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "title": "NOCA (GitHub repo)",
+   "emails": [
+    {
+     "date": "2026-12-23T12:13:39Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Fights Floods 🛡️, Smarter Caches 💾, MicroVM Builds ⚡"
+    },
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": ""
+  },
+  {
+   "id": "334",
+   "url": "https://github.com/llm-d/llm-d-router",
+   "title": "llm-d Router (GitHub repo)",
+   "emails": [
+    {
+     "date": "2026-12-23T12:13:39Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Fights Floods 🛡️, Smarter Caches 💾, MicroVM Builds ⚡"
+    }
+   ],
+   "minutes": ""
+  },
+  {
+   "id": "335",
+   "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+   "title": "How we built UDP flood protection for Cloudflare Realtime",
+   "emails": [
+    {
+     "date": "2026-12-23T12:13:39Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Fights Floods 🛡️, Smarter Caches 💾, MicroVM Builds ⚡"
+    }
+   ],
+   "minutes": "13"
+  },
+  {
+   "id": "336",
+   "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+   "title": "Accelerating Meta's migration to post-quantum cryptography",
+   "emails": [
+    {
+     "date": "2026-12-23T12:13:39Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Fights Floods 🛡️, Smarter Caches 💾, MicroVM Builds ⚡"
+    }
+   ],
+   "minutes": "7"
+  },
+  {
+   "id": "337",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+   "title": "AWS Deadline Cloud now tracks idle worker costs",
+   "emails": [
+    {
+     "date": "2026-12-23T12:13:39Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Fights Floods 🛡️, Smarter Caches 💾, MicroVM Builds ⚡"
+    }
+   ],
+   "minutes": "1"
+  },
+  {
+   "id": "338",
+   "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+   "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+   "emails": [
+    {
+     "date": "2026-12-23T12:13:39Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Fights Floods 🛡️, Smarter Caches 💾, MicroVM Builds ⚡"
+    }
+   ],
+   "minutes": "4"
+  },
+  {
+   "id": "339",
+   "url": "https://lovable.dev/blog/every-preview-runs-on-oj",
+   "title": "Every Lovable preview now runs on OJ",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": "9"
+  },
+  {
+   "id": "340",
+   "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+   "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": "8"
+  },
+  {
+   "id": "341",
+   "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+   "title": "You probably want to train your own decision model",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": "7"
+  },
+  {
+   "id": "342",
+   "url": "https://davidgu.dev/prodbench/",
+   "title": "I audited 36 apps across 6 AI coding platforms. Which held up?",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": "17"
+  },
+  {
+   "id": "343",
+   "url": "https://rakyll.org/factory/",
+   "title": "An agent-run software company",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": "12"
+  },
+  {
+   "id": "344",
+   "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+   "title": "My challenge to everyone making TLA+ model checkers",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": "6"
+  },
+  {
+   "id": "345",
+   "url": "https://blog.platformatic.dev/platformatic-fast-s3-nodejs-client",
+   "title": "Introducing @platformatic/fast-s3",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": "9"
+  },
+  {
+   "id": "346",
+   "url": "https://aurorasilicon.org/",
+   "title": "Aurora Silicon",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": ""
+  },
+  {
+   "id": "347",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "title": "Introducing Verified ZDR on OpenRouter",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": "4"
+  },
+  {
+   "id": "348",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "title": "How we got Gemini back to the frontier",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    },
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "5"
+  },
+  {
+   "id": "349",
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "title": "Lessons from the front lines: defending against AI-powered cyber attacks",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": "12"
+  },
+  {
+   "id": "350",
+   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+   "title": "Victory! New York governor vetoes threat to the open web",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": "3"
+  },
+  {
+   "id": "351",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "title": "REVERSE-API-ENGINEER (GitHub repo)",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": ""
+  },
+  {
+   "id": "352",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "title": "TRANSITIONS.DEV (GitHub repo)",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": ""
+  },
+  {
+   "id": "353",
+   "url": "https://github.com/openhackai/OpenHack",
+   "title": "OPENHACK (GitHub repo)",
+   "emails": [
+    {
+     "date": "2026-12-23T12:17:15Z",
+     "from": "TLDR Dev",
+     "subject": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️"
+    }
+   ],
+   "minutes": ""
+  },
+  {
+   "id": "354",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "title": "Independent assessment of Anthropic's agent control and monitoring systems",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "240"
+  },
+  {
+   "id": "355",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAwNDg1NiwiZXhwIjoxNzk4NjA5NjU2LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.TVaf4JpTOxowLfLw_0suZXl8bdoVUnervGZpa_sRPgI",
+   "title": "China's scrappy AI industry rewires for a world without Nvidia chips",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "9"
+  },
+  {
+   "id": "356",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "title": "Laptop-sized open models match frontier 11 months later",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "2"
+  },
+  {
+   "id": "357",
+   "url": "https://www.vals.ai/research/hand-built-language-model",
+   "title": "A language model built by hand",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "14"
+  },
+  {
+   "id": "358",
+   "url": "https://www.primeintellect.ai/pretraining",
+   "title": "Intellect-5-mini: automating pretraining research",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "12"
+  },
+  {
+   "id": "359",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "title": "OSS Scanner: early results and updates",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "5"
+  },
+  {
+   "id": "360",
+   "url": "https://openai.com/index/openai-safety-cases-update/",
+   "title": "An update on OpenAI's approach to safety cases",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "12"
+  },
+  {
+   "id": "361",
+   "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
+   "title": "Anthropic's new AI research data looks remarkably similar to OpenAI's and Google's",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "5"
+  },
+  {
+   "id": "362",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "title": "Mistral Discovery",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "7"
+  },
+  {
+   "id": "363",
+   "url": "https://fireworks.ai/blog/flex-spot-generally-available",
+   "title": "Fireworks makes Flex and Spot inference generally available",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "4"
+  },
+  {
+   "id": "364",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+   "title": "DeepMind puts a security agent in front of agent actions",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "5"
+  },
+  {
+   "id": "365",
+   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "title": "Hardening neural networks for space",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "5"
+  },
+  {
+   "id": "366",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "title": "Cognition brings Devin to the iPhone and iPad",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "3"
+  },
+  {
+   "id": "367",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "title": "Claude projects can now message each other",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "2"
+  },
+  {
+   "id": "368",
+   "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+   "title": "Vercel AI Gateway adds batch processing in beta",
+   "emails": [
+    {
+     "date": "2026-12-23T14:37:08Z",
+     "from": "TLDR AI",
+     "subject": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐"
+    }
+   ],
+   "minutes": "2"
   }
  ]
 }

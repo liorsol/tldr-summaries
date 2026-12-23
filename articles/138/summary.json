@@ -25,7 +25,7 @@
   "At low effort Nibbling scored 69.3 using about 8K output tokens, while the base model at xhigh scored 61.3 using 43.4K tokens.",
   "The efficiency gains generalized to 15 unseen benchmarks but the accuracy gains mostly did not, and the weights are released only for non-commercial research."
  ],
- "logo_file": "",
+ "logo_file": "logo.webp",
  "hero_file": "hero.webp",
  "hero_caption_he": "איור 1: ציון ממוצע מול מספר טוקנים בפלט בשש הערכות, ברמות מאמץ שונות",
  "hero_caption_en": "Figure 1: mean score against output tokens on six benchmarks, across effort levels",

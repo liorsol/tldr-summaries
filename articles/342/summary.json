@@ -1,0 +1,34 @@
+{
+ "id": "342",
+ "title": "I Audited 36 Apps Across 6 AI Coding Platforms. Which Held Up?",
+ "source_url": "https://davidgu.dev/prodbench/",
+ "site": "davidgu.dev",
+ "pub_date": "",
+ "reading_time": "17 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "security"
+ ],
+ "tldr_he": "הכותב בנה 36 אפליקציות מלאות על פני שש פלטפורמות של קודינג עם AI (Claude Code, Codex, Cursor CLI, Lovable, Replit, Base44) ובדק אותן לפני ואחרי סריקת האבטחה המובנית של כל פלטפורמה. אף אפליקציה לא הייתה בטוחה לאירוח בניסיון הראשון, ורק אחת מ-36 עברה את הבדיקה לאחר התיקונים.",
+ "tldr_en": "The author built 36 full-stack apps across six AI coding platforms (Claude Code, Codex, Cursor CLI, Lovable, Replit, Base44) and audited them before and after each platform's built-in security check. None of the one-shot apps was safe to host, and only 1 of 36 passed after the fixes.",
+ "bullets_he": [
+  "הפער הגדול: Claude Code ו-Codex הפיקו בערך חצי מכמות הבאגים של Lovable, Replit, Base44 ו-Cursor CLI, וכמעט בלי פרצות קריטיות.",
+  "סורקי האבטחה המובנים תפסו באגים אמיתיים, אבל לעיתים הציגו 'אין ממצאים' כשמסד הנתונים עדיין היה ניתן לשינוי, ופספסו זרימות תשלום שבורות.",
+  "הבאג הקשה ביותר: webhook של Stripe בחנות אונליין בלע שגיאת מסד נתונים, סימן את התשלום כמוצלח, והזמנה נשארה 'pending' לנצח.",
+  "אפליקציות CRUD פשוטות ואפליקציות AI למשתמש בודד כמעט מוכנות להשקה; תשלומים, נעילות מלאי, אסקרו ונתוני בריאות נכשלו בכל הפלטפורמות (0 מתוך 6).",
+  "ניסיון הקרדיטים של צ'אט AI אפשר לנצל את מכסת ה-API בחינם: סגירת הטאב או מחיקת השיחה באמצע זרימה החזירה את הקרדיט לאחר שהתשובה כבר נשלחה."
+ ],
+ "bullets_en": [
+  "Key gap: Claude Code and Codex shipped about half as many bugs as Lovable, Replit, Base44 and Cursor CLI, with almost no critical flaws.",
+  "Built-in scanners caught real bugs but sometimes showed 'No security findings' while database rows could still be tampered with, and missed broken payment flows.",
+  "Worst bug: a Stripe webhook in an online shop swallowed a database error and acknowledged the payment, so the order stayed 'pending' forever and Stripe never retried.",
+  "Simple CRUD and single-user AI apps are close to launch-ready; payments, inventory locks, escrow and health data failed on every platform (0 of 6).",
+  "A metered AI chat let users refund their own question credit by closing the tab or deleting the chat mid-stream, enabling unlimited queries on the API key."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

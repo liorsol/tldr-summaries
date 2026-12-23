@@ -1,0 +1,31 @@
+{
+ "id": "323",
+ "title": "First impression of frenzy: a new social media platform",
+ "source_url": "https://www.bencodezen.io/blog/first-impression-of-frenzy-a-new-social-media-platform",
+ "site": "bencodezen.io",
+ "pub_date": "2026-12-22",
+ "reading_time": "3 min",
+ "tags": [
+  "web",
+  "other"
+ ],
+ "tldr_he": "frenzy היא רשת חברתית חדשה ומוזמנת בלבד, שמטרתה לחבר בין חברים בלי פרסומות, אלגוריתם או תוכן מומלץ מזרים. הכותב מצא בה משחקים קבוצתיים מהנים, אך תהליך ההצטרפות מעיק והשאלה איך החברה תממן את עצמה נותרה פתוחה.",
+ "tldr_en": "frenzy is a new invite-only social network built to keep friends connected, with no ads, no algorithm and no recommended content in the feed. The author found its group games fun, but the onboarding is painful and how it will make money is still unclear.",
+ "bullets_he": [
+  "הצטרפות דורשת הזמנה של 3 אנשים לפחות, והאפליקציה מכריחה להוסיף גם 'חברים' נוספים שלא מכירים.",
+  "המערכת כוללת משחקים קבוצתיים מובנים, כמו 'Who's most likely to' ו-'tinyMe', משחק דמוי The Sims שבו חברים מבקרים בבתים של זה את זה.",
+  "החברה טוענת שהשירות חינמי לחלוטין, אבל הכותב צופה שעלויות שרתים יגיעו בשלב מסוים ותהיה צורך במודל הכנסה, כמו מנויים או מיקרו-תשלומים.",
+  "הכותב מדווח שהאפליקציה הפחיתה את עומס ההתראות שהוא מקבל מהטלפון."
+ ],
+ "bullets_en": [
+  "Joining requires inviting at least 3 people, and the app also asks you to add extra 'friends' you may not know.",
+  "Built-in group games include 'Who's most likely to' and 'tinyMe', a Sims-like game where friends visit each other's houses.",
+  "The company says the service is 100% free, but the author expects server costs to force a model such as subscriptions or microtransactions.",
+  "The author reports that the app noticeably reduced the constant notifications on his phone."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

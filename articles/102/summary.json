@@ -25,7 +25,7 @@
   "Driving personalities now also affect open roads, and new sleep detection in driver monitoring catches sleeping drivers better.",
   "AGNOS 20 boots about 3x faster and cuts the system image from 4.7 GB to 2.1 GB."
  ],
- "logo_file": "",
+ "logo_file": "logo.webp",
  "hero_file": "hero.webp",
  "hero_caption_he": "תמונת הכותרת של הודעת השחרור openpilot 1.0",
  "hero_caption_en": "Cover image for the openpilot 1.0 release notes",

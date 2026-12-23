@@ -1,33 +1,33 @@
 {
- "id": "111",
- "title": "GitHub - Gradiated/grad: Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
- "source_url": "https://github.com/gradiated/grad",
- "site": "github.com",
- "pub_date": "",
- "reading_time": "",
- "tags": [
-  "ai",
-  "devtools"
- ],
- "tldr_he": "זהו מאגר GitHub בקוד פתוח שמספק ערימת post-training למפתחים, לאימון, הערכה ופריסה של מודלים מותאמים למשימה.",
- "tldr_en": "This is an open-source GitHub repository offering a post-training stack for developers to train, evaluate and ship task-specific models.",
- "bullets_he": [
-  "המאגר מוגדר ככלי לאימון מודלים לאחר האימון הבסיסי (post-training), עם דגש על מודלים ייעודיים למשימה.",
-  "תגיות המאגר כוללות fine-tuning, LoRA ו-MLOps, כלומר הוא מכוון לעבודה מעשית על מודלים.",
-  "נכון לעמוד הדף: כ-1.4 אלף כוכבים, 74 forks ורישיון MIT.",
-  "בעמוד מצוין קישור לתיעוד האימון באתר gradiated.com, לצד 12 issues פתוחים ו-28 pull requests.",
-  "מדובר בעמוד מאגר ולא במאמר, ולכן הסיכום מבוסס על מטא-דאטה ועל נתוני העמוד בלבד."
- ],
- "bullets_en": [
-  "The repo describes itself as a post-training stack for building task-specific models.",
-  "Repo topics include fine-tuning, LoRA and MLOps, so it targets hands-on model work.",
-  "At the time of fetching: about 1.4k stars, 74 forks and an MIT license.",
-  "The About section links to training docs at gradiated.com, with 12 open issues and 28 open pull requests.",
-  "This is a repository page, not an article, so the summary relies on page metadata only."
- ],
- "logo_file": "",
- "hero_file": "hero.webp",
- "hero_caption_he": "תמונת התצוגה המקדימה של המאגר Gradiated/grad",
- "hero_caption_en": "Repository social preview image for Gradiated/grad",
- "status": "not an article: GitHub repository"
+  "id": "111",
+  "title": "GitHub - Gradiated/grad: Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+  "source_url": "https://github.com/gradiated/grad",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "ai",
+    "devtools"
+  ],
+  "tldr_he": "זהו מאגר GitHub בקוד פתוח שמספק ערימת post-training למפתחים, לאימון, הערכה ופריסה של מודלים מותאמים למשימה.",
+  "tldr_en": "This is an open-source GitHub repository offering a post-training stack for developers to train, evaluate and ship task-specific models.",
+  "bullets_he": [
+    "המאגר מוגדר ככלי לאימון מודלים לאחר האימון הבסיסי (post-training), עם דגש על מודלים ייעודיים למשימה.",
+    "תגיות המאגר כוללות fine-tuning, LoRA ו-MLOps, כלומר הוא מכוון לעבודה מעשית על מודלים.",
+    "נכון לעמוד הדף: כ-1.4 אלף כוכבים, 74 forks ורישיון MIT.",
+    "בעמוד מצוין קישור לתיעוד האימון באתר gradiated.com, לצד 12 issues פתוחים ו-28 pull requests.",
+    "מדובר בעמוד מאגר ולא במאמר, ולכן הסיכום מבוסס על מטא-דאטה ועל נתוני העמוד בלבד."
+  ],
+  "bullets_en": [
+    "The repo describes itself as a post-training stack for building task-specific models.",
+    "Repo topics include fine-tuning, LoRA and MLOps, so it targets hands-on model work.",
+    "At the time of fetching: about 1.4k stars, 74 forks and an MIT license.",
+    "The About section links to training docs at gradiated.com, with 12 open issues and 28 open pull requests.",
+    "This is a repository page, not an article, so the summary relies on page metadata only."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "hero.webp",
+  "hero_caption_he": "תמונת התצוגה המקדימה של המאגר Gradiated/grad",
+  "hero_caption_en": "Repository social preview image for Gradiated/grad",
+  "status": "not an article: GitHub repository"
 }

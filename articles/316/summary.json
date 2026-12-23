@@ -1,0 +1,34 @@
+{
+ "id": "316",
+ "title": "AI agents come for biology?",
+ "source_url": "https://defensesindepth.bio/ai-agents-come-for-biology/",
+ "site": "defensesindepth.bio",
+ "pub_date": "2026-12-22",
+ "reading_time": "13 min",
+ "tags": [
+  "ai",
+  "science",
+  "data"
+ ],
+ "tldr_he": "Anthropic פרסמה ב-17 בדצמבר 270 \"Claude Conjectures\" — טענות על דפוסים לא שגרתיים שנמצאו בנתונים ביולוגיים קיימים, בעיקר גנומיים, שנמצאו על ידי סוכני AI אוטונומיים. לפי הכותב רוב הטענות נראות חדשות, אך אימותן דורש נתונים או ניסויים נוספים, ורק מעט נבדקו במעבדה עד כה.",
+ "tldr_en": "On December 17 Anthropic released 270 \"Claude Conjectures\", claims about unusual patterns found by autonomous AI agents in existing biological data, mostly genomic. The author finds most appear new, but verifying them needs more data or experiments, and little lab testing has been reported so far.",
+ "bullets_he": [
+  "מתוך 270 הטענות, 193 עוסקות במנגנון מולקולרי ספציפי (גן, מסלול או אלמנט גנטי), ו-224 מתייחסות לאורגניזם מסוים או לקבוצה שלו.",
+  "רק 9 מהטענות עוסקות בבני אדם; 87 מתייחסות לאורגניזמים שמעולם לא נקראו בשם ונודעים רק מרצף גנטי.",
+  "Anthropic מדווחת על ראיה מעבדתית ראשונית ל-4 מהטענות, ו-18 נוספות מסומנות כנבדקות (9 על ידי Anthropic והשאר על ידי מעבדות חיצוניות).",
+  "18 מהטענות עוסקות במשפחות מולקולות חדשות שניתן לאמץ ככלים מעבדתיים; בעבר 19 מתוך 45 משפחות דומות אומצו לשימוש מעבדתי.",
+  "הטענות כוללות 61 חריגים חדשים מכללי הביולוגיה, לעומת 93 חריגים מסוגים דומים שפורסמו בעשור האחרון; ארבע מהטענות מתארות סוגים חדשים של חריגים שלא נראו קודם."
+ ],
+ "bullets_en": [
+  "Of the 270 conjectures, 193 concern a specific piece of molecular machinery (a gene, pathway or genetic element), and 224 concern a specific organism or group.",
+  "Only 9 conjectures concern humans; 87 concern organisms that have never been named and are known only from genomic sequences.",
+  "Anthropic reports preliminary lab evidence for 4 conjectures, and marks 18 more as being tested (9 by Anthropic, the rest by outside labs).",
+  "18 conjectures describe new families of molecules of a type that have been turned into lab tools; historically 19 of 45 such families were adapted into tools.",
+  "The conjectures claim 61 new exceptions to core biological rules, versus 93 such exceptions published over the past decade; the author notes four kinds of exception never seen before."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "358",
+ "title": "INTELLECT-5-mini: Automating Pretraining Research",
+ "source_url": "https://www.primeintellect.ai/pretraining",
+ "site": "primeintellect.ai",
+ "pub_date": "2026-12-22",
+ "reading_time": "12 min",
+ "tags": [
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "Prime Intellect אימנה מאפס את INTELLECT-5-mini, מודל של 87 מיליארד פרמטרים (3.6 מיליארד פעילים לכל טוקן), בתוך חמישה ימים וחצי על 1,024 כרטיסי H100. סוכני AI הריצו חלק גדול מהניסויים, כתבו את רוב ה-kernels המותאמים ל-GPU ותפעלו את האשכול במשך כל האימון.",
+ "tldr_en": "Prime Intellect trained INTELLECT-5-mini from scratch, an 87B-parameter model with 3.6B active per token, in five and a half days on 1,024 H100s. AI agents ran many of the experiments, wrote most of the custom GPU kernels, and operated the cluster throughout training.",
+ "bullets_he": [
+  "87 מיליארד פרמטרים בסך הכול, 3.6 מיליארד פעילים לכל טוקן, אימון על 5.5 טריליון טוקנים.",
+  "91.6% goodput לאורך כל הריצה, בלי התערבות אנושית בתשתית.",
+  "סוכן operator ניטר את בריאות האשכול, חקר חריגות באימון וטיפל בהתאוששות מכשלים.",
+  "על UncheatableEval המודל מגיע ל-Pareto frontier של loss מול compute מבין 28 מודלים שנבדקו (82 checkpoints). תשעה מתוך עשרת המודלים עם loss נמוך יותר השתמשו, לפי הערכת הצוות, ביותר מפי 12 compute לאימון.",
+  "הצוות מנה שלושה אנשים שהקימו את צוות ה-pretraining פחות מחודשיים לפני סיום האימון. ה-loss הכולל הוא 0.5540 bits per byte, ו-0.3485 בקוד."
+ ],
+ "bullets_en": [
+  "87B total parameters, 3.6B active per token, trained on 5.5 trillion tokens.",
+  "91.6% goodput over the whole run, with no human intervention on the infrastructure side.",
+  "An operator agent monitored cluster health, investigated training anomalies and handled failure recovery.",
+  "On UncheatableEval it reaches the loss-vs-compute Pareto frontier among 28 models evaluated (82 checkpoints). Nine of the ten models with lower loss used more than 12x the pretraining compute, by the team's estimates.",
+  "The pretraining team has three people and formed less than two months before the run finished. Overall loss is 0.5540 bits per byte, and 0.3485 on code."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

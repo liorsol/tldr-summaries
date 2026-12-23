@@ -1,0 +1,33 @@
+{
+ "id": "356",
+ "title": "Laptop-sized open models match frontier 11 months later",
+ "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+ "site": "epoch.ai",
+ "pub_date": "2026-12-22",
+ "reading_time": "2 min",
+ "tags": [
+  "ai",
+  "hardware"
+ ],
+ "tldr_he": "מודלים פתוחים שנכנסים למחשב MacBook Pro עם 48GB זיכרון מגיעים בממוצע לרמת מערכות ה-AI המובילות כ-11 חודשים אחרי שאלה הגיעו לענן. הם הכי קרובים בקידוד ובחשיבה מדעית, והכי רחוקים בזכירת עובדות.",
+ "tldr_en": "Open models that fit on a 48GB MacBook Pro match leading frontier AI systems on average about 11 months later. They come closest in coding and science reasoning and lag furthest in recalling facts.",
+ "bullets_he": [
+  "מאז ינואר 2024, מודלים פתוחים מתחת ל-40 מיליארד פרמטרים לקחו בממוצע 11.2 חודשים להגיע לרמת הגבול (מדד ECI; רווח סמך 90%: 9.8–12.2 חודשים).",
+  "הגבול המתקדם משתפר בכ-17.2 נקודות ECI בשנה, והמודלים הקטנים בכ-13.5 נקודות.",
+  "במדדי Terminal-Bench 4.1, FrontierCode 2.0 ו-CritPt v2 הם מאחורי הגבול בכ-5 עד 7 חודשים, אבל ב-SimpleQA Verified הפער הוא כ-28 חודשים.",
+  "Epoch מעריכה שמודל פתוח בגודל מחשב נייד יגיע לרמת Claude Fable 5 סביב אמצע 2027 (רווח סמך 90%: מאי עד נובמבר 2027).",
+  "Muse Glimmer 1.5 של Meta (30 מיליארד פרמטרים, 18 בדצמבר 2026) מחזיק כרגע בשיא שמתחת ל-40 מיליארד, עם ציון ECI של 156.3."
+ ],
+ "bullets_en": [
+  "Since January 2024, record-setting open-weight models under 40B parameters took 11.2 months on average to reach the frontier trend level (ECI; 90% CI 9.8–12.2 months).",
+  "The frontier gains about 17.2 ECI points per year; small open models about 13.5.",
+  "On Terminal-Bench 4.1, FrontierCode 2.0 and CritPt v2 they trail the frontier by roughly 5–7 months, but on SimpleQA Verified the gap is about 28 months.",
+  "Epoch projects a laptop-sized open model matching Claude Fable 5 around mid-2027 (90% CI: May–November 2027).",
+  "Meta's Muse Glimmer 1.5 (30B, released Dec 18, 2026) holds the under-40B record at ECI 156.3."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

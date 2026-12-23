@@ -1,0 +1,33 @@
+{
+ "id": "338",
+ "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+ "source_url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+ "site": "theregister.com",
+ "pub_date": "2026-12-20",
+ "reading_time": "4 min",
+ "tags": [
+  "lang",
+  "infra"
+ ],
+ "tldr_he": "מהנדס מ-PlanetScale, Darwich, משווה בין Go ל-Rust ומסכם: Go מתאימה לשירותי רשת מבוזרים, ו-Rust לחישובים כבדים עם SLA הדוק. ההבדל נובע מאופן הקומפילציה, ניהול הזיכרון והמקביליות של כל שפה.",
+ "tldr_en": "PlanetScale developer educator Darwich compares Go and Rust and concludes: use Go for distributed networking services and Rust for heavy computation with tight SLAs. The gap comes from how each language compiles, manages memory and handles concurrency.",
+ "bullets_he": [
+  "בבנצ'מרק של Laravel, Rust רצה פי 18 מהר מ-PHP: 1,774 בקשות לשנייה לעומת 97.",
+  "בניית Go לוקחת כשליש מהזמן של Rust: 1 דקה ו-4 שניות לעומת 3 דקות ו-1 שניות.",
+  "Rust בודקת בעלות והשאלות בזמן קומפילציה ואינה משתמשת ב-garbage collector; Go מטמיעה runtime בתוך הבינארי ומסתמכת על GC, מה שעלול להגדיל את צריכת ה-RAM.",
+  "Go כוללת scheduler מובנה שממפה אלפי goroutines על קבוצה קטנה של threads; ב-Rust אין async runtime מובנה וה-async/await נשאר באחריות המפתח.",
+  "PlanetScale משתמשת בשתי השפות: שירותי הרשת והשרדינג ב-Go, ותוספי full-text search ל-Postgres ב-Rust."
+ ],
+ "bullets_en": [
+  "In the Laravel benchmark, Rust ran 18x faster than PHP: 1,774 requests/sec vs 97.",
+  "Go builds take about a third of Rust's time: 1m 4s vs 3m 1s for the Laravel benchmark.",
+  "Rust checks ownership and borrowing at compile time and has no garbage collector; Go embeds its runtime in the binary and relies on GC, which can inflate RAM usage.",
+  "Go's built-in scheduler maps thousands of goroutines onto a few threads; Rust has no built-in async runtime, so async/await is left to the developer.",
+  "PlanetScale uses both: Go for networking and sharding services, Rust for Postgres full-text search extensions."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

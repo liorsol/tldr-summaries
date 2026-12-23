@@ -1,0 +1,34 @@
+{
+ "id": "324",
+ "title": "Why I Prefer Typed Languages for AI Coding",
+ "source_url": "https://jonathannen.com/typed-languages-for-ai-coding/",
+ "site": "jonathannen.com",
+ "pub_date": "2026-12-22",
+ "reading_time": "3 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "lang"
+ ],
+ "tldr_he": "הכותב מעדיף שפות מטיפוסים לקודינג עם AI, כי טיפוסים מספקים מבנה וממשקים שעוזרים להבין מה הסוכנים בונים ולהנחות אותם. TypeScript נראית לו נקודת האיזון: מחמירה מספיק כדי שממשק יהיה בעל משמעות, והיא השפה הנפוצה ביותר ב-GitHub, כך שהסוכן כבר ראה הרבה ממנה.",
+ "tldr_en": "The author prefers typed languages for AI coding because types provide structure and interfaces that help humans understand and steer what agents build. He sees TypeScript as the sweet spot: strict enough that an interface means something, and the most used language on GitHub, so agents have seen a lot of it.",
+ "bullets_he": [
+  "טיפוסים מאפשרים שליטה ב\"מאקרו\": מבנה הקודבייס ונקודות הממשק, ושינויי טיפוסים הם המקום הראשון שהכותב בודק בביקורת.",
+  "tsc רץ ב-hook לפני שסוכן יכול לדחוף, כך ששגיאת טיפוס מתוקנת לפני שיש PR.",
+  "חתימות פונקציות משמשות כ\"פירורי לחם\" לסוכנים הבאים, וכשמשנים חתימה הקומפיילר מציג כל call site.",
+  "לפי GitHub, אנשים שעובדים עם סוכנים נוטים לשפות שבהן פלט הסוכן קל יותר לבדיקה. ב-2026 TypeScript הייתה השפה הראשית ב-35% מהריפוזיטוריז החדשים עם פעילות סוכנים, לעומת 24% ללא פעילות כזו.",
+  "בסקר Stack Overflow, TypeScript עומדת על 43.8% מהמשיבים, Rust על 18.0% ו-Go על 16.5%."
+ ],
+ "bullets_en": [
+  "Types let you steer the macro structure of a codebase and set boundaries that contain agent behavior; type changes are the first thing the author checks in a direct review.",
+  "tsc runs in a hook before an agent can push, so a type error gets fixed before a PR exists.",
+  "Signatures act as breadcrumbs for the next agent, and when a signature changes the compiler lists every call site.",
+  "GitHub says people working with agents gravitate toward languages where agent output is easier to check. Among 2026 repos with agent activity, TypeScript was primary in 35% vs 24% without.",
+  "In Stack Overflow's survey, TypeScript is at 43.8% of respondents, Rust 18.0%, Go 16.5%."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

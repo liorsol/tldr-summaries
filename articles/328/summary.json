@@ -1,0 +1,33 @@
+{
+ "id": "328",
+ "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+ "source_url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/",
+ "site": "infoq.com",
+ "pub_date": "2026-12-19",
+ "reading_time": "3 min",
+ "tags": [
+  "infra",
+  "business"
+ ],
+ "tldr_he": "Cloudflare השיקה בביטא את Spend Management, שמאפשר ללקוחות pay-as-you-go להגדיר תקרת הוצאה על Workers ו-Durable Objects. כשהתקרה מושגת, Cloudflare חוסמת קריאות חדשות בתשלום, בעוד שירותים לא-מחייבים כמו הגשת static assets ממשיכים לפעול.",
+ "tldr_en": "Cloudflare has launched Spend Management in beta, letting pay-as-you-go customers set spending caps on Workers and Durable Objects. Once a cap is reached, new billable invocations are blocked while non-billable services such as static asset delivery keep running.",
+ "bullets_he": [
+  "ההגבלה היא לכל מוצר בנפרד, והביטא מכסה כרגע רק Workers ו-Durable Objects.",
+  "הוצאה מתעדכנת עם פיגור של עד כ-10 דקות, והאכיפה אסינכרונית - התקפה מהירה עלולה לעבור את התקרה לפני שהחסימה נכנסת לתוקף.",
+  "שחזור השירות: העלאת התקרה, השבתה או מחיקה של הפוליסי, או המתנה למחזור החיוב הבא.",
+  "הנדסת המדידה: צינור מדידה דו-שלבי - שלב ראשון ממיר אירועים למדידות של כדקה, והשני ממזג לאגרגציות של חמש דקות.",
+  "ההגדרה אפשרית דרך הדשבורד, ה-CLI או ה-REST API. Cloudflare מתכננת להרחיב את הבקרות למוצרים נוספים."
+ ],
+ "bullets_en": [
+  "Caps apply per product; the beta covers only Workers and Durable Objects.",
+  "Spend data lags by up to about 10 minutes and enforcement is asynchronous, so a fast attack can exceed the cap before the block lands.",
+  "Service is restored by raising the limit, disabling or deleting the policy, or waiting for the next billing cycle.",
+  "Metering is a two-stage pipeline: the first stage turns raw events into roughly one-minute measurements, the second merges them into five-minute aggregates.",
+  "Limits are configured via dashboard, CLI or REST API; Cloudflare plans to extend them to more products and cut the lag below a minute."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

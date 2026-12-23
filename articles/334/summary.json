@@ -1,0 +1,33 @@
+{
+  "id": "334",
+  "title": "llm-d Router",
+  "source_url": "https://github.com/llm-d/llm-d-router",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "ai",
+    "infra"
+  ],
+  "tldr_he": "llm-d Router הוא נקודת הכניסה לתעבורת הסקה (inference) של מודלי שפה, עם ניתוב מודע לעומס ולמטמון prefix, תעדוף בקשות ובקרת זרימה. הוא פועל כ-Endpoint Picker (EPP) מאחורי Envoy דרך ext-proc, ויכול לרוץ לבד או בתוך Kubernetes Gateway API.",
+  "tldr_en": "llm-d Router is the entry point for LLM inference traffic, with load- and prefix-cache-aware routing, request prioritization and flow control. It runs an Endpoint Picker (EPP) behind Envoy via ext-proc, either standalone or through the Kubernetes Gateway API.",
+  "bullets_he": [
+    "מודולי הליבה: EPP, ממשקי InferenceObjective ו-InferenceModelRewrite, ו-Disaggregation Sidecar לתהליכי P/D ו-E/P/D",
+    "שני מצבי הפעלה: Standalone עם Envoy מנוהל עצמית (sidecar או service דרך Helm), ו-Gateway Mode עבור סביבות production דרך HTTPRoute ו-InferencePool",
+    "דרישה מפורשת: אם מגדירים Envoy בעצמכם, request_body_mode ו-response_body_mode חייבים להיות FULL_DUPLEX_STREAMED",
+    "קוד ה-EPP וממשקי InferenceObjective ו-InferenceModelRewrite אוחדו לתוך הריפו מ-Gateway API Inference Extension, שנשאר אחראי על ה-API של InferencePool",
+    "הפרויקט נקרא קודם Inference Scheduler; השם שונה ל-llm-d Router"
+  ],
+  "bullets_en": [
+    "Core components: the EPP, the InferenceObjective and InferenceModelRewrite APIs, and a Disaggregation Sidecar for P/D and E/P/D pipelines",
+    "Two modes: Standalone with a self-managed Envoy (sidecar or separate service via Helm), and Gateway Mode for production through HTTPRoute and InferencePool",
+    "Hard requirement: if you configure Envoy yourself, request_body_mode and response_body_mode must be FULL_DUPLEX_STREAMED",
+    "EPP code and the InferenceObjective and InferenceModelRewrite APIs were merged into this repo from Gateway API Inference Extension, which now hosts only the InferencePool API",
+    "The project was previously called Inference Scheduler and has been renamed to llm-d Router"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: GitHub repo"
+}

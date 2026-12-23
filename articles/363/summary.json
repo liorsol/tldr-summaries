@@ -1,0 +1,34 @@
+{
+ "id": "363",
+ "title": "Fireworks makes Flex and Spot inference generally available",
+ "source_url": "https://fireworks.ai/blog/flex-spot-generally-available",
+ "site": "fireworks.ai",
+ "pub_date": "2026-12-22",
+ "reading_time": "4 min",
+ "tags": [
+  "infra",
+  "ai",
+  "business"
+ ],
+ "tldr_he": "Fireworks הפכה את מצבי ההסקה Flex ו-Spot לזמינים לכולם, והם מיועדים לסוכנים שרצים ברקע ולעבודות שאפשר לנסות שוב. בכל אחד מהם המחיר נמוך ב-50% מ-Standard ברוב המודלים, וב-DeepSeek V4.1 Flash 1214 Flex קלט שנשמר במטמון ניתן בחינם.",
+ "tldr_en": "Fireworks has made its Flex and Spot inference modes generally available, aimed at background agents and retryable jobs. Each costs 50% less than Standard on most models, and cached input on DeepSeek V4.1 Flash 1214 Flex is free.",
+ "bullets_he": [
+  "Flex: ללא preemption לבקשה שכבר רצה, ונועד לסוכנים ארוכי טווח; ב-1214 Flex פועל בכ-100 טוקנים לשנייה.",
+  "Spot: קיבולת פנויה בלבד (best effort), זמין ל-Tier 3 ומעלה וללקוחות Enterprise, ומחייב טיפול ב-Retry-After או נפילה ל-Flex/Standard.",
+  "Flex Spot משלב את שתי המגבלות: מחירו חצי מ-Flex, ועד 75% פחות מ-Standard.",
+  "בטווח 19 בנובמבר עד 10 בדצמבר עובדו יותר מ-110 טריליון טוקנים ב-Flex ו-Spot, ו-190 צוותים עברו 100 מיליון טוקנים.",
+  "Levenza העבירה את כל תעבורת הרקע שלה ל-Flex Spot וחסכה בערך 75% בעלות."
+ ],
+ "bullets_en": [
+  "Flex: a running request is never preempted, built for long-running agents; 1214 Flex runs at about 100 tokens per second.",
+  "Spot: best-effort spare capacity, available to Tier 3+ and Enterprise accounts; callers must honor Retry-After or fall back to Flex/Standard.",
+  "Flex Spot stacks both: half the price of Flex, and up to 75% below Standard.",
+  "Between November 19 and December 10, Flex and Spot processed over 110 trillion tokens, and 190+ teams crossed 100 million tokens.",
+  "Levenza moved all background traffic to Flex Spot and cut that cost by about 75%."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

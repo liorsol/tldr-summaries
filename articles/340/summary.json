@@ -1,0 +1,33 @@
+{
+ "id": "340",
+ "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+ "source_url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+ "site": "railsatscale.com",
+ "pub_date": "2026-12-19",
+ "reading_time": "8 min",
+ "tags": [
+  "lang",
+  "infra"
+ ],
+ "tldr_he": "Ruby 4.1.0-preview2 צורך 96MB בבנצ'מרק railsbench, כ-18.4MB פחות מ-Ruby 4.0, והוא היעיל ביותר בזיכרון מאז Ruby 3.2. הכותבים מייחסים את החיסכון לשינויים ב-GC, בהקטנת רצפי ההוראות ובאופן ייצוג מבני הנתונים הפנימיים.",
+ "tldr_en": "Ruby 4.1.0-preview2 uses 96MB on the railsbench benchmark, 18.4MB less than Ruby 4.0, making it the most memory-efficient Ruby since 3.2. The authors attribute the savings to GC changes, smaller instruction sequences and leaner internal data structures.",
+ "bullets_he": [
+  "הרצפים הקטנים ביותר ב-instruction sequences הם המקור הגדול ביותר לחיסכון: כ-13MB מתוך 18.4MB.",
+  "מספר גדלי ה-slot של ה-GC עלה מ-5 ל-12 (בין 32 ל-1024 בייט); מחרוזת של 41 בייט תופסת 64 בייט במקום 80.",
+  "מערכי hash קטנים (עד 2 איברים) קטנו מ-160 ל-64 בייט, אבל hash שגדל ל-8 איברים תופס 256 בייט במקום 160.",
+  "בשרשרת ה-node IDs, שילוב של דלתות, zigzag ו-LEB128 הוריד את הגודל הממוצע מ-1.71 ל-1.06 בייט.",
+  "ביטול הקצאת call caches למתודות 'קרות' (כמו private ו-include) חסך 22 אלף אובייקטים במונוליט של Shopify."
+ ],
+ "bullets_en": [
+  "Smaller instruction sequences are the biggest single source of savings: about 13MB of the 18.4MB.",
+  "GC slot sizes grew from 5 to 12 (32 to 1024 bytes); a 41-byte string takes 64 bytes instead of 80.",
+  "Small hashes (2 or fewer entries) shrank from 160 to 64 bytes, but a hash grown to 8 entries now takes 256 bytes instead of 160.",
+  "Delta, zigzag and LEB128 encoding of node IDs cut the average size from 1.71 to 1.06 bytes.",
+  "Skipping call caches for 'cold' methods such as private and include removed 22k objects in Shopify's monolith."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

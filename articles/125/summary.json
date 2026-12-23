@@ -1,31 +1,31 @@
 {
- "id": "125",
- "title": "GitHub - HaD0Yun/CozyClay: Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.",
- "source_url": "https://github.com/HaD0Yun/CozyClay",
- "site": "github.com",
- "pub_date": "",
- "reading_time": "",
- "tags": [
-  "ai",
-  "devtools"
- ],
- "tldr_he": "CozyClay היא תוכנה חינמית וקוד פתוח לתכנון שוטים (previs) בדפדפן: בונים סצנה תלת-ממדית, מסדרים דמויות ומצלמה, ומייצאים את השוטים כהפניה למודל וידאו בינה מלאכותית.",
- "tldr_en": "CozyClay is free, open-source browser previs software: you block a 3D scene and then export the shots as a reference for an AI video model.",
- "bullets_he": [
-  "הרעיון: מקבלים את החלטות הבימוי ב-3D, שם שינוי עולה מעט, ולא בפרומפט טקסט שלא מספיק לתאר סצנה שלמה.",
-  "זרימת העבודה: הכנת הסצנה והשחקנים, תיאור התנועה במשפט שסוכן AI הופך לתנועה, הוספת שוטים ומסלולי מצלמה, ואז ייצוא.",
-  "הייצוא כולל ZIP עם וידאו הפניה ופרומפט לכל שוט, וידאו עומק, ו-mp4 של כל ציר הזמן.",
-  "הפרויקט מופץ ברישיון AGPL-3.0 ומונה כ-1.7 אלף כוכבים ו-217 forks בעמוד המאגר."
- ],
- "bullets_en": [
-  "The idea: make the shot decisions in 3D, where changes are cheap, instead of relying on a text prompt that cannot describe a whole scene.",
-  "Workflow: set up the scene and cast, describe the motion in one sentence that an AI agent turns into movement, add shots and camera rails, then export.",
-  "Export gives one zip with a reference video and a prompt per shot, plus a depth video and an mp4 of the whole timeline.",
-  "Licensed AGPL-3.0, with about 1.7k stars and 217 forks on the repo page."
- ],
- "logo_file": "",
- "hero_file": "hero.webp",
- "hero_caption_he": "",
- "hero_caption_en": "",
- "status": "not an article: GitHub repository"
+  "id": "125",
+  "title": "GitHub - HaD0Yun/CozyClay: Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.",
+  "source_url": "https://github.com/HaD0Yun/CozyClay",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "ai",
+    "devtools"
+  ],
+  "tldr_he": "CozyClay היא תוכנה חינמית וקוד פתוח לתכנון שוטים (previs) בדפדפן: בונים סצנה תלת-ממדית, מסדרים דמויות ומצלמה, ומייצאים את השוטים כהפניה למודל וידאו בינה מלאכותית.",
+  "tldr_en": "CozyClay is free, open-source browser previs software: you block a 3D scene and then export the shots as a reference for an AI video model.",
+  "bullets_he": [
+    "הרעיון: מקבלים את החלטות הבימוי ב-3D, שם שינוי עולה מעט, ולא בפרומפט טקסט שלא מספיק לתאר סצנה שלמה.",
+    "זרימת העבודה: הכנת הסצנה והשחקנים, תיאור התנועה במשפט שסוכן AI הופך לתנועה, הוספת שוטים ומסלולי מצלמה, ואז ייצוא.",
+    "הייצוא כולל ZIP עם וידאו הפניה ופרומפט לכל שוט, וידאו עומק, ו-mp4 של כל ציר הזמן.",
+    "הפרויקט מופץ ברישיון AGPL-3.0 ומונה כ-1.7 אלף כוכבים ו-217 forks בעמוד המאגר."
+  ],
+  "bullets_en": [
+    "The idea: make the shot decisions in 3D, where changes are cheap, instead of relying on a text prompt that cannot describe a whole scene.",
+    "Workflow: set up the scene and cast, describe the motion in one sentence that an AI agent turns into movement, add shots and camera rails, then export.",
+    "Export gives one zip with a reference video and a prompt per shot, plus a depth video and an mp4 of the whole timeline.",
+    "Licensed AGPL-3.0, with about 1.7k stars and 217 forks on the repo page."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "hero.webp",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: GitHub repository"
 }

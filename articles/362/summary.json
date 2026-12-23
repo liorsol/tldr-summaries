@@ -1,0 +1,33 @@
+{
+  "id": "362",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "source_url": "https://mistral.ai/news/mistral-discovery/",
+  "site": "mistral.ai",
+  "pub_date": "2026-12-22",
+  "reading_time": "8 min",
+  "tags": [
+    "ai",
+    "science"
+  ],
+  "tldr_he": "Mistral השיקה את Mistral Discovery, צוות מחקר שמשלב מדענים מתחומים שונים, חוקרי AI ומהנדסים, שמפתח כלי חישוב חדשים למדע ומפרסם בקוד פתוח מתודולוגיות, datasets ו-thinking traces. מודלי Mistral 5 Flash ו-Nano מובילים בין המודלים הפתוחים במבחני פיזיקה ומתמטיקה, ומקדימים את Claude Fable 5.1 ב-CritPt וב-RiemannBench.",
+  "tldr_en": "Mistral has launched Mistral Discovery, a research team combining domain scientists, AI researchers and engineers that builds new computational tools for science and openly releases its methods, datasets and reasoning traces. Its Mistral 5 Flash and Nano models lead open-weight models on physics and math benchmarks, ahead of Claude Fable 5.1 on CritPt and RiemannBench.",
+  "bullets_he": [
+    "הצוות מונה כ-12 מדענים, והתוכנית היא לגדול משמעותית בשנה הקרובה; הוא פועל כבר כמה חודשים.",
+    "שותפויות עם CNRS, INRIA, CERN, ASML ו-Samsung. ל-CERN נחתמה הצהרת כוונות לבניית מודל פיזיקלי שיאומן על מיליארדי התנגשויות LHC מדומות.",
+    "Mistral 5 Flash ו-Nano מובילים בין המודלים הפתוחים ב-CritPt, RiemannBench ו-BrokenArXiv. Nano קטן פי 7 מ-Kimi K3.1 Pro לפי החברה.",
+    "באולימפיאדת המתמטיקה הבינלאומית (IMO) Flash ו-Claude Fable 5 קיבלו ציון מושלם 42/42, אך Flash עלה פחות מדולר לעומת 51 דולר של Claude.",
+    "Nano פתר ארבע בעיות Erdős על לפטופ של סטודנט בפחות מ-3 דולר, ובתחרות Putnam (5 בדצמבר 2026) שני המודלים פתרו 11 מתוך 12 שאלות."
+  ],
+  "bullets_en": [
+    "The team has about a dozen scientists, has been operating for a few months, and plans to grow significantly over the next year.",
+    "Partnerships with CNRS, INRIA, CERN, ASML and Samsung. CERN signed a statement of intent to build a physics model trained on billions of simulated LHC collisions.",
+    "Mistral 5 Flash and Nano lead open-weight models on CritPt, RiemannBench and BrokenArXiv; per the company, Nano is 7x smaller than Kimi K3.1 Pro.",
+    "At IMO, Flash and Claude Fable 5 both scored a perfect 42/42, but Flash cost under $1 versus $51 for Claude.",
+    "Nano produced four Erdős problem solutions on a student laptop for under $3; on the Putnam competition (Dec 5, 2026) both models solved 11 of 12 problems."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "352",
+  "title": "Transitions.dev",
+  "source_url": "https://github.com/Jakubantalik/transitions.dev",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "devtools",
+    "web"
+  ],
+  "tldr_he": "Transitions.dev הוא אוסף אינטראקטיבי של מעברי CSS לשימוש חוזר, שכל אחד מהם מגיע עם קטע CSS עצמאי להעתקה. הריפו ארוז גם ככלי סוכן (agent skill) שמאפשר ל-Cursor, Claude Code ו-Codex להחיל את המעברים ישירות בפרויקט.",
+  "tldr_en": "Transitions.dev is an interactive collection of reusable CSS transitions, each shipped as a self-contained, copy-ready snippet. The repo is also packaged as an agent skill so tools like Cursor, Claude Code and Codex can apply the transitions directly in a project.",
+  "bullets_he": [
+    "האתר מציג 12 מעברים בכרטיסים, וכל אחד מהם כולל קטע CSS עם משתני מותאמים ב-:root, כללים בתוך מחלקות t-* ומעטפת prefers-reduced-motion.",
+    "ה-CLI מתקין מעבר בודד עם `npx transitions-dev add card-resize`, או את כל המעברים החינמיים עם `add --free`.",
+    "מעברי Pro נפתחים לאחר כניסה ללא סיסמה דרך הדפדפן (device flow), בלי מפתח API בטרמינל.",
+    "ההתקנה כ-skill: `npx skills add Jakubantalik/transitions.dev`. ה-skill כולל 18 קבצי הפניה, אחד לכל מעבר.",
+    "skill נוסף, transitions-ui-generation, מצייר שלד מנוקד לפי מבנה האלמנט ואז חושף את ה-UI האמיתי; הכלי Refine מוסיף פאנל חי לאפליקציה דרך `npx transitions-refine live`."
+  ],
+  "bullets_en": [
+    "The index page shows 12 transitions as cards, each with a CSS snippet using custom properties on :root, rules namespaced under t-* classes, and a prefers-reduced-motion guard.",
+    "The CLI installs one transition with `npx transitions-dev add card-resize`, or every free transition with `add --free`.",
+    "Pro transitions unlock after a passwordless browser sign-in (device flow), with no API key in the terminal.",
+    "Install as an agent skill with `npx skills add Jakubantalik/transitions.dev`; the skill ships 18 per-transition reference files.",
+    "A second skill, transitions-ui-generation, draws a dotted wireframe from the element's structure and then reveals the real UI; the Refine tool adds a live panel to your app via `npx transitions-refine live`."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: GitHub repo"
+}

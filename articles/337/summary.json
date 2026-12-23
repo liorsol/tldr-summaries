@@ -1,0 +1,33 @@
+{
+  "id": "337",
+  "title": "AWS Deadline Cloud now tracks idle worker costs",
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+  "site": "aws.amazon.com",
+  "pub_date": "2026-12-21",
+  "reading_time": "1 min",
+  "tags": [
+    "infra",
+    "business"
+  ],
+  "tldr_he": "AWS Deadline Cloud מציגה כעת גם עלויות מחשוב שנוצרות מחוץ לסשנים של משימות: הפעלה וכיבוי של workers וזמן ריצה בטל בין עבודות. העלויות מופיעות בנפרד ב-usage explorer ונספרות גם בתקציב ובהתראות של ה-budget manager.",
+  "tldr_en": "AWS Deadline Cloud now reports worker compute costs incurred outside job sessions, including startup, shutdown, and idle time between sessions. These costs appear separately in the usage explorer and count toward budget spend and threshold alerts in the budget manager.",
+  "bullets_he": [
+    "עד היום דוחות העלויות של Deadline Cloud כללו רק עלויות מחשוב בזמן סשנים פעילים של משימות.",
+    "עלויות הבטלה (idle) מוצגות בנפרד מעלויות בתוך סשן ב-usage explorer.",
+    "ה-budget manager סופר את עלויות הבטלה לצורך תקציב והתראות סף.",
+    "התכונה זמינה בכל ה-Regions שבהם Deadline Cloud זמין.",
+    "השירות מיועד להרצת עומסי מחשוב כבדים כמו אפקטים חזותיים, אנימציה, עיצוב מוצר, סימולציה ומשחקים."
+  ],
+  "bullets_en": [
+    "Until now, Deadline Cloud cost reporting captured compute costs only during active job sessions.",
+    "Idle worker costs are shown separately from in-session costs in the usage explorer.",
+    "The budget manager counts idle costs toward budget spend and threshold alerts.",
+    "The feature is available in all AWS Regions where Deadline Cloud is available.",
+    "The service targets compute-heavy workloads such as VFX, animation, product design, simulation, and gaming."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: release announcement"
+}

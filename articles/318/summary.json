@@ -1,0 +1,33 @@
+{
+  "id": "318",
+  "title": "crypto-notes: rough cryptography research notes from Anthropic",
+  "source_url": "https://github.com/anthropics/crypto-notes",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "security",
+    "science"
+  ],
+  "tldr_he": "זהו מאגר GitHub של Anthropic עם הערות ורעיונות גולמיים בתחום מחקר הקריפטוגרפיה, ונכון לכתיבה יש בו כ-223 רשומות בתיקיית notes. ההערות מוגשות \"כמות שהן\" ללא אחריות, ואינו מקבל Pull Requests או Issues.",
+  "tldr_en": "This is an Anthropic GitHub repo of rough cryptography research notes and working ideas, with about 223 entries in its notes directory. The notes are provided \"as is\" without warranty, and the repo does not accept pull requests or issues.",
+  "bullets_he": [
+    "המאגר נוצר ב-2026-12-03 ועודכן לאחרונה ב-2026-12-22; הרישיון הוא CC0-1.0 לצד MIT, ולחומר צד שלישי כמו וקטורי בדיקה יש רישיון משלו.",
+    "תיקיית notes כוללת כ-223 רשומות ממוספרות, החל מ-000000-readme, ונושאיהן כוללים threshold ML-DSA, ML-KEM, FrodoKEM, FAEST ו-PQ VOPRF.",
+    "בין הנושאים יש גם הערות על שדרוג Bitcoin לעולם פוסט-קוונטי ועל PQ Zcash, וכן הערות על יחסי הקושי בין LPN, LWE וקודים.",
+    "תיקיית tools כוללת כלים בשם aeneas, check, ct, lean ו-mutate, שמעידים על עבודה עם אימות פורמלי ובדיקות זמן קבוע.",
+    "לפי ה-API יש למאגר כ-1,650 כוכבים, והוא מתואר כחומר לדיון מחקרי ולא כספרייה מוכנה לשימוש."
+  ],
+  "bullets_en": [
+    "The repo was created 2026-12-03 and last pushed 2026-12-22; it is CC0-1.0 with an MIT option, and third-party material such as published test vectors keeps its own license.",
+    "The notes/ directory holds about 223 numbered entries, starting at 000000-readme, covering threshold ML-DSA, ML-KEM, FrodoKEM, FAEST and PQ VOPRF.",
+    "Topics also include a post-quantum Bitcoin upgrade and PQ Zcash, along with notes on hardness relations between LPN, LWE and code-based problems.",
+    "The tools/ directory contains aeneas, check, ct, lean and mutate, which points to formal verification and constant-time testing work.",
+    "The GitHub API reports about 1,650 stars; the repo presents itself as discussion material for research, not as a ready-to-use library."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: GitHub repo"
+}

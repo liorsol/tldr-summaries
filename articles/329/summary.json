@@ -1,0 +1,33 @@
+{
+ "id": "329",
+ "title": "What's new in Git 2.98.0?",
+ "source_url": "https://about.gitlab.com/blog/whats-new-in-git-2-98-0/",
+ "site": "about.gitlab.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "13 min",
+ "tags": [
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "Git 2.98.0 יצא ב-21 בדצמבר 2026 ומכין את הדרך ל-Git 3.0, שצפוי להתפרסם יחד עם 2.99.1 באביב 2027. הגרסה מוסיפה הצהרה על backend לאחסון אובייקטים בריפוזיטורי, מתקנת רגרסיית ביצועים ב-git log --follow, וקוראת אוטומטית את .git-blame-ignore-revs.",
+ "tldr_en": "Git 2.98.0 shipped on December 21, 2026 and sets up Git 3.0, expected alongside 2.99.1 in Spring 2027. It adds a way for a repository to declare its object storage backend, fixes a git log --follow performance regression, and reads .git-blame-ignore-revs automatically.",
+ "bullets_he": [
+  "Git 3.0 יכלול SHA-256 כברירת מחדל, Reftable כפורמט אחסון ה-refs, main כשם ברירת המחדל לענף, ו-Rust כתלות בנייה חובה",
+  "safe.bareRepository=explicit יהפוך לברירת מחדל ב-3.0 וייסגור התקפות שמסתירות bare repository עם hooks זדוניים בתוך פרויקט שנשכפל",
+  "extensions.objectStorage חדש מאפשר לבחור backend אחסון אובייקטים דרך --object-storage-format=; כרגע קיים רק backend ה-files, והניסוי עדיין לא מומלץ לייצור",
+  "git blame קורא כעת את .git-blame-ignore-revs אוטומטית, כך שקומיטים של עיצוב קוד מדולגים בלי להגדיר blame.ignoreRevsFile בכל clone",
+  "הדרכת המתחילים gittutorial נכתבה מחדש, ונוסף מדריך gitmergeconflicts; git status מציע כעת git merge --continue במקום git commit לאחר פתרון קונפליקטים במיזוג"
+ ],
+ "bullets_en": [
+  "Git 3.0 will make SHA-256 the default hash, Reftable the default ref storage format, main the default branch name, and Rust a required build dependency",
+  "safe.bareRepository=explicit becomes the default in 3.0, closing attacks that hide a bare repository with malicious hooks inside a cloned project",
+  "The new extensions.objectStorage setting, chosen with --object-storage-format=, lets a repo declare its object storage backend; only the files backend ships for now and the extension is experimental",
+  "git blame now reads .git-blame-ignore-revs automatically, so reformatting commits are skipped without setting blame.ignoreRevsFile in every clone",
+  "The beginner gittutorial was rewritten and a new gitmergeconflicts guide added; git status now suggests git merge --continue instead of git commit after resolving merge conflicts"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

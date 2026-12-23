@@ -1,0 +1,34 @@
+{
+ "id": "344",
+ "title": "My challenge to everyone making TLA+ model checkers",
+ "source_url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+ "site": "buttondown.com",
+ "pub_date": "2026-12-22",
+ "reading_time": "6 min",
+ "tags": [
+  "devtools",
+  "lang",
+  "science"
+ ],
+ "tldr_he": "מספר בודקי המודלים של TLA+ זינק מ-2 ל-22 בתוך שנה, ורובם טוענים להאצה גדולה לעומת TLC, אבל הם מאומתים מול TLC ולכן עושים רק את מה ש-TLC עושה, מהר יותר. הכותב מאתגר את הבונים לממש תכונות ש-TLC אינו תומך בהן, כמו רפיון עם \\EE, המפעיל -+->, מספרים ממשיים וזמן ממשי.",
+ "tldr_en": "TLA+ model checkers grew from two to 22 in 2026, and most claim large speedups over TLC. Because they are validated by differential testing against TLC, they mostly do what TLC does, faster, so Hillel Wayne challenges builders to support features TLC lacks.",
+ "bullets_he": [
+  "בתחילת 2026 היו שני בודקי מודלים ל-TLA+ (TLC ו-Apalache); נכון לשבוע לפני סוף השנה יש 22.",
+  "חלק מהם טוענים להאצה של פי 100 לעומת TLC, ואחד טוען ל-4,500 פעמים.",
+  "הבדיקה שהם עוברים היא השוואת תוצאות מול TLC על אותו spec, ולכן הכותב רואה בהם מהירות על מה ש-TLC כבר יודע לבדוק.",
+  "תכונות שאינן נתמכות ב-TLC: \\EE לרפיון עם משתנים מוסתרים, המפעיל -+->, מספרים ממשיים וזמן ממשי, וביטויי נדירים שקורסים את TLC בסדר מסוים של תנאים.",
+  "ניסוי ב-Antithesis הוכיח מודל Raft עם 1.6 מיליון מצבים בכ-1,200 דולר של טוקנים ב-API ובכמה שעות שעון; לדברי הכותב, בדיקה מודלים בעשירית השנייה הייתה מאפשרת 500 סבבים של בדיקה-ותיקון."
+ ],
+ "bullets_en": [
+  "At the start of 2026 there were two TLA+ model checkers (TLC and Apalache); one week before the end of the year there are 22.",
+  "Several claim speedups of 100x over TLC, and one claims 4,500x.",
+  "They validate correctness by comparing results with TLC on the same spec, so the author sees them as doing only what TLC can already check, faster.",
+  "Unsupported features include \\EE for refinement with hidden variables, the -+-> operator, real numbers and real time, and actions that TLC crashes on depending on conjunct order.",
+  "An Antithesis experiment proved a Raft model with 1.6 million states for about $1,200 in API tokens and several hours of wall time; the author argues that a tenth-of-a-second check would allow 500 check-debug-fix rounds."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "349",
+ "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+ "source_url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+ "site": "blog.cloudflare.com",
+ "pub_date": "2026-12-22",
+ "reading_time": "12 min",
+ "tags": [
+  "security",
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "Cloudflare מדווחת על קפיצה של 3,000% בקריאות תגובה לאירועים מאז 1 בדצמבר, כשמודלים של תוקפים אוטונומיים (AOF) מנצלים סביבות staging ו-preview, פרטי התחברות שהודלפו ושגיאות דיבאג כמפה לתקיפה. החברה השיקה WAF אוטונומי בבטא סגורה והקוד הפתוח של כלי ביקורת אבטחה.",
+ "tldr_en": "Cloudflare reports a 3,000% jump in incident response calls since December 1, as agentic offensive frameworks (AOFs) target staging and preview environments, stolen credentials, and verbose error messages. It launched an Autonomous WAF in closed beta and open-sourced a security-audit skill.",
+ "bullets_he": [
+  "הכלים האוטונומיים מתמקדים בסביבות שאינן פרודקשן כמו UAT, כתובות preview של כל Pull Request ו-Workers שנחשפים בכתובת ברירת מחדל",
+  "בתקיפה אחת נסרקו כ-3,000 כתובות pr-N מתוך זיהוי של כ-800 שענו, וזוהו דוחות בדיקה דחוסים בנפח של כ-200MB",
+  "בזמן דומה נשלפו 200 sessions ללא אימות דרך כתובת ברירת המחדל של הפלטפורמה, שלא הייתה מוגנת על ידי אמצעי ההגנה של הדומיין המותאם",
+  "סוכן AI למד מהודעות השגיאה: 415 ואז 400 ואז 500, עד שהבקשה התקבלה ו-Backend קרס",
+  "ברגע שנמצא טוקן תקף, תוקף אחד הוציא יותר מ-28GB תוך כ-10 שעות; ה-rate limit האט את התקיפה אך לא ביטל את הגישה",
+  "תקיפות לוגיקה עסקית, CSRF ו-IDOR עקפו את SQL injection כווקטור המוביל, ותוקף אחד שלף 7,156 מסמכים רצופים ב-24 שעות"
+ ],
+ "bullets_en": [
+  "Agents target non-production environments such as UAT portals, public PR preview URLs, and Workers reachable at default addresses",
+  "One attack enumerated about 3,000 pr-N preview URLs, 800 of which answered, and pulled about 200MB of compressed test reports",
+  "The same attacker scraped 200 sessions without authentication via the platform default address, which lacked the custom domain's protections",
+  "An agent refined a request through the server's errors, 415 then 400 then 500, until the backend accepted it and crashed",
+  "A single read-only token exfiltrated over 28GB in roughly 10 hours; the rate limit slowed the attack but did not revoke access",
+  "Logic flaws, CSRF and IDOR overtook SQL injection; one actor pulled 7,156 sequential invoices in 24 hours"
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

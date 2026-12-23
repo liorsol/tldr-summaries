@@ -1,33 +1,33 @@
 {
- "id": "124",
- "title": "GitHub - danieldaeschle/rusty-teams: A fast, native Microsoft Teams chat client.",
- "source_url": "https://github.com/danieldaeschle/rusty-teams",
- "site": "github.com",
- "pub_date": "",
- "reading_time": "",
- "tags": [
-  "devtools",
-  "lang"
- ],
- "tldr_he": "Rusty Teams הוא לקוח צ'אט Teams לא רשמי ומקורי שנכתב ב-Rust, שפועל על Windows, Linux ו-macOS ומתחבר עם חשבון העבודה דרך אותם API של אפליקציית האינטרנט של Teams.",
- "tldr_en": "Rusty Teams is an unofficial, native Microsoft Teams chat client written in Rust that runs on Windows, Linux and macOS and signs in with a work account via the same web APIs as the Teams web app.",
- "bullets_he": [
-  "לקוח שולח ומקבל הודעות, ערוצים, פעילות ותוצאות חיפוש לא מקוון, ומסנכרן בזמן אמת דרך שקע Teams.",
-  "הסיסמה לא נשמרת באפליקציה; הסשן של Microsoft נשאר בפרופיל הדפדפן של ההתחברות.",
-  "תמיכה בשיחות ופגישות עדיין לא יציבה, ולכן מומלץ לשמור את Teams הרשמי לשיחות חשובות.",
-  "סוכני MCP מקומיים (כבוי כברירת מחדל) יכולים להציע תשובות, אך השולח הוא תמיד המשתמש.",
-  "הפרויקט לא מטעם Microsoft, והוא מסתמך על ממשקי ווב שעלולים להשתנות בכל רגע."
- ],
- "bullets_en": [
-  "Covers chats, channels, activity feed and offline full-text search, syncing live over the Teams realtime socket.",
-  "Your password is never seen by the app; the Microsoft session stays in the sign-in browser profile.",
-  "Calls and meetings are still unstable, so keep the official Teams client at hand for important calls.",
-  "A local MCP server (off by default) lets coding agents propose replies, but only the user sends them.",
-  "It is unofficial and not affiliated with Microsoft, and relies on web APIs that can change at any time."
- ],
- "logo_file": "",
- "hero_file": "hero.webp",
- "hero_caption_he": "תמונת השיתוף של הריפוזיטורי ב-GitHub",
- "hero_caption_en": "The repository's GitHub social preview image",
- "status": "not an article: GitHub repository README"
+  "id": "124",
+  "title": "GitHub - danieldaeschle/rusty-teams: A fast, native Microsoft Teams chat client.",
+  "source_url": "https://github.com/danieldaeschle/rusty-teams",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "devtools",
+    "lang"
+  ],
+  "tldr_he": "Rusty Teams הוא לקוח צ'אט Teams לא רשמי ומקורי שנכתב ב-Rust, שפועל על Windows, Linux ו-macOS ומתחבר עם חשבון העבודה דרך אותם API של אפליקציית האינטרנט של Teams.",
+  "tldr_en": "Rusty Teams is an unofficial, native Microsoft Teams chat client written in Rust that runs on Windows, Linux and macOS and signs in with a work account via the same web APIs as the Teams web app.",
+  "bullets_he": [
+    "לקוח שולח ומקבל הודעות, ערוצים, פעילות ותוצאות חיפוש לא מקוון, ומסנכרן בזמן אמת דרך שקע Teams.",
+    "הסיסמה לא נשמרת באפליקציה; הסשן של Microsoft נשאר בפרופיל הדפדפן של ההתחברות.",
+    "תמיכה בשיחות ופגישות עדיין לא יציבה, ולכן מומלץ לשמור את Teams הרשמי לשיחות חשובות.",
+    "סוכני MCP מקומיים (כבוי כברירת מחדל) יכולים להציע תשובות, אך השולח הוא תמיד המשתמש.",
+    "הפרויקט לא מטעם Microsoft, והוא מסתמך על ממשקי ווב שעלולים להשתנות בכל רגע."
+  ],
+  "bullets_en": [
+    "Covers chats, channels, activity feed and offline full-text search, syncing live over the Teams realtime socket.",
+    "Your password is never seen by the app; the Microsoft session stays in the sign-in browser profile.",
+    "Calls and meetings are still unstable, so keep the official Teams client at hand for important calls.",
+    "A local MCP server (off by default) lets coding agents propose replies, but only the user sends them.",
+    "It is unofficial and not affiliated with Microsoft, and relies on web APIs that can change at any time."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "hero.webp",
+  "hero_caption_he": "תמונת השיתוף של הריפוזיטורי ב-GitHub",
+  "hero_caption_en": "The repository's GitHub social preview image",
+  "status": "not an article: GitHub repository README"
 }

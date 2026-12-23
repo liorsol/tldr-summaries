@@ -1,0 +1,34 @@
+{
+ "id": "348",
+ "title": "How we got Gemini back to the frontier",
+ "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+ "site": "blog.google",
+ "pub_date": "2026-12-22",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "lang",
+  "security"
+ ],
+ "tldr_he": "מלווין ג'ונסון, סגן נשיא שמוביל את ה-post-training של Gemini ב-Google DeepMind, מסביר איך נבנה מחדש מתכון הנתונים לקוד ולסוכנים, ה-post-training וה-evals אחרי פער בקוד אגנטי. הצוות מריץ בדיקות עיוורות יומיות עם יותר מ-100,000 מהנדסי Google, והכשלונות נכנסים ישירות לאימון.",
+ "tldr_en": "Melvin Johnson, VP leading Gemini post-training at Google DeepMind, explains how the team rebuilt its coding and agentic data, post-training recipe and evals after falling behind on agentic coding. Daily blind tests with more than 100,000 Google engineers feed their failures straight into training.",
+ "bullets_he": [
+  "Neon הפחית under-service ב-43% ו-overreach ב-13% לעומת Gemini Carbon",
+  "Helium משתמש ביותר מ-40% פחות טוקנים פלט מ-Hydrogen ברמת החשיבה ברירת המחדל, ומוריד עלויות משוערות בקוד ב-20%-30% בחשיבה בינונית",
+  "Neon הגיע ל-0.09% פעולות לא מיושרות בחבילת הבטיחות האגנטית ול-99.2% הצלחה במבחן היושר של הסוכן; Helium מבצע פעולה לא מיושרת בפחות מ-1 מכל 1,000 ריצות רב-שלביות",
+  "קיצורי דרך בקוד ירדו ל-1.2% מהמשימות ב-Helium, לעומת 3.2% ב-Hydrogen (הערכות פנימיות)",
+  "הסוכנים של Google משמשים בתהליך מחקר תחת פיקוח אנושי מלא, ומחפשים במיוחד קפיצות יכולת ב-ML R&D ואובדן שליטה"
+ ],
+ "bullets_en": [
+  "Neon cut under-service by 43% and overreach by 13% versus Gemini Carbon",
+  "Helium uses more than 40% fewer output tokens than Hydrogen at its default thinking setting, and lowers estimated coding costs by 20-30% at medium thinking",
+  "Neon hit a 0.09% misaligned action rate on the agentic safety suite and a 99.2% pass rate on the agent honesty eval; Helium takes a misaligned action in fewer than 1 in 1,000 multi-step agent runs",
+  "Coding shortcuts fell to 1.2% of Helium tasks from 3.2% for Hydrogen (internal evaluations)",
+  "Researchers use Gemini agents under full human supervision: humans pick the ideas and experiments, agents run jobs and analyze results"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

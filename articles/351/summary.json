@@ -1,0 +1,34 @@
+{
+ "id": "351",
+ "title": "reverse-api-engineer (GitHub repo)",
+ "source_url": "https://github.com/kalil0321/reverse-api-engineer",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "web",
+  "ai"
+ ],
+ "tldr_he": "reverse-api-engineer הוא כלי קוד פתוח שהופך אתר לקליינט API מוקלד. הוא מתעד את תעבורת הרשת בדפדפן (ידנית או דרך סוכן AI) ומייצר קוד קליינט בשפות כמו Python, TypeScript ו-Go. הוא עובד לצד Claude Code, Codex, Cursor ו-OpenCode.",
+ "tldr_en": "reverse-api-engineer is an open-source tool that turns a website into a typed API client. It records the browser's network traffic (driven manually or by an AI agent) and generates client code in languages such as Python, TypeScript and Go. It works alongside Claude Code, Codex, Cursor and OpenCode.",
+ "bullets_he": [
+  "הכלי כותב HAR של תעבורת הרשת ואז מפיק ממנו קליינט עובד, במקום העתקה ידנית של בקשות cURL מ-DevTools",
+  "תומך ב-10 שפות יעד, כולל Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C ו-PowerShell",
+  "מצב Agent משתמש ב-Playwright או Chrome DevTools MCP, או ב-CLI של Vercel agent-browser",
+  "ב-Chrome MCP הכלי משתמש בכרום האמיתי שלך, כך ששמירת ה-cookies וההתחברויות נשמרת",
+  "ההתקנה דורשת uv או pip. הגרסה החדשה כבר לא נתמכת על Intel macOS ועל Windows 32-bit"
+ ],
+ "bullets_en": [
+  "The tool records network traffic to a HAR file, then generates a working client from it instead of manually copying cURL commands from DevTools",
+  "Targets 10 languages: Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C and PowerShell",
+  "Agent mode uses Playwright or Chrome DevTools MCP, or the Vercel agent-browser CLI",
+  "With the chrome-mcp provider it drives your real Chrome, so existing sessions and cookies are kept",
+  "Install via uv or pip. Intel macOS and 32-bit Windows are no longer supported because of the cryptography dependency"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: github repo"
+}

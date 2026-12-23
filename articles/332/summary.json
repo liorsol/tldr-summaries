@@ -1,0 +1,35 @@
+{
+  "id": "332",
+  "title": "Fluid-Sinapis: Intelligent cloud native cache management",
+  "source_url": "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/",
+  "site": "cncf.io",
+  "pub_date": "2026-12-21",
+  "reading_time": "8 min",
+  "tags": [
+    "infra",
+    "ai"
+  ],
+  "tldr_he": "Fluid-Sinapis היא מערכת לניהול מטמון אלסטי ל-Fluid שמבוססת על סוכן LLM: היא אוספת מדדים מ-Fluid, מ-Kubernetes ומהמערכת העסקית, מייצרת תוכנית פעולה, בודקת אותה ורק אז מפעילה Fluid Skills. הגרסה הראשונה (0.1) תומכת כרגע רק ב-Alluxio Runtime.",
+  "tldr_en": "Fluid-Sinapis is an elastic cache management system for Fluid built on an LLM agent: it collects metrics from Fluid, Kubernetes and the business system, generates an execution plan, has it reviewed, and only then invokes Fluid Skills. The first 0.1 release supports only Alluxio Runtime.",
+  "bullets_he": [
+    "הזרימה בכל סבב: קריאת מדדים, יצירת תוכנית באמצעות מודל שפה, בדיקה עצמאית, הפעלת Skill וכתיבת התוצאה. אם שלב נכשל, השלבים הבאים נעצרים.",
+    "ארבע מדיניות מובנות: הרחבת קיבולת, חימום קבצים (warming), הסרת קבצים וצמצום קיבולת.",
+    "המדדים נאספים בשלושה מקורות (Fluid, Kubernetes ומדדים חיצוניים של המערכת העסקית) ונשמרים ב-Prometheus; הסוכן רק קורא, והאוספים רק כותבים.",
+    "מדיניות מותאמת אישית נטענת אוטומטית בכל סבב בלי הפעלה מחדש, ומדיניות כזו גוברת על מדיניות מובנית כשהן מגיעות למסקנות סותרות.",
+    "הדוגמה של המחברים: כשנותרו 10GB ושלושה קבצים חמים של 7GB, 5GB ו-4GB, הסוכן בוחר בשני הקטנים שנכנסים יחד; כלל סף קשיח לא היה מבחין בכך.",
+    "לגרסה 0.1 מתוכננים: חיזוי של תנועה לפי לוחות זמנים, תמיכה ב-JuiceFS ו-ThinRuntime, ומדדי השהיה ותועלת מטמון לכל קובץ."
+  ],
+  "bullets_en": [
+    "Each round: read metrics, have an LLM generate a plan, independently review it, invoke a Skill, record the result. If any step fails, later steps stop.",
+    "Four built-in policies: capacity expansion, file warming, file removal, and capacity reduction.",
+    "Metrics come from three sources (Fluid, Kubernetes, and user-supplied business metrics) and are stored in Prometheus; the agent only reads, collectors only write.",
+    "Custom policies are loaded automatically each round without a restart, and a custom policy overrides a built-in one when they conflict.",
+    "The authors’ example: with 10GB free and hot files of 7GB, 5GB and 4GB, the agent picks the 5GB and 4GB files, which a fixed threshold rule would not do.",
+    "Planned after 0.1: time-series forecasting for scheduled traffic, JuiceFS and ThinRuntime support, and per-file origin-fetch latency and cache-benefit metrics."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}

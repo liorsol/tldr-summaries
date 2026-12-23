@@ -1,0 +1,35 @@
+{
+ "id": "364",
+ "title": "DeepMind puts a security agent in front of agent actions",
+ "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+ "site": "blog.google",
+ "pub_date": "2026-12-22",
+ "reading_time": "5 min",
+ "tags": [
+  "security",
+  "ai"
+ ],
+ "tldr_he": "Google DeepMind הציגה סוכן פיקוח אבטחתי שבוחן כל פעולה של סוכן AI לפני ביצועה, ומשלב כללי אבטחה קשיחים עם הסקה של AI רק במקומות שצריך. לפי התוצאות שפורסמו, הוא מפחית משמעותית התקפות prompt injection ומפריע לזרימת העבודה בפחות מ-1% מהמקרים.",
+ "tldr_en": "Google DeepMind introduced a security oversight agent that inspects each action an AI agent is about to take before it runs, combining fixed security rules with AI reasoning used only where needed. Reported results show it cuts successful prompt injection attacks sharply while interrupting workflows in fewer than 1% of actions.",
+ "bullets_he": [
+  "הסוכן מקבל את רוב ההחלטות בקוד (כללים קבועים ובדיקות כמו Open Source Insights) ופונה ל-AI רק למשימות ממוקדות.",
+  "במבחן יריבי עם מסגרת תקיפה בקוד פתוח, מספר ההתקפות שהצליחו ירד פי 4 לעומת מוניטור שמבוסס AI בלבד.",
+  "בבדיקות Gray Swan AI על סוכן עם Gemini 3.8 Flash, יחד עם ההגנות הקיימות, התקפות prompt injection מוצלחות ירדו כמעט פי 3.",
+  "בבדיקות red-teaming אוטומטיות, כמות ההתקפות המוצלחות נחתכה בחצי.",
+  "בפריסה חיה נבדקו עשרות מיליוני פעולות של מפתחים פנימיים בגוגל, וכמעט 99% עברו בלי הפרעה.",
+  "הפעולות החשודות או בעלות הסיכון הגבוה, כמו שליחת מידע לאתר לא מוכר או מחיקת עבודה שלא נשמרה, נעצרות או מחכות לאישור; ההרחבה למשתמשים החלה ב-Antigravity ובהרצת קוד באפליקציית Gemini."
+ ],
+ "bullets_en": [
+  "The agent makes most decisions in code (fixed rules and checks such as Open Source Insights) and calls AI only for targeted tasks.",
+  "In an adversarial test using an open-source attack framework, successful attacks were 4x less frequent than with a purely AI-based monitor.",
+  "In Gray Swan AI evaluations on an agent running Gemini 3.8 Flash, combined with existing safeguards, successful prompt injections fell by nearly 3x.",
+  "In automated red-teaming tests, successful attacks against an agent were cut in half.",
+  "In live deployment, tens of millions of internal developer actions are covered, and nearly 99% pass without interruption.",
+  "High-stakes actions, such as sending data to an unfamiliar site or deleting unsaved work, are designed to pause for approval or stop; the initial public rollout covers Google Antigravity's Auto mode and code execution in the Gemini app."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

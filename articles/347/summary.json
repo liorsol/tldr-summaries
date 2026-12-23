@@ -1,0 +1,34 @@
+{
+ "id": "347",
+ "title": "Introducing Verified ZDR on OpenRouter",
+ "source_url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+ "site": "openrouter.ai",
+ "pub_date": "2026-12-21",
+ "reading_time": "4 min",
+ "tags": [
+  "security",
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "OpenRouter השיקה שכבת Verified ZDR: ספקים שעוברים ביקורת עצמאית רבעונית על קוד המקור, או הערכת אבטחה של Stripe, מקבלים סימון מאומת למדיניות אי-שמירת מידע. הפעלת ההגדרה “Verified ZDR only” מנתבת את הבקשות רק לספקים כאלה, ב-127 מודלים ביום ההשקה.",
+ "tldr_en": "OpenRouter launched Verified ZDR, a tier for providers that pass a quarterly independent audit of their source code, or Stripe's vendor security assessment. Turning on the \"Verified ZDR only\" setting routes requests only to such providers, across 127 models on launch day.",
+ "bullets_he": [
+  "ביקורת עצמאית רבעונית: ספק חייב לעבור ביקורת מחדש כל שלושה חודשים כדי לשמור על הסימון; Modal הוא הראשון.",
+  "ספקי ענק ומעבדות מובילות (Google Vertex, Amazon Bedrock, OpenAI) יכולים להתקבל דרך הערכת האבטחה של Stripe במקום ביקורת קוד.",
+  "ההגדרה נבדקת מול הגדרה אחידה של ZDR: אין כתיבה לדיסק, ללוגים, לטלמטריה או לדמפים, ואין שימוש באימון או בבדיקה אנושית.",
+  "שמירה לצורכי מניעת שימוש לרעה (Safety Retention) היא הגדרה נפרדת: היא לא נחשבת ZDR, וניתוב אליה דורש הסכמה מפורשת.",
+  "OpenRouter מקבלת את הדוח המלא של המבקר באותו זמן שבו הוא נשלח לספק, וכל ספק מפורסם עם תאריך הביקורת האחרונה."
+ ],
+ "bullets_en": [
+  "Quarterly independent audit: providers must be re-audited every three months to keep the flag; Modal is the first.",
+  "Major clouds and first-party labs (Google Vertex, Amazon Bedrock, OpenAI) can qualify via Stripe's vendor security assessment instead of a code audit.",
+  "Audits check one shared ZDR definition: no writes to disk, logs, telemetry or crash dumps, and no use for training or human review.",
+  "Safety Retention is a separate setting: it is not counted as ZDR, and routing to it requires explicit opt-in.",
+  "OpenRouter receives the full audit report at the same time as the provider, and each verified endpoint shows its last audit date."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

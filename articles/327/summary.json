@@ -1,0 +1,33 @@
+{
+  "id": "327",
+  "title": "AWS CodeBuild now supports Lambda MicroVM compute",
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+  "site": "aws.amazon.com",
+  "pub_date": "2026-12-14",
+  "reading_time": "2 min",
+  "tags": [
+    "infra",
+    "devtools"
+  ],
+  "tldr_he": "AWS CodeBuild מציע כעת מכולת חישוב חדשה מבוססת Lambda MicroVM, שבה לכל build יש MicroVM מבודד עם תמיכה ב-Docker ו-timeout של עד 8 שעות. קובצי buildspec קיימים ממשיכים לעבוד ללא שינוי.",
+  "tldr_en": "AWS CodeBuild now offers a new compute option built on Lambda MicroVMs, giving each build an isolated MicroVM with Docker support and timeouts of up to 8 hours. Existing buildspec files work unchanged.",
+  "bullets_he": [
+    "כל build רץ ב-MicroVM משלו, כך שמתקבלת בידוד גבוה בין builds",
+    "תצורות מגיעות עד 16 vCPU, 32 GB זיכרון ו-128 GB דיסק",
+    "תמחור לפי שנייה: תשלום בסיסי על המשאבים, ותשלום נוסף רק על המשאבים הנוספים שהוקצו",
+    "זמני הפעלה מהירים ותמיכה ב-Docker, מתאים לאפליקציות מכולות, self-hosted runners וביצוע builds תכופים",
+    "זמין ב-21 אזורי AWS, כולל ארה\"ב, קנדה, דרום אמריקה, אירופה ואסיה-פסיפיק"
+  ],
+  "bullets_en": [
+    "Each build runs in its own MicroVM, giving high isolation between builds",
+    "Compute configurations reach 16 vCPUs, 32 GB of memory and 128 GB of disk",
+    "Per-second pricing: you pay for base resources, plus only the extra resources allocated on top",
+    "Fast startup and Docker support suit containerized apps, self-hosted runners and frequent builds",
+    "Available in 21 regions across the US, Canada, South America, Europe and Asia Pacific"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}

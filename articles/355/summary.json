@@ -1,0 +1,30 @@
+{
+  "id": "355",
+  "title": "China's scrappy AI industry rewires for a world without Nvidia chips",
+  "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+  "site": "bloomberg.com",
+  "pub_date": "",
+  "reading_time": "9 min",
+  "tags": [
+    "ai",
+    "hardware",
+    "business"
+  ],
+  "tldr_he": "ייצוא שבבי ה-AI של ארה\"ב לסין נעשה מחמיר יותר, ולכן חברות סיניות נאלצות לעשות יותר עם פחות. המפתחים מתכננים מחדש מודלים ומערכות אימון לשבבים מקומיים, ומהמרים על מוצרים שאינם תלויים בפריצות דרך או בתקציבי אימון עצומים.",
+  "tldr_en": "US export controls push Chinese companies to do more with less. Developers are redesigning models and training systems for domestic chips and betting on products that don't depend on breakthroughs or massive training budgets.",
+  "bullets_he": [
+    "הכתבה עוסקת בתעשיית ה-AI הסינית שמתארגנת מחדש בלי גישה נוחה לשבבי Nvidia.",
+    "מפתחים מתאימים מחדש את עיצוב המודלים ואת מערכות האימון לחומרה מקומית.",
+    "הדגש עובר ממודלים שדורשים פריצות דרך או תקציבי אימון אדירים למוצרים יעילים יותר."
+  ],
+  "bullets_en": [
+    "The article covers China's AI industry reorganising without easy access to Nvidia chips.",
+    "Developers are adapting model design and training systems to domestic hardware.",
+    "The focus shifts from models that need breakthroughs or massive training budgets to more efficient products."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "fetch failed: bot challenge (HTTP 403, Bloomberg 'Are you a robot?' page); summary from newsletter blurb only"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "326",
+ "title": "Decomposition is not microservices",
+ "source_url": "https://read.mir0n.pro/decomposition/",
+ "site": "read.mir0n.pro",
+ "pub_date": "",
+ "reading_time": "17 min",
+ "tags": [
+  "infra",
+  "devtools",
+  "web"
+ ],
+ "tldr_he": "הכותב טוען שפירוק מערכת (decomposition) ואריזה לתהליכים (packaging) הם שתי החלטות נפרדות, ושמיקרו-שירותים מאחדים בטעות את שתיהן. בניסוי על מערכת Esquire, איחוד שירותים שחולקים תפקיד לאותו תהליך הפחית את זמן התגובה של קריאות עץ ב-54%-82% ואפשר מכונות קטנות יותר, בלי לשכתב קוד.",
+ "tldr_en": "The author argues that decomposing a system and packaging it into processes are two separate decisions, and microservices wrongly fuses them. In an experiment on the Esquire system, merging services that share a job into one process cut tree-read latency by roughly half and allowed a smaller machine budget, without rewriting code.",
+ "bullets_he": [
+  "הניסוי הרכיב 8 תוכניות ל-5 על ידי איחוד שירות הישויות, שירות ההרשאות ומתאם ה-IAM לתהליך אחד, ושער ה-gateway עם מטמון העץ לתהליך אחד.",
+  "בקריאת עץ של משתמש, זמן התגובה ירד מ-5.3 ms ל-2.9 ms (תפוקה +82%); בקריאת עץ שורש מ-25 ms ל-16 ms (תפוקה +54%).",
+  "קריאות פשוטות כמו קריאת חשבון או עדכון משתמש לא השתפרו (שינוי של 0%-2%), כי לא הוסר בהן קשר רשת.",
+  "המבנה המאוחד רץ על 4 nodes (10 pods על 3 nodes ועוד אחד לתשתית) לעומת 5 במבנה הקלאסי, ומסיר את עלות ה-JVM, הדרייברים וה-connection pools של כל שירות שאוחד.",
+  "הכותב מזהיר מפני איחוד כשמודול צריך scale עצמאי, release pipeline נפרד, בידוד כשלים או statelessness, ומציע לקבל את ההחלטה לפי סביבה ולא לקבע אותה בארכיטקטורה."
+ ],
+ "bullets_en": [
+  "The experiment folded 8 programs into 5: the entity and credentials services with the IAM adapter in one process, and the gateway with the tree cache in another.",
+  "A user-tree read dropped from 5.3 ms to 2.9 ms (+82% throughput); a root-tree read dropped from 25 ms to 16 ms (+54%).",
+  "Simple operations such as reading an account or updating a user barely changed (0% to +2%), because no network hop was removed from them.",
+  "The compact shape runs 10 pods on 3 nodes plus one infrastructure node (4 total), against 5 nodes for the classic shape, removing the duplicated JVM, drivers and connection pools of each merged service.",
+  "The author warns against merging when a module must scale alone, release independently, isolate failures or stay stateless, and says the choice should be made per environment, not fixed in the architecture."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "המבנה החמישי: אותם שירותים בתוך פחות תהליכים, ושני אוטובוסי הודעות נשארים",
+ "hero_caption_en": "The five-program shape: the same services inside fewer processes, with two buses remaining",
+ "status": "ok"
+}
