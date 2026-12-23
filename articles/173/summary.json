@@ -1,0 +1,32 @@
+{
+ "id": "173",
+ "title": "'World's largest open library' goes offline unexpectedly, servers hit by mystery enforcement action",
+ "source_url": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
+ "site": "tomshardware.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "2 min",
+ "tags": [
+  "data",
+  "web",
+  "business"
+ ],
+ "tldr_he": "Anna's Archive, שמכנה עצמו 'הספרייה הפתוחה הגדולה בעולם', נעלם מהרשת בפתאומיות, ודף טקסט פשוט בלבד נותר במקומו. הארגון מדווח שהוא נעול מחוץ לשרתים בעקבות מה שנראה כפעולת אכיפה, אך מתנדבים וכמה חברות הצליחו לגבות חלק גדול מהארכיון.",
+ "tldr_en": "Anna's Archive, which calls itself the world's largest open library, has gone offline, leaving only a plain text page behind. The organizers say they are locked out of their servers after a suspected enforcement action, but volunteers and a few companies backed up much of the archive, and they are exploring long-term preservation.",
+ "bullets_he": [
+  "הדף הנותר נושא את הכותרת 'The end of Anna's Archive', והצוות כתב שייתכן שזה הסוף, כיוון שאין לו גישה לשרתים או לנתונים.",
+  "לפי הארגון, המתנדבים בסדר, ורוב הארכיון גובה על ידי מתנדבים וחברות ספציפיות שהצליחו לשמור אותו.",
+  "השנה נפגע הארגון מכמה כיוונים: בינואר איבד את דומיין ה-.org שלו, באפריל נפסק נגדו פסק דין ברירת מחדל של 322 מיליון דולר לטובת Spotify, ובמאי נפסק פסק דין של 19.5 מיליון דולר לטובת הוצאות ספרים.",
+  "באוגוסט האתר קרס לזמן ממושך, אך אז הסיבה הייתה התקפת האקרים מתואמת ולא אכיפה משפטית."
+ ],
+ "bullets_en": [
+  "The remaining page is titled 'The end of Anna's Archive', and the team wrote that this will likely be the end, since they have no access to the servers or the data.",
+  "According to the organization, the volunteer team is fine, and most of the archive was backed up by volunteers and a small number of companies.",
+  "The organization was hit from several directions this year: in January it lost its main .org domain, in April Spotify won a $322 million default judgment, and in May book publishers won a $19.5 million judgment.",
+  "In August the site had extended downtime, but that was caused by a coordinated hack attack, not by legal enforcement."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

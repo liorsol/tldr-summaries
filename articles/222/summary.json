@@ -1,0 +1,33 @@
+{
+ "id": "222",
+ "title": "Amazon Strikes AI Shopping Deal with Instinct, Ending Ban on Outside Agents",
+ "source_url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+ "site": "cnbc.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "3 min",
+ "tags": [
+  "business",
+  "ai"
+ ],
+ "tldr_he": "אמזון הודיעה על שותפות שופינג ראשונה עם פלטפורמת AI חיצונית, Instinct, ובכך סיימה למעשה את החסימה של סוכני AI חיצוניים באתר שלה. השילוב מציג המלצות מ-Alexa בתוך האפליקציה והסוכן הטקסטואלי של Instinct, אך אינו מאפשר לסוכן לבצע רכישה בשם המשתמש, והמלצות עשויות לכלול מודעות של אמזון.",
+ "tldr_en": "Amazon announced its first shopping partnership with an external AI platform, Instinct, reversing its earlier block on outside AI agents. The integration surfaces Alexa shopping recommendations inside Instinct's app and text agent, but does not let Instinct buy on the user's behalf, and recommendations may include Amazon ads.",
+ "bullets_he": [
+  "השותפות היא הראשונה של אמזון עם פלטפורמת AI חיצונית לשיתוף מוצרים בממשקי צ'אט, לאחר שחסמה בשנה האחרונה עשרות סוכנים חיצוניים, כולל של Meta ו-OpenAI.",
+  "הסוכן של Instinct מתקשר עם הבוט Alexa for Shopping של אמזון באמצעות Model Context Protocol (MCP).",
+  "המשתמש מקבל המלצות בתוך חלון הצ'אט ולוחץ להמשך לאתר או לאפליקציה של אמזון, שם מתבצעת הרכישה בפועל.",
+  "התוצאות עשויות לכלול מודעות ממומנות של אמזון, מה שמרמז על חשש לפגיעה בעסק הפרסום שלה.",
+  "Instinct, שנוסדה ב-2025 על ידי Noah Shinn (בן 24), השיקה אפליקציה החודש. לפי Shinn, כ-20% ממשתמשי השירות כבר פונים אליו לקבלת עזרה בקניות."
+ ],
+ "bullets_en": [
+  "The partnership is Amazon's first shopping tie-up with an external AI platform, after it blocked dozens of outside agents over the past year, including those from Meta and OpenAI.",
+  "Instinct's agent talks to Amazon's Alexa for Shopping bot via the Model Context Protocol (MCP).",
+  "Users see recommendations in the chat window, then click through to Amazon's website or app to complete the purchase.",
+  "Results may include Amazon ads, which points to concern about the impact on its advertising business.",
+  "Instinct, founded in 2025 by 24-year-old Noah Shinn, launched an app this month. Shinn says about 20% of its users already use it for shopping help."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

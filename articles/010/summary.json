@@ -1,0 +1,33 @@
+{
+ "id": "010",
+ "title": "How long does a Rust rewrite take with AI?",
+ "source_url": "https://genaipod.substack.com/p/migration-factory",
+ "site": "genaipod.substack.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "lang"
+ ],
+ "tldr_he": "צוותים רבים בחברות גדולות העבירו שירותים ואפליקציות ייצור ל-Rust בעזרת סוכני AI בתוך ימים או שבועות, והכותב מציע לבנות מפעל הגירה אוטומטי עם בדיקות ואישור אנושי.",
+ "tldr_en": "Teams at major companies are moving production code to Rust in days or weeks with AI coding agents, and the author proposes a largely automated migration factory with automated checks and human sign-off.",
+ "bullets_he": [
+  "Bun של Anthropic עבר מ-Zig ל-Rust בכ-535 אלף שורות תוך כ-11 ימים, והסתמך על חבילת הבדיקות הקיימת כדי לאמת את התוצאה.",
+  "GitHub Copilot החליפה את רכיב ה-runtime של הסוכן מ-TypeScript ל-Rust לאורך 101 ימים, רכיב אחד בכל פעם, עם מתאמים שמאפשרים ל-TypeScript לקרוא לקוד Rust.",
+  "המלצת הכותב: תכנון מוקדם עם מודלים חזקים, סוכני קוד שעובדים על משימות קטנות, סוקר מודל נפרד שמחפש רגרסיות, ושער מיזוג שמעלה לבני אדם רק שינויים רגישים.",
+  "סוכני QA ו-bug triage רצים באופן עצמאי ומשווים את התנהגות הגרסה החדשה לישנה; בדוח של Anthropic נמצאו יותר מ-100 טענות בדיקה שנחלשו במהלך ההגירה.",
+  "ניסוי אישי של הכותב: הזזת חלון ההגדרות של אפליקציית MarkText מ-Electron/Vue ל-Rust/GPUI לקחה כ-4 שעות שלו, והזיכרון ירד מ-180 MB ל-41 MB."
+ ],
+ "bullets_en": [
+  "Anthropic's Bun port moved about 535,000 lines from Zig to Rust in roughly 11 days, reusing the existing test suite to check the result.",
+  "GitHub took 101 days to replace the Copilot agent runtime from TypeScript to Rust one component at a time, using adapters so TypeScript could call the Rust code.",
+  "The author's recipe: plan with strong models, let coding agents take scoped tasks, have a separate model review for regressions, and gate merges so only sensitive changes reach a human.",
+  "Independent QA and bug-triage agents compare old and new behavior; Anthropic found over 100 weakened assertions in migrated tests, so test changes need review.",
+  "In the author's own test, moving a MarkText settings window from Electron/Vue to Rust/GPUI took about 4 hours of his time and cut memory use to open it from 180 MB to 41 MB."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השיתוף של המאמר: הגירה לשפת Rust בעזרת AI",
+ "hero_caption_en": "Article share image: migrating to Rust with AI",
+ "status": "ok"
+}

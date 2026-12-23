@@ -1,0 +1,33 @@
+{
+ "id": "072",
+ "title": "HTTP cache control tested: only 1 of 8 setups was both fast and fresh after a deploy",
+ "source_url": "https://tabishapps.com/blog/http-cache-control-test",
+ "site": "tabishapps.com",
+ "pub_date": "2026-12-13",
+ "reading_time": "7 min read",
+ "tags": [
+  "web",
+  "infra"
+ ],
+ "tldr_he": "הבדיקה מראה שהגדרות מטמון מהירות לקבצים סטטיים משאירות לעתים את הגרסה הישנה אחרי deploy, והפתרון הוא שמות קבצים עם hash יחד עם max-age ארוך ו-immutable.",
+ "tldr_en": "The test shows that fast long-lived caching of static files often keeps users on the old version after a deploy, and that hashed file names with a long max-age and immutable fix both problems.",
+ "bullets_he": [
+  "הבדיקה השוותה 8 הגדרות Cache-Control ב-Chrome על דף של 286 KB, עם השהיית רשת של 170 ms",
+  "ביקור חוזר עם max-age הוריד 0 KB וטען בכ-183 ms, לעומת כ-600 ms ו-285 KB בלי כותרות מטמון",
+  "אחרי deploy, 4 מתוך 8 ההגדרות המשיכו להציג את app.js הישן גם אחרי רענון רגיל",
+  "רק הגדרה עם שמות קבצים מכילים hash ו-immutable הייתה גם מהירה וגם מעודכנת",
+  "Last-Modified לבדו מספיק כדי שהדפדפן יישמור קובץ בזיכרון לפי כלל ה-heuristic, ולכן ייתכן מטמון גם בלי הגדרה מפורשת"
+ ],
+ "bullets_en": [
+  "The test compared 8 Cache-Control setups in Chrome on a 286 KB page, with 170 ms of simulated network latency",
+  "A repeat visit with max-age downloaded 0 KB and loaded in about 183 ms, versus about 600 ms and 285 KB with no cache headers",
+  "After a deploy, 4 of the 8 setups kept showing the old app.js, even after a normal reload",
+  "Only the setup with content-hashed file names and immutable was both fast and fresh",
+  "Last-Modified alone is enough for browsers to cache a file through heuristic freshness, so caching can happen without any explicit header"
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "כרטיס התוצאות של הבדיקה",
+ "hero_caption_en": "Test results card",
+ "status": "ok"
+}

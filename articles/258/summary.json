@@ -1,0 +1,33 @@
+{
+ "id": "258",
+ "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+ "source_url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+ "site": "research.meta.ai",
+ "pub_date": "2026-12-18",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Meta השיקה את Muse Glimmer 1.5, מודל שפה multimodal dense בגודל 30 מיליארד פרמטרים, שמציג ביצועים מובילים בקטגוריה ב-agents ובקוד על Mac או PC עם GPU צרכני יחיד. המודל רץ מקומית, כך שהוא זמין גם בלי חיבור לאינטרנט, ונשען על אותה ארכיטקטורה יעילה כמו Muse Glimmer 1.0.",
+ "tldr_en": "Meta launched Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model that leads its size class on agentic and coding tasks and runs on a Mac or PC with a single consumer GPU. It runs locally, so it works without an internet connection, and uses the same efficient architecture as Muse Glimmer 1.0.",
+ "bullets_he": [
+  "המודל זמין ב-dev.meta.ai וב-Hugging Face, בדיוק מלא ובשתי גרסאות מכומתות (INT4 ו-NVFP4), יחד עם DFlash-2 drafters לספקולטיבי דקודינג.",
+  "ב-Artificial Analysis Intelligence Index (xhigh) המודל מקבל 34 תוך שימוש ב-88.65M output tokens, לעומת 25 עד 47 אצל מודלים פתוחים אחרים בגרף.",
+  "בבנצ'מארק DeepSWE v1.1 הוא מקבל 74.1, לעומת 48.2 ל-Inkling 2 Mini ו-49.1 ל-Qwen 3.8-27B באותו הגדרת reasoning.",
+  "עם KV-cache מכומת ל-4 ביט, 32GB RAM מספיקים לחלון הקשר של מיליון טוקנים; ההידרדרות באיכות בגרסאות המכומתות היא 1.3% עד 2.0%.",
+  "Meta שחררה גם את muse-inference כחבילה בקוד פתוח להרצה מקומית על Apple Silicon, NVIDIA ו-AMD, ונתמכת ב-llama.cpp, ExecuTorch, vLLM ו-SGLang."
+ ],
+ "bullets_en": [
+  "The model is available on dev.meta.ai and Hugging Face in full precision, plus INT4 and NVFP4 quantized variants and DFlash-2 speculative-decoding drafters.",
+  "On the Artificial Analysis Intelligence Index (xhigh) it scores 34 using 88.65M output tokens, against 25 to 47 for the other open-weights models on the chart.",
+  "On DeepSWE v1.1 it scores 74.1, versus 48.2 for Inkling 2 Mini and 49.1 for Qwen 3.8-27B at comparable reasoning settings.",
+  "With 4-bit KV-cache quantization, 32 GB of RAM is enough for a one-million-token context; the quantized variants lose 1.3% to 2.0% accuracy on average across 16 benchmarks.",
+  "Meta also open-sourced muse-inference, a local inference engine for Apple Silicon, NVIDIA and AMD GPUs, and the model runs on llama.cpp, ExecuTorch, vLLM and SGLang."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

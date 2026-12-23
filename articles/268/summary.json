@@ -1,0 +1,33 @@
+{
+ "id": "268",
+ "title": "Singularity Index",
+ "source_url": "https://singularity-index.org/",
+ "site": "singularity-index.org",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "data"
+ ],
+ "tldr_he": "Singularity Index הוא אתר של גרפים שנועדו למדוד התקדמות לקראת ה-singularity, עם כ-220 גרפים על מדדים כמו פרסומי CVE, פושים ל-GitHub, תיקים משפטיים, מכירות שבבים וצפיות בוויקיפדיה. הגרפים מדורגים לפי גודל השינוי המתמשך מאז השקת ChatGPT, והנתונים מגיעים ממקורות ציבוריים כמו Microsoft, OpenAI ו-World Bank.",
+ "tldr_en": "Singularity Index is a site of charts meant to track progress toward the singularity, with about 220 charts on measures such as CVE publications, GitHub pushes, court cases, semiconductor sales and Wikipedia views. The charts are ranked by the size of sustained change, with ChatGPT's launch marked as a reference point, and the data comes from public sources such as Microsoft, OpenAI and the World Bank.",
+ "bullets_he": [
+  "האתר מונה כ-220 גרפים; בראש הדף מוצג גרף AI generative use בקרב גילאי 15–64 (הערכה, Q2 2026).",
+  "הגרפים מדורגים כ-hockey sticks לפי הפער בשינויים השנתיים הטיפוסיים; הדף מציין שהצורה לבדה לא מסבירה מה גרם לשינוי.",
+  "Microsoft AI Economy Institute מעריך את השימוש ב-AI generative ב-147 כלכלות על בסיס פעילות במכשירים; הכיסוי בסין שונה.",
+  "נתוני OpenAI Signals מסווגים הודעות ChatGPT של משתמשים בוגרים כקשורות לעבודה או לא, ללא חשבונות ארגוניים ו-Codex.",
+  "הכותב הוא Will DePue, ושיטות המדידה מפורסמות תחת רישיון MIT."
+ ],
+ "bullets_en": [
+  "The site lists about 220 charts; the headline chart at the top shows generative AI use among ages 15–64 (estimate, Q2 2026).",
+  "Charts are ranked as hockey sticks by the gap in typical annual changes; the page notes that the shape alone cannot show what caused a change.",
+  "Microsoft's AI Economy Institute estimates generative AI use across 147 economies from device activity; coverage differs by market, especially China.",
+  "OpenAI Signals data classifies sampled adult ChatGPT messages as work-related or not, excluding enterprise accounts and Codex.",
+  "The author is Will DePue, and the methods are published under the MIT license."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: data dashboard"
+}

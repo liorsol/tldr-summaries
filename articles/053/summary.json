@@ -1,0 +1,33 @@
+{
+ "id": "053",
+ "title": "A Statement from Cryptography Researchers",
+ "source_url": "https://cryptography-letter.ai",
+ "site": "cryptography-letter.ai",
+ "pub_date": "2026-12-11",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "ai"
+ ],
+ "tldr_he": "מאות חוקרי קריפטוגרפיה קוראים ל-Anthropic ול-OpenAI לאפשר לקהילה גישה למודלים המתקדמים ביותר תחת מגבלות שימוש צרות, כדי שמגיני המערכות יוכלו למצוא חולשות לפני התוקפים.",
+ "tldr_en": "Cryptography researchers urge Anthropic and OpenAI to give the research community access to their most advanced models under narrow misuse safeguards, so defenders can find weaknesses before attackers do.",
+ "bullets_he": [
+  "הרקע: חברות ה-AI הטילו הגבלות על השימוש במודלים לבדיקת אבטחת קריפטוגרפיה, אחרי שבינה מלאכותית חשפה חולשות בהצפנה שמגינה על התשתית הדיגיטלית.",
+  "הטיעון המרכזי: חיפוש פרצות הוא חלק הכרחי מתכנון הצפנה בטוחה, וההגבלות הנוכחיות מעכבות את העבודה הזו.",
+  "הפרדוקס: תוקפים יכולים להשתמש במודלים אחרים, ולכן הגבלות שפוגעות במגינים עלולות להעניק לתוקפים יתרון.",
+  "הבקשה: גישה למודלים מתקדמים עם אמצעי הגנה צרים מפני שימוש לרעה, בשיתוף פעולה עם הקהילה הקריפטוגרפית.",
+  "מי חתום: רשימה ארוכה של חוקרים אקדמיים ממוסדות רבים בעולם, ובהם שמות מוכרים בתחום."
+ ],
+ "bullets_en": [
+  "Background: AI companies restricted model use for cryptography security research after AI revealed weaknesses in the encryption protecting digital infrastructure.",
+  "Core argument: finding vulnerabilities is essential to designing secure cryptography, and the current restrictions slow that work.",
+  "Paradox: attackers can use other models, so restrictions that hamper defenders may hand attackers an advantage.",
+  "The ask: access to frontier models with narrow safeguards against misuse, developed together with the cryptography community.",
+  "Signatories: a long list of academic faculty and research scientists from institutions worldwide, including well-known names in the field."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של המכתב",
+ "hero_caption_en": "Social card image for the statement",
+ "status": "ok"
+}

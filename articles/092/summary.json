@@ -1,0 +1,33 @@
+{
+ "id": "092",
+ "title": "Compressing the World",
+ "source_url": "https://xinmingtu.cn/blog/2026/compressing-the-world",
+ "site": "xinmingtu.cn",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "מודלים של שפה לומדים גם מידע מדעי: Claude למד את קבצי ה-PDB של חלבונים ומנבא את השארית הבאה במבנה טוב יותר משיטת ההעתקה של מבנים דומים, כלומר הוא למד גיאומטריה ולא רק טקסט.",
+ "tldr_en": "Claude models learned protein structure files (PDB) well enough to predict a protein's next residue better than copying similar known fragments, so pretraining compresses geometry as well as text.",
+ "bullets_he": [
+  "Claude Fable 5.2 ו-Opus 5.5 מנבאים את חומצת האמינו הבאה בחלבון אמיתי, ולא מצליחים על גרסה מעורבבת שלו.",
+  "שגיאת הזווית בחיזוי השארית הבאה: 3.8° ל-Fable 5.2 ו-5.7° ל-Opus 5.5, לעומת 9.3° לשיטת ההעתקה.",
+  "Fable למד סימטריה תלת-ממדית מהנתונים עצמם: סיבוב של החלבון כמעט לא משנה את התחזית שלו (0.3°).",
+  "המגבלה: הלמידה מקומית. בלי מבנה קשור שפורסם מראש הוא לא מצליח לקפל חלבון (0.37 lDDT לעומת 0.87 של ESMFold).",
+  "חשיבה מפורשת מורידה את הדיוק במשימה הזו, ולכן התשובה הטובה ביותר מתקבלת בלי לחשוב."
+ ],
+ "bullets_en": [
+  "Claude Fable 5.2 and Opus 5.5 predict the next amino acid of a real protein, but fail on a shuffled copy of it.",
+  "Angular error for the next residue: 3.8° for Fable 5.2 and 5.7° for Opus 5.5, versus 9.3° for copying similar fragments.",
+  "Fable learned 3D symmetry from the data itself: rotating the protein changes its prediction by only 0.3°.",
+  "The limit is local learning. Without a public related structure it cannot fold a protein (0.37 lDDT vs 0.87 for ESMFold).",
+  "Explicit thinking hurts this task, so the best answer comes from the model answering without thinking."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השיתוף של הפוסט Compressing the World מהבלוג של Xinming Tu",
+ "hero_caption_en": "Social card for the post 'Compressing the World' by Xinming Tu",
+ "status": "ok"
+}

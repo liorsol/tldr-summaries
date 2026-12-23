@@ -1,0 +1,34 @@
+{
+ "id": "182",
+ "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+ "source_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+ "site": "huggingface.co",
+ "pub_date": "2026-12-17",
+ "reading_time": "15 min",
+ "tags": [
+  "ai",
+  "security",
+  "data"
+ ],
+ "tldr_he": "מיפוי של 72 ארגונים שעוסקים בהערכת מודלי AI מראה שהגישה למודלים לפני השחרור מרוכזת אצל מפתחים כמו Anthropic ו-OpenAI, ורובה בארה״ב ובבריטניה. המחברים ממליצים על שקיפות גדולה יותר בתנאי ההערכות ועל הפצה של benchmarks וכלי הערכה פתוחים כדי לחזק את הביקורת הציבורית.",
+ "tldr_en": "A map of 72 organizations doing AI evaluation shows that pre-release access to models is concentrated among developers such as Anthropic and OpenAI, mostly in the US and UK. The authors recommend greater transparency about evaluation terms and wider release of open benchmarks and evaluation tools to strengthen public scrutiny.",
+ "bullets_he": [
+  "ה-Rolodex האינטראקטיבי כולל 72 ארגונים; ל-31 מהם יש גישה מתועדת למודלים לפני השחרור או גישה מוטמעת (embedded), ששישה מהם קיבלו דרך Anthropic או OpenAI.",
+  "25 מתוך 31 הארגונים עם גישה כזו מוקמים בארה״ב או בבריטניה. ארבעה ארגונים מהודו, מאמריקה הלטינית ומאפריקה לא הראו שום גישה כזו.",
+  "מתוך 19 ארגוני red-teaming ו-safeguards/monitoring, 15 קיבלו גישה לפני השחרור; מתוך 16 ארגונים שמתמחים בבטיחות ילדים וצרכנים, נזקים חברתיים, הוגנות או הקשר אזורי-לשוני, רק אחד קיבל גישה כזו.",
+  "20 ארגונים (28%) פרסמו גם benchmarks וגם כלי הערכה, ו-18 לא פרסמו אף משאב ב-GitHub או ב-Hugging Face Hub. מתוך 28 חברות מסחריות רק שתיים פרסמו את שניהם, לעומת כל חמש קבוצות האקדמיה.",
+  "במחקר של אוקטובר 2026 על תשעה מפתחים סיניים מובילים נמצאו תוצאות בטיחות ספציפיות למודל רק ב-3.6% מהשחרורים שלהם."
+ ],
+ "bullets_en": [
+  "The interactive Rolodex lists 72 organizations; 31 have documented pre-release or embedded access to models, six of them embedded through Anthropic or OpenAI.",
+  "25 of those 31 organizations are headquartered in the US or UK. Four organizations in India, Latin America and Africa showed no such access.",
+  "Of 19 red-teaming and safeguards/monitoring organizations, 15 had pre-release or embedded access; of 16 specializing in child and consumer safety, societal harms, fairness or regional/linguistic context, only one did.",
+  "20 organizations (28%) published both benchmarks and evaluation tools, and 18 published neither on GitHub or the Hugging Face Hub. Of 28 commercial firms, only two published both, versus all five academic groups.",
+  "An October 2026 analysis of nine leading Chinese developers found model-specific safety results for only 3.6% of their releases."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

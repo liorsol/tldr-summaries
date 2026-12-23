@@ -1,0 +1,33 @@
+{
+ "id": "012",
+ "title": "Safe C and Safe C++: memory safety checked at compile time",
+ "source_url": "https://safe-c-project.github.io",
+ "site": "safe-c-project.github.io",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "lang"
+ ],
+ "tldr_he": "פרויקט Safe C/Safe C++ מבוסס על Clang ומאפשר לבדוק בזמן קומפילציה קוד C ו-C++ לבעיות זיכרון, בלי להחליף את הכלים הקיימים.",
+ "tldr_en": "Safe C and Safe C++ is an alpha Clang-based static analyzer that checks a verifiable safe subset of C and C++ for memory bugs at compile time, without replacing your existing toolchain.",
+ "bullets_he": [
+  "הכלי דוחה דפוסים מסוכנים כמו new/delete, פעולות מצביע חשבוניות והפניות מיושנות, ומציע החלפה בטוחה.",
+  "אפשר להריץ אותו כ-analyzer בלבד (safec++ / safecc -fsyntax-only) או כקומפיילר, שמוסיף בדיקות גבולות בזמן ריצה.",
+  "לפי הכותב, תוספת הביצועים של בדיקות הגבולות היא 0% עד 9% ברוב הפורטים, ולולאות חמות אפשר לסמן כ-__unsafe.",
+  "אפשר לאמץ בהדרגה, קובץ אחר קובץ, ותוצאות הבדיקה כוללות 21/21 CVE אמיתיים שנחסמו ו-8,330 מקרי NIST Juliet ללא החמצה.",
+  "הליבה של הלוגיקה הוכחה ב-Lean (46/46 כללים), והפרויקט עדיין בשלב alpha."
+ ],
+ "bullets_en": [
+  "The checker rejects risky patterns such as new/delete, pointer arithmetic and dangling references, and suggests a safe replacement.",
+  "It runs as an analyzer only (safec++ / safecc -fsyntax-only) or as your compiler, which adds run-time bounds checks.",
+  "Per the author, the bounds-check overhead is 0% to 9% for most ports; hot loops can opt out with __unsafe.",
+  "Adoption is incremental, one file at a time; the reported results are 21/21 real CVEs blocked and 8,330 NIST Juliet cases with none missed.",
+  "The core logic is proven in Lean (46/46 rules), and the project is still in alpha."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

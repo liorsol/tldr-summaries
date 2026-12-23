@@ -1,0 +1,34 @@
+{
+ "id": "307",
+ "title": "Fictional software",
+ "source_url": "https://www.natemeyvis.com/fictional-software/",
+ "site": "natemeyvis.com",
+ "pub_date": "2026-12-20",
+ "reading_time": "5 min",
+ "tags": [
+  "devtools",
+  "ai",
+  "web"
+ ],
+ "tldr_he": "המחבר טוען שחלק מבעיות התוכנה נובעות מכך שהיא נבנתה למשתמש מדומיין, כמו טופס שמשקף טבלאות בבסיס הנתונים או חיפוש שמשרת מנהלים ולא את מי שמחפש. לדבריו, AI מייצר תוכנה טובה למשתמש המדומיין, ולכן כדאי להילחם בנטייה הזו ולבנות למשתמש האמיתי.",
+ "tldr_en": "The author argues that some software problems come from being built for a fictional user, such as a form that mirrors database tables or a search that serves managers rather than the searcher. He says AI tends to serve these imagined users well, so teams should resist that drift and build for the real people using the software.",
+ "bullets_he": [
+  "\"תוכנה פיקטיבית\" היא תוכנה שאמורה לשרת משתמש אחד אבל נבנתה בעצם למישהו אחר, למשל לתוכנית, למתכנת או לבסיס הנתונים עצמו",
+  "טופס שנבנה לפי עמודות הטבלה מכריח את המשתמש לעבוד בשביל מבנה הנתונים ולא להפך",
+  "חיפוש צריך לשרת את המחפש. שינוי קל כמו הכוונה עדינה נחשב סביר, אבל הכנסת צרכים לא מציאותיים לחיפוש פוגעת במשתמשים האמיתיים",
+  "המחבר מסביר שבעידן ה-AI הוא פחות סבלני לפגמים, מחליף תוכנה בכלים שהוא בונה בעצמו, ומשתמש יותר במחשבה על באגים",
+  "הוא מדגיש שלא כל תוכנה צריכה להיות בשביל המחבר, ושתוכנה יכולה לשרת גם משתמשים לא אנושיים, או מטרות נוספות כמו הארגון והממשלה"
+ ],
+ "bullets_en": [
+  "\"Fictional software\" is software meant for one user that was actually built for someone or something else: a programmer, the database, or a designer's imagined persona",
+  "A form built from table columns forces users to work around the data model instead of the other way around",
+  "Search should work for the searcher: gentle nudges are fine, but inventing unrealistic user desires hurts real users",
+  "The author says generative AI is very good at serving imagined users, and that he is less patient with software defects now that he builds his own tools",
+  "He clarifies that not all software must be for him, and that software can serve non-human users or several stakeholders at once"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

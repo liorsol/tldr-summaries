@@ -1,0 +1,33 @@
+{
+ "id": "288",
+ "title": "Kubernetes v1.38: The Lotus of the Heart",
+ "source_url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+ "site": "kubernetes.io",
+ "pub_date": "2026-12-16",
+ "reading_time": "20 min",
+ "tags": [
+  "infra",
+  "devtools"
+ ],
+ "tldr_he": "Kubernetes v1.38 כולל 69 שיפורים: 12 הגיעו ל-Stable, 28 ל-Beta ו-29 נכנסו ל-Alpha. בין השאר, Pod-level resources ו-in-place Pod-level resize הפכו ל-Stable, ו-DRA partitionable devices מאפשר לבקש חלק מ-GPU במקום GPU שלם.",
+ "tldr_en": "Kubernetes v1.38 ships 69 enhancements: 12 graduated to Stable, 28 to Beta and 29 entered Alpha. Pod-level resources and in-place Pod-level resize are now Stable, and DRA partitionable devices lets workloads request a slice of a GPU instead of a whole one.",
+ "bullets_he": [
+  "Pod-level resources ו-in-place Pod-level resize הפכו ל-Stable ומופעלים כברירת מחדל בנודים של Linux. מי שמשתמש ב-LimitedSwap צריך לקרוא על שינוי התנהגות ה-swap לפני השדרוג.",
+  "DRA partitionable devices הפך ל-Stable (KEP #4815): workload יכול לבקש GPU שלם או partition, וה-scheduler מונע הקצאה של partitions מתנגשים.",
+  "Workload-aware scheduling עבר ל-Beta אך נשאר opt-in. topology-aware scheduling, CompositePodGroup ואינטגרציית Job דרך שדה spec.scheduling גם הם ב-Beta.",
+  "Dynamic Pods (Alpha, תת-משאב pods/dynamic) מאפשר להוסיף ולהסיר containers רגילים מ-Pods פועלים ב-Linux מאחורי feature gate בשם DynamicContainers. המטרה העיקרית היא AI agents שמריצים משימות קצרות.",
+  "Streaming list ל-informers הפך ל-Stable: במקום לדפדף ב-etcd, informer פותח watch שמתמלא מה-watch cache של ה-API server, מה שמפחית לחץ זיכרון על kube-apiserver ברשימות גדולות."
+ ],
+ "bullets_en": [
+  "Pod-level resources and in-place Pod-level resize are Stable and enabled by default on Linux nodes. Users of LimitedSwap should read the swap behavior change before upgrading.",
+  "DRA partitionable devices graduated to Stable (KEP #4815): a workload can request a whole device or a partition, and the scheduler prevents conflicting partitions from being allocated.",
+  "Workload-aware scheduling is Beta but still opt-in. Topology-aware scheduling, the CompositePodGroup API and Job integration via spec.scheduling also moved to Beta.",
+  "Dynamic Pods (Alpha, pods/dynamic subresource) lets you add and remove regular containers in running Linux Pods behind the DynamicContainers feature gate. The stated target is AI agents that run short-lived tasks.",
+  "Streaming list for informers graduated to Stable: informers open a watch served from the API server's watch cache instead of paging through etcd, which reduces kube-apiserver memory pressure on large lists."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "091",
+ "title": "Muse to get Meeting bot, Games, and video editing features",
+ "source_url": "https://testingcatalog.com/muse-to-get-meeting-bot-games-and-video-editing-features",
+ "site": "testingcatalog.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "3 min read",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "Meta עתידה להוסיף ל-Muse בוט לפגישות, משחקים רב-משתתפים ועריכת וידאו, אבל היא עדיין לא הכריזה על כך רשמית והפיצ'רים אינם זמינים למשתמשים.",
+ "tldr_en": "Meta is reportedly preparing Muse updates that add a meeting bot, multiplayer games and video editing, but none of it has been announced or released yet.",
+ "bullets_he": [
+  "בוט פגישות: Muse יצטרף לשיחות, יסכם אותן ויעבוד עם ההקשר שנאמר בהן, וכך יסגור פער מול Claude ו-Grok שכבר מציעים יכולת דומה.",
+  "משחקים רב-משתתפים: נבנים על בסיס Spaces, שהושקו בנובמבר. המשתמש מתאר משחק, Muse בונה אותו, ואפשר להזמין אחרים לשחק יחד.",
+  "תבניות לשיתוף: ניתן להפוך Space לתבנית, לשתף אותה ולפרסם Spaces כדי שאחרים ישכפלו אותם.",
+  "עריכת וידאו: העלאת סרטונים, חיתוך, עבודה עם keyframes, הארכת קליפים ושינוי יחס תצוגה. לא ברור אם זה מחובר למודל הווידאו Muse Video שעדיין לא שוחרר.",
+  "הערת זהירות: מדובר בספקולציה. Meta לא אישרה את הפיצ'רים ואין לגביהם לוח זמנים מאושר."
+ ],
+ "bullets_en": [
+  "Meeting bot: Muse would join calls, summarize them and work with the context discussed, closing a gap with Claude and Grok, which already offer similar bots.",
+  "Multiplayer games: built on Spaces, which launched in November. Users describe a game, Muse builds it, and they can invite others to play together.",
+  "Shareable templates: a Space can be turned into a template and shared, and Spaces can be published for others to remix.",
+  "Video editing: upload videos, trim them, work with keyframes, extend clips and change aspect ratios. It is unclear whether this ties into the unreleased Muse Video model.",
+  "Caveat: this is speculation. Meta has not confirmed any of it and there is no approved timeline."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "247",
+ "title": "Ask HN: So, where is all the improvement?",
+ "source_url": "https://news.ycombinator.com/item?id=50993690",
+ "site": "news.ycombinator.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "business",
+  "devtools"
+ ],
+ "tldr_he": "הכותב ב-Ask HN שואל למה מוצרי ביג-טק יומיומיים כמעט לא השתנו בשנה האחרונה, למרות שכלי קוד מבוססי AI שינו מאוד את הצוותים שמשתמשים בהם. בדיון משתתפים מציעים שהסיבות הן נטייה לא לשנות מערכת שעובדת, מורכבות של מיגרציות ונתונים, ותחליף מתהווה: תוכנה פרטית ו-bespoke במקום SaaS.",
+ "tldr_en": "The poster of this Ask HN asks why everyday big-tech products have barely changed in the past year, even though AI coding tools have changed how their teams work. Commenters point to aversion to changing working systems, legacy migrations, and a shift toward self-owned bespoke software in place of SaaS.",
+ "bullets_he": [
+  "הכותב מציע שלוש סיבות: חברות עשויות להכין שינויים גדולים שעוד לא נראו, תאימות לאחור (\"מיגרציה של ה-DB\") מאטה שינויים, ומשתמשים לא רוצים לשנות מוצר שעובד.",
+  "לטענת הכותב, קודינג מעולם לא היה צוואר הבקבוק; חוסר רצון לשינוי וחוסר רעיונות טובים הם הבעיה.",
+  "משתמש מתאר שהחליף כלים כמו עורך צבעי HEX ומחולל קודי QR בכלי Python פרטי שנכתב עם AI בדקות, בלי לשלוח נתונים לשירות חיצוני.",
+  "בדיון על Salesforce ו-ERP נטען שההתאמות בחוזים הן בדרך כלל מחיר קבוע לאבני דרך, ושהתאמות אישיות מחייבות פרויקט נפרד בכל שדרוג גרסה.",
+  "משתתף אחר מזהיר שתחזוקה של תוכנה גדולה עולה יותר ממה שנראה בהתחלה, ושארגונים שאינם בליבת העסק יעדיפו לא לקחת אחריות על תוכנה פרטית."
+ ],
+ "bullets_en": [
+  "The poster offers three reasons: companies may have big changes in the pipeline, legacy compatibility (\"migrating the DB\") slows changes, and users have no reason to change a product that works.",
+  "The poster argues coding was never the bottleneck; aversion to change and a lack of good ideas are.",
+  "One commenter says they replaced a HEX color editor and a QR code generator with a Python tool they vibe-coded in minutes, so they no longer depend on web services for these.",
+  "In the Salesforce/ERP sub-thread, commenters say implementation contracts are usually fixed-price per milestone, and customizations force a separate project at every version upgrade.",
+  "Another commenter warns that maintaining large software costs more than expected, and that businesses outside their core would rather not own such software."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: discussion thread"
+}

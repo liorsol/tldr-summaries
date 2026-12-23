@@ -1,0 +1,31 @@
+{
+ "id": "159",
+ "title": "AI Undermines Decades of Research on Effective Problem Solving",
+ "source_url": "https://fast.ai/posts/2026-12-09-problem-finding",
+ "site": "fast.ai",
+ "pub_date": "2026-12-09",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "המאמר טוען שמחקרים של למעלה מחמישים שנה על פתרון בעיות מראים שהקושי האמיתי הוא למצוא את הבעיה הנכונה, וש-AI שמאומן לפתור משימות מוגדרות הולך בכיוון הפוך.",
+ "tldr_en": "The article argues that over 50 years of problem-solving research show the hard part is finding the right problem, and that current AI, trained to solve well-defined tasks, works against that.",
+ "bullets_he": [
+  "לפי מחקרים מתחומי האמנות, ביולוגיה מולקולרית ועיצוב תעשייתי, הקושי העיקרי הוא לגבש את הבעיה עצמה, לא רק לפתור אותה.",
+  "בניסוי משנות ה-60 עם סטודנטים לאמנות, מי שהשקיע זמן בחיפוש הבעיה יצר עבודות מקוריות יותר והמשיך לקריירה מוצלחת יותר.",
+  "מודלי AI נבנים לקחת משימה מוגדרת ולהחזיר פתרון, ולכן עלולים לייעל בביטחון בכיוון לא נכון.",
+  "הכותב מציע להפריד בין סוכני אוטומציה, שטובים למשימות ברורות, לבין סוכני שיתוף פעולה למצבים שבהם המטרה מתפתחת לאורך הדרך, ולאמן ולהעריך כל סוג בנפרד."
+ ],
+ "bullets_en": [
+  "Research in art, molecular biology and industrial design suggests the hard part is formulating the problem itself, not only solving it.",
+  "In a 1960s study of art students, those who spent longer searching for their problem produced more original work and had more successful careers.",
+  "Current AI models are built to turn a well-defined task into a solution, so they can optimize confidently toward the wrong goal.",
+  "The author proposes separating automation agents, suited to clear tasks, from collaboration agents for evolving goals, each trained and evaluated differently."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "סידור פריטים לטבע דומם",
+ "hero_caption_en": "Rearranging items for a still life",
+ "status": "ok"
+}

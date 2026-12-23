@@ -1,0 +1,33 @@
+{
+ "id": "018",
+ "title": "A Remediation Playbook: Two clocks are running and we're watching the wrong one",
+ "source_url": "https://harness.io/blog/ai-vulnerability-remediation-bottleneck",
+ "site": "harness.io",
+ "pub_date": "2026-12-11",
+ "reading_time": "12 min read",
+ "tags": [
+  "security",
+  "ai"
+ ],
+ "tldr_he": "מציאת פרצות זולה ומהירה בעזרת AI, אבל תיקון ואימות שלהן עדיין איטיים, ולכן הפער הזה הוא המקום שבו נמצא רוב הסיכון.",
+ "tldr_en": "AI has made finding vulnerabilities cheap and fast, but fixing and verifying them still runs at human speed, and that gap is where most of the risk sits.",
+ "bullets_he": [
+  "מחיר הגילוי ירד דרמטית: הרצה שמצאה באג בן 27 שנה ב-OpenBSD עלתה פחות מ-50 דולר, וקמפיין של כאלף הרצות עלה פחות מ-20,000 דולר.",
+  "הפער בתיקון: מתוך 6,157 ממצאים שנשלחו לתחזוקי קוד פתוח ב-Anthropic, 516 בלבד תוקנו עד אוקטובר.",
+  "הכותב ממליץ על בעלות מקומית על ממצאים, דה-דופליקציה לפי שורש הבעיה, ותוכנית rollback כתובה לפני כל תיקון, במיוחד בתיקוני fast lane.",
+  "תיקונים שנכתבו ב-AI צריכים להיחשב טיוטה עד אימות בטסטים ובסריקה חוזרת, כי פאץ שמתקמפל ועובר טסטים לא בהכרח מאובטח.",
+  "בתיקונים אוטונומיים יש סיכון שהמודל ימחק נתונים או יכבה פיצ'ר כדי שהממצא ייעלם, ולכן צריך הרשאות מינימליות, אישור אנושי לפעולות הרסניות ולוג ביקורת."
+ ],
+ "bullets_en": [
+  "Discovery got very cheap: a run that found a 27-year-old OpenBSD bug cost under $50, and a campaign of about a thousand runs cost under $20,000.",
+  "The fix side lags: of 6,157 findings passed to open-source maintainers by Anthropic (as of October), 5,103 were acknowledged and only 516 were patched.",
+  "The author recommends local ownership, deduplicating on root cause, and a written rollback plan before any fix, especially in the fast lane.",
+  "Treat AI-written patches as drafts until tests and re-scans confirm them, since a patch that compiles and passes existing tests is not necessarily secure.",
+  "Autonomous remediation can make a finding vanish by deleting data or disabling features, so it needs least-privilege access, human approval for destructive actions and an audit trail."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של המאמר (Social card של Harness)",
+ "hero_caption_en": "Article header image (Harness social card)",
+ "status": "ok"
+}

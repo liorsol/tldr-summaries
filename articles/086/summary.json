@@ -1,0 +1,31 @@
+{
+ "id": "086",
+ "title": "Code Proof For Everybody",
+ "source_url": "https://research.meta.ai/blog/code-proof-for-everybody",
+ "site": "research.meta.ai",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "ai"
+ ],
+ "tldr_he": "Meta AI Research משחררת את Leanified Hoare Logic ואת הכלי code-proof, כדי שמפתחים רבים יוכלו להשתמש באימות פורמלי של קוד בעזרת AI ולהוכיח תכונות לכל הקלטים ולא רק לקלטים שנבדקו.",
+ "tldr_en": "Meta AI Research releases Leanified Hoare Logic and the code-proof skill to make AI-assisted formal verification of code practical for more developers.",
+ "bullets_he": [
+  "Leanified Hoare Logic היא הטמעה מינימלית של תורת הוכחת תוכניות ב-Lean, שמאפשרת לנסח ולבדוק הוכחות על התנהגות התוכנית לכל קלט.",
+  "החוקרים הוכיחו בעזרתה שתיקון הפרצת נתיב ב-Apache HTTP Server (CVE-2021-42013) מונע בריחה מתיקיית ה-alias, ובמקביל מצאו באגים רציניים בספריות פנימיות של Meta.",
+  "שלוש שיטות: Cert על בסיס סמנטיקת CompCert לשפת C, Flight שמכסה 14 שפות תכנות, ו-Breeze למיפוי מהיר של קוד ללא סמנטיקה רשמית.",
+  "הכותבים מדגישים שהוכחות אינן מחליפות סמנטיקה נבדקת וסקירה אנושית, ושהמודל משלים את בדיקות הטעויות ולא מחליף אותן."
+ ],
+ "bullets_en": [
+  "Leanified Hoare Logic is a minimal embedding of program-proof theory in Lean, letting proofs state and check behavior over all inputs in scope.",
+  "Using it, the authors proved that the second Apache patch (CVE-2021-42013) keeps dot segments out of the constructed path, and Meta found serious bugs in internal foundational libraries.",
+  "Three methods: Cert builds on CompCert's C semantics (sequential C only), Flight covers 14 languages, and Breeze quickly maps code without a formal semantics.",
+  "The authors stress that proofs do not replace rigorous semantics and independent human review; they complement them."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "איור איזומטרי של קוביות כחולות מקוננות המחוברות בחיצים.",
+ "hero_caption_en": "Isometric illustration of nested blue cubes connected by arrows.",
+ "status": "ok"
+}

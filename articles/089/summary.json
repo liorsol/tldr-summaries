@@ -1,0 +1,33 @@
+{
+ "id": "089",
+ "title": "Introducing a model router for Claude Enterprise",
+ "source_url": "https://claude.com/resources/articles/auto-model-router",
+ "site": "claude.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "5 min read",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "Claude Enterprise מקבל בבטא מנתב מודלים בשם Auto שבוחר אוטומטית בין Haiku 5.5, Sonnet 5.5 ו-Opus 5.5 לפי סוג המשימה בהודעה הראשונה של כל צ'אט.",
+ "tldr_en": "Claude Enterprise gets a beta model router, Auto, that picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 based on the first message of each chat, so admins don't have to choose one default model.",
+ "bullets_he": [
+  "Auto הוא ברירת המחדל בבורר המודלים אחרי שאדמין מפעיל אותו, והוא פועל בצ'אט וב-Cowork יחד.",
+  "משימות קצרות כמו סיכום מייל או תיקון דקדוק עוברות ל-Haiku 5.5, עבודה יומיומית ל-Sonnet 5.5, ותכנון אסטרטגי או ניתוח נתונים ל-Opus 5.5.",
+  "צ'אטים שנפתחים בברכה כללית עולים בדרך כלל על Sonnet 5.5 עד שמופיעה משימה ברורה, והמודל נשאר קבוע לשיחה כדי לשמור על ה-prompt cache.",
+  "אין תשלום נוסף על הנתב, וכל שיחה מחויבת לפי התעריף של המודל שנבחר.",
+  "בבדיקות של Anthropic העלות הייתה כמעט ניטרלית בסך הכול, אבל ארגונים שהגדירו מודלים קטנים יותר עשויים לשלם מעט יותר."
+ ],
+ "bullets_en": [
+  "Once an admin enables it, Auto becomes the default model picker choice, across chat and Cowork.",
+  "Short tasks such as summarizing an email or fixing grammar go to Haiku 5.5, everyday work to Sonnet 5.5, and multi-step analysis or strategy to Opus 5.5.",
+  "Chats that open with a greeting usually start on Sonnet 5.5 until a concrete task appears, then the model stays fixed for the conversation to keep the prompt cache warm.",
+  "The router has no extra charge; each chat is billed at the rate of the model Auto picks.",
+  "In Anthropic's testing the cost was roughly neutral overall, though orgs that previously defaulted to smaller models tended to pay slightly more."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת פתיחה של המאמר Introducing a model router for Claude Enterprise",
+ "hero_caption_en": "Opening image for the article Introducing a model router for Claude Enterprise",
+ "status": "ok"
+}

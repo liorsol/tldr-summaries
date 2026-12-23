@@ -1,0 +1,33 @@
+{
+ "id": "161",
+ "title": "Frontend Observability and RUM | Pydantic Logfire",
+ "source_url": "https://pydantic.dev/articles/frontend-observability-launch",
+ "site": "pydantic.dev",
+ "pub_date": "2026-12-16",
+ "reading_time": "",
+ "tags": [
+  "infra",
+  "web"
+ ],
+ "tldr_he": "Pydantic Logfire משיקה Frontend Observability, שמביאה טעינות דפים, Core Web Vitals ואינטראקציות איטיות מסשנים אמיתיים לאותו trace עם הבקאנד.",
+ "tldr_en": "Pydantic Logfire now ships Frontend Observability, putting real-user page loads, Core Web Vitals and slow interactions in the same traces as the backend.",
+ "bullets_he": [
+  "בקשת API שנמדדת בשרת יכולה להיראות מהירה, בעוד שהמשתמש ממתין בגלל עבודה בדפדפן כמו טיפול בלחיצה או רינדור מחדש של טבלה.",
+  "ה-SDK של הדפדפן מתחבר לאותו trace של הבקאנד, כך שהלחיצה, הבקשה והשאילתות נראים כעץ אחד שניתן לשאול ב-SQL.",
+  "מסך Frontend מציג LCP, INP ו-CLS בערך p75, ומסמן את האלמנטים והאינטראקציות שמאחורי התוצאות הגרועות יחד עם מספר הדגימות.",
+  "הטוקן בצד הלקוח מוגבל לשם שירות ולשליחת נתונים בלבד ואינו יכול לקרוא נתוני פרויקט; אפשר להגדיר profile: 'errors' כדי לשמור רק טרייסים עם כשלים.",
+  "Session Replay נמצא בגרסת early access, עם מיסוך ברירת מחדל ודגימה של 10% מהסשנים להקלטה מלאה."
+ ],
+ "bullets_en": [
+  "A backend-measured API call can look fast while the user still waits, because of browser-side work such as click handling or re-rendering a large table.",
+  "The browser SDK joins the backend trace, so the click, the request and the queries show up as one tree that you can also query with SQL.",
+  "The Frontend page shows LCP, INP and CLS at p75, and flags the elements and interactions behind poor results along with the sample count.",
+  "The client-side token is scoped to a service name and data submission only and cannot read project data; set profile: 'errors' to keep only traces with failures.",
+  "Session Replay is in early access, with masking on by default and 10% of sessions recorded in full."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

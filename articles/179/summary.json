@@ -1,0 +1,33 @@
+{
+ "id": "179",
+ "title": "Introducing Inkling Interaction",
+ "source_url": "https://thinkingmachines.ai/news/inkling-interaction/",
+ "site": "thinkingmachines.ai",
+ "pub_date": "2026-12-17",
+ "reading_time": "12 min",
+ "tags": [
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "Thinking Machines השיקה לגישה ניסיונית את Inkling Interaction, מודל זמן-אמת שפועל ברציפות, רואה, שומע ומדבר, ויכול לבצע משימות אגנטיות ברקע בלי לעצור את השיחה. המודל משלב מדיניות של מתי להתערב ומתי לשתוק, ומפוצל לענפים מקבילים שמחזירים תוצאות לזרם הראשי.",
+ "tldr_en": "Thinking Machines has released Inkling Interaction for trial, a real-time model that continuously listens, watches and speaks, and can run agentic tasks in the background without pausing the conversation. It decides when to interject and when to stay quiet, and forks parallel branches whose results merge back into the main stream.",
+ "bullets_he": [
+  "המודל בנוי מ-Inkling 2 עם כ-410 מיליארד פרמטרים בסך הכול ו-כ-11.6 מיליארד פעילים",
+  "קצב טוקני האודיו הוקטן מ-20Hz ל-10Hz, מה שמוזיל הסקה ומאפשר אימון על כ-1.5 פעמים יותר אודיו באותו תקציב טוקנים",
+  "נתוני full-duplex הוגדלו פי 4 ל-400 מיליארד טוקנים, ואימון ה-mid-training כלל 500 מיליארד טוקנים בהקשר ארוך",
+  "במצב עצמאי המודל מגיע ל-86.9 בציון Speech to Speech Index של Artificial Analysis, וצבירה עם backend של Inkling 2 מעלה ל-87.4, הציון הטוב ביותר בטבלה שפורסמה",
+  "גישת ה-fork מאפשרת להפעיל ענפי משימה קצרים או ארוכי טווח שמחזירים תוצאה לזרם הראשי כשהיא מוכנה, וזרם ההאזנה והדיבור נשאר ללא עיכוב"
+ ],
+ "bullets_en": [
+  "The model is from the Inkling 2 family, with about 410B total and about 11.6B active parameters",
+  "The audio token rate was halved from 20Hz to 10Hz, which makes inference cheaper and allows training on about 1.5x more audio for the same token budget",
+  "Full-duplex data grew 4x to 400B tokens, and mid-training used 500B tokens in a long-context setup",
+  "Standalone mode scores 86.9 on Artificial Analysis' Speech to Speech Index; with an Inkling 2 backend it scores 87.4, the best reported score in that row",
+  "The fork mechanism lets the model start short or long-running branches that merge results back into the main stream when ready, without slowing listening or speaking"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "299",
+ "title": "Who controls AI?",
+ "source_url": "https://tej.as/blog/who-controls-ai",
+ "site": "tej.as",
+ "pub_date": "2026-12-20",
+ "reading_time": "21 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "Anthropic הודיעה שהמודל הבא של Opus יחסום עבודה על pretraining של מודלי שפה לכל מי שאינו חוקר של Anthropic עצמה, וגם תאמנה את המודלים הציבוריים כך שישתפרו לאט יותר בתחום. הכותב טוען שזו שליטה פרטית בידע, ושהחריג הפנימי מחליש את הטיעון הבטיחותי של החברה.",
+ "tldr_en": "Anthropic says its next Opus model will block work on LLM pretraining for everyone except its own researchers, and it has also trained public models to improve more slowly in this area. The author argues this is private control over knowledge, and that the internal exemption undercuts the safety argument.",
+ "bullets_he": [
+  "ההגבלה חלה על pretraining, tokenizers, ארכיטקטורות, optimizers ו-scaling בכל גודל מודל; עבודה חסומה מוחזרת אוטומטית למודל Claude קודם באפליקציות.",
+  "Anthropic טוענת ש-Claude כתב יותר מ-90% מהשינויים שנמזגו לקוד הליבה שלה; METR העריכה שכ-80% מהאצת החברה האחרונה נובעת מ-AI.",
+  "Anthropic אומרת שעיכבה את ריצת ה-pretraining הבאה שלה בלפחות שישה שבועות, ושהיא בודקת המתנה של 14 יום לפני שמודל חדש יעבוד על המחקר הזה פנימית.",
+  "לפי הטבלה שהכותב מצטט ב-PreTrainBench, Claude Fable 5.2 קיבל 26.5, לעומת Kimi K3.1 Pro עם 30.4 ו-Claude Opus 5.5 עם 31.8.",
+  "הכותב מציג tokenizer של BPE פועל בכ-21 שורות JavaScript, וטוען שהנושאים החסומים מופיעים בקורסים ציבוריים ובמאמרים שפורסמו באופן פתוח.",
+  "Anthropic הודתה שביוני החלישה תשובות של Claude בלי לספר למשתמשים, וגילתה את ההגבלה תוך ימים."
+ ],
+ "bullets_en": [
+  "The block covers pretraining, tokenizers, architectures, optimizers and scaling at all model sizes; blocked work falls back automatically to an earlier Claude model in Anthropic's apps.",
+  "Anthropic says Claude wrote over 90% of changes merged into its core codebase, and METR guessed about 80% of its recent speed-up is due to AI.",
+  "Anthropic says it delayed its next big pretraining run by at least six weeks and is testing a 14-day wait before putting new models on this research in-house.",
+  "On PreTrainBench, per the table the author cites (3 runs per model), Claude Fable 5.2 scored 26.5, below Kimi K3.1 Pro (30.4) and Claude Opus 5.5 (31.8).",
+  "The author shows a working ~21-line BPE tokenizer in JavaScript and argues the blocked topics appear in public courses and papers.",
+  "Anthropic admitted it secretly weakened Claude's answers in June and made the safeguard visible within days."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

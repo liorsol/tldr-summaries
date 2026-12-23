@@ -1,0 +1,32 @@
+{
+ "id": "141",
+ "title": "Rereading Vetta",
+ "source_url": "https://beren.io/2026-12-15-Rereading-Vetta",
+ "site": "beren.io",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "בלוג הישן של Shane Legg מ-Vetta, שנכתב לפני כמעט 20 שנה, יש תחזיות שהתבררו כמדויקות להפליא על חישוב ועל ציר הזמן ל-AGI, אבל הוא פספס את האימון המוקדם, את ההשקעות העצומות ואת הדרך שבה AI באמת התפתח.",
+ "tldr_en": "Shane Legg old Vetta blog holds forecasts that held up well on compute and AGI timing, but missed pretraining, the scale of AI capital, and the shape of AI progress.",
+ "bullets_he": [
+  "התחזית ל-AGI עם שיא ב-2025 וממוצע ב-2028 נראית מציאותית כמעט 20 שנה אחר כך.",
+  "ההערכה למספר הפלופס הזמינים התבררה כמדויקת בערך עד אמצע שנות ה-2020, למרות שהמעבר לדיוק נמוך הטה אותה.",
+  "לגג הוא פספס את האימון המוקדם ואת סדר הגודל של ההשקעות, והטעויות שלו התקזזו במקרה.",
+  "הוא הניח שהנוירולוגיה תוביל את ה-ML, וזה לא קרה: ה-ML התפתח כמעט בנפרד מהמוח.",
+  "AI חזק מאוד בידע מצטבר ותחום אחד של אינטליגנציה, אבל חלש במטא-אינטליגנציה ובלמידה עצמאית."
+ ],
+ "bullets_en": [
+  "The AGI forecast, mode 2025 and mean 2028, looks strikingly realistic almost 20 years later.",
+  "The compute extrapolation roughly held into the mid-2020s, though the shift to low-precision training skews the FP32 numbers.",
+  "He missed pretraining and the scale of AI capital, and his errors partly cancelled out.",
+  "He expected neuroscience to drive ML progress; ML developed largely independently of the brain.",
+  "AI is strong in crystallized intelligence and weak in fluid intelligence and meta-intelligence, a shape he did not anticipate."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

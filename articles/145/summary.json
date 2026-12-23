@@ -1,0 +1,31 @@
+{
+ "id": "145",
+ "title": "MCP events are now in beta in Claude Code",
+ "source_url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+ "site": "claude.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "Claude Code יכול כעת להירשם לאירועים משרתי MCP ולפעול בעקבותיהם, למשל כשבנייה מסתיימת, בגרסת בטא לתוכניות Pro, Max ו-Ultra.",
+ "tldr_en": "Claude Code can now subscribe to events from MCP servers and act on them, such as when a build finishes, in an opt-in beta.",
+ "bullets_he": [
+  "הפיצ'ר הוא בטא פתוח למשתמשים בתוכניות Pro, Max ו-Ultra בלבד",
+  "הפעלה דורשת Claude Code בגרסה 2.1.345 ומעלה, בטרמינל מקומי",
+  "מפעילים את הפיצ'ר באמצעות המשתנה CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1",
+  "הפיצ'ר עשוי להשתנות לפי משוב, ו-Anthropic מבקשת דיווח על תקלות דרך GitHub"
+ ],
+ "bullets_en": [
+  "The feature is an opt-in beta for Pro, Max and Ultra plans only",
+  "It needs Claude Code v2.1.345 or later, run in a local terminal",
+  "Enable it with the environment variable CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1",
+  "The beta may change based on feedback; bugs go to a GitHub issue"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת ההכרזה על אירועי MCP ב-Claude Code",
+ "hero_caption_en": "Announcement image for MCP events in Claude Code",
+ "status": "ok"
+}

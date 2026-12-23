@@ -1,0 +1,34 @@
+{
+ "id": "290",
+ "title": "How We Upgraded Thousands of Databases to MySQL 8.4 at Databricks",
+ "source_url": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
+ "site": "databricks.com",
+ "pub_date": "",
+ "reading_time": "17 min",
+ "tags": [
+  "infra",
+  "data",
+  "devtools"
+ ],
+ "tldr_he": "Databricks שדרגה אלפי מסדי נתונים ל-MySQL 8.4, תוך שימוש חוזר בבקרת מחזור החיים של מסדי הנתונים שלה והפעלת coding agents כדי לקצר את עבודת תאימות הגרסאות. הצוות אופטימיזציה לשדרוגי Blue/Green למסדים עמוסי כתיבה, אימת מסלול downgrade חירום והתחיל להכין את שדרוג הגרסה המרכזית הבאה ב-CI.",
+ "tldr_en": "Databricks upgraded thousands of databases to MySQL 8.4, reusing its database lifecycle control plane and using coding agents to compress compatibility work. The team optimized Blue/Green upgrades for write-heavy databases, validated an emergency downgrade path, and started preparing the next major-version upgrade in CI.",
+ "bullets_he": [
+  "שדרוג אלפי מסדי נתונים ל-MySQL 8.4 בוצע באמצעות מערכת בקרת מחזור החיים הקיימת של מסדי הנתונים ב-Databricks",
+  "שימוש ב-coding agents כדי לקצר משמעותית את עבודת התאימות שנדרשה לגרסה החדשה",
+  "שדרוגי Blue/Green אופטימיזציה במיוחד למסדים עמוסי כתיבה",
+  "נתיב downgrade חירום אומת לפני השדרוג, כחלק מהבטיחות התפעולית",
+  "הצוות כבר מתכונן לשדרוג הגרסה המרכזית הבאה, ומכין אותו ב-CI"
+ ],
+ "bullets_en": [
+  "Databricks upgraded thousands of databases to MySQL 8.4 by reusing its existing database lifecycle control plane",
+  "Coding agents were used to significantly compress the compatibility work the new version required",
+  "Blue/Green upgrades were optimized specifically for write-heavy databases",
+  "An emergency downgrade path was validated as part of the operational safety work",
+  "The team is already preparing the next major-version upgrade, started in CI"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: the URL redirected to the blog index (https://www.databricks.com/blog) and the article page was not served; summary written from the newsletter blurb only"
+}

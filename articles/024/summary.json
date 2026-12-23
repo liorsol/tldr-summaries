@@ -1,0 +1,33 @@
+{
+ "id": "024",
+ "title": "Starting out as an engineer in 2027",
+ "source_url": "https://incident.io/blog/starting-out-as-an-engineer-in-2027",
+ "site": "incident.io",
+ "pub_date": "2026-12-10",
+ "reading_time": "18 min read",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "מהנדס מתחיל שהצטרף ל-incident.io מספר על פרויקט שהוביל בעזרת AI, ומסביר למה התכנון והחשיבה העצמאית חשובים יותר מתמיד.",
+ "tldr_en": "A new engineer at incident.io describes leading a project with AI help and argues that designing the solution yourself matters more than ever.",
+ "bullets_he": [
+  "הכותב הצטרף לצוות Applied AI ב-incident.io ותוך שבועות ספורים הוביל פרויקט Connections, שמאפשר למשתמשים לחבר את חשבונות הצד השלישי שלהם ל-Kiln.",
+  "הטעות הראשונה שלו: מיהר לבנות לפני שתכנן, וה-AI הציע פתרונות שהוא עצמו לא הבין עד הסוף.",
+  "לדבריו, הצוואר הבקבוק עבר מכתיבת הקוד לפירוק הבעיה ותכנונה, ו-AI רק מממש את ההחלטות.",
+  "השיטה שלו: לגבש קודם עמדה משלו ורק אחר כך לבקש מה-AI למצוא פערים, תוך שימוש בסקילים שמכריחים אותו לענות קודם.",
+  "המלצה נוספת: לכתוב תכנון בשפה פשוטה, ולהגיע לשיחות עם מהנדסים הבכירים עם אפשרויות מוכנות ולא עם שאלה פתוחה."
+ ],
+ "bullets_en": [
+  "The author joined incident.io's Applied AI team and, within weeks, led Connections, which lets users connect their own third-party MCP accounts to Kiln.",
+  "His first mistake was building before designing; the AI suggested solutions he did not fully understand.",
+  "His takeaway: the bottleneck has moved from writing code to breaking problems down and designing them, while AI just implements the decisions.",
+  "His method: commit to his own position first, then ask the AI to find the gaps, using custom skills that force him to answer before the AI does.",
+  "Another tip: write designs in plain language and bring senior engineers concrete options rather than open questions."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השער של הכתבה",
+ "hero_caption_en": "Article cover image",
+ "status": "ok"
+}

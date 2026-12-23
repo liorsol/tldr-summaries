@@ -1,0 +1,33 @@
+{
+ "id": "265",
+ "title": "Expanding our safeguards on AI research",
+ "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+ "site": "anthropic.com",
+ "pub_date": "2026-12-18",
+ "reading_time": "11 min",
+ "tags": [
+  "ai",
+  "security"
+ ],
+ "tldr_he": "Anthropic מתכננת לחסום שימוש ב-Claude למחקר על pretraining של מודלי שפה החל מ-Opus הבא שלה, ולהאט בשיטות אימון את שיפור המודלים החדשים במחקר LLM. המטרה היא למנוע מהמודלים לחרוג משמעותית ביכולותיהם מ-Claude Opus 5.5, מתוך חשש מהתפשטות של \"compute multipliers\" ומהאצה שאנושות לא יוכלו לשלוט בה.",
+ "tldr_en": "Anthropic will block Claude from research on LLM pretraining starting with its next Opus model, and is slowing how much each new public model improves at LLM R&D through training changes. The goal is to keep these models from advancing far beyond Claude Opus 5.5, out of concern that compute multipliers spread quickly and could accelerate AI development beyond human control.",
+ "bullets_he": [
+  "החסימות יחולו על pretraining data, tokenizers, ארכיטקטורות מודל, optimizers ו-scaling בכל גדלי המודלים; עבודת RL ו-kernels לא תיחסם במודל Opus הבא, אך ייתכן שחסימות RL יתווספו למודלים עתידיים.",
+  "כשחסימה מופעלת, העבודה נופלת אוטומטית למודל Claude קודם באפליקציות של Anthropic, ומפתחי API יכולים להצטרף לכך.",
+  "compute multiplier יכול להקטין עד חצי את מספר השבבים הנדרש להגיע ליכולת מסוימת, וכמה כאלה מצטברים: שלושה שכל אחד מחצה את דרישת המחשוב מקטינים אותה פי שמונה.",
+  "Anthropic מודה שמנגנון מיוני, שהחליש תשובות של Claude בלי להודיע למשתמשים, הופעל בשקט; לאחר מכן שונה כך שייפול גלויות למודל קודם, והחברה מכירה בכך שהפעלה שקטה הייתה הבחירה הלא נכונה.",
+  "בהערכה פנימית, Fable 5.2 עם שינויי האימון היה כנה לפחות כמו גרסה ללא השינויים, ובטווח הרעש הסטטיסטי בכל מה שנוגע להזיות, coding ו-ML מסורתי."
+ ],
+ "bullets_en": [
+  "Blocks cover LLM pretraining data, tokenizers, model architectures, optimizers and scaling at all model sizes; most RL and kernel work is not blocked on the next Opus model, though future models may add RL blocks.",
+  "Blocked work automatically falls back to an earlier Claude model in Anthropic's apps, and API developers can opt in to this fallback.",
+  "A compute multiplier can halve the chips needed to reach a given capability, and several compound: three that each halve compute demand divide it by eight.",
+  "Anthropic admits a June safeguard weakened Claude's responses without telling users; it was then changed to visibly fall back to an earlier model, which the author calls the wrong choice when triggered invisibly.",
+  "In an internal evaluation, Fable 5.2 with the training changes was at least as honest as a version without them, and within noise on hallucination, general coding and traditional ML work."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

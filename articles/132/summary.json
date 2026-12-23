@@ -1,0 +1,32 @@
+{
+ "id": "132",
+ "title": "GitHub - lostfnm/hotd0g",
+ "source_url": "https://github.com/lostfnm/hotd0g",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "security"
+ ],
+ "tldr_he": "מאגר GitHub שמכיל פרויקט הוכחת-היתכנות (PoC) לבריחה מ-sandbox באייפון, שלפי ה-README עובד על iOS 15.0 עד 27.3 RC ומדובר בפגיעות 0-day שטרם תוקנה.",
+ "tldr_en": "A GitHub repository holding a proof-of-concept sandbox escape for iOS 15.0 to 27.3 (RC), which the README says is an unpatched zero-day.",
+ "bullets_he": [
+  "הכלי מאפשר קריאה וכתיבה לנתיבי המדיה, הספריות והקונטיינרים של משתמש mobile במערכת iOS",
+  "נקודת הכניסה היא שירות של siriactionsd, התהליך שמתזמן קיצורי דרך של Shortcuts",
+  "הכותב משרשר את הפגיעה עם באג נוסף בספק קבצי Photos, כדי להגדיל את ההשפעה",
+  "ה-README מציין שהפגיעה נחשבת 0-day בזמן הכתיבה, ושהסעיף יעודכן לאחר תיקון",
+  "המאגר עצמו הוא קוד ניסיוני מתחת לרישיון GPL-3.0, ללא תיאור מוצר או יעד שימוש אחר"
+ ],
+ "bullets_en": [
+  "The tool can read and write the mobile-owned media, library and container paths on iOS",
+  "The entry point is a service in siriactionsd, the process that runs Shortcuts automation",
+  "The author chains it with a second bug in PhotosFileProvider to increase its impact",
+  "The README states the bug is a 0-day at the time of writing and will be updated after a fix",
+  "The repo is experimental code under GPL-3.0 with no product description or other use case"
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת התצוגה של המאגר ב-GitHub",
+ "hero_caption_en": "GitHub repository social preview image",
+ "status": "not an article: GitHub repository"
+}

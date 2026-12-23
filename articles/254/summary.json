@@ -1,0 +1,33 @@
+{
+ "id": "254",
+ "title": "Nvidia CEO Jensen Huang vows to work 'tirelessly' to regain trust. Here's his holiday letter to employees",
+ "source_url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+ "site": "cnbc.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "5 min",
+ "tags": [
+  "business",
+  "ai"
+ ],
+ "tldr_he": "ג'נסן הואנג, מנכ\"ל Nvidia, כתב לעובדים במכתב חג שהוא \"יעבוד ללא הרף\" כדי להשיב את אמונם, ושהוא מודה שאכזב אותם לאחר הדיווחים על רומנים אישיים והחזרתו לתפקיד. במכתב הוא מונה הישגים של השנה ומציין החמרה בהגנה על הטכנולוגיה, עם פיקוח חדש של הדירקטוריון ותפקידי ציות, אבטחה ומודיעין חדשים. המניות ירדו ביותר מ-40% מהשיא שנרשם באוקטובר.",
+ "tldr_en": "Nvidia CEO Jensen Huang told employees in a holiday letter that he will \"work tirelessly\" to earn back their trust, admitting he let them down after reports of personal failings and his reinstatement as CEO. The letter lists the year's milestones and points to tighter protection of the company's technology, with new board oversight and new compliance, security and intelligence leadership. Nvidia shares are still down more than 40% from their October record.",
+ "bullets_he": [
+  "הואנג הוחזר לתפקיד מנכ\"ל כחודש לפני המכתב, לאחר דיווחים על רומנים אישיים, כולל עם כפופה ועם חשודה לכאורה בריגול סיני.",
+  "הוא הביע חרטה גם בפני חברי הקונגרס בשימועים השבוע, ואמר לעובדים בישיבה הראשונה לאחר החזרתו: \"פגעתי בכולכם\".",
+  "המניות של Nvidia ירדו ביותר מ-40% מהשיא שנרשם באוקטובר, אף שהתאוששו ב-11% בשבוע האחרון.",
+  "המכתב מציין את RTX Spark, את שבב ה-CPU Vera, את חבילת הסיליקון פוטוניקה המשולבת הראשונה ואת הדור Vera Rubin שנמצא בייצור מלא.",
+  "Nvidia מציבה מודל פתוח כעיקרון מרכזי, ומציינת את OpenShell, טכנולוגיית בטיחות לסוכנים שהיא הקוד הפתוח שלה."
+ ],
+ "bullets_en": [
+  "Huang was reinstated as CEO about a month before the letter, after reports of extramarital affairs, including one with a direct report and another with an alleged Chinese spy.",
+  "He expressed regret to Congress in public and closed-door hearings this month, and told employees in his first meeting back: \"I hurt all of you.\"",
+  "Nvidia shares are down more than 40% from their October record, though they rallied 11% last week.",
+  "The letter cites RTX Spark, the Vera standalone CPU, the first co-packaged silicon photonics, and Vera Rubin, now in full production.",
+  "Nvidia frames open AI as a core principle and points to OpenShell, its open-sourced agent safety technology."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

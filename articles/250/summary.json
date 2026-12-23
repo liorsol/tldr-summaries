@@ -1,0 +1,30 @@
+{
+ "id": "250",
+ "title": "AI giants are rushing to recruit energy experts to meet massive power needs",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom",
+ "site": "bloomberg.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "5 min",
+ "tags": [
+  "business",
+  "infra",
+  "ai"
+ ],
+ "tldr_he": "ענקיות הטכנולוגיה, כולל Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon ו-Microsoft, מפרסמות משרות לסוחרי אנרגיה, מנהלי משא ומתן על חוזים ומהנדסים. המגמה מלמדת על התחרות הגוברת על כוח חשמל לצורכי תשתיות ה-AI.",
+ "tldr_en": "Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon and Microsoft are posting openings for energy traders, contract negotiators and engineers. The hiring points to growing competition for the power needed to run AI infrastructure.",
+ "bullets_he": [
+  "שבע חברות מובילות בתחום ה-AI והענן מפרסמות משרות בתחום האנרגיה.",
+  "התפקידים הנדרשים: סוחרי אנרגיה, מנהלי משא ומתן על חוזים ומהנדסים.",
+  "הביקוש לחשמל לתשתיות AI הופך את ניהול האנרגיה לנושא אסטרטגי עבור החברות."
+ ],
+ "bullets_en": [
+  "Seven major AI and cloud companies are posting energy-sector job openings.",
+  "The roles sought: energy traders, contract negotiators and engineers.",
+  "AI infrastructure demand for electricity is making energy management a strategic priority for these firms."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: bot challenge (Bloomberg 'Are you a robot?' page); summary from newsletter blurb only"
+}

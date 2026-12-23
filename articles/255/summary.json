@@ -1,0 +1,34 @@
+{
+ "id": "255",
+ "title": "Security Saves SaaS?",
+ "source_url": "https://tomtunguz.com/security-saves-saas",
+ "site": "tomtunguz.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "4 min",
+ "tags": [
+  "security",
+  "ai",
+  "business"
+ ],
+ "tldr_he": "הכותב טוען שאבטחה בעידן ה-AI הופכת ליקרה יותר, ושהעלויות האלה עלולות לדחוף ארגונים חזרה אל תוכנת SaaS ארוזה. לדבריו, מוצר SaaS אחד יכול לאבטח קוד אחד עבור אלפי לקוחות, ובכך לחזק את שכבת היישומים ב-2027.",
+ "tldr_en": "The author argues that security in the AI era is getting more expensive, and those costs could push businesses back toward packaged SaaS. He says one packaged product can secure a single codebase for thousands of customers, which may revive the application layer in 2027.",
+ "bullets_he": [
+  "בדוח של Goldman Sachs, מוסד פיננסי גדול הגדיל את תקציב האבטחה שלו פי 10 בשנה, ואבטחה מהווה כעת 50% מההוצאה על AI, בעיקר על תשלום לטוקנים של מודלים.",
+  "בין 80 חברות תוכנה ו-AI ציבוריות ב-2026, שמונה ספקי האבטחה הוסיפו 467 מיליארד דולר לשווי (+115.8%), ואילו תוכנת היישומים ירדה ב-392 מיליארד דולר (-35.7%).",
+  "Marsh קיבלה 141 תביעות ביטוח סייבר בשבוע אחד בחודש הנוכחי, יותר מפי 10 מהממוצע השבועי שלה ב-2025 (13).",
+  "Principal Financial השביתה מערכות לקוחות במשך 12 ימים בדצמבר, לאחר אירוע שבו ה-CEO אמר שיש 'סימנים לכך שבינה מלאכותית הייתה מעורבת'.",
+  "הטיעון המרכזי: מוצר SaaS ארוז מאבטח קוד אחד פעם אחת ומפזר את העלות על 10,000 לקוחות, בעוד שאפליקציות מותאמות אישית קטנות לא יצדיקו את עלות האבטחה שלהן."
+ ],
+ "bullets_en": [
+  "In a Goldman Sachs report, one of two large financial institutions grew its AI security budget 10x year over year; security now takes 50% of its AI spend, mostly on model token fees.",
+  "Across 80 active public software and AI companies in 2026, the eight security vendors added $467B in enterprise value (+115.8%), while application software fell $392B (-35.7%).",
+  "Marsh received 141 U.S. cyber insurance claims in one week this month, more than 10x its 2025 weekly average of 13.",
+  "Principal Financial took customer systems offline for 12 days in December; its CEO said the incident showed 'signs that AI was involved'.",
+  "Core argument: packaged AI SaaS secures one codebase once and spreads the cost across 10,000 customers, while smaller businesses with custom apps may not afford the security bill."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

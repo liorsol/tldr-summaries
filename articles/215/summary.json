@@ -1,0 +1,34 @@
+{
+ "id": "215",
+ "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+ "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+ "site": "openai.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "OpenAI הציגה את GPT-6.2 Cyber, המודל החזק ביותר שלה לאיתור exploits, תיקון הבאגים שמאחוריהם, ובדיקת עמידות של התיקונים עצמם, גם ללא קוד מקור. המודל זמין לגישה מוגבלת דרך תוכנית Daybreak, עם מגבלות אבטחה מוגברות.",
+ "tldr_en": "OpenAI introduced GPT-6.2 Cyber, its strongest model for finding exploits, patching the bugs behind them, and red-teaming its own patches, even without source code. It is available in limited access through the Daybreak program, with stronger safeguards.",
+ "bullets_he": [
+  "ב-ExploitBench Plus המודל השיג הרצת קוד שרירותית (ACE) ב-82.7% מהמקרים, לעומת 63.5% ל-Gemini Titanium ו-36.5% ל-Mythos 5.2, תוך שימוש בפחות מ-1/5 מטוקני הפלט של Gemini",
+  "המודל מנתח ומתקן קבצים בינאריים ישירות, ואף בודק את התיקונים על מכשירים פיזיים או אמולטורים שבנה בעצמו",
+  "לפי OpenAI, המודל מגלה פגיעויות קריטיות ומפתח תיקונים עובדים עם מעט מאוד הנחיה אנושית, לאחר תיאור של מודל איום ומטרה כללית",
+  "במחקר הפנימי נמצאו פגיעויות שמאפשרות לתוקף מרשת אורחים לקבל root בנקודת גישה ארגונית, וביצוע פקודות כ-root על חומות אש ארגוניות ללא פרטי זיהוי",
+  "הגישה מתרחבת: ל-Daybreak Red מוצע GPT-6.3 Astra עם פחות סירובים, והמודל GPT-6.2 Cyber זמין לחלק מהלקוחות גם דרך Amazon Bedrock"
+ ],
+ "bullets_en": [
+  "On ExploitBench Plus, GPT-6.2 Cyber achieved arbitrary code execution (ACE) in 82.7% of cases, versus 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, using over 5x fewer output tokens than the Gemini model",
+  "The model can analyze and patch compiled binaries directly, and test its fixes on physical devices or in emulators it built itself",
+  "According to OpenAI, it finds critical vulnerabilities and develops working patches with little more than a threat-model description and a high-level objective",
+  "Internal testing found bugs letting guest Wi-Fi attackers reach root on an enterprise access point, and remote root command execution on enterprise firewalls without credentials",
+  "Access expands: Daybreak Red customers get GPT-6.3 Astra with fewer refusals, and GPT-6.2 Cyber is offered to select customers, including through Amazon Bedrock"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "002",
+ "title": "Introducing GPT-6.3 Astra",
+ "source_url": "https://wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9",
+ "site": "openai.com",
+ "pub_date": "2026-12-11",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "OpenAI השיקה את GPT-6.3 Astra, מודל הדגל החדש שלה, עם הבנת אודיו ווידאו מקורית ומצב persistent שמאפשר לעבוד על בקשה אחת שעות ואף יממה. המודל זמין ב-ChatGPT, ב-Codex וב-API, והמחיר ב-API לא השתנה.",
+ "tldr_en": "OpenAI launched GPT-6.3 Astra, its new flagship model, with native audio and video understanding and a persistent mode that can work on a single request for hours or even a day. It is available in ChatGPT, Codex and the API at unchanged API pricing.",
+ "bullets_he": [
+  "הבנת אודיו ווידאו מקורית, ללא תלות בתמלול או בפריימים בודדים.",
+  "מצב persistent ב-Codex וב-Responses API: עבודה של שעות ואף יותר מיממה על בקשה אחת.",
+  "Terminal-Bench 4.1: 67.3% במחיר 4.40 דולר למשימה, מול 65.8% ל-Claude Fable 5.2 במחיר 49.98 דולר.",
+  "מחיר API ללא שינוי: 8 דולר קלט ו-40 דולר פלט למיליון טוקנים; מהירות API גבוהה ב-25%.",
+  "OpenAI מדרגת אותו Critical באבטחת סייבר, ולכן ההגנות עלולות לחסום לעיתים עבודה לגיטימית."
+ ],
+ "bullets_en": [
+  "Native audio and video understanding, not just transcripts or still frames.",
+  "Persistent mode in Codex and the Responses API: hours, sometimes over a day, on one request.",
+  "Terminal-Bench 4.1: 67.3% at $4.40 per task vs 65.8% for Claude Fable 5.2 at $49.98.",
+  "API pricing unchanged at $8 input / $40 output per million tokens; API speed up 25%.",
+  "Rated Critical for cybersecurity under OpenAI's framework, so safeguards may block legitimate work."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok (alt source: OpenAI)",
+ "alt_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+ "original_url": "https://wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9"
+}

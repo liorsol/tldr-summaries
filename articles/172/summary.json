@@ -1,0 +1,33 @@
+{
+ "id": "172",
+ "title": "Reflections on xkcd's \"Internet Friends\"",
+ "source_url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+ "site": "standingpad.org",
+ "pub_date": "2026-12-17",
+ "reading_time": "5 min",
+ "tags": [
+  "web",
+  "other"
+ ],
+ "tldr_he": "הכותבת, שנולדה לקראת סוף תקופת \"האינטרנט הישן\", מרגישה נוסטלגיה לפורומים ולערוצי IRC שהיו פתוחים לגלישה בלי חומת התחברות. לדבריה, האינטרנט של פעם היה פתוח יותר ופחות סואן מהרשתות המרכזיות של היום.",
+ "tldr_en": "The author, born near the end of the \"old internet\" era, feels nostalgic for forums and IRC channels that were open to browse without a login wall. In her view, the older internet was more open and less hectic than today's centralized platforms.",
+ "bullets_he": [
+  "הפוסט נכתב בעקבות הקומיקס \"Internet Friends\" של xkcd, שפורסם ב-17 בדצמבר 2026",
+  "פורומים וערוצי IRC לפי נישה (למשל Minecraft Forums, BlenderArtists, #python ב-Libera.Chat) היו נגישים בלי התחברות לצפייה בתוכן",
+  "היתרון המעשי של פורום: הוא אינדקס, כך ששאלה שנשאלה היום עדיין נמצאת למי שישאל בעוד 10-15 שנה",
+  "הכותבת מציינת ששני ערוצים שלה, IRC והמייל, שקטים כמעט לגמרי, בעוד Discord פעיל מאוד אך \"מרגיש לא נכון\"",
+  "היא מודה שהאינטרנט הישן גם סבל מבעיות רבות, והנוסטלגיה מעלימה אותן"
+ ],
+ "bullets_en": [
+  "The post was written right after xkcd's \"Internet Friends\" comic was released on December 17, 2026",
+  "Forums and IRC channels organized by niche (e.g. Minecraft Forums, BlenderArtists, #python on Libera.Chat) were open to view without logging in",
+  "The practical advantage of a forum: it is indexed, so a question asked today can still be found by someone 10-15 years later",
+  "The author notes that her IRC and email are almost silent, while Discord is very active but \"feels off\"",
+  "She admits the older internet had many problems, which nostalgia tends to hide"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

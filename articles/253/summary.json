@@ -1,0 +1,29 @@
+{
+ "id": "253",
+ "title": "Google's AI-powered answers are squeezing its cash-cow ad business",
+ "source_url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=e3AemU&reflink=desktopwebshare_permalink",
+ "site": "wsj.com",
+ "pub_date": "",
+ "reading_time": "7 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "כתבה של WSJ על כך שתשובות מבוססות AI בחיפוש של גוגל פוגעות במודל הפרסום שלה, שהוא מקור ההכנסה המרכזי של החברה. נפח החיפושים גדל בקצב המהיר ביותר מזה חמש שנים, אבל נתח הולך וגדל מהמשתמשים לא לוחץ על המודעות המוצגות בתוצאות.",
+ "tldr_en": "A WSJ piece on how AI-powered answers in Google Search are squeezing the ad business that is its main revenue source. Search query volume is growing at its fastest rate in five years, yet a rising share of users don't click the ads shown in results.",
+ "bullets_he": [
+  "נפח שאילתות החיפוש בגוגל גדל בקצב המהיר ביותר מזה חמש שנים.",
+  "נתח הולך וגדל מהמשתמשים לא לוחץ על המודעות שמוצגות בתוצאות החיפוש.",
+  "התשובות המבוססות AI מתחרות בעסק המודעות, שהוא מקור ההכנסה המרכזי של גוגל."
+ ],
+ "bullets_en": [
+  "Google search query volume is growing at its fastest rate in five years.",
+  "A rising share of users aren't clicking the ads shown in search results.",
+  "AI-powered answers compete with the ad business, Google's main revenue source."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: bot challenge (captcha) on wsj.com; summary written from the newsletter blurb only"
+}

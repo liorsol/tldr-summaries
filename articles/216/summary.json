@@ -1,0 +1,33 @@
+{
+ "id": "216",
+ "title": "LLMs do Lossy Lookups",
+ "source_url": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/",
+ "site": "ianbarber.blog",
+ "pub_date": "2026-12-21",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "מאמר של Google והטכניון מראה שהפעלת reasoning מגדילה משמעותית את מספר העובדות שמודל מצליח לשלוף מהמשקולות שלו, גם כאלה שבמצב רגיל נראות לא נגישות. הכותב טוען שהמודל לומד בעיקר מעגל של 'איך לחפש' ולא רק לאחסן עובדות, ולכן ניסוח אחר או טוקנים נוספים יכולים לשנות אם התשובה תימצא.",
+ "tldr_en": "A Google and Technion paper shows that enabling reasoning significantly expands the facts a model can recall from its weights, including ones it otherwise can't reach. The author argues the model mostly learns a 'how to look it up' retrieval circuit rather than storing facts directly, so rephrasing a prompt or adding tokens can change whether the answer is found.",
+ "bullets_he": [
+  "במאמר של Google והטכניון נבדקו Gemini 2.5 Flash ו-Pro וכן Qwen3-32B, עם reasoning פעיל ומכובה: עם reasoning נשלפו תשובות שהמודל כבר 'ידע' אבל לא הצליח להגיע אליהן",
+  "בניסוי סינתטי של Zucchet et al. המודל למד קודם את היחסים בין טוקנים, אחר כך את הקישור בין שמות ישויות למיקום במשקולות, ורק אחר כך התחיל לאחסן עובדות ב-FFN; התקופה הביניים היא 'plateau' בעקומת ה-loss",
+  "הכותב שחזר על הניסוי במאגר מוצרים סינתטי: אימון על תת-קבוצה של הנתונים הזיז את נקודת תחילת ההיזכרות מ-2,000 צעדים ל-700",
+  "במודל קטן של הכותב, הניסוח 'Seattle is located in' הניב את Washington ב-81% מהמקרים, אבל הניסוח 'Seattle can be found in' הוריד את הדיוק ל-7%",
+  "העברת הפעלות ה-attention מנקודת ביקורת אחרת העלתה את הדיוק מ-7% ל-40%, מה שמרמז שה-attention מעביר את 'דרך החיפוש' ולא את התשובה עצמה"
+ ],
+ "bullets_en": [
+  "The Google and Technion paper tested Gemini 2.5 Flash and Pro and Qwen3-32B with reasoning on and off: with reasoning, they retrieved answers the model knew but could not reach otherwise",
+  "In Zucchet et al.'s synthetic experiment, the model first learned token relations, then the link between entity names and weight locations, and only then began storing facts in the FFN layers; the intermediate stage is a 'plateau' in the loss curve",
+  "The author repeated this on a synthetic product catalog: training first on a subset of the data moved the point where recall started from 2,000 steps to 700",
+  "In the author's tiny model, 'Seattle is located in' gave Washington about 81% of the time, but rephrasing to 'Seattle can be found in' dropped accuracy to about 7%",
+  "Patching attention activations from one checkpoint into another raised accuracy from about 7% to 40%, suggesting attention carries the 'how to look it up' pattern rather than the answer itself"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

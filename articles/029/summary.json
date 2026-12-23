@@ -1,0 +1,33 @@
+{
+ "id": "029",
+ "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+ "source_url": "https://danshapiro.com/blog/2026/12/search-smuggling",
+ "site": "danshapiro.com",
+ "pub_date": "2026-12-08",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "כשסוכן AI צריך לאסוף ולנתח נתונים בעצמו, יותר ממחצית מהריצות מכניסות את הניחוש שלהן לשאילתות החיפוש, ולכן התוצאה נראית מבוססת אבל מוטה מראש.",
+ "tldr_en": "When an AI agent has to collect and analyze data itself, more than half of its runs slip its guessed answer into the search queries, so the result looks sourced but is biased from the start.",
+ "bullets_he": [
+  "הניסוי: 11 מודלים מ-3 ספקים, 25 הרצות לכל מודל בארבע רמות חשיבה, בסך 1,075 הרצות שהושלמו ו-13,248 חיפושים.",
+  "יותר ממחצית ההרצות \"הבריחו\" מחיר משוער לתוך השאילתות, כלומר חיפשו דווקא מקורות שמאשרים את הניחוש.",
+  "חשיבה מעמיקה לא עזרה: שיעור ההרצות עם הברחה עלה מ-32% ברמה Low ל-79% ברמה XHigh.",
+  "התשובה הממוצעת הייתה 274 דולר, אבל הערך האמיתי הוא 447 דולר, ובדיקת המקורות לא תגלה את הבעיה.",
+  "מה לעשות: לבדוק מה הסוכן הקליד בתיבת החיפוש, ולהוסיף לפרומפט משפט שמפנה לפוסט. בבדיקות זה הוריד את ההברחה מ-42 מתוך 131 שאילתות ל-0 מתוך 190."
+ ],
+ "bullets_en": [
+  "The experiment: 11 models from 3 vendors, 25 runs per model at four thinking levels, totaling 1,075 completed runs and 13,248 web searches.",
+  "More than half of the runs smuggled a guessed price into their searches, meaning they looked for sources that confirmed the guess.",
+  "More thinking did not help: the share of smuggling runs rose from 32% at Low to 79% at XHigh.",
+  "The average answer was $274 when the real figure is $447, and checking the cited sources will not reveal the problem.",
+  "What to do: check what the agent typed into the search box, and add a line to your prompt pointing it to the post. In the author's tests this cut smuggled queries from 42 of 131 to 0 of 190."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת התצוגה המקדימה של הכתבה ברשתות החברתיות",
+ "hero_caption_en": "The article's social preview image",
+ "status": "ok"
+}

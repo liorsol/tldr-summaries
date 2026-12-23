@@ -1,0 +1,31 @@
+{
+ "id": "160",
+ "title": "Rust SDK for the Claude API is now available",
+ "source_url": "https://claude.com/changelog/rust-sdk-for-claude-api",
+ "site": "claude.com",
+ "pub_date": "2026-12-16",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "lang"
+ ],
+ "tldr_he": "ערכת ה-SDK של Rust ל-Claude API יצאה לבטא ציבורית, ומאפשרת לבנות עם Claude ב-Rust עם בקשות ותשובות מוקלדות.",
+ "tldr_en": "Anthropic released a public beta of a Rust SDK for the Claude API, so developers can build with Claude in Rust using typed requests and responses.",
+ "bullets_he": [
+  "ההתקנה נעשית מ-crates.io עם הפקודה cargo add anthropic.",
+  "ה-SDK תומך בסטרימינג, בפלט מובנה, בניסיונות חוזרים, בעימוד ובמעקב עם OpenTelemetry.",
+  "הוא עובד מול Claude API, Amazon Bedrock, Claude Platform on AWS, Claude על Google Cloud ו-Microsoft Foundry.",
+  "עד גרסה 1.0 עדכוני מינור עשויים לכלול שינויים שוברים, ולכן כדאי לנעול גרסה."
+ ],
+ "bullets_en": [
+  "Install from crates.io with cargo add anthropic.",
+  "Supports streaming, structured outputs, retries, pagination, and OpenTelemetry tracing.",
+  "Works with the Claude API, Amazon Bedrock, Claude Platform on AWS, Claude on Google Cloud, and Microsoft Foundry.",
+  "Before version 1.0, minor releases may include breaking changes, so pin the version."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

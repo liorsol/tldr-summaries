@@ -1,0 +1,33 @@
+{
+ "id": "034",
+ "title": "tui | Terminal Apps in TypeScript, Compiled to Native",
+ "source_url": "https://tui-sdk.dev",
+ "site": "tui-sdk.dev",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "lang"
+ ],
+ "tldr_he": "tui היא ספריית TypeScript לבניית אפליקציות טרמינל שמקומפלות לבינארי נייטיב קטן ומהיר דרך הכלי scriptc, וגם מתאימה לסוכני AI.",
+ "tldr_en": "tui is a TypeScript framework for terminal apps that scriptc compiles into small, fast native binaries, and that agents can drive as MCP servers.",
+ "bullets_he": [
+  "הבינארי שנוצר מ-scriptc הוא בגודל כ-2MB ומתחיל תוך כ-2 מילישניות.",
+  "לפי העמוד, הביצועים עד פי 80 מהירים מ-Node, עם כ-50 פעמים בינארי קטן יותר ופי 20 פחות זיכרון.",
+  "הקוד רץ גם על Node.js, כך שאפשר לפתח ולבדוק בלי לקמפל בכל שינוי.",
+  "בנייה של שורת MCP אחת הופכת אפליקציה לשרת MCP, כך שסוכן יכול לקרוא את המסך ולפעול על רכיבים לפי שם.",
+  "הבדיקות רצות בלי טרמינל אמיתי: createTestApp מחזיר את המסך כטקסט ואפשר ללחוץ ולהקליד בבדיקה."
+ ],
+ "bullets_en": [
+  "The binary scriptc produces is about 2 MB and starts in roughly 2 ms.",
+  "The page claims up to 80x faster than Node, about 50x smaller binaries, and about 20x less memory.",
+  "The same code also runs on Node.js, so you can iterate without compiling on each change.",
+  "One line turns an app into an MCP server, letting an agent read the screen and act on components by name.",
+  "Tests run without a real terminal: createTestApp returns the screen as text and supports key presses and clicks."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השיתוף של tui: Terminal Apps in TypeScript, Compiled to Native",
+ "hero_caption_en": "tui share image: Terminal Apps in TypeScript, Compiled to Native",
+ "status": "not an article: product landing page (SDK docs site)"
+}

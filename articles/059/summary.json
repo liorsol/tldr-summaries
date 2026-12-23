@@ -1,0 +1,30 @@
+{
+ "id": "059",
+ "title": "Two of NASA's next three private astronaut missions have no ride to space",
+ "source_url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space",
+ "site": "arstechnica.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "business"
+ ],
+ "tldr_he": "לא הצלחתי לקרוא את הכתבה, כי הדף חסום במבחן אנושי (CAPTCHA); לפי הכותרת, שתיים משלוש משימות האסטרונאוטים הפרטיות הבאות של נאס\"א אינן מחזיקות בטיסה לחלל.",
+ "tldr_en": "I could not read the article because the page is behind a CAPTCHA; per the headline, two of NASA's next three private astronaut missions have no launch ride.",
+ "bullets_he": [
+  "הדף החזיר מסך אימות AWS WAF במקום תוכן הכתבה.",
+  "לפי הכותרת שבכתובת: שתיים משלוש משימות האסטרונאוטים הפרטיות הבאות של נאס\"א אין להן טיסה לחלל.",
+  "המשמעות לפי הכותרת: עיכוב או חוסר ודאות בתכנון המשימות הפרטיות.",
+  "אין כאן מספרים, תאריכים או ציטוטים שאפשר לאמת ללא גישה לתוכן המלא."
+ ],
+ "bullets_en": [
+  "The page returned an AWS WAF verification screen instead of the article body.",
+  "Per the headline in the URL: two of NASA's next three private astronaut missions have no launch ride.",
+  "Implied takeaway from the headline: uncertainty or delay in planning those private missions.",
+  "No figures, dates or quotes could be verified without access to the full article."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: CAPTCHA wall (AWS WAF), title taken from URL"
+}

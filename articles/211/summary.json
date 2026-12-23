@@ -1,0 +1,33 @@
+{
+ "id": "211",
+ "title": "Joint statement on Sorona.xyz and vulnerability disclosures",
+ "source_url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+ "site": "kubernetes.io",
+ "pub_date": "2026-12-15",
+ "reading_time": "2 min",
+ "tags": [
+  "security",
+  "infra"
+ ],
+ "tldr_he": "הנהגת Kubernetes, ועדת ה-Security Response, SIG Security וועדת האבטחה של etcd הזהירו שהאתר sorona.xyz מציג עצמו כערוץ לדיווח על פגיעויות ב-Kubernetes וב-etcd ומציע bug bounty, בלי שהפרויקטים אושרו או נשאלו מראש. הערוצים הרשמיים לדיווח נשארים מייל ל-Security Response Committee, HackerOne, ובעבור etcd טופס ה-GitHub.",
+ "tldr_en": "The Kubernetes and etcd security bodies warned that sorona.xyz presented itself as a channel for reporting Kubernetes and etcd vulnerabilities and offered a bug bounty, without consulting the projects. The only official channels remain email to the Security Response Committee or HackerOne for Kubernetes, and the GitHub Security Vulnerability Reporting form for etcd.",
+ "bullets_he": [
+  "sorona.xyz התגלה ב-10 בדצמבר, וביקשו ממנו להסיר את שני הפרויקטים מהתוכנית שלו; נראה שהתוכנית שלו הושהתה לתקופה לא מוגדרת.",
+  "תנאי השירות מעניקים לאתר ולשותפיו רישיון בלתי חוזר, נצחי ולתת-רישיון, לשתף ולמכור את ההגשות לצד שלישי, כולל ספקים, לקוחות ו\"שותפי מודיעין\".",
+  "לפי התנאים, דיווח עלול להימכר לכל גורם, כולל גורמים זדוניים, והמדווח לא יכול לפרסם את הממצא בעצמו.",
+  "הפרויקטים מדגישים שאין להם תקשורת עם האתר, ושהם לא קיבלו דיווחים ממנו עד כה.",
+  "מי שדיווח דרך sorona.xyz מתבקש לפנות ישירות לפרויקטים כדי שהבעיה תטופל."
+ ],
+ "bullets_en": [
+  "sorona.xyz was contacted on December 10 and asked to delist both projects; it has reportedly paused its program for an undefined period.",
+  "Its terms grant the platform and its partners a worldwide, irrevocable, perpetual, sublicensable license to use, sell and share submissions, including with affected vendors, customers and \"intelligence partners\".",
+  "Under those terms a report could be packaged and sold to anyone, including bad actors, and the reporter cannot publicly disclose it later.",
+  "The projects say they have not communicated with the site and are not aware of any disclosures received from it.",
+  "Anyone who reported a Kubernetes or etcd issue through sorona.xyz is asked to report it directly to the projects so it gets addressed."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

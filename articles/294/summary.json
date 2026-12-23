@@ -1,0 +1,34 @@
+{
+ "id": "294",
+ "title": "Own Your State, Stay Resilient: Running Spacelift With Your Own Backend",
+ "source_url": "https://spacelift.io/blog/running-spacelift-with-your-own-backend",
+ "site": "spacelift.io",
+ "pub_date": "2026-12-15",
+ "reading_time": "6 min",
+ "tags": [
+  "infra",
+  "security",
+  "devtools"
+ ],
+ "tldr_he": "Spacelift מאפשר לשמור את קובץ ה-state של Terraform/OpenTofu בבאקט שבבעלות הצוות, ועדיין להריץ דרכו plan ו-apply עם מדיניות וביקורת. המטרה: שהתקלה של ספק ה-IaC לא תשאיר אתכם בלי גישה ל-state בזמן חירום.",
+ "tldr_en": "Spacelift lets you keep your Terraform/OpenTofu state file in a bucket you own while still running every plan and apply through Spacelift with policy and review. The goal is that a vendor outage won't leave you without access to state during an emergency.",
+ "bullets_he": [
+  "ה-state נקבע בזמן יצירת ה-stack: Spacelift-managed (ב-S3 של Spacelift) או self-managed (ב-S3 שלכם), וההחלטה קבועה לאחר היצירה.",
+  "מעבר מפלטפורמה אחרת: אפשר להוציא את ה-state עם terraform state pull / tofu state pull ולדחוף אותו לבאקט שלכם, ולאמץ Spacelift stack אחרי stack.",
+  "המלצת Disaster Continuity: אחסון state חיצוני, bucket versioning ו-cross-region replication, ותיעוד של deployment roles.",
+  "אפשר להשתמש ב-cloud integrations עם credentials זמניים (ב-AWS ברירת המחדל היא שעה אחת) דרך OIDC, בלי מפתחות שמורים.",
+  "workers פרטיים מאפשרים לקרוא ולכתוב state מתוך הרשת שלכם, בלי לפתוח את מדיניות ה-bucket לשירות חיצוני."
+ ],
+ "bullets_en": [
+  "The state setting is chosen when the stack is created: Spacelift-managed (in Spacelift's S3) or self-managed (in your own S3), and it cannot be changed afterwards.",
+  "Migrating from another platform: pull the state with terraform state pull or tofu state pull, push it to a bucket you own, and adopt Spacelift one stack at a time.",
+  "Disaster Continuity recommendations: store state externally, enable bucket versioning and cross-region replication, and keep a record of the deployment roles.",
+  "Cloud integrations issue temporary credentials via OIDC (one hour by default on AWS), so no stored keys are needed.",
+  "Private workers keep state reads and writes inside your network, so the bucket policy never has to open to an outside service."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

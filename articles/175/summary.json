@@ -1,0 +1,34 @@
+{
+ "id": "175",
+ "title": "Ten predictions for 2027",
+ "source_url": "https://tjoresearchnotes.wordpress.com/2026/12/14/ten-predictions-for-2027/",
+ "site": "tjoresearchnotes.wordpress.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "6 min",
+ "tags": [
+  "ai",
+  "science",
+  "business"
+ ],
+ "tldr_he": "הפיזיקאי התיאורטי טוביאס ג'יי אוסבורן מפרסם עשר תחזיות ל-2027 בתחומי AI ומדע, ובהן נפילת בעיות מתמטיות פתוחות מפורסמות, הוכחה לכבידה קוונטית וקריסה של מערכת כתבי העת המדעיים. לדבריו, עקומות היכולת של המודלים אינן מראות סימן להאטה, והגישה הציבורית למודלים תפגר יותר ויותר אחרי המודלים הפנימיים של המעבדות.",
+ "tldr_en": "Theoretical physicist Tobias J. Osborne makes ten AI-and-science predictions for 2027, including famous open math problems falling, a rigorous quantum gravity theorem, and journals breaking under AI-generated submissions. He argues capability curves show no sign of slowing, while publicly accessible models will fall further behind labs' internal ones.",
+ "bullets_he": [
+  "צופה שייפלו בעיית מסת הפער של Yang–Mills, P מול NP, Hodge ו-Birch–Swinnerton-Dyer, וכך רשימות הבעיות הפתוחות המפורסמות יתרוקנו.",
+  "צופה הוכחה קפדנית לכבידה קוונטית, שתגיע כקובץ Lean, ופריצה קוסמולוגית לגבי אנרגיה אפלה וחומר אפל.",
+  "טוען שביקורת עמיתים לא תשרוד מעבדה אחת שמפרסמת מאות כתבי יד ב-GitHub; במתמטיקה ותאוריה, מאגרים שנבדקו יגברו על כתבי עת.",
+  "צופה 'רגע ChatGPT' לרובוטיקה בדמות צעצוע כמו Furby עם מוח, במחיר מתחת ל-200 דולר לחג המולד 2027.",
+  "מציין ש-OpenAI שורפת לפי הדיווחים 45 מיליארד דולר השנה ומתקשה לסגור סבב גיוס, ומעלה תחזית שאפל תצא עם נתח גדול ממנה באיחוד, פירוק או השקעת הצלה."
+ ],
+ "bullets_en": [
+  "Predicts the Yang–Mills mass gap, P vs NP, Hodge and Birch–Swinnerton-Dyer will fall, emptying the lists of famous open problems.",
+  "Expects a rigorous quantum gravity theorem, arriving as a Lean file, and a cosmology breakthrough on dark energy and dark matter.",
+  "Argues refereeing can't survive one lab posting hundreds of manuscripts to GitHub; in maths and theory, checked repositories will beat journals.",
+  "Predicts a robotics 'ChatGPT moment' as a Furby-like toy with a brain, under $200, by Christmas 2027.",
+  "Notes OpenAI is reportedly burning $45 billion this year and struggling to close a funding round; predicts Apple ends up with a big chunk of it via merger, break-up, or rescue stake."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

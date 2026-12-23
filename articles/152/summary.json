@@ -1,0 +1,33 @@
+{
+ "id": "152",
+ "title": "You have to be disagreeable to use AI well",
+ "source_url": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well",
+ "site": "seangoedecke.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "שימוש טוב ב-AI דורש אי-הסכמה מכוונת והחזקה בשיקול דעת עצמאי, כי אמון עיוור בהצעות הבטוחות של המודל שוחק את השליטה בעבודה.",
+ "tldr_en": "Using AI well requires deliberately disagreeing with it, because blindly trusting its confident suggestions erodes your control over the work.",
+ "bullets_he": [
+  "מודלים עולים עלינו בהרבה תחומים, ולכן ההצעות שלהם נראות סמכותיות גם כשהן מיותרות או שגויות.",
+  "כלל אצבע: לא לאמץ יותר ממחצית מהצעות הסוכן; אימוץ רוב ההצעות הוא סימן לכך שהשליטה מתפוגגת.",
+  "האחריות על התוצאה היא של האדם, מול עמיתים, מנהלים ומשתמשים, ולכן השאלה היא אם הוא מרוצה, לא אם המודל מרוצה.",
+  "הכותב מזין את הטיוטות שלו למודלים; כ-80% מהפוסטים שיצאו הכילו לפחות נקודה שהמודלים ביקשו לשנות, ולכן נדרשת דעה עצמאית.",
+  "לולאת 'שפר את ה-diff' בלי שיקול דעת מייצרת קוד מסורבל שאי אפשר למזג."
+ ],
+ "bullets_en": [
+  "Models out-know us in many areas, so their suggestions look authoritative even when they are unnecessary or wrong.",
+  "Rule of thumb: accept no more than half of an agent's suggestions; accepting most of them signals lost control.",
+  "The person is accountable for the result to peers, managers and users, so the question is whether they are satisfied, not the model.",
+  "The author runs drafts through models; about 80% of published posts still had at least one point the models wanted changed, so an independent view is needed.",
+  "Looping 'improve this diff' without judgment produces convoluted code that cannot be merged."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "150",
+ "title": "Go vs Rust: What happens under the hood",
+ "source_url": "https://planetscale.com/blog/go-vs-rust",
+ "site": "planetscale.com",
+ "pub_date": "2026-12-16",
+ "reading_time": "",
+ "tags": [
+  "lang",
+  "infra"
+ ],
+ "tldr_he": "המאמר מסביר למה Go ו-Rust מהירות בהרבה משפות מפורשות עם טיפוסים דינמיים, ומראה שההבדלים ביניהן נובעים מדרך הקומפילציה, ניהול הזיכרון ומה נכנס לתוך הבינארי.",
+ "tldr_en": "The article explains why compiled, statically typed Go and Rust outperform interpreted, dynamically typed languages, and how their compilers, memory models and runtimes differ.",
+ "bullets_he": [
+  "שתי השפות מתקמפלות לקוד מכונה מראש ומשתמשות בטיפוסים סטטיים, ולכן אין עלות פרשנות בזמן הריצה.",
+  "לאחר שאנתרופיק עברה את ה-Messages API מ-Python ל-Rust, צריכת ה-CPU לבקשה ירדה בכ-70% והזיכרון ביותר מ-80%.",
+  "בבנצ'מרק של Laravel: PHP טיפלה ב-97 בקשות לשנייה, Go ב-1,294 ו-Rust ב-1,774, אבל בניית Rust לקחה כפול ויותר מזמן הבנייה של Go.",
+  "Rust מונעת מצביעים מיושנים בזמן קומפילציה בעזרת בודק השאלות ואינה צריכה איסוף זבל, בעוד Go משתמשת ב-GC ובניתוח escape כדי להחליט מה עולה לערימה.",
+  "ה-runtime של Go מקשה על בניית ספריה שתרוץ בתוך תהליך של מארח כמו Postgres, בעוד Rust מייצרת בינארי בלי runtime מצורף."
+ ],
+ "bullets_en": [
+  "Both languages compile to native machine code ahead of time and use static types, so there is no interpretation overhead at runtime.",
+  "After Anthropic moved its Messages API from Python to Rust, CPU per request dropped about 70% and memory per request by over 80%.",
+  "In Laravel's benchmarks, PHP handled 97 requests per second, Go 1,294 and Rust 1,774, though the Rust cold build took about 3x as long as Go's.",
+  "Rust prevents dangling references at compile time with its borrow checker and needs no garbage collector, while Go uses a GC and escape analysis to decide what goes on the heap.",
+  "Go's bundled runtime makes it hard to build an extension that runs inside a host process like Postgres, whereas Rust binaries ship without a runtime."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת התצוגה המקדימה של המאמר",
+ "hero_caption_en": "Social preview image for the article",
+ "status": "ok"
+}

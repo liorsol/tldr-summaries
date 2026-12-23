@@ -1,0 +1,33 @@
+{
+ "id": "156",
+ "title": "SharpFlare: Build Cloudflare Workers in C# / .NET",
+ "source_url": "https://sebastienros.github.io/SharpFlare",
+ "site": "sebastienros.github.io",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "lang",
+  "devtools"
+ ],
+ "tldr_he": "SharpFlare מאפשר לכתוב Cloudflare Workers ב-C# ו-.NET, מקמפל אותם מראש ל-WebAssembly ומפרסם אותם עם Wrangler.",
+ "tldr_en": "SharpFlare lets you write Cloudflare Workers in C# and .NET, compiled ahead-of-time to WebAssembly and deployed with Wrangler.",
+ "bullets_he": [
+  "הקוד נכתב בקובץ Worker.cs יחיד, בלי צורך ב-csproj, עם שורת #:sdk בראש הקובץ",
+  "תמיכה ב-HTTP דרך נתב מובנה, Cron Triggers, Durable Objects, Queues ו-WebSockets",
+  "גישה מטיפוסים לבינדינגים של KV, R2, D1, Workers AI, Vectorize ו-Hyperdrive",
+  "לפי הדף, ה-NetWasm מהיר מ-TypeScript בבנצ'מרק CPU (כ-1,484 בקשות לשנייה לעומת 359) ובגודל של כ-305 KB דחוס",
+  "הבנצ'מרקים נמדדו במקומי ב-workerd עם wrangler 4.171.0, ולכן כדאי לבדוק אותם בסביבה שלכם"
+ ],
+ "bullets_en": [
+  "Code lives in a single Worker.cs file with no csproj, using a #:sdk directive at the top",
+  "Supports HTTP via a built-in router, Cron Triggers, Durable Objects, Queues and WebSockets",
+  "Typed bindings for KV, R2, D1, Workers AI, Vectorize and Hyperdrive",
+  "The page reports NetWasm at about 1,484 req/s versus 359 for TypeScript on a CPU sieve benchmark, at roughly 305 KB gzipped",
+  "Benchmarks were run locally in workerd with wrangler 4.171.0, so verify them in your own setup"
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: product site"
+}

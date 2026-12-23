@@ -1,0 +1,33 @@
+{
+ "id": "103",
+ "title": "Inside Microsoft's AI Agent Platform",
+ "source_url": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
+ "site": "blog.bytebytego.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "infra",
+  "ai"
+ ],
+ "tldr_he": "מיקרוסופט מריצה מערכת שלמה לסוכני AI בקנה מידה גדול, הכוללת הרצה מבודדת, שכבת רשת, מסד נתונים ולולאת שיפור.",
+ "tldr_en": "Microsoft runs AI agents at very large scale by building four platform layers: isolated sandboxes, a network check layer, agent-ready databases, and a continuous improvement loop.",
+ "bullets_he": [
+  "מיקרוסופט מריצה יותר ממיליון sandboxes ביום, ו-Agent 365 עוקב אחרי יותר מ-50 מיליון סוכנים.",
+  "בידוד ההרצה נבחר לפי הסיכון: מכולות תהליכים למקרים רגילים ו-micro VM למקרים רגישים יותר.",
+  "מאגר micro VM מחומם מקצר את זמן ההמתנה לתחילת סשן, כי מכונות כבר רצות ומוכנות לשימוש.",
+  "Agent Grid בודק את הקריאות מחוץ ל-sandbox, כך שסוכן לא יכול לשנות את הכללים שחלים עליו.",
+  "זהות עומס עם אישור קצר תוקף מזהה את הסוכן עצמו, במקום לסמוך על כתובת IP שמשתנה מהר."
+ ],
+ "bullets_en": [
+  "Microsoft runs over a million sandboxes a day, and its Agent 365 platform tracks more than 50 million agents.",
+  "Isolation depends on the risk: process containers for everyday work, micro VMs where a kernel escape matters more.",
+  "A pre-warmed pool of booted micro VMs removes cold-start waits, since a VM is handed over ready when a session begins.",
+  "Agent Grid checks calls from outside the sandbox, so an agent cannot read or change the rules it is subject to.",
+  "Short-lived workload identity certificates identify the agent itself, because IP addresses get reused across sandboxes within seconds."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

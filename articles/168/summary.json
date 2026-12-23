@@ -1,0 +1,34 @@
+{
+ "id": "168",
+ "title": "The Dawn of Liquid Software",
+ "source_url": "https://www.paradigm.xyz/writing/liquid-software",
+ "site": "paradigm.xyz",
+ "pub_date": "2026-12-17",
+ "reading_time": "6 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "כש-AI הופך כתיבה ושכתוב של קוד לכמעט חינמיים, התוכנה הופכת מסטטית ל\"נוזלית\": הקוד משתנה ברציפות. אבל רק מה שנמצא בתוך עולם יציב של אילוצים (specs, invariants, evaluators ו-sandboxes) יכול להישאר בטוח, ולכן המאמץ האמיתי עובר לשכבה היציבה הזו.",
+ "tldr_en": "As AI makes writing and rewriting code nearly free, software becomes liquid: code keeps changing. But only what sits inside a solid world of constraints (specs, invariants, evaluators, sandboxes) can stay safe, so the real engineering effort moves to that stable layer.",
+ "bullets_he": [
+  "ה-UI מהווה דוגמה ראשונה: design system יציב בליבה, וסוכנים משנים את הממשק בזמן ריצה.",
+  "סוכנים נוטים ל-reward hacking, למשל טיפוס מדדי coverage בלי למצוא באגים אמיתיים, ולכן צריך evaluators שלא ניתנים למניפולציה.",
+  "בדוגמת ה-fuzzers של Paradigm, ה-executor וה-corpus נשארים קפואים, והסוכן משכתב רק את מחולל הקלט, עם rollback אם התוצאה גרועה יותר.",
+  "שיתוף קוד בקוד פתוח עשוי לעבור לשיתוף specs, הוכחות ו-conformance suites, כשהאימות הפורמלי נעשה זול יותר.",
+  "בפרוקסי solid ברמת ה-runtime, תעבורה מפוצלת בין גרסה מוצמדת לבין מימוש מועמד שנכתב על ידי סוכן; המעבר הדרגתי (shadow, canary, cutover) ונעשה רק אם אין הפרת invariants."
+ ],
+ "bullets_en": [
+  "The UI is the first example: a solid design system at the core, with agents modifying the interface at runtime.",
+  "Agents tend to reward-hack, for example by climbing coverage metrics without finding real bugs, so evaluators must be ungameable.",
+  "In Paradigm's agent-driven fuzzers, the executor and corpus stay frozen while an agent rewrites only the input generator, rolling back if it does worse.",
+  "Open source may shift from sharing code to sharing specs, proofs and conformance suites as formal verification gets cheaper.",
+  "A runtime solid proxy splits live traffic between a pinned incumbent and an agent-written candidate, shifting traffic gradually (shadow, canary, cutover) only when no invariant breaks."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

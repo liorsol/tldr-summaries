@@ -1,0 +1,33 @@
+{
+ "id": "119",
+ "title": "What's new in WebGPU (Chrome 157-160)",
+ "source_url": "https://developer.chrome.com/blog/new-in-webgpu-157-160",
+ "site": "developer.chrome.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "web",
+  "hardware"
+ ],
+ "tldr_he": "Chrome 157-160 מוסיפה ל-WebGPU תמיכה ב-atomic min/max של 64 ביט לצורך אלגוריתמים כמו buffer נראות ל-rasterization תוכנתי, יחד עם כלי בדיקה ואפשרויות ניהול חדשות.",
+ "tldr_en": "Chrome 157-160 adds 64-bit atomic min and max to WebGPU for algorithms such as software rasterization visibility buffers, along with new debugging flags and Android WebView controls.",
+ "bullets_he": [
+  "תכונה חדשה atomic-vec2u-min-max מאפשרת min ו-max אטומיים של 64 ביט על atomic<vec2u> ב-WGSL, ללא תמיכה בפעולות אטומיות אחרות על 64 ביט.",
+  "הפעולה מתאימה במיוחד ל-visibility buffer: עומק של 32 ביט בחלק העליון וזיהוי משולש בחלק התחתון, כך שאטום אחד כותב את הקרוב ביותר.",
+  "מגבלות לזכור: אין atomicLoad על הטיפוס, אין ערך החזרה, ולכן קוראים את התוצאה במעבר נפרד.",
+  "chrome://gpu מציג כעת פיצ'רים לא בטוחים כש-Chrome רץ עם --enable-unsafe-webgpu, והדגל force-webgpu-adapter מדמה מצב OpenGL ES לבדיקת תאימות.",
+  "ב-Android WebView אפשר לכבות WebGPU (וגם WebGL) לכל instance דרך setWebGraphicsEnabled, ואז requestAdapter מחזיר null."
+ ],
+ "bullets_en": [
+  "The new atomic-vec2u-min-max feature enables 64-bit unsigned atomic min and max on atomic<vec2u> in WGSL, and nothing else from 64-bit atomics.",
+  "It targets visibility buffers for software rasterization: 32-bit depth in the high bits and a triangle ID in the low bits, so one atomic keeps the closest fragment.",
+  "Limits to keep in mind: atomicLoad does not work on this type, the functions return nothing, and results must be read in a later pass.",
+  "chrome://gpu now lists unsafe WebGPU features when Chrome runs with --enable-unsafe-webgpu, and the force-webgpu-adapter flag switches to the OpenGL ES backend to test compatibility mode.",
+  "Android WebView apps can turn off WebGPU (and WebGL) per instance with setWebGraphicsEnabled; navigator.gpu.requestAdapter then resolves to null."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

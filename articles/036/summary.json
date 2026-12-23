@@ -1,0 +1,33 @@
+{
+ "id": "036",
+ "title": "The Pulse: new gig offers devs $150-$250/hour to train AI models",
+ "source_url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150-4ee",
+ "site": "newsletter.pragmaticengineer.com",
+ "pub_date": "2026-12-10",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "חברות מגייסות מפתחים עם מוניטין בקוד פתוח בתעריפים של 150-250 דולר לשעה כדי לבדוק ולדרג פלטי של סוכני קוד, כחלק מאימון מודלי AI.",
+ "tldr_en": "AI data vendors are paying experienced open-source developers $150-250/hour to review, grade and write evals for coding-agent output, a short-term gig with no job stability.",
+ "bullets_he": [
+  "המגייסים כוללים Mercor, G2i, Turing, micro1, Scale AI (דרך Outlier), DataAnnotation, Surge AI, Snorkel ו-Handshake.",
+  "העבודה מתחלקת לכתיבת evals לסוכני קוד, דירוג תשובות של מודלים, השוואה בין שתי תשובות וסביבות RL ו-benchmarks.",
+  "ספקי הדאטה מרוויחים הרבה: Mercor מעל 2 מיליארד דולר בהערכה, Surge AI כ-1.4 מיליארד דולר ב-2025.",
+  "מפתח אחד דיווח על כ-400 אלף דולר שהרוויח מעבודה במקביל אצל שלושה ספקים, חלקם בתשלום לפי משימה של 200-1,000 דולר.",
+  "הגיוס מכוון בעיקר למהנדסי staff+ עם תרומות קוד פתוח מוכחות. ההעסקה קצרה, בדרך כלל כמה חודשים, ואין בה ביטחון תעסוקתי."
+ ],
+ "bullets_en": [
+  "Recruiters include Mercor, G2i, Turing, micro1, Scale AI (via Outlier), DataAnnotation, Surge AI, Snorkel and Handshake.",
+  "The work splits into writing evals for coding agents, scoring model responses, comparing two answers, and building RL environments and benchmarks.",
+  "Vendor revenues are large: Mercor reportedly above $2B, Surge AI about $1.4B in 2025.",
+  "One developer reported about $400K earned by working in parallel for three vendors, some paying $200-1,000 per task.",
+  "Labs want staff+ engineers with prior open-source work. Contracts run a few months with no job stability."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השיתוף של הניוזלטר (כרטיס הרשמה כללי)",
+ "hero_caption_en": "Newsletter share image (generic subscribe card)",
+ "status": "ok"
+}

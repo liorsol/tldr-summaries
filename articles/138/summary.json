@@ -1,0 +1,33 @@
+{
+ "id": "138",
+ "title": "Nibbling: Open-source post-training of Inkling 2 Small",
+ "source_url": "https://labs.baseten.co/articles/nibbling-open-source-post-training",
+ "site": "labs.baseten.co",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "data"
+ ],
+ "tldr_he": "Base Labs פרסמה את Nibbling, גרסת post-training פתוחה של Inkling 2 Small שנלמדה מסביבות RL שנבדקו ביסודיות, והיא משיגה ציונים קרובים למורים שלה עם כ-40% פחות טוקנים בפלט.",
+ "tldr_en": "Base Labs post-trained the open Inkling 2 Small into Nibbling using audited RL environments and multi-teacher distillation, publishing the full recipe, and it scores close to its three teachers with about 40% fewer output tokens.",
+ "bullets_he": [
+  "רק חלק קטן ממשימות ההנדסה הפתוחות עבר את הביקורת: 9% מ-SWE-rebench ו-27.8% מ-mimo-v2-6-rl נשמרו כמתאימים לרמת המודל ולבודקים אמינים.",
+  "המודל אומן בשלושה תחומים בעזרת GRPO, ואז אוחד למודל אחד באמצעות distillation על-המדיניות מכמה מורים.",
+  "במשימות held-out ברמת מאמץ גבוהה Nibbling קיבל 74.0, קרוב ל-74.7 של המורים, לעומת 62.0 של המודל הבסיסי.",
+  "ברמת מאמץ נמוכה Nibbling השיג 69.3 עם כ-8K טוקנים בפלט, בעוד המודל הבסיסי ברמת xhigh השיג 61.3 עם 43.4K טוקנים.",
+  "שיפור היעילות הכללה טוב למבחנים חדשים, אך שיפור הדיוק כמעט נעלם שם, והמודל משוחרר למחקר בלבד ברישיון לא מסחרי."
+ ],
+ "bullets_en": [
+  "Only a small share of public software-engineering tasks passed the audit: 9% of SWE-rebench and 27.8% of mimo-v2-6-rl were kept as both suitably hard and reliably graded.",
+  "The model was trained in three domains with GRPO, then merged into one student through on-policy distillation from several teachers.",
+  "On held-out tasks at high effort, Nibbling scored 74.0, close to the teachers' 74.7 and well above the base model's 62.0.",
+  "At low effort Nibbling scored 69.3 using about 8K output tokens, while the base model at xhigh scored 61.3 using 43.4K tokens.",
+  "The efficiency gains generalized to 15 unseen benchmarks but the accuracy gains mostly did not, and the weights are released only for non-commercial research."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "איור 1: ציון ממוצע מול מספר טוקנים בפלט בשש הערכות, ברמות מאמץ שונות",
+ "hero_caption_en": "Figure 1: mean score against output tokens on six benchmarks, across effort levels",
+ "status": "ok"
+}

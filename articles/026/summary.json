@@ -1,0 +1,33 @@
+{
+ "id": "026",
+ "title": "Realtime Replay is now generally available",
+ "source_url": "https://supabase.com/blog/realtime-replay-generally-available",
+ "site": "supabase.com",
+ "pub_date": "2026-12-11",
+ "reading_time": "7 min read",
+ "tags": [
+  "data",
+  "web"
+ ],
+ "tldr_he": "Supabase הפכה את Realtime Replay לזמין כללית, כך שהודעות Broadcast שנשמרות בבסיס הנתונים נשלחות מחדש למשתמשים שמצטרפים מאוחר או מתחברים מחדש.",
+ "tldr_en": "Supabase made Realtime Replay generally available, so Broadcast messages stored in your database are replayed to users who join late or reconnect.",
+ "bullets_he": [
+  "הודעה שנשלחת עם persist נשמרת בטבלה realtime.messages ונשלחת מחדש למי שמצטרף או מתחבר שוב.",
+  "מדיניות RLS על הטבלה קובעת מי יכול לשלוח, לשמור ולקרוא הודעות, ולכן נדרשים ערוצים פרטיים.",
+  "מספר ההודעות שניתן להשמיע מחדש בהצטרפות עלה מ-25 ל-100, וברירת המחדל נשארה 25.",
+  "שידור של הודעה בגודל 1MB ל-1,000 מנויים ירד מ-3.9 שניות ל-10 מילישניות בבנצ'מארק.",
+  "שמירת ההודעות לא מאטה את השליחה, ובשבוע שעבר הוחזרו 8.9 מיליון הודעות עם חציון של 7 מילישניות."
+ ],
+ "bullets_en": [
+  "A message sent with persist is stored in the realtime.messages table and replayed to anyone who joins or reconnects.",
+  "RLS policies on that table decide who can send, store and read messages, so replay needs private channels.",
+  "The replay limit per join rose from 25 to 100 messages, and the default stays at 25.",
+  "In a benchmark, a 1 MB broadcast to 1,000 subscribers dropped from 3.9 seconds to 10 milliseconds.",
+  "Storing does not slow delivery, and last week 8.9 million messages were replayed with a 7 ms median."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של הפוסט הרשמי",
+ "hero_caption_en": "Cover image of the official announcement",
+ "status": "ok"
+}

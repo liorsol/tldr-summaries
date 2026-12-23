@@ -1,0 +1,33 @@
+{
+ "id": "306",
+ "title": "Ask HN: What are your predictions for 2027?",
+ "source_url": "https://news.ycombinator.com/item?id=50977627",
+ "site": "news.ycombinator.com",
+ "pub_date": "2026-12-20",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "other"
+ ],
+ "tldr_he": "דיון ב-Hacker News שבו משתמשים מציעים תחזיות ל-2027 בתחומי ה-AI, המתמטיקה, הרובוטיקה והכלכלה. התחזית המובילה: רוב בעיות המתמטיקה הפתוחות ייפתרו בעזרת AI, בעוד שרובוטים הומנואידיים צפויים להשתפר מעט.",
+ "tldr_en": "A Hacker News thread where users share predictions for 2027 across AI, math, robotics and the economy. The most-discussed one: AI will solve most open math problems, while humanoid robots are expected to improve only slightly.",
+ "bullets_he": [
+  "הפוסט המקורי (792 נקודות, 20.12.2026) הוא שאלה פתוחה בלבד; התוכן הוא התשובות והתחזיות של המשתתפים.",
+  "התחזית המובילה: רוב בעיות המתמטיקה הפתוחות ייפתרו בעזרת AI, ותופענה בעיות חדשות על בסיס ההבנה המוגברת.",
+  "משתמשים צופים שחלק גדול מהקוד ייכתב בשפות עם אימות פורמלי כמו Lean, ודיון ארוך עסק בכך שהוכחת סיום של תוכנית אפשרית בקוד שנכתב לשם כך.",
+  "תחזיות נוספות: Anthropic תמשיך להכפיל את קצב הפיתוח הפנימי שלה בשנה, DeepSeek תשחרר מודל דגל סגור, ותהיה הפגנת נגד AI של יותר מ-10,000 איש בארה\"ב.",
+  "רובוטיקה הומנואידית הייתה נושא מחלוקת: חלק הימרו על התקדמות משמעותית רק בסביבות 2030, בעיקר בשל מגבלות חיישנים וחומרה."
+ ],
+ "bullets_en": [
+  "The original post (792 points, 2026-12-20) is only an open question; the content is the commenters' predictions.",
+  "The top prediction: most open math problems will be solved with AI, and new problems will emerge built on the improved understanding.",
+  "Commenters expect much code to be written in formally verifiable languages such as Lean; a long sub-thread discussed how proving a program terminates is hard in general but feasible for code written with that in mind.",
+  "Other predictions: Anthropic keeps doubling its internal pace yearly, DeepSeek's flagship release is closed, and an anti-AI protest of 10,000+ people takes place in the US.",
+  "Humanoid robotics was contested: some bet on meaningful progress only around 2030, citing sensing and hardware limits."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: discussion thread (Hacker News)"
+}

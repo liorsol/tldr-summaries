@@ -1,0 +1,33 @@
+{
+ "id": "289",
+ "title": "AWS CloudFormation Now Supports Stack Aliases to Rename Stacks Without Recreating Them",
+ "source_url": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/",
+ "site": "aws.amazon.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "7 min",
+ "tags": [
+  "infra",
+  "devtools"
+ ],
+ "tldr_he": "CloudFormation הוסיפה stack aliases, שמאפשרים לתת ל-stack קיים שם חדש בלי למחוק ולבנות מחדש את המשאבים שלו. בזמן שה-alias מוגדר, גם השם הישן וגם החדש עובדים, כך שאפשר להעביר סקריפטים ו-pipelines בהדרגה.",
+ "tldr_en": "CloudFormation now supports stack aliases, which give an existing stack a new name without deleting and recreating its resources. While the alias is set, both the old and new names work, so scripts and pipelines can migrate gradually.",
+ "bullets_he": [
+  "הפעולה נעשית עם הפקודה aws cloudformation set-alias, והשם החדש נכנס לתוקף מיד ב-describe-stacks דרך שדה AliasName",
+  "ניתן להשתמש ב-alias בכל פעולה שמקבלת שם stack, חוץ מ-CreateStack; StackSets לא תומכים בזה",
+  "לכל stack יכול להיות alias אחד בלבד, והשם שמור: לא ניתן ליצור stack חדש באותו שם בזמן שה-alias פעיל",
+  "ההרשאות נבדקות תמיד מול ה-ARN של ה-stack, לכן alias לא נותן הרשאות נוספות, ו-statement שמפנה ל-alias ב-Resource לא תואם כלל",
+  "אין עלות נוספת, והתכונה זמינה בכל ה-AWS Regions שבהם CloudFormation קיים"
+ ],
+ "bullets_en": [
+  "The rename is done with aws cloudformation set-alias, and the new name shows up immediately in describe-stacks through the AliasName field",
+  "The alias works in every operation that takes a stack name except CreateStack; StackSets operations don't support it",
+  "Each stack can have only one alias, and the name is reserved: no new stack can use it while the alias is set",
+  "Authorization always evaluates against the stack ARN, so an alias grants no extra access and an IAM Resource that names an alias never matches",
+  "There is no additional cost, and the feature is available in all commercial Regions where CloudFormation is available"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

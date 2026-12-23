@@ -1,0 +1,33 @@
+{
+ "id": "137",
+ "title": "Anthropic Economic Index report: Undercurrents",
+ "source_url": "https://anthropic.com/research/economic-index-december-2026-report",
+ "site": "anthropic.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "הפריון גדל מהר יותר בענפים החשופים ל-AI, אבל עד כה ל-AI אין השפעה נראית על האבטלה או השכר, ואילו הקריירות ואופן ביצוע המשימות כבר משתנים.",
+ "tldr_en": "Productivity is growing faster in AI-exposed industries, yet AI has not visibly moved unemployment or wages so far, while career plans and job tasks are already shifting.",
+ "bullets_he": [
+  "פריון העבודה בענפים החשופים ל-AI עלה ביותר מ-20% מאז נובמבר 2022, לעומת 3% בענפים פחות חשופים, אם כי AI אינו הגורם היחיד.",
+  "הפערים בשיעור האבטלה ובשכר בין תפקידים חשופים ל-AI לתפקידים פחות חשופים נשארו יציבים מאז סוף המגפה.",
+  "בקרב משתמשי Claude שנשאלו פעמיים, השיעור שמדווח על שיפור פרודוקטיביות \"רב\" או \"רב מאוד\" בתפקידים חשופים עלה מ-73% ל-84%.",
+  "לפי העובדים, AI יכול לבצע לבדו 44% ממשימות העבודה שלהם, לעומת 36% באפריל.",
+  "הרשמה לתארים במדעי המחשב בקולג'ים בארה\"ב ירדה כמעט 20% מאז 2024, והתארים החשופים ביותר ל-AI מציגים צמיחה חלשה יותר."
+ ],
+ "bullets_en": [
+  "Labor productivity in AI-exposed US industries has risen more than 20% since November 2022, versus 3% in less exposed industries, though AI is likely not the only cause.",
+  "The gaps in unemployment and pay between more and less AI-exposed jobs have held steady since the end of the pandemic.",
+  "Among workers interviewed in both April and October, the share in more AI-exposed jobs saying AI raises their productivity \"a lot\" or \"enormously\" rose from 73% to 84%.",
+  "Workers report AI could do 44% of their work tasks entirely on its own, up from 36% in April.",
+  "Computing enrollment at four-year US colleges has fallen almost 20% since 2024, and majors more exposed to AI have seen weaker enrollment growth."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "קולאז' של שבעה עיגולים ירוקים על רשת שחורה, מעל רקע עץ כחול.",
+ "hero_caption_en": "Collage of seven green circles plotted on a black grid over blue wood grain.",
+ "status": "ok"
+}

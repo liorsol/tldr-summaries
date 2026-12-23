@@ -1,0 +1,33 @@
+{
+ "id": "121",
+ "title": "Why Devs Shouldn't Concatenate Translated Strings",
+ "source_url": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
+ "site": "ivylocalization.com",
+ "pub_date": "2026-12-11",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "web"
+ ],
+ "tldr_he": "שרשור של מחרוזות מתורגמות מכריח כל שפה לסדר המילים של האנגלית ולכן פוגע בתרגום; הפתרון הוא לשמור כל משפט שלם תחת מפתח תרגום אחד.",
+ "tldr_en": "Concatenating translated fragments forces every language into English word order, so the fix is to keep each full sentence under a single translation key.",
+ "bullets_he": [
+  "שפות שונות מסדרות את רכיבי המשפט (נושא, פועל, מושא ותארים) בדרכים שונות, ולכן אי אפשר לתרגם קטע באנגלית בנפרד.",
+  "מתרגם שמקבל את הביטוי 'By continuing, you agree to our' כשבר משפט לא יכול לתרגם אותו בצורה מדויקת.",
+  "הפתרון: משפט שמוצג למשתמש נשמר כמפתח תרגום אחד, כולל הקישור שבתוכו.",
+  "ערכים דינמיים כמו כתובת URL נשארים כפרמטרים מחוץ לתרגום, כך שאפשר לשנות אותם בלי לשבור את הטקסט.",
+  "הכותב מסכם: הארכיטקטורה של הקוד חייבת לאפשר תרגום מדויק, ולא להכתיב את מבנה המשפט בשפות האחרות."
+ ],
+ "bullets_en": [
+  "Languages order sentence parts (subject, verb, object, modifiers) differently, so an English fragment cannot be translated on its own.",
+  "A translator handed the fragment 'By continuing, you agree to our' cannot render it accurately, because it is not a complete sentence.",
+  "The fix: a sentence shown to the user lives under one translation key, link included.",
+  "Dynamic values such as URLs stay outside the translation as parameters, so they can change without breaking the text.",
+  "The author's takeaway: the code structure must allow accurate translation rather than dictate sentence structure in other languages."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "052",
+ "title": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs",
+ "source_url": "https://unemploymentlabs.com/checkpoint-forensics-2",
+ "site": "unemploymentlabs.com",
+ "pub_date": "2026-12-12",
+ "reading_time": "",
+ "tags": [
+  "hardware",
+  "ai"
+ ],
+ "tldr_he": "המחקר מזהה סימני שבבי Blackwell של NVIDIA, שיוצאים לסין בפיקוח, במודלים חדשים של Tencent ו-Alibaba, ומעלה את מספר המעבדות הסיניות שזוהו לשש.",
+ "tldr_en": "The report finds fingerprints of NVIDIA's export-controlled Blackwell GPUs in new Tencent and Alibaba models, raising the count of Chinese AI labs identified to six.",
+ "bullets_he": [
+  "Tencent (Hy4-flash) ו-Alibaba (Qwen4-35B-A3B) מציגות את אותו דפוס מספרי כמו שבבי GB200/GB300, בעוד הדגמים הקודמים שלהן נראים כ-Hopper.",
+  "בלוגי הביצועים של Alibaba נמצאו 48 מתוך 90 מזהי GPU ליד שמות מכונות שמצביעים על Ulanqab ושנחאי.",
+  "נאספו 121 מזהי GPU ייחודיים של Blackwell מרישומים ציבוריים בלבד.",
+  "השמות בלוגים מצביעים על אזורים בלבד, לא על בדיקה פיזית של מיקום השבבים, וההערכה לגודל הצי היא תרחיש ולא מפקד.",
+  "הערכות חיצוניות של Epoch AI ו-CTS מצביעות על היקף גדול בהרבה, בסדר גודל של מאות אלפי GPU."
+ ],
+ "bullets_en": [
+  "Tencent's Hy4-flash and Alibaba's Qwen4-35B-A3B show the same numeric pattern as GB200/GB300 chips, while their earlier models read as Hopper.",
+  "Alibaba's performance logs place 48 of 90 GPU identifiers beside machine names pointing to Ulanqab and Shanghai.",
+  "The authors recovered 121 distinct Blackwell GPU identifiers from public records alone.",
+  "Worker names suggest regions only, not physical chip locations, and the fleet estimate is a scenario rather than a census.",
+  "External estimates from Epoch AI and CTS point to a much larger scale, on the order of hundreds of thousands of GPUs."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "מפה של רישומי Blackwell ברחבי סין, עם סמנים באזורי Ulanqab ושנחאי",
+ "hero_caption_en": "Map of Blackwell GPU records across China, with markers at Ulanqab and Shanghai",
+ "status": "ok"
+}

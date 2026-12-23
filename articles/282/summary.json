@@ -1,0 +1,36 @@
+{
+ "id": "282",
+ "title": "Building the React future we want inside our Ember app",
+ "source_url": "https://fin.ai/blog/building-the-react-future-inside-the-ember-app",
+ "site": "fin.ai",
+ "pub_date": "2026-12-08",
+ "reading_time": "10 min",
+ "tags": [
+  "web",
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "Fin מעביר אפליקציית Ember בת 2 מיליון שורות ל-React בהדרגה, בלי לעצור את 30 צוותי המוצר. הם הגדירו קודם את מצב הסיום, בנו \"אי\" של React בתוך Ember עם גשר אירועים קטן, ועברו לאפליקציית React בלבד דרך Inbox.",
+ "tldr_en": "Fin is moving a 2-million-line Ember app to React incrementally, without stopping 30 product teams from shipping. They defined the end state first, mounted React \"islands\" inside Ember connected by a small event bridge, and made the flip to a React-only app with the Inbox.",
+ "bullets_he": [
+  "הצוות החליט על מצב סיום מוגדר מראש (React בלבד) ובנה לפיו, במקום להעתיק את דפוסי Ember ל-React",
+  "במקום Ember Data נבחר TanStack Query; המחסנית נבחרה רק כשנדרשה, ואין Redux/MobX כי כמעט אין state לקוח",
+  "ניסיון ראשון עם iframe נכשל (מודאלים ו-popovers לא יוצאים מהמסגרת, Product Tours לא עובד); הפתרון היה React Island עם Shadow DOM",
+  "גשר pub/sub בין React ל-Ember מאפשר התראות, paywalls ואנליטיקה; כל אירוע גשר הוא חוב טכני שצריך לפרק בהמשך",
+  "בשבוע האחרון של נובמבר נמזגו 1,337 PRs של React ו-303 של Ember, כמעט כל ה-PRs נכתבו עם סוכן, ומאשר ה-PR אישר אוטומטית 74%",
+  "כ-360 מהנדסים שלחו קוד React, רובם לא הכירו React קודם; יש עכשיו יותר קוד React מ-Ember בקוד-בייס"
+ ],
+ "bullets_en": [
+  "The team fixed the end state (React-only) first and built toward it, instead of porting Ember patterns to React",
+  "Ember Data was replaced by TanStack Query; the stack was added only when needed, and no Redux/MobX since there is little client state left",
+  "The first attempt, an iframe, broke modals and popovers and Product Tours; the fix was a React Island inside a Shadow DOM",
+  "A pub/sub bridge lets React use Ember's notifications, paywalls and analytics; every bridge event is debt to unwind later",
+  "In the last week of November, 1,337 React PRs and 303 Ember PRs were merged, nearly all PRs were written with an agent, and the PR approval agent auto-approved 74%",
+  "About 360 engineers have shipped React code, most without prior React experience; there is now more React than Ember in the codebase"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

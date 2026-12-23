@@ -1,0 +1,33 @@
+{
+ "id": "304",
+ "title": "Has evaluating engineering performance changed in 2026?",
+ "source_url": "https://lethain.com/eval-eng-perf-2026/",
+ "site": "lethain.com",
+ "pub_date": "2026-12-20",
+ "reading_time": "6 min",
+ "tags": [
+  "business",
+  "ai"
+ ],
+ "tldr_he": "וויל לארסון טוען שהערכת ביצועים של מהנדסים השתנתה: ביקורות רבות כבר נכתבות על ידי AI ולכן חסרות ערך, וציפיות ממהנדס טוב השתנו. שלושת הסימנים המרכזיים הם יישור קו עם הצוות, שיקול דעת טכני, והיכולת להפעיל אותם על היקף רחב של הזדמנויות.",
+ "tldr_en": "Will Larson argues that engineering performance evaluation has changed: many reviews are now AI-generated slop, and expectations of a good engineer have shifted. The key signals are alignment with others on approach and priorities, judgment about nuances and constraints, and the ability to apply both across a broader set of opportunities.",
+ "bullets_he": [
+  "יישור קו (alignment) פירושו פעולה בהסכמה עם אחרים על גישה ועדיפויות; מי שאינו מיושר הופך כיום למקור תסכול מתמשך לעמיתיו.",
+  "שיקול דעת (judgment) פירושו לוודא שהגישה מתאימה למציאות, לאילוצים ולאסטרטגיה, למשל: הכנסת שפת תכנות חדשה לשירות אחד מפתרת בעיה מקומית אבל מכניסה מערכת אקולוגית חדשה לתחזק ולאבטח.",
+  "כדי לפתח שיקול דעת, המלצת הכותב היא לתרגל תכנון מערכות (למשל טיוטות RFC לתרגול), להתעמק לאורך זמן בתחום אחד, ולנהל כמה פרויקטים צדדיים ארוכי טווח שדורשים תחזוקה.",
+  "הרחבה (scale) היא פריסה של יישור הקו ושיקול הדעת על הזדמנויות רבות יותר, באמצעות מנגנונים שעושים את העבודה בשבילך או בחירה בבעיות בעלות מינוף גבוה; מהנדסים מתחילים שמנסים להרחיב לפני שיש להם שיקול דעת מכונים כאן 'Slop Cannon'.",
+  "לפי הכותב, יש לשאול מהנדס בכיר מתי מתאים להתחיל להרחיב, ולשאול שאלות ממוקדות שמעמיקות את המודל המנטלי במקום שאלות שרק מוציאות מידע."
+ ],
+ "bullets_en": [
+  "Alignment means acting in agreement with others on approach and priorities; people who are poorly aligned are now a continual drain on their colleagues.",
+  "Judgment means making sure your approach matches reality, constraints and strategy. Example: adopting a new programming language for one service solves the local problem but adds a whole new language ecosystem to support and secure.",
+  "To build judgment, the author suggests practicing system design (e.g. drafting practice RFCs for feedback), going deep on one area over weeks, and maintaining a few long-running side projects.",
+  "Scale means applying alignment and judgment to a broader set of opportunities, via mechanisms that do work for you or by picking high-leverage problems. Early-career engineers who jump straight to this are called a 'Slop Cannon'.",
+  "The author advises asking a senior team member when to start scaling, and asking targeted questions that refine your mental model rather than questions that only extract information."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

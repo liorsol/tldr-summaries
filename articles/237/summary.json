@@ -1,0 +1,33 @@
+{
+ "id": "237",
+ "title": "AI and the Infinite Beach of Mathematics",
+ "source_url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+ "site": "terrytao.wordpress.com",
+ "pub_date": "2026-12-20",
+ "reading_time": "12 min",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "הפוסט האורח, שנכתב על ידי המתמטיק אדם לריוס בבלוגו של טרנס טאו, עוסק בדיווחים שלפיהם OpenAI אולי פתרה את בעיית Navier–Stokes ממחירי המילניום, ומשווה את המתמטיקה לחוף ים אינסופי שמלא מפלצות מתחת לאבנים. המחבר טוען שהתוצאה פותחת את התחום ולא סוגרת אותו, ושהוא אינו חושש לעתיד המתמטיקה כל עוד בני אדם ממשיכים לחפש הבנה בעצמם.",
+ "tldr_en": "A guest post by mathematician Adam Larios on Terence Tao's blog discusses reports that OpenAI may have cracked the Navier–Stokes Millennium Prize problem, framing mathematics as an endless beach full of monsters under the stones. The author argues the result opens the field rather than closing it, and says he is not worried about mathematics' future as long as people keep seeking understanding for themselves.",
+ "bullets_he": [
+  "לפי הפוסט, בעיית Navier–Stokes, שנותרה ללא פתרון כ-92 שנה, אולי נפתרה בעזרת AI (הכותב מציין שמדובר בדיווחים על כך ש-OpenAI 'אולי פתרה' אותה).",
+  "התוצאה, לפי הכותב, מראה שקיימים פתרונות שמתפוצצים (blow-up), כלומר שהבעיה נפתרה בכיוון שבו 'המפלצות אמיתיות'.",
+  "הכותב מציין שנשאר עבודה רבה: למפות אילו תנאים מובילים לפיצוץ, לנסח מודלים שמתארים נוזלים בצורה מדויקת יותר ולהבין טורבולנציה.",
+  "הוא מתאר את עצמו כמי ששמר על 'אזורים ללא AI' בחייו, מתוך חשש שהכלים יחליפו את החשיבה העצמאית שלו.",
+  "לטענתו, מתמטיקאים צעירים ימשיכו ללמוד ולחפש הישגים אישיים גם אם בני אדם או AI כבר הגיעו לתוצאה, ולכן הוא אינו חושש לעתיד התחום."
+ ],
+ "bullets_en": [
+  "According to the post, the Navier–Stokes problem, unsolved for about 92 years, may have been solved with AI (the author notes these are reports that OpenAI 'possibly cracked' it).",
+  "The author says the result shows that blow-up solutions exist, meaning the problem was resolved on the side where 'the monsters are real'.",
+  "He says much work remains: mapping which conditions lead to blow-up, finding models that describe fluids more faithfully, and understanding turbulence.",
+  "He describes keeping 'AI-free zones' in his own life, worried that the tools could replace his own independent thinking.",
+  "He argues that mathematicians will keep learning and seeking personal achievements even when humans or AI have already reached a result, so he is not worried about the field's future."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

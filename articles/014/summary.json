@@ -1,0 +1,33 @@
+{
+ "id": "014",
+ "title": "Everything that hasn't changed",
+ "source_url": "https://lethain.com/everything-that-hasnt-changed",
+ "site": "lethain.com",
+ "pub_date": "2026-12-12",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "וויל לארסון טוען שמהפכת ה-AI משנה את הכלים ואת תהליכי העבודה, אבל עקרונות ההנדסה והניהול שנצברו לאורך עשרים שנה נשארים רלוונטיים, ושינויי פלטפורמה הם הזדמנות להתחיל מחדש.",
+ "tldr_en": "Will Larson argues that the AI-driven shift changes tools and workflows, but the meta-lessons of engineering and leadership from the past twenty years remain intact, and platform shifts are a chance to reinvent one's career.",
+ "bullets_he": [
+  "לארסון מדווח שמ-2025 הוא מיזג מאות PRs בשבוע לעומת כ-10 PRs בלבד מאז 2016, ושינה את כלי העבודה שלו כמעט מדי חודש.",
+  "הוא משווה את הקצב הנוכחי לתקופה ב-Uber ב-2014, כשנדרש לעבור תוך 137 ימים מדאטה-סנטר אחד לאחר ולנהל ארכיטקטורה שגדלה מ-20 ל-2,000+ שירותים.",
+  "לפי לארסון, הלקח המרכזי מכל מעבר טכנולוגי הוא שהידע הטכני מתיישן, אבל לקחים מטא על פריסה, אימות והתמדה נשארים בעלי ערך גבוה יותר.",
+  "הוא מתאר את הקושי של אנשי מקצוע בכירים שחוששים שהקריירה שלהם הסתיימה, ומציע לראות בשינוי פלטפורמה 'מתנה נדירה' שמאפשרת להמציא מחדש את הזהות המקצועית.",
+  "לארסון מספר גם על שבץ מוחי שעבר ב-2020 כ-CTO של Calm, וכיצד חזר לעבודה בהדרגה מתוך רצון 'לגלות מי הוא עכשיו'."
+ ],
+ "bullets_en": [
+  "Larson reports shipping over 100 production PRs in one week in October 2026, versus about 10 PRs total from 2016 to 2025, and changing his tooling roughly monthly.",
+  "He compares the current pace to 2014 at Uber, when his team had 137 days to move datacenters while the architecture grew from 20 to 2,000+ services.",
+  "His takeaway: detailed technical knowledge goes stale, but meta-lessons about deploying and validating systems stay valuable, and they matter more in the AI era.",
+  "He addresses senior engineers worried their careers are over, and frames platform shifts that happen every decade or so as a rare chance to reinvent their professional identity.",
+  "He also describes a stroke he had in 2020 as Calm's CTO and how he returned to work step by step, wanting to find out who he was afterwards."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת המחבר (og:image של האתר), לא תרשים מהכתבה",
+ "hero_caption_en": "Author photo (the site's og:image), not a chart from the article",
+ "status": "ok"
+}

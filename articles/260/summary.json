@@ -1,0 +1,34 @@
+{
+ "id": "260",
+ "title": "How we built Intelligent UI in ChatGPT",
+ "source_url": "https://openai.com/index/how-we-built-intelligent-ui/",
+ "site": "openai.com",
+ "pub_date": "2026-12-18",
+ "reading_time": "18 min",
+ "tags": [
+  "ai",
+  "web",
+  "devtools"
+ ],
+ "tldr_he": "OpenAI החליפה את ה-Markdown כפורמט התשובה ב-ChatGPT בפורמט חדש שבו המודל כותב JavaScript ו-JSX שמרכיבים ממשק מותאם לכל תשובה. מערכת של קומפיילר בצד השרת, runtime בצד הלקוח ורינדררים מקוריים לכל פלטפורמה מזרימה את הממשק תוך כדי כתיבה.",
+ "tldr_en": "OpenAI replaced Markdown as ChatGPT's response format with a new one in which the model writes JavaScript and JSX that compose a UI tailored to each answer. A server-side compiler, a client runtime and platform-native renderers stream the interface as it is written.",
+ "bullets_he": [
+  "Markdown נשאר טוב לטקסט ומהיר, אבל מוגבל לעיצוב בסיסי כמו טבלאות וכותרות.",
+  "HTML אפשרי אבל איטי ליצירה (הרבה טוקנים), ובמובייל רץ ב-WebView שגרם לקריסות כשנפתחו כמה במקביל.",
+  "כרטיסים מוכנים מראש (למשל מזג אוויר) מהירים ויפים, אבל לא מכסים בקשות חדשות כמו השוואת מזג אוויר בשתי ערים.",
+  "הפורמט החדש: Markdown, JavaScript ו-JSX; הקומפיילר בשרת בונה תוכנית לכל תשובה, וה-runtime בלקוח מנהל ביצוע, מצב ואינטראקציה.",
+  "התשובה יכולה להיות שימושית גם כשהיא עדיין לא מלאה, כי הממשק מזרים את עצמו תוך כדי יצירה."
+ ],
+ "bullets_en": [
+  "Markdown stays fast and token-efficient but is limited to basic formatting such as tables and headings.",
+  "Inline HTML was expressive but slow to generate and, on mobile WebViews, caused app crashes when several were open.",
+  "Prebuilt answer cards are fast and polished but cannot cover new requests, such as comparing weather in two cities side by side.",
+  "The new format is Markdown, JavaScript and JSX: a server-side compiler builds a program per response, and a client runtime handles execution, state and interaction.",
+  "Answers stay useful while incomplete, because the interface streams as the model writes it."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

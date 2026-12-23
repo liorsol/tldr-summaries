@@ -1,0 +1,31 @@
+{
+ "id": "297",
+ "title": "FOSDEM 2027 Schedule: Testing and CD Devroom",
+ "source_url": "https://cd.foundation/blog/2026/12/16/fosdem2027-schedule-testing-and-cd-devroom/",
+ "site": "cd.foundation",
+ "pub_date": "2026-12-16",
+ "reading_time": "1 min",
+ "tags": [
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "חדר ה-Testing and Continuous Delivery ב-FOSDEM חוזר ב-2027 בבריסל, ב-30 בינואר, עם דגש על שיפור איכות התוכנה דרך אוטומציה של בדיקות, דיפלויים ודפלויים. החדר מיועד לשתף דוגמאות טובות ורעות ולהציג כלים ופרקטיקות חדשים בקוד פתוח.",
+ "tldr_en": "The Testing and Continuous Delivery devroom returns to FOSDEM 2027 in Brussels on January 30, focusing on improving software quality through automated testing, delivery and deployment. It aims to share good and bad examples and showcase new open-source tools and practices.",
+ "bullets_he": [
+  "החדר יתקיים ביום שבת, 30 בינואר 2027, בין 10:30 ל-19:00, באולם H.1308 (Rolin)",
+  "FOSDEM 2027 יתקיים פיזית בקמפוס ULB Solbosch בבריסל, בסוף השבוע של 31 בינואר ו-1 בפברואר",
+  "הכניסה לחדר חופשית, והמארגנים ממליצים פשוט להגיע",
+  "המארגנים: Alex Todorov (Kiwi TCMS), Anders Roxell (Linaro) ו-Olivier Vernin (SUSE)"
+ ],
+ "bullets_en": [
+  "The devroom takes place Saturday, January 30, 2027, 10:30–19:00, in room H.1308 (Rolin)",
+  "FOSDEM 2027 is held in person at ULB Solbosch Campus, Brussels, on the weekend of January 31 & February 1",
+  "Attendance is free; just plan to attend",
+  "Organizers: Alex Todorov (Kiwi TCMS), Anders Roxell (Linaro) and Olivier Vernin (SUSE)"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "לוח הזמנים של FOSDEM 2027 לחדר CI/CD",
+ "hero_caption_en": "FOSDEM 2027 program image for the CI/CD devroom",
+ "status": "ok"
+}

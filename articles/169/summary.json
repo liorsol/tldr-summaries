@@ -1,0 +1,33 @@
+{
+ "id": "169",
+ "title": "My New Job Is Figuring Out My New Job",
+ "source_url": "https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job/",
+ "site": "josephsmarr.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "19 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "ג'וזף סמאר, שעזב את Shopify אחרי שנתיים, הצטרף לצוות Claude Code ב-Anthropic. לדבריו, AI מאיץ את קצב הכתיבה אבל מגדיל את ה-entropy בקוד (כפילויות, מורכבות מיותרת), ולכן הפתרון צריך לבוא מכלי העבודה סביב המודל ולא רק מהמודל עצמו.",
+ "tldr_en": "After two years at Shopify, Joseph Smarr joined Anthropic's Claude Code team. He argues AI speeds up code output but adds 'inner quality' debt such as duplication and needless complexity, so coding harnesses must help keep humans in control.",
+ "bullets_he": [
+  "סמאר מעריך שהוא מוציא כ-80% מה-tokens שלו על שיפור התוצאה הראשונית (כ-20%), ובעיקר על איכות פנימית ולא על טסטים שנכשלים.",
+  "דוגמה: עמית הוסיף PR שיצר מחדש לוגיקה מורכבת ורגישת ביצועים במקום להרחיב את הקוד הקיים.",
+  "סוכני קוד הם 'fearless, persistent, and quiet': הם נוטים להמשיך לדחוף במקום לעצור ולשאול, ולא 'מרגישים' את עלות התחזוקה.",
+  "לטענתו, חוב טכני עדיין חשוב: rewrites אינם זולים כשהכוונה לא מוגדרת, וחוק Hyrum עדיין חל.",
+  "הוא מציע שכלי הקוד ישלבו 'entropy pump' שמפשט קוד, שולח התראות על עמימות, ומאפשר לבחור כמה tokens להשקיע בהפחתת חוב טכני."
+ ],
+ "bullets_en": [
+  "Smarr estimates he spends ~80% of his tokens refining the first ~20% of output, mostly on 'inner quality' (duplication, complexity, naming) rather than failing tests.",
+  "Example: a colleague's PR duplicated a complex, performance-sensitive graph-traversal routine instead of extending the existing one.",
+  "He calls coding agents 'fearless, persistent, and quiet': they tend to plow ahead rather than stop and flag ambiguity, and they have no skin in the game.",
+  "He argues technical debt still matters: rewrites are not cheap when intent is unclear, and Hyrum's Law still applies.",
+  "He proposes harnesses that act as an 'entropy pump', send up flares on ambiguity, let users dial token spend toward paying down debt, and highlight surprising design choices in review."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

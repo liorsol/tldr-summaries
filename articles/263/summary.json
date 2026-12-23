@@ -1,0 +1,35 @@
+{
+ "id": "263",
+ "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+ "source_url": "https://thinkingmachines.ai/news/tinkerbench/",
+ "site": "thinkingmachines.ai",
+ "pub_date": "2026-12-18",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "data"
+ ],
+ "tldr_he": "Thinking Machines הציגה את TinkerBench, מדד שבודק עד כמה סוכני AI מסוגלים לכוונן מודל קטן מקצה לקצה על Tinker. המשימות כוללות בחירת מודל בסיס, הכנת נתונים, בניית eval ואימון, והציון נקבע לפי ביצועי המודל המכוונן ועלותו.",
+ "tldr_en": "Thinking Machines released TinkerBench, a benchmark measuring how well AI agents can fine-tune a small model end-to-end on Tinker. Tasks cover choosing a base model, preparing data, building evals and training, and the score reflects the tuned model's performance and cost.",
+ "bullets_he": [
+  "20 משימות שפותחו בשיתוף Proximal; 10 מהן משוחררות ב-GitHub, Harbor Hub ו-Hugging Face",
+  "הסוכנים הטובים ביותר שיפרו את ביצועי המודל בממוצע ב-30%, והמודל המכוונן מבצע את המשימה בכ-1% מעלות ההסקה של מודל גבולות מתקדם",
+  "הציון המוביל היה GPT-6.3 Astra עם 31.4, ואחריו Fable 5.2 עם 28.7 ו-Opus 5.5 עם 26.9",
+  "המודלים המכוונים עולים בין 10 ל-218 פעמים פחות בהסקה, וציוניהם דומים לטובי המודלים הסגורים",
+  "הסוכנים עם ציון גבוה הקדישו יותר זמן להערכה ולעבודה על הנתונים; הביצועים משתפרים ככל שתקציב האימון גדל מ-10 עד 1,000 דולר",
+  "TinkerBench רץ ללא גישה לאינטרנט כדי למנוע זיהום נתונים והשוואה הוגנת בין סוכנים"
+ ],
+ "bullets_en": [
+  "20 tasks developed with Proximal; 10 are released publicly on GitHub, Harbor Hub and Hugging Face",
+  "The best agents improved their fine-tuned model's performance by 30% on average, and the resulting model completes the task at about 1% of a frontier model's inference cost",
+  "Top scores: GPT-6.3 Astra 31.4, Fable 5.2 28.7, Opus 5.5 26.9",
+  "Fine-tuned models are 10–218× cheaper to run and score similar to the best closed-source models",
+  "Higher-scoring agents spent more time evaluating and working on data; performance rose as the per-run Tinker budget grew from $10 to $1,000",
+  "TinkerBench runs without internet access to avoid contamination and keep comparisons fair"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

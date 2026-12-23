@@ -1,0 +1,33 @@
+{
+ "id": "073",
+ "title": "React Native in 2026: Why Sharing Code with Web Still Wins",
+ "source_url": "https://binaryheap.com/posts/react-native-expo-share-code-web-mobile",
+ "site": "binaryheap.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "web",
+  "devtools"
+ ],
+ "tldr_he": "הכותב ממשיך לבחור ב-React Native ו-Expo כי שיתוף ליבת TypeScript משותפת בין אפליקציית הווב למובייל מונע סטיות בכללים ובמצבים.",
+ "tldr_en": "The author keeps choosing React Native and Expo because a shared framework-free TypeScript core keeps web and mobile apps from disagreeing on rules and states.",
+ "bullets_he": [
+  "הטיעון המרכזי: רוב האפליקציות מלוות גם אתר, ולכן שפה משותפת חוסכת כתיבת אותם כללים פעמיים.",
+  "שיתוף רק של הלוגיקה, לא של הרכיבים: טבלאות צפופות במסך מחשב לא מתאימות למסך טלפון.",
+  "ה-backend קובע את סטטוס העבודה, והחבילה המשותפת הופכת אותו למצב תצוגה, תוויות וכללים אחידים.",
+  "תאריכים ואזורי זמן הם מקור סטיות נפוץ, ולכן גם חישוב 'באיחור' נשמר במקום אחד.",
+  "Expo עם EAS Build, עדכוני OTA ובדיקות Maestro הוא ברירת המחדל שהכותב היה בוחר לכל פרויקט חדש."
+ ],
+ "bullets_en": [
+  "Core argument: most mobile apps also have a web app, so a shared language avoids writing the same rules twice.",
+  "Share the logic, not the components: a dense gradebook table on desktop does not suit a phone screen.",
+  "The backend decides the workflow status; the shared package turns it into state, labels and rules that both apps display.",
+  "Date and time-zone handling is a common source of drift, so questions like 'is this overdue?' live in one place.",
+  "Expo with EAS Build, OTA updates and Maestro tests is the author's default for any new React Native project."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השער של הכתבה (binaryheap)",
+ "hero_caption_en": "Article cover image (binaryheap)",
+ "status": "ok"
+}

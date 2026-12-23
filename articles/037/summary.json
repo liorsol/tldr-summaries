@@ -1,0 +1,33 @@
+{
+ "id": "037",
+ "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+ "source_url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
+ "site": "quesma.com",
+ "pub_date": "2026-12-10",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "מהנדס בנה בעזרת עוזר קול מבוסס Codex, מודלי AI ונתוני מפות פתוחות משחק דפדפן תלת-ממדי של עיירת הולדתו בפולין, בעלות של כ-100 דולר.",
+ "tldr_en": "A developer used a voice assistant wired to Codex, plus open map data, Blender and Three.js, to build a 144 km² browser game of his Polish hometown for about $100.",
+ "bullets_he": [
+  "הממשק: אלקסה במכשיר Echo Dot ישן מפעילה מיומנות מותאמת שמעבירה בקשות חתומות למחשב Mac Studio דרך Cloudflare Tunnel, שם מתנהל 'ג'רוויס' שמפקח על Codex.",
+  "הבנייה: הנתונים הגיעו מ-OpenStreetMap ומסריקות lidar של הרשויות בצד הפולני, וה-Blender מייצא את המודלים ל-Three.js בדפדפן.",
+  "בדיקות אוטומטיות: ה-AI שיחק בעצמו במשחק שעות ארוכות, כולל בדיקות מעברי מדרגות, הולכי רגל תקועים וביצועים.",
+  "עלות: כ-100 דולר לחודש של Codex Pro ושלושה שבועות עבודה בזמן פנוי. לפי הכותב, מחיר API מקביל היה כ-2,791 דולר, אך חלק מהשימוש הוזל בשל מגבלות ותקלת מדידה.",
+  "מסקנה: הכותב רואה בכלי כאלה דרך ליצור הדמיות עירוניות ותיירות וירטואלית, ואולי גם לשלב את הקהילה בתכנון עתידי."
+ ],
+ "bullets_en": [
+  "Interface: a refurbished 10-year-old Echo Dot runs a custom Alexa skill that sends signed requests to a Mac Studio via Cloudflare Tunnel, where an orchestrator steers Codex sessions.",
+  "Build: map data came from OpenStreetMap and Polish county lidar scans; Blender exports the models and Three.js loads them in the browser.",
+  "Testing: the AI playtested the game for hours on its own, checking stairs, stuck pedestrians and performance.",
+  "Cost: about $100 for one month of Codex Pro plus roughly three weeks of spare time. The author estimates API-rate equivalent at about $2,791, but notes limit resets and a metering bug discounted usage.",
+  "Takeaway: the author sees cheap AI-built 3D replicas as a tool for city planning, virtual tourism and local engagement."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "פוסטר המשחק: הכפר המקורי של המחבר בתוך המשחק התלת-ממדי",
+ "hero_caption_en": "Game poster: the author's hometown rendered as a playable 3D world",
+ "status": "ok"
+}

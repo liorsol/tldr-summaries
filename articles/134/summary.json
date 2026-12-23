@@ -1,0 +1,33 @@
+{
+ "id": "134",
+ "title": "Gemini Decision 2: A frontier decision model",
+ "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+ "site": "blog.google",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "Google הוציאה את Gemini Decision 2, מודל החלטות (לא מודל יצירה) שמדרג את הפלט בציונים הסתברותיים, מהיר יותר ומדויק יותר מקודמו, בלי עלויות פלט.",
+ "tldr_en": "Google released Gemini Decision 2, a faster decision model that returns probability scores for yes/no, multiple-choice and rubric questions, at the same input price and no output-token fees.",
+ "bullets_he": [
+  "המודל נמצא בראש מדד Artificial Analysis Decision Index עם ציון 79, עלייה של 13 נקודות.",
+  "זמן התגובה מקצה לקצה ירד ל-120-170 אלפיות השנייה, במחיר של 0.10 דולר ל-מיליון טוקני קלט.",
+  "תומך בקלט טקסט, תמונה, אודיו, וידאו ו-PDF, וחלון הקשר של עד 256K טוקנים.",
+  "שימושים מרכזיים: בדיקות ציות על מסמכים ארוכים, שיפוט וידאו, ניתוב קריאות לסוכנים וחיפוש עם דירוג מחדש.",
+  "מוצג לציבור ב-Google AI Studio ובתצוגה מקדימה ב-Gemini for business."
+ ],
+ "bullets_en": [
+  "Ranks first on the Artificial Analysis Decision Index with a score of 79, up 13 points.",
+  "End-to-end API latency drops to 120-170 ms at $0.10 per 1M input tokens and $0 output tokens.",
+  "Accepts text, image, audio, video and PDF input, with up to 256K tokens of context per request.",
+  "Main uses: compliance checks on long documents, video judgment, agent tool routing and reranking in RAG.",
+  "Available now in Google AI Studio and in public preview in Gemini for business."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "איור המפתח לשחרור Gemini Decision 2",
+ "hero_caption_en": "Key art for the Gemini Decision 2 release",
+ "status": "ok"
+}

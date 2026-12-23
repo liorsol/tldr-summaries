@@ -1,0 +1,34 @@
+{
+ "id": "273",
+ "title": "A 17-year-old macOS bug",
+ "source_url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+ "site": "blog.yossarian.net",
+ "pub_date": "2026-12-20",
+ "reading_time": "14 min",
+ "tags": [
+  "devtools",
+  "infra",
+  "security"
+ ],
+ "tldr_he": "צוות Astral גילה שהפקודה install -C של macOS יכולה לנקות את הדגל UF_COMPRESSED מקובץ דחוס (HFS), ולגרום לו להיראות ריק, כשהבאג קיים מאז 2009. הבאג הופיע בזמן הסרת תעודות eMudhra מ-/etc/ssl/cert.pem בסביבת ה-CI של macOS.",
+ "tldr_en": "Astral's team found that macOS's install -C can clear the UF_COMPRESSED flag on an HFS-compressed file, making it read as empty; the bug dates to 2009. It surfaced while removing eMudhra CA certificates from /etc/ssl/cert.pem on their macOS CI runners.",
+ "bullets_he": [
+  "/etc/ssl/cert.pem ב-macOS לא מתעדכן דרך עדכוני Trust Store של Apple, ולכן נשאר עם שורשי eMudhra למעלה מחודש אחרי שהוסרו מה-Trust Store.",
+  "install -C קורא ל-fchflags תמיד, גם כשהתוכן זהה. על קובץ דחוס זה מנקה את UF_COMPRESSED והקובץ נראה 0 בייטים, למרות שהנתונים עדיין קיימים ב-xattr.",
+  "בדוגמה של המחבר, קובץ של 128KB תופס 256 בלוקים לא דחוס ו-8 בלוקים דחוס. אחרי install -C הקובץ הדחוס נראה ריק.",
+  "הפתרון שנבחר בצוות: לדלג על install כשה-cmp מראה שהחבילה זהה. הפקודה chflags compressed עובדת, אבל הדגל לא מתועד ולכן נחשב מסוכן.",
+  "HFS compression הוכנס ב-macOS 10.6 (2009), ו-install קיים מאז 10.1 (2001). לכן הבאג בן כ-17 שנה לפי ספירת הכתיבה לדגל."
+ ],
+ "bullets_en": [
+  "macOS's /etc/ssl/cert.pem gets no online updates from Apple's Trust Store mechanism, so after eMudhra roots were revoked there, the file stayed outdated for over a month.",
+  "install -C calls fchflags even when contents match. On a compressed file this clears UF_COMPRESSED, and the file reads as 0 bytes although its data remains in the xattrs.",
+  "In the author's example, a 128KB file takes 256 blocks uncompressed and 8 compressed. After install -C the compressed copy appears empty.",
+  "The team's workaround skips install when cmp shows the bundle is identical. Running chflags compressed also works, but that flag is undocumented, so the author calls it risky.",
+  "HFS compression arrived in macOS 10.6 (2009), while install dates to 10.1 (2001). Counting from the flag's introduction, the bug is about 17 years old."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

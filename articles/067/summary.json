@@ -1,0 +1,33 @@
+{
+ "id": "067",
+ "title": "Why Is It So Hard to Build a Company in the Era of AI?",
+ "source_url": "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai",
+ "site": "tomtunguz.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "מודלי AI מתחלפים כל כ-90 ימים, ולכן מכירת תוכנה עברה ממכירת יכולת למכירת אמון שהחברה תספק תוצאות ותתמודד עם הסיכונים.",
+ "tldr_en": "AI models and buyer expectations reset roughly every 90 days, so software sales have shifted from selling capability to selling trust that the vendor can deliver and manage the risks.",
+ "bullets_he": [
+  "מודלי AI מתחלפים כל כ-90 ימים, וציפיות הקונים מתעדכנות באותו קצב, כך שתוכנה נמכרת יותר כמו אופנה מאשר כמוצר יציב.",
+  "קניית AI מוסיפה סיכונים חדשים כמו כשלי אבטחה, דליפת מידע וסוכנים שמתנהגים שלא כצפוי, ומחשבון ROI לבדו לא מספיק כדי להעריך אותם.",
+  "ועדות הרכש התרחבו ונכללים בהן VP להנדסה, VP לאבטחה, יועמ״ש וראש רכש, ולכן המכירה מתמקדת באמון יותר מאשר בטכנולוגיה.",
+  "מהנדסי Forward-Deployed יקרים לתחזוקה ודורשים עסקאות גדולות יותר, וזה דוחף חברות סטארטאפ למכירות ארגוניות מוקדם מהרגיל.",
+  "הדרך שמתאימה לצוותים המצליחים היא לשלב מירוץ אחרי המודלים החדשים עם בניית אמון באמצעות ראיות, כי האמון הוא מה שסוגר עסקאות."
+ ],
+ "bullets_en": [
+  "AI models and buyer expectations both reset about every 90 days, so software now behaves more like fashion than a stable product.",
+  "Buying AI adds new risks such as security outages, data leakage and agents that misbehave, which an ROI calculator alone cannot assess.",
+  "Buying committees have expanded to include the VP of Engineering, VP of Security, General Counsel and Head of Procurement, so sales now centers on trust rather than technology.",
+  "Forward-deployed engineers are costly to staff and need large contracts, which pushes startups into enterprise sales earlier than before.",
+  "The teams that do well race the model cycle while earning trust through evidence, because trust is what closes contracts."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "מעגל תוכנת ה-AI: יכולות חדשות, ציפיות חדשות של קונים, ותוכנה חדשה שנבנית",
+ "hero_caption_en": "The AI Software Cycle: new AI capabilities, new buyer expectations, new software built",
+ "status": "ok"
+}

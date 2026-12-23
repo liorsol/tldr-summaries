@@ -1,0 +1,34 @@
+{
+ "id": "305",
+ "title": "My First Hardware Project in Shenzhen",
+ "source_url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+ "site": "livingmechanisms.com",
+ "pub_date": "",
+ "reading_time": "5 min",
+ "tags": [
+  "hardware",
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Thibault Mathian השתתף באירוע Mushenzhen בשנזן ובנה בשבועיים מוצר צריכה מלא: מוניטור לאיכות אוויר עם מסך E Ink, כולל PCB משלו ומארז אלומיניום CNC, כשהוא מסתמך כמעט לגמרי על סוכני AI. הפרויקט עלה כ-718 יורו ומתכנן עכשיו השקה ב-Kickstarter למנה הייצור הראשונה.",
+ "tldr_en": "Thibault Mathian attended the Mushenzhen hardware event in Shenzhen and built a consumer product in about two weeks: an air quality monitor with an e-ink display, with its own PCB and a CNC-machined aluminum case, relying almost entirely on AI agents. The prototype run cost about €718 and he is now preparing a Kickstarter for the first production batch.",
+ "bullets_he": [
+  "הפרויקט נבנה ב-15 ימים, מהעיצוב הראשון ועד הרכבה סופית, ללא ניסיון קודם ב-PCB או ב-CAD.",
+  "תהליך העיצוב של הלוח לקח כ-3.5 ימים עד הגשה ל-JLCPCB, וההזמנה המזורזת עלתה €125 מתוך €385 לחמישה לוחות מורכבים.",
+  "הלוח הראשון כלל טעות מחברי: מחבר ה-e-ink ציפה למגעי הזהב בתחתית הכבל, אבל הם היו למעלה. התיקון בשוק האלקטרוניקה בהואצ'יאנגבי לקח שלוש שעות ועלה $23 לחמישה לוחות.",
+  "המחיר הכולל של חמישה לוחות מורכבים ושני מארזי אלומיניום CNC הגיע לכ-€718, מתוכם 54% PCB והרכבה ו-28% מארזים.",
+  "המחבר מתאר גישה של 'hardware as code': קבצי תכנון מקושרים במעקב Git, כדי שכל הסוכנים יעבדו מאותם קבצים."
+ ],
+ "bullets_en": [
+  "The project was built in 15 days, from first design to final assembly, with no prior PCB or CAD experience.",
+  "Board design took about 3.5 days until submission to JLCPCB; the rush fee was €125 of the €385 for five assembled boards.",
+  "The first board run had a connector mistake: the e-ink connector expected gold contacts on the bottom of the ribbon cable, but they were on top. Repairing all five boards at a Huaqiangbei shop took three hours and cost $23.",
+  "Total cost came to about €718 for five assembled boards and two CNC aluminum enclosures; PCB and assembly were 54% of it and enclosures about 28%.",
+  "He describes a 'hardware as code' approach: linked design files tracked in Git so every agent works from the same source."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "Piaf, מוניטור שולחני לאיכות אוויר עם מסך E Ink",
+ "hero_caption_en": "Piaf, a desk air quality monitor with an E Ink screen",
+ "status": "ok"
+}

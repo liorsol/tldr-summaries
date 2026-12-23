@@ -1,0 +1,34 @@
+{
+ "id": "236",
+ "title": "Your 5G router is two computers. The one you can't see is running Linux from 2010",
+ "source_url": "https://blog.euhe.eu/posts/your-5g-router-is-two-computers/",
+ "site": "blog.euhe.eu",
+ "pub_date": "2026-12-21",
+ "reading_time": "8 min",
+ "tags": [
+  "security",
+  "hardware",
+  "infra"
+ ],
+ "tldr_he": "הכותב פירק את הקושחה של 13 משפחות ראוטרים, ובכולם מצא מעבד ומערכת הפעלה נפרדים במודם הסלולרי, שרצים בדרך כלל על Linux ישן וגרסאות OpenSSL מיושנות שלא מתעדכנות עם עדכוני הקושחה הרגילים. לפי סריקה אוטומטית מול דרישות ה-CRA של האיחוד האירופי, 18 מתוך 19 חבילות קושחה נכשלו לפחות במדד אחד.",
+ "tldr_en": "The author unpacked firmware from 13 router families and found that every one he could open hides a second computer inside its cellular modem, usually running old Linux and OpenSSL builds that regular firmware updates don't touch. An automated screen against the EU Cyber Resilience Act flagged 18 of 19 firmware packages with at least one hard failure.",
+ "bullets_he": [
+  "ב-TP-Link Archer MR200 הצד שנכנסים אליו רץ על Linux 2.6.36 מ-2010 ו-OpenSSL 0.9.7f, והמודם הנסתר רץ על Linux 3.4.0 בארכיטקטורת ARM שונה.",
+  "במודם המודולרי Quectel RM520N-GL נמצאו כ-58% מקובצי ההרצה והספריות בזוג ה-host והמודם של GL.iNet GL-X3000.",
+  "600 קבצים זהים בייטים לחלוטין נמצאו במודם Quectel RM520N-GL שמשמש גם את GL.iNet וגם את Advantech, כך שבאג במודול אחד משפיע על מותגים רבים.",
+  "מתוך 10 ספקים שנבדקו, רק ASUS, Netgear ו-Zyxel מפרסמים קובץ security.txt תקין לדיווח על פגיעויות.",
+  "שלוש חבילות קושחה מושכות עדכונים דרך HTTP רגיל ללא הצפנה: TP-Link MR200 ו-MR400 ו-AVM FRITZ!Box 6850 5G. הכותב לא בדק אם הקושחה עצמה נחתמת דיגיטלית."
+ ],
+ "bullets_en": [
+  "On the TP-Link Archer MR200, the half you log into runs Linux 2.6.36 and OpenSSL 0.9.7f, while the hidden modem runs Linux 3.4.0 on a different ARM CPU.",
+  "The Quectel RM520N-GL modem system alone accounts for about 58% of the executable and library files across the GL.iNet GL-X3000 host and modem pair.",
+  "The Quectel RM520N-GL modem firmware shipped by GL.iNet and Advantech has 600 byte-for-byte identical files, so a bug in the shared module reaches several brands.",
+  "Of 10 vendors checked, only ASUS, Netgear and Zyxel publish a valid /.well-known/security.txt file for vulnerability reports.",
+  "Three firmware images fetch update information over plain HTTP: TP-Link MR200 and MR400, and AVM FRITZ!Box 6850 5G. The author did not test whether the firmware is signature-checked."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

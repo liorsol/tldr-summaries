@@ -1,0 +1,35 @@
+{
+ "id": "278",
+ "title": "TasteLab (GitHub repo)",
+ "source_url": "https://github.com/PostHog/tastelab",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "TasteLab של PostHog הוא שרת MCP חינמי שרץ על המחשב המקומי. כשסוכן קוד צריך להחליט על עיצוב או טקסט ב-UI, הוא מציג סקיצות בדפדפן, והמשתמש בוחר, עורך ומעיר לפני שהסוכן בונה את הגרסה שנבחרה.",
+ "tldr_en": "TasteLab from PostHog is a free MCP server that runs on your machine. When a coding agent has a UI decision to make, it shows sketches in a browser, and you pick, edit and comment before the agent builds the chosen version.",
+ "bullets_he": [
+  "הסוכן מציג שתי סקיצות של layout זו לצד זו, אפשרויות copy או שאלה קצרה",
+  "אפשר לערוך טקסט ישירות, להצמיד הערות לסקיצה או לצייר משלכם",
+  "לחיצה על \"Build this\" בונה את הגרסה שנבחרה בקוד שלכם",
+  "תומך ב-Claude Code, Codex, Cursor, OpenCode ו-Pi",
+  "התקנה ב-macOS/Linux דרך install.sh עם אימות SHA-256, ב-Windows דרך zip, או cargo install",
+  "הכלי בודק עדכונים פעם ביום; אפשר לכבות עם TASTELAB_NO_UPDATE_CHECK=1"
+ ],
+ "bullets_en": [
+  "The agent shows two layouts side by side, copy options, or a short question",
+  "You can edit wording inline, pin comments on a sketch, or draw your own",
+  "Clicking \"Build this\" builds the chosen version in your codebase",
+  "Works with Claude Code, Codex, Cursor, OpenCode and Pi",
+  "Installs on macOS/Linux via install.sh with SHA-256 verification, on Windows via zip, or with cargo install",
+  "Checks for updates once a day; turn off with TASTELAB_NO_UPDATE_CHECK=1"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: GitHub repo"
+}

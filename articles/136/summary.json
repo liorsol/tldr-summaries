@@ -1,0 +1,31 @@
+{
+ "id": "136",
+ "title": "The judgement bubble",
+ "source_url": "https://openai.com/index/the-judgement-bubble",
+ "site": "openai.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "המאמר טוען שגם AI על-אנושי לא מבטל את העלות של קבלת עצות, ולכן נשארת לבני אדם 'בועת שיפוט' של החלטות שעדיף שיקבלו בעצמם.",
+ "tldr_en": "The essay argues that even a superintelligent advisor carries communication costs, so people keep a 'judgement bubble' of decisions they should make themselves.",
+ "bullets_he": [
+  "עצה מוסיפה עלות תקשורת: ככל שההנחיות מפורטות יותר, הן צורכות יותר זמן ותשומת לב, ומעבר לנקודה מסוימת עדיף להשאיר את ההחלטה לאדם.",
+  "ב-AI עשוי לצמצם את הבועה במשימות אסינכרוניות כמו מזכרים, קוד או דוחות מס, אבל לא במשימות חיות שדורשות החלטה בזמן אמת.",
+  "AI יכול גם להרחיב את הבועה, כשהוא מעניק לאדם מספיק ידע כדי להחליט בתחומים שאינו מומחה בהם, כמו רפואה או משפטים.",
+  "המחברים טוענים שמומחיות אנושית תישאר נחוצה לממשל ולכישורים בין-אישיים גם אחרי AGI, ולכן יישאר התמריץ לפתח חוכמה."
+ ],
+ "bullets_en": [
+  "Advice carries a communication cost: the more granular the guidance, the more time and attention it consumes, so past a point it is cheaper to leave the decision to the person.",
+  "AI may shrink the bubble for asynchronous work such as memos, code or tax filings, but not for live, high-tempo tasks that need a decision in the moment.",
+  "AI can also widen the bubble by giving people enough knowledge to decide in fields they are not experts in, such as medicine or law.",
+  "The authors argue human expertise stays necessary for governance and relational skills even after AGI, so the incentive to build wisdom persists."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

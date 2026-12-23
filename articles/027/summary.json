@@ -1,0 +1,33 @@
+{
+ "id": "027",
+ "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+ "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+ "site": "simonwillison.net",
+ "pub_date": "2026-12-13",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "סיימון ווילסון בודק את היכולות של GPT-6.3 Astra ביצירת אנימציה ותלת-ממד, והמודל מייצר את התוצאות בעיקר דרך כתיבת קוד ושימוש במודל תמונות סטטי.",
+ "tldr_en": "Simon Willison finds that GPT-6.3 Astra produces strong 2D animation and 3D work mainly by writing code on top of a static image model.",
+ "bullets_he": [
+  "הווידאו של 30 שניות נבנה משישה תמונות טריפטיך שנוצרו עם כלי יצירת התמונות, ואת האנימציה עצמה כתב המודל במנוע C++ מותאם אישית.",
+  "הקוד שנוצר כלל כ-1,635 שורות C++, 660 שורות Python ו-158 שורות JavaScript, כולל סימולציית נוזלים לדמעות וכתוביות שנרנדרו בקוד.",
+  "בניסוי ה-Blender לתיאור קאקאפו הופיעו בעיות: תנועת הפנים לא התחברה לגוף, וקובץ הפרויקט הגיע ל-130MB כי נוצרו בו רק האזורים שייראו בתמונה.",
+  "במשחק Battle Drones המודל שיפר את הגרפיקה והוסיף מצב ארקייד, אבל הכותב עדיין לא מיזג את השינויים לענף הראשי.",
+  "הכותב מציין שהזיכרון של ChatGPT הזריק בשקט הקשר אישי לשיחה, ולכן הדגם בחר בפליקן על אופניים, ושזה מעורר בעיה של שקיפות."
+ ],
+ "bullets_en": [
+  "The 30-second video is built from six triptych images made with the image tool, and the model wrote a custom C++ animation engine to animate them.",
+  "The generated code totals about 1,635 lines of C++, 660 of Python and 158 of JavaScript, including a fluid simulation for the tears and code-rendered captions.",
+  "The Blender kakapo test had problems: the face moved out of sync with the body, and the .blend file reached 130MB because only the visible parts were modeled.",
+  "In the Battle Drones game, the model added an arcade mode and graphics upgrades, but the branch was not merged into main yet.",
+  "The author notes ChatGPT's memory silently injected personal context into the chat, which explains the pelican-on-a-bicycle choice, and he dislikes that behavior."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "שישה פאנלים שנוצרו בשיטת טריפטיך ומהם בנוי הסרטון המונפש של הפליקן",
+ "hero_caption_en": "One of the six triptych frames, a pelican pedaling while a kitten holds up a badge",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "198",
+ "title": "Pixel Art for an Incompetent Artist",
+ "source_url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+ "site": "jonashietala.se",
+ "pub_date": "2026-12-14",
+ "reading_time": "7 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "other"
+ ],
+ "tldr_he": "המחבר, שמתאר את עצמו כמאייר גרוע, מתאר איך Claude כותב גיאומטריה של מבנים בקוד, ומערכת מעבדת אותה לפיקסל ארט בתשעה שלבים. התוצאה דטרמיניסטית וניתנת לשינוי בקלות, ואפשר גם להוסיף אפקטים דינמיים כמו עשן, סופת אבק ומשקעי חול.",
+ "tldr_en": "The author, who calls himself a poor artist, describes how Claude writes building geometry as code, and a pipeline turns it into pixel art in nine steps. The output is deterministic and easy to tweak, and dynamic effects like smoke, a dust storm and drifting sand can be added.",
+ "bullets_he": [
+  "המחבר היה סקפטי כלפי תמונות שנוצרו ב-AI, אבל השיטה של גיאומטריה בקוד נראתה לו שונה.",
+  "המבנים מתוארים כפונקציות Lua כמו block, windows, greenhouse ו-tank, שנשענות על פונקציות בסיס כמו box שמומשו ב-Rust.",
+  "הקונספט משתמש בפרמטרים (למשל מספר קומות, מרווח נסיגה וחומר קיר), כך שאפשר ליצור גרסאות רבות של אותו מבנה בצורה דטרמיניסטית.",
+  "צינור העיבוד כולל תשעה שלבים: גיאומטריה, voxelization, זיהוי פיקסלים, כיוון משטח, תאורה, צללים, קצוות, עיגול לשש רמות צבע והוספת צבע.",
+  "הפרוטוטיפ כולל עשן, רחפן עם מנורה שמקיף בניין, וסופת אבק על מאדים; Claude מצא מודל ידוע להצטברות חול סביב מבנים ומימש אותו תוך כ-5 דקות."
+ ],
+ "bullets_en": [
+  "The author was skeptical of AI-generated imagery, but this approach of generating geometry in code felt different.",
+  "Buildings are described with Lua functions such as block, windows, greenhouse and tank, which wrap low-level primitives like box implemented in Rust.",
+  "Parameters such as floor count, setback and wall material produce many deterministic variations of the same building.",
+  "The pipeline has nine stages: geometry, voxelization, identify pixels, surface direction, light, shadow, edges, rounding to six tone steps, and adding color.",
+  "The prototype adds smoke, a drone light circling a building, and a Martian dust storm; Claude found a known model for wind-blown sand around buildings and implemented it in about 5 minutes."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

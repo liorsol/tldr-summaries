@@ -1,0 +1,33 @@
+{
+ "id": "068",
+ "title": "Principles of Loop Engineering",
+ "source_url": "https://jonathannen.com/principles-of-loop-engineering",
+ "site": "jonathannen.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "המחבר מציג תשע עקרונות לתכנון ובדיקה של לולאות סוכני AI אוטונומיות, שמתקנות את עצמן ולא נשחקות עם הזמן.",
+ "tldr_en": "The author lays out nine principles for building and testing autonomous AI agent loops that evaluate their own output and can be corrected or reverted.",
+ "bullets_he": [
+  "הבסיס: מטרה ברורה שניתנת למדידה, וסבילות מבוקרת לרגרסיה עם יכולת לבדוק ולהחזיר שינויים לאחור.",
+  "לחץ חוזר (backpressure): לכל לולאה מגבלה של PRs פתוחים, והיא נעצרת כשהתור מתמלא.",
+  "האוטומרג' הוא המנוף: עם 23% אוטומרג' המחבר הגיע ל-100 PRs ביום, ושיפור התהליך חשוב יותר מסקירה נוספת.",
+  "לולאה צריכה מטרה אחת ומדידה, ולא לשמש כ'מגה-לולאה'. תיעוד נפרד הוא לולאה משלו.",
+  "הקוד עצמו הוא ה-harness: הוראות הסוכנים נשמרות במאגר, ותיקון הוראות משפר כל שינוי עתידי."
+ ],
+ "bullets_en": [
+  "Foundation: a clear, measurable goal plus tolerance for controlled regression, with the ability to test, control and revert changes.",
+  "Backpressure: each loop has a cap on open PRs and pauses when its queue is full.",
+  "Automerge is the lever: at 23% automerge the author went from 77 hand-merged PRs to 100 a day, and improving the process beat reviewing more.",
+  "Give each loop one measurable purpose; split docs and performance work into their own loops instead of tacking them on.",
+  "The codebase is the harness: agent instructions live in the repo, so a fix to the instructions compounds across future changes."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השער של המאמר על עקרונות הנדסת לולאות",
+ "hero_caption_en": "Cover image for the article on loop engineering principles",
+ "status": "ok"
+}

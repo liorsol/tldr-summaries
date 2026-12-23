@@ -1,0 +1,33 @@
+{
+ "id": "162",
+ "title": "Announcing TanStack Hotkeys 1.0",
+ "source_url": "https://tanstack.com/blog/announcing-tanstack-hotkeys-v1",
+ "site": "tanstack.com",
+ "pub_date": "2026-12-16",
+ "reading_time": "",
+ "tags": [
+  "web",
+  "devtools"
+ ],
+ "tldr_he": "TanStack Hotkeys 1.0 היא ספריית קיצורי מקלדת לווב עם הגדרות בטוחות-טיפוסים, שמטפלת לבד בבעיות פריסות מקלדת, IME, מקשי Option ב-macOS ואירועי keyup שאבדו.",
+ "tldr_en": "TanStack Hotkeys 1.0 is a type-safe hotkeys library for the web that handles keyboard layouts, IME input, overlays and accessibility edge cases so developers do not have to.",
+ "bullets_he": [
+  "הבחירה בין event.key ל-event.code היא פשרה: לפי הכותב, שימוש באחד מהם בלבד שובר פריסות שונות",
+  "מטפלים במצבים שקל לפספס: הקלדה ב-IME, דיאלוגים פתוחים, Escape ומקשי Option ב-macOS",
+  "קיצור יכול להיות מקש בודד, שילוב או רצף מקשים, ואותו API תומך בכולם",
+  "הכותב ממליץ לא לכתוב מאזיני keydown ידניים, כי מטפלים בהם רק חלק מהמקרים",
+  "הגרסה 1.0 מסמנת שה-API יציב"
+ ],
+ "bullets_en": [
+  "Choosing between event.key and event.code is a trade-off: relying on either alone breaks some layouts",
+  "The library covers easy-to-miss cases such as IME composition, open dialogs, Escape handling and macOS Option keys",
+  "A shortcut can be a single chord or a sequence, and the same API accepts both",
+  "The author argues hand-rolled keydown listeners usually miss most of these cases",
+  "Version 1.0 marks the API as stable"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של הפוסט על TanStack Hotkeys 1.0",
+ "hero_caption_en": "Title image for the TanStack Hotkeys 1.0 post",
+ "status": "ok"
+}

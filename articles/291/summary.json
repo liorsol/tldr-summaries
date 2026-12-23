@@ -1,0 +1,35 @@
+{
+ "id": "291",
+ "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+ "source_url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+ "site": "discord.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "9 min",
+ "tags": [
+  "infra",
+  "web"
+ ],
+ "tldr_he": "Discord מסווג כל בקשה לפי \"feature group\" ו-tier (S, A, B, C, E), ובונה circuit breakers מודעים ל-tier שמפילים קודם את התעבורה הנמוכה, כדי ששירותים קריטיים כמו הודעות ושיחות ימשיכו לעבוד בזמן תקלות. המערכת מטפלת ביותר מ-400 מיליארד RPCs מוגנים ביום, וחוסמת אוטומטית בממוצע כ-4 מיליון בקשות ביום.",
+ "tldr_en": "Discord tags every request with a feature group and tier (S, A, B, C, E) and uses tier-aware circuit breakers that shed the lowest tiers first, so critical features like messages and calls keep working during incidents. The system handles over 400 billion guarded RPCs per day and automatically blocks about 4 million requests daily.",
+ "bullets_he": [
+  "כל אחד מיותר מ-1,700 endpoints ו-700 tasks סווג ל-feature group, וכל feature group מקבל tier אחד.",
+  "ה-circuit breaker מודע ל-tier: חסימת E קודם, אחר כך C ואז B, וחסימת tier חוסמת גם את כל הרמות שמתחתיו.",
+  "הקונפיגורציה של ה-breakers נשמרת ב-protobuf ב-etcd, וכל שירות מריץ את השרשרת מקומית בלי מערכת מרכזית.",
+  "בממוצע נחסמות כ-4 מיליון בקשות ביום, מתוכן כ-57% מתעבורת tier E.",
+  "ב-\"squeeze test\" הבעיה הייתה שהשירות לא נכשל אלא הואט; לכן נוספו סף זמן תגובה לכל endpoint.",
+  "Manual breakers שימשו כ-20 פעמים ב-10 תקלות מאז מאי, כאשר ניתן לחסום tier, method או feature group ספציפי."
+ ],
+ "bullets_en": [
+  "Over 1,700 endpoints and 700 tasks are mapped to a feature group, and each feature group gets one tier.",
+  "The circuit breaker is tier-aware: it blocks E first, then C, then B, and blocking a tier also blocks every tier below it.",
+  "Breaker config lives in a protobuf stored in etcd, and each service runs the breaker chain locally with no central system.",
+  "On average about 4 million requests are auto-blocked per day, around 57% of them tier E.",
+  "The squeeze test showed slow responses weren't caught as failures, so acceptable duration thresholds were added to every endpoint.",
+  "Manual breakers were used about 20 times across roughly 10 incidents since May, and can target a whole tier, a method, or one feature group's calls."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

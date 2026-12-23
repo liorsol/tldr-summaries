@@ -1,0 +1,33 @@
+{
+ "id": "069",
+ "title": "Go Contributions in the LLM Era",
+ "source_url": "https://go.dev/blog/llm-era",
+ "site": "go.dev",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "lang",
+  "ai"
+ ],
+ "tldr_he": "צוות Go מחמיר את מדיניות התרומות בעקבות גל של שינויים שנוצרו ב-LLM: התורמים חייבים לבצע סקירה עצמית ולהבין כל שורה, והאחריות נשארת אצל בני אדם.",
+ "tldr_en": "The Go team is tightening its contribution policy after a flood of LLM-generated changes, requiring contributors to self-review and fully understand their work, with accountability kept with humans.",
+ "bullets_he": [
+  "מספר ה-CLs לפרויקט הוכפל כמעט ברבעון האחרון לעומת התקופה המקבילה אשתקד, והקצב מואץ",
+  "תרומות 'מזדמנות' שילשו את עצמן, אבל שיעור הקליטה שלהן ירד לכ-30%",
+  "הבעיה המרכזית: בדיקה של התרומה חשובה יותר מיצירתה, כי כל אחד יכול כיום לייצר קוד סביר בלי הבנה של הפרויקט",
+  "הדרישות: בדיקה עצמית לפני הגשה, הבנה של כל שינוי, תיאור CL תמציתי שנכתב ביד, ואין לרשום כלי AI כמחבר",
+  "מתחזקים רשאים לסגור תרומות שלא עומדות בכללים, ומשתמשים שחוזרים על הפרה עלולים להיחסם"
+ ],
+ "bullets_en": [
+  "Total CLs have more than doubled over the past three months versus the same period last year, and the rate is accelerating",
+  "Casual contributions tripled, but their landing rate halved to about 30%",
+  "The core issue is that judging whether a contribution is worthwhile now matters more than producing one",
+  "Requirements: self-review before submitting, understanding every changed line, a concise hand-written CL summary, and no AI tools listed as co-authors",
+  "Maintainers may close non-compliant contributions unreviewed, and repeat violators may be banned"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "הלוגו של הגופר של Go",
+ "hero_caption_en": "The Go gopher logo",
+ "status": "ok"
+}

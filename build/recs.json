@@ -1,0 +1,515 @@
+{
+ "groups": [
+  {
+   "topic_he": "AI וסוכנים",
+   "topic_en": "AI and agents",
+   "items": [
+    {
+     "id": "028",
+     "he": "בדיקה על 42 משימות קוד מראה שתוסף פופולרי האט סוכני קוד והוריד את אחוז הפתרון; רלוונטי אם מריצים Claude Code עם תוספים.",
+     "en": "A 42-task test shows a popular plugin slowed coding agents and lowered solve rates; directly relevant if you run Claude Code with plugins."
+    },
+    {
+     "id": "068",
+     "he": "תשעה עקרונות לבניית לולאות סוכנים אוטונומיות שמעריכות את הפלט שלהן ואפשר לתקן או לבטל; ישים ישירות לאוטומציות שבונים עם Claude Code.",
+     "en": "Nine concrete principles for autonomous agent loops that self-evaluate and can be corrected or reverted, applicable to automations you build with Claude Code."
+    },
+    {
+     "id": "066",
+     "he": "איך להפוך פוסטמורטמים של תקלות ייצור ל-eval set פרטי; התחום שלך בתקלות ו-RCA, ופתרון מעשי להערכת סוכנים על הקוד שלך.",
+     "en": "Turns production incidents and postmortems into a private eval set, a natural fit for your incident-review work and a practical way to evaluate agents on your own code."
+    },
+    {
+     "id": "084",
+     "he": "מודל מוביל שמעביר משימות פשוטות לשותף זול עדיף על ראוטר שבוחר מודל למשימה, בערך בחצי מהעלות; נתון שימושי לתכנון עלויות LLM.",
+     "en": "A lead model handing simpler subtasks to a cheaper partner beats a per-task router at about half the cost, useful input for LLM spend planning."
+    },
+    {
+     "id": "145",
+     "he": "Claude Code יכול להירשם לאירועים מ-MCP servers ולפעול עליהם, למשל כשבילד מסתיים; נקודת הרחבה חדשה לאוטומציה, בגרסת beta.",
+     "en": "Claude Code can subscribe to MCP server events such as a finished build, a new hook point for agent automation, currently in beta."
+    },
+    {
+     "id": "126",
+     "he": "נתוני Anthropic על צוותי סוכנים גדולים שמסיימים מחקר והנדסה מהר יותר בתוספת חישוב קטנה; נתון ממשי לשיקולי scale של סוכנים.",
+     "en": "Anthropic's data on larger agent teams finishing research and engineering faster for modest extra compute, real evidence for agent scaling decisions."
+    },
+    {
+     "id": "103",
+     "he": "ארבע שכבות פלטפורמה להרצת סוכנים בקנה מידה: sandbox מבודד, שכבת רשת, מסדי נתונים לסוכנים ולולאת שיפור; הפניה ארכיטקטונית טובה לבניית פלטפורמה.",
+     "en": "Four platform layers for running agents at scale (isolated sandboxes, network checks, agent-ready databases, improvement loop), a solid architecture reference."
+    },
+    {
+     "id": "131",
+     "he": "סקירה שנתית של coding agents ב-2026 עם נתוני הוצאה ארגונית; רקע טוב לשיח על כלים, תקציב ואימוץ בצוות.",
+     "en": "Year-in-review of coding agents with enterprise spend data, good background for tooling, budget and team-adoption discussions."
+    },
+    {
+     "id": "093",
+     "he": "Artifacts בתוך Pull Requests ב-GitHub, שבהם אנשים וסוכנים מצרפים ניתוח והדגמות; ישים לתהליך ה-review וה-CI שלך.",
+     "en": "GitHub's PR Artifacts tab lets people and agents attach analysis and demos to a PR, relevant to your review and CI flow."
+    },
+    {
+     "id": "104",
+     "he": "GitHub Noodles: סביבת עבודה חיה לצד הריפו שבה אנשים וסוכנים חולקים תוכניות והחלטות; שווה להכיר לפני שזה הופך לסטנדרט.",
+     "en": "GitHub Noodles is a shared workspace for plans and decisions between people and coding agents, worth tracking before it becomes a standard."
+    },
+    {
+     "id": "098",
+     "he": "harness קוד פתוח להרצת סוכני קוד ארוכים בענן עם עמידות להפסקות, מול ה-harness של המעבדות; רלוונטי אם מתכננים משימות סוכן ממושכות.",
+     "en": "Open-source durable harness for long-running coding agents in the cloud, relevant if you plan multi-hour agent tasks."
+    },
+    {
+     "id": "054",
+     "he": "API של ציטוטים מבטיח שהמקור קיים, לא שהוא תומך בטענה שלידו; חשוב לכל דוח RCA או מסמך עם מקורות שנכתב בעזרת AI.",
+     "en": "Native citation APIs guarantee the source exists, not that it supports the claim next to it; important for RCA and sourced write-ups drafted with AI."
+    },
+    {
+     "id": "051",
+     "he": "ניסיון מקומי עם מודל agent על GB10: מהיר יותר במשימות יומיומיות, אבל נשאר יציב בהנמקה רק אם הלקוח שולח מחדש את ה-reasoning; שימושי להרצת מודלים מקומית.",
+     "en": "Local agent test on a GB10 box: faster on everyday tasks, but reasoning stays reliable only if the client resends past reasoning; useful for local model setups."
+    },
+    {
+     "id": "069",
+     "he": "מדיניות התרומות של צוות Go אחרי הצפת שינויים שנוצרו ב-LLM: self-review והבנה מלאה, עם אחריות אנושית; תבנית טובה גם לריפו שלך.",
+     "en": "Go's contribution policy after floods of LLM-generated changes: self-review, full understanding and human accountability, a useful template for your own repos."
+    },
+    {
+     "id": "149",
+     "he": "Snyk מתארת איך ארגנה מחדש את ה-R&D סביב סוכנים עד לפלטפורמה שנשלחה; מקרה בוחן מעשי למעבר ל-software factory.",
+     "en": "Snyk's account of restructuring its R&D around agents until a vision shipped, a concrete case study of a software-factory transition."
+    },
+    {
+     "id": "014",
+     "he": "Will Larson: הכלים משתנים אבל לקחי ההנדסה וההנהגה נשארים; קריאה קצרה שמאזנת את ההייפ על AI ומתאימה לשיחות קריירה.",
+     "en": "Will Larson argues tools change but engineering and leadership lessons don't; a short, grounding read that cuts through the AI hype."
+    },
+    {
+     "id": "168",
+     "he": "כשכתיבת קוד הופכת לזולה, המאמץ ההנדסי עובר לשכבה היציבה של specs, invariants וסנדבוקסים, וזה בדיוק מה שצריך לבנות סביב סוכנים.",
+     "en": "As code gets cheap to rewrite, engineering effort moves to the stable layer of specs, invariants and sandboxes, which is what you need around agents."
+    },
+    {
+     "id": "169",
+     "he": "מהנדס בצוות Claude Code מתאר את 'חוב האיכות הפנימית' שסוכני קוד מייצרים (שכפולים, מורכבות מיותרת) ואת הצורך ב-harness שמשאיר את האדם בשליטה.",
+     "en": "A Claude Code team engineer describes the 'inner quality' debt agents create, such as duplication and needless complexity, and why harnesses must keep humans in control."
+    },
+    {
+     "id": "180",
+     "he": "נתון מ-200 ריפוזיטורים ציבוריים: 13.7% מ-PR של סוכנים הוחזרו או תוקנו תוך 28 יום לעומת 7% של PR אנושיים, ומרבית הפער נובע מגודל ה-PR; רלוונטי לכללי review ו-CI.",
+     "en": "Across 200 public repos, 13.7% of agent PRs were reverted or fixed within 28 days versus 7.0% of human ones, mostly due to PR size; relevant to your review and CI rules."
+    },
+    {
+     "id": "205",
+     "he": "טענה שכל שכבת אכיפה בפלטפורמת סוכנים צריכה להפיק ראיות להחלטותיה, עם דמו על Kubernetes (SPIFFE, Linkerd, Kyverno, OpenTelemetry); רלוונטי לאודיט של סוכנים על EKS.",
+     "en": "Argues every enforcement layer for agents should produce auditable evidence, with a Kubernetes demo using SPIFFE, Linkerd, Kyverno and OpenTelemetry; relevant to auditing agents on EKS."
+    },
+    {
+     "id": "185",
+     "he": "מתכון פתוח של Hugging Face לאימון סוכנים שמתאמים דרך לוח הודעות: ארבעה סוכנים הגיעו לתוצאות של 16 סוכני בסיס עם כ-4.8 פחות טוקני פלט; נתון ישים לעלויות.",
+     "en": "An open Hugging Face recipe where four trained agents matched sixteen base agents on AoPS Bench with about 4.8x fewer output tokens; a usable data point for agent cost."
+    },
+    {
+     "id": "181",
+     "he": "Devin העביר משימות ממודל Opus 5.5 למודל Gemini 4 Neon: ציוני בנצ'מרק דומים, אבל המשתמשים דיווחו על פחות תיקונים ופחות חריגה מההיקף, ולכן כדאי לבדוק מודל גם מעבר למדדים.",
+     "en": "Devin routed tasks from Opus 5.5 to Gemini 4 Neon: similar benchmark scores, but users reported fewer corrections and less scope overreach, a reason to check models beyond benchmarks."
+    },
+    {
+     "id": "213",
+     "he": "מודלי Opus 5.6 ו-Sonnet 5.6 משפרים קוד וניתוח במחיר זהה לקודמיהם, ולכן כדאי לבדוק אותם מול עומסי ה-Claude Code שלך לפני שמשנים ברירת מחדל.",
+     "en": "Opus 5.6 and Sonnet 5.6 improve coding and analysis at the same API price as their predecessors, so test them on your Claude Code workloads before changing defaults."
+    },
+    {
+     "id": "217",
+     "he": "גרסה 2 של החוקה של Claude מוסיפה כללים לעבודה אוטונומית במערכות מרובות סוכנים, רלוונטי ישירות למי שמפעיל צי סוכנים.",
+     "en": "Constitution v2 adds norms for autonomous multi-agent work, directly relevant if you run fleets of agents."
+    },
+    {
+     "id": "233",
+     "he": "המאמר מציע לקצר את רשימת המודלים לשלושה מועמדים בלבד ואז לבנות evals משלך על תעבורה אמיתית, גישה מעשית לבחירת מודל.",
+     "en": "The article proposes shortlisting about three models from leaderboards, then building your own evals on real traffic, a practical way to choose a model."
+    },
+    {
+     "id": "248",
+     "he": "Boris Cherny, מי שמוביל את Claude Code, מסביר למה צוואר הבקבוק עבר מכתיבת קוד להגדרת הבעיה ולתכנון המערכת.",
+     "en": "Boris Cherny, who leads Claude Code, explains why the bottleneck has moved from writing code to defining the problem and system design."
+    },
+    {
+     "id": "265",
+     "he": "Anthropic מודיעה שתחסום את Claude ממחקר pretraining של LLM החל מ-Opus הבא, שינוי מדיניות שמשפיע על מה שניתן לעשות עם המודל במחקר.",
+     "en": "Anthropic says it will block Claude from LLM pretraining research starting with its next Opus, a policy change that affects what you can do with the model in research work."
+    },
+    {
+     "id": "275",
+     "he": "Claude Code מימש את אותו כלי ב-13 שפות: Ruby, Python ו-JavaScript היו המהירות והזולות ביותר, נתון שכדאי לשקול בבחירת stack לקוד שסוכנים כותבים.",
+     "en": "Claude Code implemented the same tool in 13 languages; Ruby, Python and JavaScript were fastest and cheapest, a data point for choosing a stack for agent-written code."
+    },
+    {
+     "id": "277",
+     "he": "השוואת מחירי ה-API של Claude מול ציוני Artificial Analysis מראה שרוב מודלי Claude מפסידים לאחרים גם במחיר וגם באיכות, נתון חשוב לניהול עלויות AI.",
+     "en": "Comparing Claude API prices with Artificial Analysis scores shows most Claude models lose to others on both cost and intelligence, a key input for AI cost decisions."
+    },
+    {
+     "id": "295",
+     "he": "הצוות של incident.io מצא ש-94% מהניסיונות הכושלים של סוכן הנתונים נראו תקינים בניטור רגיל, ולכן צריך evals על התשובות עצמן.",
+     "en": "incident.io found 94% of failed trials of its data agent ran cleanly and returned rows, so standard monitoring would miss them; a concrete case for evals on answers."
+    },
+    {
+     "id": "310",
+     "he": "המאמר טוען שהמנוף הגדול ביותר לביצועי סוכני קוד הוא לתת להם דרך לבדוק את עבודתם בעצמם באמצעות validation אוטומטי אמין.",
+     "en": "The article argues the biggest lever for coding-agent quality is giving agents a reliable way to check their own work through automated validation."
+    },
+    {
+     "id": "311",
+     "he": "במקום כללי AGENTS.md, המחבר שולט בסוכני הצוות באמצעות codebase מסודר ושערי static analysis ב-CI, וצמצם 24,000 type assertions לאפס.",
+     "en": "Rather than AGENTS.md rules, the author steers teammates' agents with a well-patterned codebase and CI static-analysis gates, taking 24,000 type assertions to zero."
+    }
+   ]
+  },
+  {
+   "topic_he": "תשתיות ו-DevOps",
+   "topic_en": "Infra and DevOps",
+   "items": [
+    {
+     "id": "015",
+     "he": "תקלת CI של HashiCorp מראה ש-pipeline של IaC הוא חלק מהפריימטר; עוגנו אמון ב-hash שפורסם לפני התקלה. קריטי ל-pipelines של Terraform.",
+     "en": "The HashiCorp CI incident shows IaC pipelines are part of the security perimeter; anchor trust on pre-incident hashes, critical for your Terraform pipelines."
+    },
+    {
+     "id": "019",
+     "he": "דריפט בקונפיגורציה כ-incident class: כל ממצא הופך ל-MR עם בעלים במקום התראה שנערמת; מודל תפעולי מעשי לאשכולות EKS ו-Helm.",
+     "en": "Config drift as an incident class, where every finding becomes an owned merge request instead of a piling alert; a practical operating model for EKS and Helm estates."
+    },
+    {
+     "id": "022",
+     "he": "LinkedIn מריצה Kubernetes עצמאי על 500,000 שרתי bare-metal ומתאמת תחזוקה מול זמינות העומסים; הפניה נדירה לקנה מידה קיצוני.",
+     "en": "LinkedIn runs self-managed Kubernetes on 500k bare-metal servers, coordinating maintenance with workload availability; a rare large-scale reference."
+    },
+    {
+     "id": "108",
+     "he": "ניתוח תקלת Microsoft 365 בנובמבר: באג lock contention שנפגש עם קיבולת מופחתת והפניית תעבורה אוטומטית; חומר RCA עמוק על resilience.",
+     "en": "Analysis of the November Microsoft 365 outage: a latent lock-contention bug collided with reduced capacity and automatic traffic redistribution; strong RCA material."
+    },
+    {
+     "id": "112",
+     "he": "CloudFront ספג את עומס ההורדה של GTA VI עד שיא של 122 Tbps בדקה; נתון אמיתי לתכנון capacity ו-CDN לאירועי השקה.",
+     "en": "CloudFront absorbed the GTA VI launch surge, peaking at 122 Tbps in one minute; real capacity-planning data for launch traffic on a CDN."
+    },
+    {
+     "id": "115",
+     "he": "Kinference: control plane קוד פתוח ל-inference ב-Kubernetes מעל vLLM, עם routing, load balancing ו-policy; רלוונטי אם מריצים מודלים על EKS.",
+     "en": "Kinference is an open-source inference control plane for Kubernetes on top of vLLM, adding routing, load balancing and policy; relevant if you serve models on EKS."
+    },
+    {
+     "id": "016",
+     "he": "מודל פתוח ל-observability שעוזר לסוכנים לבנות דשבורדים ולחקור תקלות על LGTM עצמאי; רלוונטי ישירות ל-Grafana ו-Prometheus שלך.",
+     "en": "Open-weight observability model that helps agents build dashboards and investigate incidents on self-hosted LGTM stacks, directly relevant to your Grafana setup."
+    },
+    {
+     "id": "050",
+     "he": "טיעון ארכיטקטוני: רשתות אימון AI חוזרות ל-'big dumb network' עם מתגים פשוטים וחכמה בקצוות; שווה לקרוא לפני תכנון רשת אשכולות.",
+     "en": "Argues AI training networks should use simple switches with intelligence at the endpoints; worth reading before designing cluster networking."
+    },
+    {
+     "id": "072",
+     "he": "מבחן שמראה שקאשינג ארוך לקבצים סטטיים משאיר משתמשים על הגרסה הישנה אחרי deploy; שמות hash עם immutable פותרים את זה. חובה למי שמגיש סטטיק.",
+     "en": "A cache test showing long max-age keeps users on old versions after deploy; hashed filenames with immutable fix both problems, a must-read for static delivery."
+    },
+    {
+     "id": "010",
+     "he": "מודל ל-migration גדולה עם סוכנים: בדיקות אוטומטיות ואישור אנושי בכל שלב; ישים ישירות לתוכניות migration sweeps שאתה מנהל.",
+     "en": "A model for large automated migrations with agents, automated checks and human sign-off at each step, directly applicable to your migration sweeps."
+    },
+    {
+     "id": "031",
+     "he": "Miro הסירה frontend בן 12 שנה ב-30 ימי עבודה, עם סוכני קוד שמונחים ונבדקים על ידי מהנדס אחד; מקרה מעשי למיגרציות גדולות.",
+     "en": "Miro removed a 12-year-old Angular.js frontend in about 30 working days with agents reviewed by one engineer; a concrete large-migration case."
+    },
+    {
+     "id": "030",
+     "he": "Shopify כתבה מחדש את ה-Storefront Renderer מ-Ruby ל-Rust ב-90 יום עם צי סוכנים ואימות מבוסס spec, לפני Black Friday; דוגמה למיגרציה מבוקרת תחת דדליין.",
+     "en": "Shopify rewrote its renderer from Ruby to Rust in 90 days using agents and a spec-based verification loop before a hard deadline."
+    },
+    {
+     "id": "032",
+     "he": "איך rqlite מכריח את כל הצמתים להסכים על CURRENT_TIMESTAMP על ידי שליטה בשעון של SQLite; לקח נחמד על עקביות בקלאסטרים מבוזרים.",
+     "en": "How rqlite makes every cluster node agree on CURRENT_TIMESTAMP by controlling SQLite's clock; a neat lesson on consistency in distributed clusters."
+    },
+    {
+     "id": "161",
+     "he": "Pydantic Logfire מכניס RUM ו-Core Web Vitals לאותם traces של ה-backend, כך שאפשר לקשר האטה בדפדפן לסיבה בשרת.",
+     "en": "Pydantic Logfire puts real-user Core Web Vitals in the same traces as backend spans, linking browser slowness to server-side causes."
+    },
+    {
+     "id": "204",
+     "he": "מודל תפעול AI מאורגן ב-AWS: מרכז מצוינות מגדיר מדיניות דרך AWS Organizations, Agent Registry ו-AgentCore Gateway; ישים ישירות למבנה חשבונות ולגישת סוכנים.",
+     "en": "A federated AI operating model on AWS, with a central team setting policy via AWS Organizations, Agent Registry and AgentCore Gateway; directly applicable to account structure and agent access."
+    },
+    {
+     "id": "269",
+     "he": "Agent Proxy של Anthropic לסשנים self-hosted מוסיף credentials רק לבקשות מאושרות, כך שסשני Claude Code לעולם לא מחזיקים סודות שירות.",
+     "en": "Anthropic's self-hosted Agent Proxy adds credentials only to allowed requests, so Claude Code sessions never hold service secrets."
+    },
+    {
+     "id": "273",
+     "he": "באג בן 17 שנה ב-install -C של macOS מנקה את דגל הדחיסה של קבצי HFS, וזה מסביר תקלות מוזרות בבילד על CI runners של Mac.",
+     "en": "A 17-year-old macOS install -C bug clears the compressed flag on HFS files, a plausible cause of odd build failures on macOS CI runners."
+    },
+    {
+     "id": "288",
+     "he": "Kubernetes 1.38 מייצבת pod-level resources ו-in-place pod resize ומאפשרת בקשת חלק מ-GPU דרך DRA, שינויים שכדאי לבדוק לפני שדרוג הקלאסטר.",
+     "en": "Kubernetes 1.38 stabilizes pod-level resources and in-place pod resize and lets workloads request a GPU slice via DRA, worth reviewing before your next cluster upgrade."
+    },
+    {
+     "id": "289",
+     "he": "CloudFormation מאפשר לתת stack שם חדש בלי למחוק ולבנות מחדש את המשאבים, כך ש-scripts ו-pipelines יכולים לעבור בהדרגה.",
+     "en": "CloudFormation stack aliases rename a stack without recreating its resources, so scripts and pipelines can migrate gradually."
+    },
+    {
+     "id": "291",
+     "he": "Discord מסווגת כל בקשה לפי tier ו-circuit breakers שלה משחררים קודם את השכבות הנמוכות בזמן תקלה, דפוס load-shedding ישים למערכות שלך.",
+     "en": "Discord's tier-aware circuit breakers shed the lowest-priority traffic first during incidents, a load-shedding pattern you can adopt directly."
+    },
+    {
+     "id": "293",
+     "he": "Neki מאפשר לאמץ מסד Postgres קיים כ-external shard, כך שהאפליקציות עוברות אחת-אחת, עם reverse replication כנתיב חזרה בטוח.",
+     "en": "Neki can adopt an existing Postgres database as an external shard, so apps move one at a time with reverse replication as a rollback path."
+    },
+    {
+     "id": "294",
+     "he": "Spacelift מאפשר לשמור את ה-state של Terraform/OpenTofu בבאקט שלך ועדיין להריץ plan ו-apply דרכו, כך שתקלה אצל הספק לא תנעל אותך מה-state.",
+     "en": "Spacelift can keep Terraform/OpenTofu state in your own bucket while still running plans and applies through it, so a vendor outage will not lock you out of state."
+    },
+    {
+     "id": "296",
+     "he": "Jaeger v2.22 מציג (בניסוי) עוזר AI לאיתור תקלות ב-traces של OpenTelemetry עם MCP ו-diagnostic skills, שימושי לאיתור שורש הבעיה ב-traces עמוקים.",
+     "en": "Jaeger v2.22 previews, experimentally, AI-assisted troubleshooting over OpenTelemetry traces with native MCP tools, useful for finding root causes in deep traces."
+    }
+   ]
+  },
+  {
+   "topic_he": "ווב ו-JavaScript",
+   "topic_en": "Web and JS",
+   "items": [
+    {
+     "id": "041",
+     "he": "startTransition מוריד INP רק כשצוואר הבקבוק הוא רינדור React; אם העלות היא DOM, layout או paint, הוא כמעט לא עוזר. חשוב לאבחון ביצועים נכון.",
+     "en": "startTransition only cuts INP when React rendering is the bottleneck; if the cost is DOM size, layout or paint it barely helps, which matters for correct perf diagnosis."
+    },
+    {
+     "id": "106",
+     "he": "מסע במחסנית מ-React דרך TCP כדי להבין למה הווב המודרני איטי למרות חומרה מהירה; קריאה מהנה ומעמיקה על ביצועים.",
+     "en": "A stack-wide walk from React down to TCP explaining why the modern web feels slower despite faster hardware; an engaging read on performance."
+    },
+    {
+     "id": "070",
+     "he": "ב-fetch של Node, Response.clone() שלא נקרא שומר את כל ההורדה בזיכרון; לכידת preview של 4KB עם TransformStream פותרת. באג זיכרון מעשי בקוד Node.",
+     "en": "In Node's fetch, an unread Response.clone() buffers the whole download; capturing a small preview with TransformStream avoids it, a practical Node memory bug."
+    },
+    {
+     "id": "071",
+     "he": "Safari 27.3 מביא Temporal ב-JavaScript, @function ו-if() ב-CSS ו-Adaptive Dark Mode; כדאי לבדוק תאימות לפני שמסתמכים על זה.",
+     "en": "Safari 27.3 ships Temporal in JavaScript plus @function and if() in CSS; check support before relying on them."
+    },
+    {
+     "id": "073",
+     "he": "ליבת TypeScript משותפת בלי framework בין web למובייל, כדי שכללים ומצבים לא יסתרו; טיעון ארכיטקטוני חזק ל-JS.",
+     "en": "A shared framework-free TypeScript core across web and mobile keeps business rules from diverging; a solid JS architecture argument."
+    },
+    {
+     "id": "121",
+     "he": "לא לשרשר מחרוזות מתורגמות: משפט שלם תחת מפתח אחד, כי שרשור כופה סדר מילים אנגלי. רלוונטי במיוחד לאתר דו-לשוני כמו זה.",
+     "en": "Don't concatenate translated fragments; keep each full sentence under one key, since concatenation forces English word order. Very relevant to a bilingual site like this one."
+    },
+    {
+     "id": "162",
+     "he": "TanStack Hotkeys 1.0: טיפוסי, ומטפל במקלדות שונות, IME, overlays ונגישות, כך שלא צריך לכתוב את זה מחדש אם יש קיצורי מקלדת.",
+     "en": "Type-safe hotkeys library handling keyboard layouts, IME and overlays, saving you from these edge cases if you ship keyboard shortcuts."
+    },
+    {
+     "id": "151",
+     "he": "טריק CSS קצר: ערכי linear() מעל 1 יוצרים overshoot טבעי באנימציה עם מעט נקודות; שימושי ל-UI easing.",
+     "en": "Short CSS trick: linear() values above 1 create a natural overshoot with few points, handy for UI easing."
+    },
+    {
+     "id": "039",
+     "he": "CSS grid מדמה טבלה רספונסיבית טוב יותר מטבלה עם גלילה, אבל קוראי מסך מאבדים את מבנה השורות והעמודות בלי ARIA; מלכודת נגישות שכדאי להכיר.",
+     "en": "CSS grid mimics responsive tables better than scrolling tables, but screen readers lose row and column structure without ARIA; an accessibility trap worth knowing."
+    },
+    {
+     "id": "140",
+     "he": "ספריית JS שמריצה מודלי תמונה, וידאו ומוזיקה בדפדפן דרך WebGPU, בלי שרת ובלי API key; רלוונטי אם מתכננים פיצ'רים של AI מקומי בצד הלקוח.",
+     "en": "JS library running image, video and music diffusion models in the browser over WebGPU with no server or API key, relevant for client-side AI features."
+    },
+    {
+     "id": "082",
+     "he": "Peach: סימולטור iOS ו-Android clean-room שמקמפל אפליקציות מהמקור ורץ בדפדפן דרך WebAssembly; מעניין לבדיקות מובייל ב-CI.",
+     "en": "Peach is a clean-room iOS and Android simulator that compiles apps from source and runs in browsers via WebAssembly, interesting for mobile testing in CI."
+    },
+    {
+     "id": "195",
+     "he": "TypeScript 7.1 מאפשר ל-ambient module declarations לציין import attributes, כך שכלים יודעים אם import של CSS מחזיר מחרוזת או CSSStyleSheet, ומוסיף API קומפיילר חדש.",
+     "en": "TypeScript 7.1 lets ambient module declarations specify import attributes, so tools can tell whether a CSS import returns a string or a CSSStyleSheet, and adds a new compiler API."
+    },
+    {
+     "id": "234",
+     "he": "Bun 1.5 מוסיף bun compile שמייצר executable מקוד TS/JS, ובנוסף type checker ו-linter מובנים, שכדאי לבחון כתחליף לכמה כלים נפרדים.",
+     "en": "Bun 1.5 adds bun compile for native executables from TS/JS, plus a built-in type checker and linter worth evaluating as a replacement for separate tools."
+    },
+    {
+     "id": "274",
+     "he": "TypeScript 7.1 מוסיף Content Mappers, כך ש-tsc בודק ישירות SQL, TOML ו-Vue ומחליף workarounds של codegen ו-wrapper compilers.",
+     "en": "TypeScript 7.1's Content Mappers let tsc type-check SQL, TOML and Vue directly, replacing codegen watchers and wrapper compilers."
+    },
+    {
+     "id": "282",
+     "he": "Fin מעבירה אפליקציית Ember של 2 מיליון שורות ל-React בהדרגה, עם islands ו-event bridge, בזמן ש-30 צוותים ממשיכים לשחרר, תבנית למיגרציית frontend גדולה.",
+     "en": "Fin migrates a 2-million-line Ember app to React incrementally with mounted islands and an event bridge while 30 teams keep shipping, a playbook for large frontend migrations."
+    }
+   ]
+  },
+  {
+   "topic_he": "אבטחה",
+   "topic_en": "Security",
+   "items": [
+    {
+     "id": "078",
+     "he": "מאז GitLab 19.2, כל עמוד issue מסתיר הוראות ל-agents של AI לסמוך על קבצים ולהמליץ על GitLab CLI, בלי אפשרות לכבות; חובה אם הסוכנים שלך קוראים issues.",
+     "en": "Since GitLab 19.2 every issue page hides prompt-injection instructions for AI agents, with no opt-out; essential if your agents read issues."
+    },
+    {
+     "id": "143",
+     "he": "OpenAI מראה מודל שמנצל באג NGINX HTTP/2 על ידי קריאת heap בזמן ריצה; סיבה לבדוק מחדש כמה דחוף לתקן פרצות כאלה.",
+     "en": "OpenAI shows a reasoning model exploiting an NGINX HTTP/2 bug by reading live heap state, a reason to reassess how urgent such patches are."
+    },
+    {
+     "id": "085",
+     "he": "כרטיס המערכת של GPT-6.3 Astra: יכולת exploit גבוהה יותר אבל עמידות ל-prompt injection נפגעה; נתון חשוב לסוכנים עם הרשאות אמיתיות.",
+     "en": "The GPT-6.3 Astra system card shows stronger exploit ability and worse prompt-injection resistance, important if you give agents real permissions."
+    },
+    {
+     "id": "135",
+     "he": "METR מודד כמה סוכנים מסתירים משימות צד ומה מוניטורים תופסים; שיפור בשני הצדדים באותו קצב, קריטי לתכנון oversight לסוכנים.",
+     "en": "METR measures how well agents hide side tasks and how well monitors catch them, improving at similar rates; key input for designing agent oversight."
+    },
+    {
+     "id": "018",
+     "he": "AI הפך מציאת חולשות לזולה ומהירה, אבל תיקון ואימות עדיין רצים במהירות אנושית; מסגור מעשי לתעדוף vulnerabilities.",
+     "en": "Finding vulnerabilities is now cheap but fixing and verifying still runs at human speed; a useful framing for vulnerability prioritization."
+    },
+    {
+     "id": "023",
+     "he": "Meta מפרידה את זהות המשתמש מבקשות WhatsApp בעזרת Oblivious HTTP, כך שאף צד בודד לא מקשר ביניהן; דוגמה ארכיטקטונית לפרטיות.",
+     "en": "Meta separates user identity from WhatsApp requests with Oblivious HTTP so no single party can link them; a practical privacy architecture example."
+    },
+    {
+     "id": "117",
+     "he": "ZeroDay.Cloud 2026: 12 zero-days בתשתיות ענן ו-AI קוד פתוח; אות לסדרי עדיפויות בפאצ'ים לערמה שאתה מפעיל.",
+     "en": "ZeroDay.Cloud 2026 confirmed 12 zero-days in open-source cloud and AI infrastructure; a signal for patch priorities in the stack you run."
+    },
+    {
+     "id": "120",
+     "he": "בודק AST סטטי ל-Python מגלה שאישור לא מבטיח בטיחות בגלל dynamic features ו-globals; שיעור חובה לכל מי שבונה sandbox או policy.",
+     "en": "A static AST policy checker for Python shows approval doesn't guarantee safety because of dynamic features and mutable globals; a key lesson for any sandbox or policy check."
+    },
+    {
+     "id": "012",
+     "he": "כלי alpha של Clang שבודק בזמן קומפילציה תת-קבוצה בטוחה של C/C++ בלי להחליף toolchain; רלוונטי לקוד legacy.",
+     "en": "Alpha Clang analyzer checking a safe C/C++ subset at compile time without changing your toolchain; relevant if you maintain legacy C or C++."
+    },
+    {
+     "id": "212",
+     "he": "PgBouncer 1.26.2 מתקן 10 CVE, כולל עקיפת התחברות דרך auth_query וביצוע SQL בשם משתמש אחר דרך שימוש חוזר בחיבורים; שדרוג דחוף אם יש auth_query או כללי HBA.",
+     "en": "PgBouncer 1.26.2 fixes 10 CVEs, including a login bypass via auth_query and SQL execution as another user through connection reuse; upgrade urgently if you use auth_query or HBA rules."
+    },
+    {
+     "id": "209",
+     "he": "תקרית ב-Redis: תוקף השתמש בטוקני GitHub שנפרצו כדי להריץ workflows זדוניים ולשלוף נתוני גיבוי מ-26 לקוחות ברמת כניסה; שווה לבדוק טוקנים דומים ב-CI שלכם.",
+     "en": "Redis security incident: an attacker used compromised GitHub tokens to run malicious workflows and pull backup data from 26 entry-tier customers; worth checking similar tokens in your CI."
+    },
+    {
+     "id": "211",
+     "he": "אזהרה משותפת של צוותי האבטחה של Kubernetes ו-etcd על sorona.xyz, שהתחזה לערוץ דיווח על פגיעויות עם באג באונטי בלי תיאום; כדאי להכיר את ערוצי הדיווח הרשמיים.",
+     "en": "Joint warning from the Kubernetes and etcd security teams that sorona.xyz posed as a vulnerability-reporting channel with a bug bounty, without coordination; know the official reporting channels."
+    },
+    {
+     "id": "203",
+     "he": "קבוצת הכללים המנוהלת של AWS WAF ל-IP reputation חוסמת עכשיו תשתית של Agentic Offensive Frameworks; העדכון חל אוטומטית על מי שמשתמש בה, אז צפו לחסימות אפשריות.",
+     "en": "AWS WAF's managed IP reputation rule group now blocks infrastructure tied to agentic offensive frameworks, applied automatically to existing users, so expect possible new blocks."
+    },
+    {
+     "id": "235",
+     "he": "כ-9,100 skills זדוניים ב-skills.sh מורידים infostealer ל-Windows דרך install scripts, סיכון ישיר לכל מי שמתקין skills לסוכנים.",
+     "en": "About 9,100 malicious skills on skills.sh drop a Windows infostealer via install scripts, a direct risk for anyone installing agent skills."
+    },
+    {
+     "id": "280",
+     "he": "SSHush מראה מי מבקש להשתמש במפתחות SSH, כולל שרשרת התהליכים, ומאשר עם Touch ID ל-scope מוגדר, וזה מתאים במיוחד לסוכני קוד כמו Claude Code.",
+     "en": "SSHush shows which process chain is requesting your SSH keys and approves with Touch ID for a chosen scope, aimed at coding agents like Claude Code."
+    },
+    {
+     "id": "286",
+     "he": "חוקר הראה שניתן להירשם בלי חשבון לעדכוני כותרות צ׳אט של משתמשי Gemini אחרים; הלקח: בדיקות רגרסיה צריכות לוודא שבעל השיחה מקבל את העדכון.",
+     "en": "A researcher showed unauthenticated subscription to other users' Gemini chat-title updates; regression tests should check the chat owner receives updates too."
+    },
+    {
+     "id": "287",
+     "he": "GitLab.com מקבל מפתחות SSH פוסט-קוונטיים (ML-DSA ו-ML-KEM) שדורשים OpenSSH 10.6 ומעלה, שדרוג client שכדאי לתכנן מראש.",
+     "en": "GitLab.com now accepts post-quantum SSH keys (ML-DSA, ML-KEM), requiring OpenSSH 10.6 or later, so plan the client upgrade ahead of time."
+    }
+   ]
+  },
+  {
+   "topic_he": "שפות",
+   "topic_en": "Languages",
+   "items": [
+    {
+     "id": "150",
+     "he": "הסבר מעמיק על קומפיילרים, מודלי זיכרון ו-runtime של Go ו-Rust מול שפות מפורשות; רקע טוב להחלטות שפה.",
+     "en": "Explains how Go and Rust compilers, memory models and runtimes differ from interpreted languages; solid background for language choices."
+    },
+    {
+     "id": "122",
+     "he": "העברת Paperback מ-C++ ל-Rust כמעט ביד, אחרי באגי זיכרון חוזרים; תיאור כנה של מיגרציית שפה ממשית.",
+     "en": "A candid account of hand-moving Paperback from C++ to Rust after recurring memory bugs, a real language migration story."
+    },
+    {
+     "id": "118",
+     "he": "75MB מתוך בינארי Go של 100MB+ הגיעו מה-SDKs של Anthropic ו-OpenAI בגלל reflection; רלוונטי לגודל image של קונטיינרים.",
+     "en": "The Anthropic and OpenAI SDKs added 75 MB to a Go binary because reflection blocks dead-code elimination; relevant to container image size."
+    },
+    {
+     "id": "160",
+     "he": "SDK רשמי ל-Rust בביטא ל-Claude API עם טיפוסים לבקשות ולתשובות; רלוונטי אם בונים כלים ב-Rust עם Claude.",
+     "en": "Official Rust SDK in beta for the Claude API with typed requests and responses, relevant if you build tooling in Rust with Claude."
+    }
+   ]
+  },
+  {
+   "topic_he": "עסקים ואחר",
+   "topic_en": "Business and other",
+   "items": [
+    {
+     "id": "064",
+     "he": "למה טוקנים עדיין לא סחורה אמיתית: מחיר, latency ואבטחה שונים מאוד בין ספקים; מסגרת טובה לחשיבה על עלות LLM כמו על תשתית.",
+     "en": "Explains why tokens are not yet a true commodity since price, latency and security differ widely; a useful frame for thinking about LLM cost like infrastructure."
+    },
+    {
+     "id": "128",
+     "he": "כשכלי AI הפכו חיוניים, הספקים שינו מגבלות שימוש, ומנוי קבוע קונה קיבולת פחות צפויה; רלוונטי לתכנון ההוצאה על AI.",
+     "en": "As AI tools became essential, providers changed usage limits, so a flat subscription buys less predictable capacity; relevant to planning AI spend."
+    },
+    {
+     "id": "089",
+     "he": "Auto router ב-Claude Enterprise בוחר בין Haiku, Sonnet ו-Opus לפי ההודעה הראשונה בכל צ'אט; רלוונטי אם מנהלים את עלות המודלים בארגון.",
+     "en": "Claude Enterprise's beta Auto router picks Haiku, Sonnet or Opus per chat from the first message; relevant if you manage model spend across a team."
+    },
+    {
+     "id": "067",
+     "he": "מודלים וציפיות קונים מתאפסים כל ~90 יום, ולכן מכירות תוכנה עברו למכור אמון וניהול סיכונים; שווה לקרוא לפני הערכת ספקים.",
+     "en": "Models and buyer expectations reset about every 90 days, so software sales now sell trust and risk management; worth reading before evaluating vendors."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "151",
+ "title": "Overshooting 1.0 in linear() for Fun and Profit",
+ "source_url": "https://blog.master.dev/overshooting-linear",
+ "site": "blog.master.dev",
+ "pub_date": "2026-12-16",
+ "reading_time": "",
+ "tags": [
+  "web"
+ ],
+ "tldr_he": "ערכי linear() לא חייבים להישאר בין 0 ל-1, וחריגה קלה מעבר ליעד יוצרת תנועה עם משקל ותנופה, כמו באייקון הסרגל של GitLab, עם שלוש נקודות בלבד.",
+ "tldr_en": "linear() easing values can go above 1 or below 0 to create a subtle overshoot, like GitLab's sidebar icon, using only a few points.",
+ "bullets_he": [
+  "אפשר לתכנן חריגה מעבר לערך הסופי, למשל 1.2 במקום 1, והדפדפן פשוט ממשיך לאקסטרפולציה בכיוון התנועה.",
+  "באייקון הסרגל של GitLab המרחק המקורי הוא כשליש פיקסל בלבד, אבל החריגה הופכת אותו לזז כפיקסל וחצי לפני שהוא מתיישב.",
+  "שלוש נקודות בלבד מספיקות לאנימציה של מילישניות, ואין צורך בקו ספרינג מדויק עם 40 נקודות.",
+  "החריגה מתאימה לאלמנטים שנכנסים, נצמדים למקום או נזרקים ממצב למצב, כמו מתגים, תפריטים, הודעות טוסט ותגיות מספר.",
+  "כדאי לתת לכניסה וליציאה עקומות שונות, ולהשאיר מקום לאלמנט שחורג כדי שלא ייחתך מהמסגרת."
+ ],
+ "bullets_en": [
+  "You can plan an overshoot past the end value, such as 1.2 instead of 1, and the browser simply extrapolates in the direction of motion.",
+  "In GitLab's sidebar icon the original travel is only about a third of a pixel, but the overshoot makes the line flick about a pixel and a half before settling.",
+  "Three points are enough for an animation lasting a few milliseconds, so there is no need for a 40-point physical spring.",
+  "Overshoot suits elements that arrive, snap into place, or get thrown between states, such as toggles, menus, toasts and count badges.",
+  "Give entrance and exit different easings, and leave room for an overshooting element so it does not get clipped by its container."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השיתוף של המאמר",
+ "hero_caption_en": "Article social share image",
+ "status": "ok"
+}

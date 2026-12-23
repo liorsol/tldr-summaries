@@ -1,0 +1,33 @@
+{
+ "id": "076",
+ "title": "Astryx Design System",
+ "source_url": "https://astryx.atmeta.com",
+ "site": "astryx.atmeta.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "web",
+  "devtools"
+ ],
+ "tldr_he": "Astryx היא מערכת עיצוב קוד פתוח לגמרי, ניתנת להתאמה מלאה ומיועדת למפתחים וגם לסוכני AI, עם מעל 200 רכיבי React.",
+ "tldr_en": "Astryx is a fully customizable open-source React design system built to be used by developers and AI agents alone.",
+ "bullets_he": [
+  "מעל 200 רכיבי React נגישים, עם מצב כהה וסגנון גמיש; הגרסה כרגע בבטא ובנויה על React 19 ומעלה ו-StyleX.",
+  "ערכות נושא ניתנות להתאמה למותג בלי להתחיל מאפס.",
+  "כלי שורת פקודה ו-MCP מאפשרים לסוכן לפתוח פרויקט, לדפדף בתבניות וליצור ערכות נושא.",
+  "תבניות מוכנות לדפים נפוצים, שאפשר לחבר אליהם תוכן במהירות.",
+  "לפי האתר, מעל 13,000 אפליקציות ב-Meta משתמשות במערכת."
+ ],
+ "bullets_en": [
+  "Over 200 accessible React components with built-in dark mode and flexible styling; currently in Beta, built on React 19+ and StyleX.",
+  "Themes can be tailored to a brand without starting from scratch.",
+  "A CLI and MCP let agents scaffold projects, browse templates and generate themes.",
+  "Ready-to-use templates for common pages; plug in your content.",
+  "The site states over 13,000 apps inside Meta use it."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "Astryx — מערכת עיצוב קוד פתוח של Meta",
+ "hero_caption_en": "Astryx — an open source design system by Meta",
+ "status": "not an article: product site (design system landing page)"
+}

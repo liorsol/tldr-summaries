@@ -1,0 +1,36 @@
+{
+ "id": "192",
+ "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+ "source_url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+ "site": "blog.cloudflare.com",
+ "pub_date": "2026-12-16",
+ "reading_time": "13 min",
+ "tags": [
+  "ai",
+  "web",
+  "infra"
+ ],
+ "tldr_he": "Cloudflare מדדה בקשה אחר בקשה ש-32% מהבקשות של crawlers מזוהים (נובמבר 2026) מבקשות תוכן שהבוט כבר יש לו: לולאות, קבצים ודפים שלא השתנו, וכתובות שכבר סומנו כנעלמות, חסומות או מועברות. הבעיה הקשה ביותר היא דפי ווב, שם 79% מהבקשות המיותרות מגיעות לשרת המקור, והפתרון דורש שהאתר יודיע לבוטים מתי משהו השתנה.",
+ "tldr_en": "Cloudflare measured request by request that 32% of requests from named crawlers (November 2026) ask for something the crawler already has: stuck loops, unchanged files and pages, and addresses already reported as gone, blocked or moved. The hardest case is web pages, where 79% of redundant requests reach the origin server, and fixing that requires the site to tell crawlers when something has changed.",
+ "bullets_he": [
+  "ב-נובמבר 2026, 32 מתוך כל 100 בקשות מ-crawlers מזוהים קיבלו תשובה שהבוט כבר היה מחזיק. מתוכן: 14 לולאות (אותה כתובת שוב תוך דקה), 11 קבצים ודפים שלא השתנו, ו-6 כתובות שהאתר כבר הודיע שהן נעלמו, חסומות או הועברו.",
+  "crawlers של חיפוש כמעט פי שניים יותר מיותרים מ-crawlers לאימון מודלים: כשליש מהבקשות לעומת 17%, כי חיפוש צריך לחזור לאתרים כדי לשמור את האינדקס עדכני.",
+  "100 זוגות של crawler-אתר בלבד מייצרים 51% מהלולאות. באתר אחד בוט ביקש 2,273 כתובות כמעט 15 מיליון פעמים ביום, וה-cache של Cloudflare ענה כמעט על כולן.",
+  "הבוטים לא יכולים לדעת מראש אם דף השתנה: בביקורים חוזרים, כ-30% מהפעמים הדף לא השתנה, בכל מרווח זמן שנבדק, בלי קשר לתזמון הבוט.",
+  "בדפי ווב רק 16% מהתשובות כוללות Last-Modified שימושי, ולכן תשובת 304 מתקבלת רק כ-אחת מכל עשר פעמים. לקבצים סטטיים היא מתקבלת תשע מכל עשר פעמים.",
+  "חלק מהתיקונים קיימים כבר היום: עצירת לולאות, בקשות מותנות לקבצים ושמירת robots.txt ליום. השאר דורש מידע מהאתר עצמו, ו-Cloudflare מציעה לשתף אותו דרך insights."
+ ],
+ "bullets_en": [
+  "In November 2026, 32 of every 100 requests from named crawlers got a response the crawler already had. Of those: 14 were loops (same address within a minute), 11 were unchanged files and pages, and 6 were addresses the site had already reported as gone, blocked or moved.",
+  "Search crawlers are about twice as likely as AI training crawlers to make a redundant request: roughly a third of their requests versus 17%, because search has to keep returning to keep its index current.",
+  "The top 100 crawler-site pairs cause 51% of the loops. On one site, a crawler requested 2,273 addresses nearly 15 million times in a day, and Cloudflare's cache answered almost all of them.",
+  "Crawlers cannot tell in advance whether a page has changed: about 30% of return visits found the page unchanged, and the rate was the same at every time interval tested, regardless of the crawler's schedule.",
+  "Only 16% of web page responses carry a useful Last-Modified date, so a 304 Not Modified reply comes back only about one time in ten for pages, versus nine in ten for static files.",
+  "Some fixes exist today: stop loops, send conditional requests for files, and keep robots.txt for a day. The rest need information from the site itself, which Cloudflare proposes to share through its insights feature."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

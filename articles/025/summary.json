@@ -1,0 +1,33 @@
+{
+ "id": "025",
+ "title": "CD Foundation – Project Updates December 2026",
+ "source_url": "https://cd.foundation/blog/2026/12/10/project-updates-dec-2026",
+ "site": "cd.foundation",
+ "pub_date": "2026-12-10",
+ "reading_time": "",
+ "tags": [
+  "infra",
+  "security"
+ ],
+ "tldr_he": "עדכון סוף השנה של קרן CD Foundation מציג התקדמות בשבעה פרויקטים בתחום CI/CD, עם דגש מיוחד על אבטחה, מפרטים חדשים ותיקוני אבטחה חשובים.",
+ "tldr_en": "The CD Foundation's end-of-year update covers progress across seven CI/CD projects, with a strong focus on security fixes, new specs and release changes.",
+ "bullets_he": [
+  "Jenkins: הפעילה Content Security Policy כברירת מחדל בשחרור השבועי של נובמבר, וההפעלה תגיע גם לגרסת ה-LTS של ינואר 2027.",
+  "Spinnaker: Rosco חוסם כברירת מחדל hooks ו-post-renderers של helmfile, בעקבות פרצת RCE בדרגה גבוהה שפורסמה ב-25 בנובמבר 2026. מי שלא יכול לשדרג צריך לבטל את helmfile.",
+  "CDEvents: גרסת Rust SDK 0.5.0 מכילה שינוי שובר (breaking change) עם טיפוס Timestamp חדש, וה-Rust SDK הסיר תלות ב-chrono שאינה מתוחזקת.",
+  "Ortelius: הפרויקט מפתח מנוע AI שמזהה פגיעויות CVE, מנסה לשדרג תלויות, מריץ בנייה ובדיקות ופותח Pull Request רק כששדרוג עבר אימות.",
+  "Screwdriver: הפרויקט עבר לסטטוס emeritus ואינו פעיל עוד, ו-JayeX נמצא בתהליך מעבר לשם ולארגון GitHub חדש."
+ ],
+ "bullets_en": [
+  "Jenkins: Content Security Policy is now enabled by default in the weekly release, and it will be on by default in the January 2027 LTS.",
+  "Spinnaker: Rosco now blocks helmfile hooks and post-renderers by default after a high-severity RCE advisory from 2026-11-25. Users who cannot upgrade should disable helmfile baking.",
+  "CDEvents: Rust SDK 0.5.0 is a breaking release that adds a jiff-backed Timestamp type and drops the direct chrono dependency, which is unmaintained.",
+  "Ortelius: The CVE Reasoner prototype tries safe dependency upgrades, runs builds and tests, and opens a PR only after validation, otherwise it files an issue.",
+  "Screwdriver has reached end of life and is moving to emeritus status, while JayeX is renaming itself and migrating its repositories to a new GitHub organization."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של עדכוני הפרויקטים של CD Foundation",
+ "hero_caption_en": "CD Foundation project updates banner image",
+ "status": "ok"
+}

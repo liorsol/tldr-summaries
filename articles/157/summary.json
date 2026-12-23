@@ -1,0 +1,33 @@
+{
+ "id": "157",
+ "title": "AI's favourite fake customers are twelve real people",
+ "source_url": "https://blog.peng.ly/ai-fake-customers-are-real-people",
+ "site": "blog.peng.ly",
+ "pub_date": "2026-12-16",
+ "reading_time": "6 min read",
+ "tags": [
+  "ai",
+  "security"
+ ],
+ "tldr_he": "שנים-עשר פורטרטים מ-Unsplash חוזרים כמעט בכל ביקורת ועדות שמודלי AI כותבים, והם משמשים כיום לקוחות ועובדים מזויפים ברחבי הרשת.",
+ "tldr_en": "Twelve Unsplash portraits make up almost all the stock faces AI models use in fake testimonials and team pages, and they now appear on fake businesses across the web.",
+ "bullets_he": [
+  "מתוך 68 תמונות שנוצרו בבדיקה, 63 הגיעו משנים-עשר פורטרטים בלבד, וארבעה מהם לבדם כיסו 51.",
+  "הכותב מסביר שמודלים לא יכולים לגלוש ב-Unsplash בזמן הכתיבה, ולכן הם שולפים כתובות תמונה מהזיכרון, מה שמעדיף תמונות שמופיעות בכמויות גדולות בקוד ובתיעוד.",
+  "לפי urlscan.io, הפנים הללו מופיעות באתרי בנקים מזויפים, פלטפורמות מסחר מפוקפקות ודפי הונאה חדשים.",
+  "תמונות Unsplash אינן מיועדות לשימוש כעדות של לקוחות אמיתיים, וביקורות בדויות עלולות להפר חוקים כמו כללי ה-FTC בארה\"ב ו-DMCC בבריטניה.",
+  "הפתרון המעשי: להחליף בביקורות ותמונות אמיתיות ובהסכמה לפני עלייה לאוויר."
+ ],
+ "bullets_en": [
+  "Of 68 images generated in the test, 63 came from just twelve portraits, and four of those alone covered 51.",
+  "Models cannot browse Unsplash while writing, so they recall photo URLs from memory and favour ones seen most often in code and docs.",
+  "According to urlscan.io, these faces show up on fake bank sites, dubious trading platforms and fraud pages.",
+  "Unsplash licences do not cover using recognisable people as endorsers, and invented testimonials can breach FTC rules in the US and the DMCC Act in the UK.",
+  "The practical fix: replace placeholder reviews and photos with real, consented ones before launch."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

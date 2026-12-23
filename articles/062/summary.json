@@ -1,0 +1,33 @@
+{
+ "id": "062",
+ "title": "AI Computers",
+ "source_url": "https://stratechery.com/2026/ai-computers",
+ "site": "stratechery.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "hardware"
+ ],
+ "tldr_he": "בן תומפסון טוען שהפרדיגמה החדשה היא בינה מלאכותית אחת שפועלת על הרבה מכשירים, ולא מכשיר אחד עם הרבה אפליקציות, ושאפל טועה כשהיא מציגה את האייפון כרכזת האישית של עידן ה-AI.",
+ "tldr_en": "Ben Thompson argues the new computing paradigm is one AI working across many devices rather than one device running many apps, and that Apple is wrong to position the iPhone as the AI hub.",
+ "bullets_he": [
+  "תומפסון בנה עמדת עבודה עם Raspberry Pi 5, מיקרופון, מצלמה, מסך ושלוש דוושות, שמשמשת כהרחבה של הסוכן שלו.",
+  "לטענתו, הערך של AI הוא בעבודה ברמת הפשטה גבוהה: הסוכן שעזר לפתור בעיה הוא זה שצריך לבנות את סל הקנייה, ולא בוט קניות.",
+  "האייפון מצוין לדבר ולקרוא תשובות, אבל הבעיות תוכנתיות: יותר מדי הקשות, תמלול דיבור גרוע של אפל, ו-Siri הוא כרגע ה-AI היחיד שמגיע לאפליקציות.",
+  "הוא משווה את אפל לטעות של מיקרוסופט עם Windows CE ו-Windows Mobile, שראו במובייל הרחבה של המחשב האישי ולא פרדיגמה חדשה.",
+  "הטיעון המרכזי: תוכנה זולה לבנייה ופלט AI חד-פעמי לאדם אחד, ולכן שוק האפליקציות מתכווץ והמעבר הוא ל-UI לפי דרישה."
+ ],
+ "bullets_en": [
+  "Thompson built a workbench setup around a Raspberry Pi 5 with a mic, camera, screen and three pedals, acting as an extension of his AI agent.",
+  "In his view, AI's value lies in working at a higher level of abstraction: the agent that helped solve the problem should also assemble the cart, not a shopping bot.",
+  "The iPhone is great for speaking to AI and reading output, but the problems are software: too many taps, poor Apple dictation, and Siri is the only AI that reaches into apps.",
+  "He compares Apple to Microsoft's mistake with Windows CE and Windows Mobile, which treated mobile as an extension of the PC rather than a new paradigm.",
+  "Core argument: software is cheap to build and AI output is disposable and personal, so the app market shrinks in favor of on-demand UI."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

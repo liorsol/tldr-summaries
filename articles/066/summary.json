@@ -1,0 +1,33 @@
+{
+ "id": "066",
+ "title": "Your Postmortems Are Your Best Eval Set",
+ "source_url": "https://lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set",
+ "site": "lukasmarquardt.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "מבחני ביצועים ציבוריים לא יגידו לכם איזה מודל או סוכן קוד יעבוד הכי טוב על הקודבייס שלכם, ולכן כדאי לבנות סט הערכה פרטי מתוך תקלות ופוסטמורטמים שכבר קרו לכם.",
+ "tldr_en": "Public benchmarks cannot predict how a coding agent will perform on your own codebase, so the best eval set is a private one built from your production incidents and postmortems.",
+ "bullets_he": [
+  "מבחנים ציבוריים מתייצבים מהר ברמות גבוהות ואינם מכירים את המערכות והסביבה הפנימית שלכם.",
+  "כל תקלה בייצור כוללת את מצב הקוד לפני התיקון, התסמין המקורי ומה נדרש כדי לפתור אותו, ולכן היא מתאימה למשימת הערכה.",
+  "בצוות Next.js של Vercel, סט פרטי שנבנה מתקלות אמיתיות הוריד את הציונים של מודלים קטנים לטווח של 0 עד 4 אחוזים.",
+  "מוקשים מרכזיים: יש להסיר מהסנדבוקס את היסטוריית ה-git העתידית, כדי שהסוכן לא יקרא את הפתרון מתוך ההיסטוריה.",
+  "סט פרטי קטן מתאים לזיהוי רגרסיות גסות בלבד, כי פער של חמש נקודות בין מודלים לעיתים הוא רעש סטטיסטי."
+ ],
+ "bullets_en": [
+  "Public benchmarks saturate quickly and have no access to your internal systems, conventions, or failure modes.",
+  "Each production incident records the pre-fix state, the original symptom, and what a working fix required, which makes it a ready-made eval task.",
+  "Vercel's private Next.js suite, built from real defects, dropped small models from near 100 percent to 0 to 4 percent pass@1.",
+  "Known trap: strip future commits, tags and reflogs from the sandbox, or the agent can read the fix straight from git history.",
+  "A small private suite catches major regressions, but a five-point gap between models is often statistical noise."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השיתוף של המאמר",
+ "hero_caption_en": "The article's share image",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "031",
+ "title": "How Miro got rid of a 12-year-old Angular.js legacy in 30 working days",
+ "source_url": "https://miro.com/articles/engineering/how-miro-got-rid-of-angular-in-thirty-working-days",
+ "site": "miro.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "web",
+  "ai"
+ ],
+ "tldr_he": "מיירו הסירה את Angular.js בן 12 השנים מהלקוח שלה בכ-30 ימי עבודה, בעזרת סוכני קוד שמהנדס אחד הנחה וסקר כל שינוי.",
+ "tldr_en": "Miro removed its 12-year-old Angular.js frontend in about 30 working days, with coding agents guided and reviewed by one engineer.",
+ "bullets_he": [
+  "המיגרציה נתקעה שש שנים כי הגשרים בין React ל-Angular.js איפשרו לשתי המסגרות לחיות זו לצד זו, ואף אחד לא נאלץ לסיים.",
+  "הצעד הראשון היה סורק שסופר הפניות ל-Angular.js ו-CI שחוסם כל עלייה במספר, כך שהמספר יכול היה רק לרדת מ-166 לאפס.",
+  "הסוכנים עבדו הכי טוב כשקומפיילר, linter או טסטים יכלו לבדוק את עבודתם; מחיקות שנראו בטוחות נבדקו על ידי סוכנים שניסו להפריך אותן, ו-10 מתוך 19 נפסלו.",
+  "שינויים בהתנהגות עברו דרך feature flag והתרחבו בהדרגה, ותקלה P3 אחת בפרודקשן נפתרה בכיבוי הflag.",
+  "התוצאה: 56 pull requests מוזגו, נטו 8,295 שורות פחות, ועלות שימוש במודלים של כ-14,000 דולר."
+ ],
+ "bullets_en": [
+  "The migration stalled for six years because bridges between React and Angular.js let both frameworks coexist, so nothing forced the old one out.",
+  "The first step was a parser-based scanner and a CI check that blocks any increase in Angular.js references, so the count could only go down from 166 to zero.",
+  "Agents worked best when a compiler, linter or test could check them; claims that code was safe to delete were stress-tested by a second agent group, which refuted 10 of 19.",
+  "Behaviour changes shipped behind a feature flag ramped gradually; one P3 production issue was mitigated by turning the flag off.",
+  "Outcome: 56 merged pull requests, a net reduction of 8,295 lines, and model usage of roughly $14,000."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

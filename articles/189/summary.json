@@ -1,0 +1,33 @@
+{
+ "id": "189",
+ "title": "Talk instead of type with Claude in more apps and languages",
+ "source_url": "https://claude.com/resources/articles/talk-instead-of-type",
+ "site": "claude.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "lang"
+ ],
+ "tldr_he": "Anthropic השיקה בביטא את quick write באפליקציית Claude לדסקטופ, שמאפשר לדבר במקום להקליד כמעט בכל אפליקציה או אתר במחשב. במקביל הורחבו הדיקטציה, voice mode והתרגום החי לשפות נוספות.",
+ "tldr_en": "Anthropic launched quick write in beta in the Claude desktop app, letting you talk instead of type in almost any app or website on your computer. Dictation, voice mode and the new live translation also expand to more languages.",
+ "bullets_he": [
+  "quick write זמין בביטא ב-Mac, Windows ו-Linux, ומכתיב טקסט ישירות לחלון הפעיל בלי להעתיק מ-Claude",
+  "ההקלטה פעילה רק בזמן החזקת קיצור מקשים, ולא מצלמת מסכים; אם Claude צריך לקרוא טקסט שלא נבחר, הוא שואל קודם",
+  "הדיקטציה עברה מ-23 ל-60 שפות, ו-voice mode מ-15 ל-50 שפות; שפות שאינן אנגלית עדיין בביטא",
+  "התרגום החי (ביטא) באייפון ובאנדרואיד מתרגם בקול בין שני דוברי שפות שונות, לתוכניות Pro, Max ו-Ultra",
+  "quick write לא זמין ב-Team או Enterprise עדיין, ולא עובד בטרמינלים או בשדות סיסמה"
+ ],
+ "bullets_en": [
+  "quick write is in beta on Mac, Windows and Linux and types text straight into the active window, with no copy-paste from Claude",
+  "It listens only while you hold a shortcut and takes no screenshots; if Claude needs unselected window text, it asks first",
+  "Dictation grew from 23 to 60 languages and voice mode from 15 to 50; non-English languages are still in beta",
+  "Live translation (beta) on iPhone and Android translates aloud between two people speaking different languages, on Pro, Max and Ultra plans",
+  "quick write is not yet on Team or Enterprise, and it does not work in terminals or password fields"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

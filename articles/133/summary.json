@@ -1,0 +1,32 @@
+{
+ "id": "133",
+ "title": "Lyria 4: Evolving music generation into co-production",
+ "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+ "site": "blog.google",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "גוגל השיקה את Lyria 4, מודל מוזיקה מבוסס AI שנועד לשמש שותף להפקה: הוא מתכנן מבנה שיר לפני היצירה ומאפשר לערוך קטעים וכלים ספציפיים בלי להתחיל מההתחלה.",
+ "tldr_en": "Google launched Lyria 4, a music AI model built for co-production that plans a song's structure before generating audio and lets users edit specific sections or instrument stems.",
+ "bullets_he": [
+  "המודל בונה תחילה תכנית שיר עם חותמות זמן: BPM, כלי נגינה, מעברים ומילים לכל קטע.",
+  "אפשר להעלות הקלטות משלכם, כמו תוף, ריף גיטרה או מנגינה מזמזמת, ולבנות סביבן שיר שלם באורך עד חמש דקות.",
+  "עריכה נקודתית: שכתוב קטע, החלפת כלי או מעבר לז'אנר אחר, בלי לייצר מחדש את כל הרצועה.",
+  "ההפקה מתבצעת ב-48kHz, וכל רצועה מסומנת בסימן מים SynthID שאינו נשמע.",
+  "השירות זמין כעת ב-Google Flow Music וב-AI Studio ובגרסה מוקדמת למנויי Google AI Ultra באפליקציית Gemini."
+ ],
+ "bullets_en": [
+  "The model first builds a timestamped song plan covering BPM, instrumentation, transitions and lyrics for each section.",
+  "Users can upload their own recordings, such as a drum loop, guitar riff or hummed melody, and build a full track up to five minutes around them.",
+  "Targeted editing lets you rewrite a section, swap an instrument or flip the genre without regenerating the whole track.",
+  "Tracks render at 48kHz and carry an inaudible SynthID watermark.",
+  "Available now in Google Flow Music and AI Studio, and as an early preview for eligible Google AI Ultra subscribers in the Gemini app."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

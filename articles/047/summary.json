@@ -1,0 +1,33 @@
+{
+ "id": "047",
+ "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
+ "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai",
+ "site": "developers.cloudflare.com",
+ "pub_date": "2026-12-11",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Cloudflare השיקה את Clef 2, מודל החלטות בקוד פתוח (משקולות פתוחות) שמדויק יותר מקודמו, מהיר יותר ומקבל עד 32 תמונות בבקשה, במחיר זהה.",
+ "tldr_en": "Cloudflare released Clef 2, an open-weight decision model that is more accurate and faster than Clef, accepts up to 32 images per request, and costs the same on Workers AI.",
+ "bullets_he": [
+  "המודל החדש בנוי על ארכיטקטורת mixture-of-experts ומשפר את הדיוק בסיווג, בהנמקה ובקריאה לכלים",
+  "זמן תגובה טיפוסי של כ-100 מ\"ש, ועד פי 2.7 מהיר יותר בקלטים ארוכים",
+  "מספר התמונות לבקשה עלה מ-4 ל-32, כך שאפשר לשאול שאלות על סט שלם של צילומים או עמודי מסמך",
+  "המחיר והממשק זהים ל-Clef: 0.24 דולר למיליון טוקנים של קלט, בלי חיוב על פלט",
+  "המשקולות פתוחות תחת רישיון Apache 2.0 ב-Hugging Face, והמעבר מ-Clef דורש רק החלפת מזהה המודל"
+ ],
+ "bullets_en": [
+  "The new mixture-of-experts Qwen4 backbone improves accuracy on classification, reasoning and tool calling",
+  "Typical response time is about 100 ms, and up to 2.7x faster than Clef on long inputs",
+  "Images per request rose from 4 to 32, so one request can cover a full set of product photos or document pages",
+  "Same System One API and price as Clef: $0.24 per million input tokens, with no output charge",
+  "Open weights are on Hugging Face under Apache 2.0, and migrating from Clef only means changing the model ID"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השיתוף של הכתבה",
+ "hero_caption_en": "Article share image",
+ "status": "ok"
+}

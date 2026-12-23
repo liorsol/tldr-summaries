@@ -1,0 +1,33 @@
+{
+ "id": "105",
+ "title": "Peak Nvidia?",
+ "source_url": "https://newsletter.chipstrat.com/p/peak-nvidia",
+ "site": "newsletter.chipstrat.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "hardware",
+  "business"
+ ],
+ "tldr_he": "הכותב טוען שהיתרונות התעשייתיים שהקנו ל-Nvidia שליטה כמעט בלי קשר להנהגה דועכים, כי תחליפים ממשיים ותוספת היצע כבר מופיעים.",
+ "tldr_en": "The author argues that the industry tailwinds that made Nvidia dominant almost regardless of leadership are fading as real substitutes and new supply arrive.",
+ "bullets_he": [
+  "בשנות 2023-2026 לא היה תחליף ממשי: AMD פיגרה בחומרה ובתוכנה, ו-TPU או Trainium פעלו רק בתוך הענן של הבעלים.",
+  "מחסור בקיבולת הייצור של TSMC ו-CoWoS העדיף את Nvidia, ויחד עם ההילה בשרשרת האספקה זה יצר יתרון כפול.",
+  "למידה מהתקנות גדולות נותנת ל-Nvidia עדיין בסיס חזק באימון, אבל היתרון הזה מתחיל להתפזר לשחקנים אחרים.",
+  "הכותב צופה שההכנסות ייוותרו גדולות, אבל הצמיחה והמרווחים ייפגעו בשנים הקרובות.",
+  "עם Helios של AMD, שבבי XPU מכלי ענן, וכלי AI שמסייעים בכתיבת תוכנה לחומרה חדשה, הכוח התמחור של Nvidia הופך ללחץ מחירים."
+ ],
+ "bullets_en": [
+  "From 2023 to 2026 there was no real substitute: AMD trailed in hardware and software, and TPUs or Trainium ran only inside their owners' clouds.",
+  "Scarce TSMC and CoWoS capacity favored Nvidia, and its halo across the supply chain added a second advantage.",
+  "Learnings from large installations still give Nvidia a strong base in training, but that edge is starting to spread to other players.",
+  "The author expects revenue to stay large, while growth and margins take a hit over the next few years.",
+  "With AMD's Helios, cloud-owned XPUs, and AI tools that help port software to new hardware, Nvidia's pricing power turns into pricing pressure."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת התצוגה של המאמר",
+ "hero_caption_en": "Article preview image",
+ "status": "ok"
+}

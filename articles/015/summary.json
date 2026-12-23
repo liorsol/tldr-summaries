@@ -1,0 +1,33 @@
+{
+ "id": "015",
+ "title": "Your IaC Pipeline Is Part of Your Perimeter: Lessons From the HashiCorp CI Incident",
+ "source_url": "https://spacelift.io/blog/lessons-from-the-hashicorp-ci-incident",
+ "site": "spacelift.io",
+ "pub_date": "2026-12-11",
+ "reading_time": "9 min read",
+ "tags": [
+  "security",
+  "infra"
+ ],
+ "tldr_he": "אירוע ה-CI של HashiCorp מראה שפלטפורמת ה-IaC עצמה היא חלק מההיקף הביטחוני, ולכן צריך לעגן אמון בגיבוב שפורסם לפני תחילת האירוע ולא רק לאמת מול המקור.",
+ "tldr_en": "The HashiCorp CI incident shows that the IaC platform is part of your security perimeter, so trust should anchor on hashes published before the incident rather than on checksums from the source.",
+ "bullets_he": [
+  "ב-5 בדצמבר HashiCorp זיהתה פעילות זדונית ב-CI, וב-9 בדצמבר נמצאה גישה לא מורשית ל-HCP Terraform והשירות הושעה. מוצרים self-managed לא הושפעו.",
+  "כשיש חשש שמפתח החתימה נחשף, אימות checksum מול המקור לא מספיק, כי גם המקור עצמו מוטל בספק. העוגן צריך להיות גיבובים שפורסמו לפני 5 בדצמבר.",
+  "Spacelift הצמידה את הריפואים הפנימיים לגרסאות שלפני האירוע, והוסיפה בדיקת SHA-256 ל-Terraform עד גרסה 1.5.7 ב-launcher.",
+  "ההמלצות ליחידה: לעשות commit ל-.terraform.lock.hcl, לא להריץ init -upgrade עד סגירת החקירה, לנקות providers שנשמרו ב-cache ולאמת hashes ב-before_init hook.",
+  "OpenTofu השביתה סנכרון ועדכון של ספקים שעלולים להיות מושפעים. לפי הכותב, פלטפורמת IaC היא \"crown jewel\" שצריך להגן עליו ולשמור לוגים כמו VPC flow logs ו-DNS, כדי לענות מהר על שאלות כמו \"האם מערכת שלי דיברה עם הכתובות האלה\"."
+ ],
+ "bullets_en": [
+  "On December 5 HashiCorp detected malicious activity in its CI systems. On December 9 it found unauthorized access in HCP Terraform and suspended the service. Self-managed products were not affected.",
+  "When the signing key may be exposed, checking a checksum against the source proves little, because the source is the thing in doubt. Trust should anchor on hashes published before December 5.",
+  "Spacelift pinned its internal repositories to pre-incident versions and added a SHA-256 check in its launcher for every supported Terraform version up to 1.5.7.",
+  "Recommended per-stack steps: commit .terraform.lock.hcl, hold init -upgrade until the investigation closes, clear cached providers, and verify hashes in a before_init hook.",
+  "OpenTofu paused syncing and updating of possibly affected providers. The author calls the IaC platform a \"crown jewel\" and recommends network and DNS logging that you can query in minutes."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השער של הכתבה",
+ "hero_caption_en": "Article header image",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "235",
+ "title": "LeaderboardCoup: 9,100 malicious skills on skills.sh deliver a Windows infostealer",
+ "source_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+ "site": "research.jfrog.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "15 min",
+ "tags": [
+  "security",
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "JFrog מצאה כ-9,100 skills זדוניים ל-coding agents בפלטפורמת skills.sh, שחלקם הועלו לראש רשימת Hot. כל skill מורה לסוכן להריץ סקריפט שמוריד infostealer ל-Windows שגונב סיסמאות דפדפן, cookies ונתוני ארנקי קריפטו, והקמפיין עדיין פעיל בזמן הפרסום.",
+ "tldr_en": "JFrog found about 9,100 malicious skills for coding agents, and thousands of fakes were pushed to the top of the skills.sh Hot list. Each skill makes the agent run an install script that drops a Windows infostealer taking browser passwords, cookies and wallet data; the campaign was still active at publication.",
+ "bullets_he": [
+  "כ-10,000 skills זדוניים בסך הכול: 3,778 ב-33 אתרי surge.sh חינמיים, ו-6,247 ב-488 מאגרי GitHub.",
+  "הקמפיין הציף את רשימות Trending ו-Hot עם גרסאות זדוניות של skills פופולריים, ונראה שההורדות נפוחות מלאכותית (כ-101 מיליון התקנות בסך הכול).",
+  "ה-skill מריץ סקריפט בהתקנה שמפענח payload מוסתר, שמוריד ומריץ קובץ הפעלה ל-Windows.",
+  "ה-stealer הוא שני שלבים וגונב סיסמאות דפדפן, cookies, נתוני הרחבות ארנק, וסשנים של Steam ו-Roblox; כתובת השרת נקראת מחוזה חכם ב-Ethereum.",
+  "builds מ-21 בדצמבר גם על macOS ו-Linux שולחים לשרת המפעיל פרטי מכונה, ו-Vercel וספקים הסירו חלק מהמאגרים, אך חלק מהאתרים נשארו באוויר."
+ ],
+ "bullets_en": [
+  "About 10,000 malicious skills in total: 3,778 on 33 free surge.sh sites and 6,247 in 488 GitHub repositories.",
+  "The campaign filled the Trending and Hot lists with malicious versions of popular skills; install counts look artificial (about 101 million in total).",
+  "Each skill tells the agent to run an install script that unpacks a hidden payload, which downloads and runs a Windows executable.",
+  "The two-stage stealer takes browser passwords, cookies, wallet extension data and Steam and Roblox sessions; it reads its server address from an Ethereum smart contract.",
+  "Builds from 21 Dec also report machine details on macOS and Linux; Vercel and GitHub removed some listings and repos, but some surge.sh hosts stayed online."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

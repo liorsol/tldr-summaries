@@ -1,0 +1,33 @@
+{
+ "id": "020",
+ "title": "GitHub - therandomsecurityguy/aperture: See what your agents are doing. Agentic security observability with PQC-only crypto, observe-then-enforce governance, and a lightweight 3-OS sensor.",
+ "source_url": "https://github.com/therandomsecurityguy/aperture",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "devtools"
+ ],
+ "tldr_he": "זה מאגר GitHub של Aperture, כלי לניטור אבטחה של סוכני AI שמציע גם אכיפת מדיניות אופציונלית, עם הצפנה פוסט-קוונטית בלבד.",
+ "tldr_en": "This is the GitHub repo for Aperture, a security observability tool for AI agents that adds optional policy enforcement and uses post-quantum-only cryptography.",
+ "bullets_he": [
+  "מדובר בכלי שרואה מה סוכני AI עושים, עם שרת, לקוח, דשבורד וסנסור קל משקל ל-Linux, macOS ו-Windows.",
+  "האכיפה מופעלת בשלבים: קודם צפייה, ורק אחר כך חסימה. הסנסור יכול להתחבר ל-Claude Code, Codex, Gemini CLI ו-OpenCode.",
+  "קריאות רשת מתוך מעטפת (curl, nc, ssh) מסווגות ונבדקות מול כללי egress, ותקיעה של בקשה הופכת לבקשת אישור STEP_UP בסלאק או בדשבורד.",
+  "חתימות המדיניות מבוססות ML-DSA-65, כך שטוקן גישה שנגנב לבדו לא מאפשר להחליש את המדיניות.",
+  "ההגנה היא שיתופית: היא עוצרת טעויות והזרקות פרומפט, אבל תהליך זדוני לגמרי דורש סנדבוקס או VM."
+ ],
+ "bullets_en": [
+  "Aperture shows what AI agents are doing, with a server, client, dashboard, and a lightweight sensor for Linux, macOS, and Windows.",
+  "Enforcement is opt-in and staged: observe first, then block. The sensor hooks into Claude Code, Codex, Gemini CLI, and OpenCode.",
+  "Shell network commands (curl, nc, ssh) are classified and checked against host egress rules; a held call becomes a STEP_UP approval request in Slack or the dashboard.",
+  "Policy bundles are signed with ML-DSA-65, so a stolen bearer token alone cannot weaken the policy.",
+  "Enforcement is cooperative: it stops mistakes and prompt injection, but a fully hostile process needs a sandbox or VM."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "כרטיס התצוגה המקדימה של המאגר, שנוצר אוטומטית על ידי GitHub",
+ "hero_caption_en": "Repository preview card generated automatically by GitHub",
+ "status": "not an article: GitHub repository"
+}

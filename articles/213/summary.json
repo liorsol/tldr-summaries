@@ -1,0 +1,33 @@
+{
+ "id": "213",
+ "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+ "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+ "site": "anthropic.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "18 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Anthropic השיקה את Opus 5.6 ואת Sonnet 5.6, מודלים חכמים יותר לכתיבת קוד, לניתוח ולעיצוב, במחירים זהים לקודמיהם. בקשות בתחומי ביולוגיה, סייבר, קריפטוגרפיה ומחקר פרה-טריינינג של LLM מנותבות כרגע למודלים קודמים.",
+ "tldr_en": "Anthropic launched Opus 5.6 and Sonnet 5.6, smarter models for coding, analysis and design, priced the same as their predecessors. Requests in biology, cybersecurity, cryptography and LLM pretraining research are currently routed to earlier models.",
+ "bullets_he": [
+  "Opus 5.6 משתפר משמעותית על Opus 5.5 במחיר זהה: 4$ לכל מיליון טוקני קלט ו-20$ לכל מיליון טוקני פלט.",
+  "Sonnet 5.6 במחיר זהה ל-Sonnet 5.5 (2$ קלט / 10$ פלט למיליון טוקנים) ונעשה ברירת המחדל בתוכנית החינמית ב-claude.ai.",
+  "Opus 5.6 מציג שיפור בראייה ובמודעות מרחבית: סימולציות, ויזואליזציות, עבודת front-end, קריאת תרשימים צפופים ומסמכים, ויצירת מודלים תלת-ממדיים.",
+  "השיפור מתבטא גם ב-Claude 3D Builds (בטא), סוג artifact חדש שבו Claude יוצר ומעדן מודלים תלת-ממדיים מהוראות משתמש.",
+  "מסנני בטיחות מופעלים בתחומי הסיכון הגבוה ביותר; הם מחמירים כרגע וצפויים להתרכך ככל שיפחתו התוצאות החיוביות השגויות."
+ ],
+ "bullets_en": [
+  "Opus 5.6 is a substantial upgrade on Opus 5.5 at the same price: $4 per million input tokens and $20 per million output tokens.",
+  "Sonnet 5.6 is priced the same as Sonnet 5.5 ($2 input / $10 output per million tokens) and becomes the default model on claude.ai's Free plan.",
+  "Opus 5.6 improves vision and spatial awareness: simulations, visualizations, front-end work, dense charts and documents, and 3D model production.",
+  "The gains also feed Claude 3D Builds (beta), a new artifact type where Claude creates and refines 3D models from user instructions.",
+  "Strong safeguards cover biology, cybersecurity, cryptography and a narrow slice of AI research (LLM pretraining); they are deliberately strict for now and will narrow as false positives drop."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

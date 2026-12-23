@@ -1,0 +1,33 @@
+{
+ "id": "128",
+ "title": "AI Was Cheap Until We Couldn't Work Without It",
+ "source_url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+ "site": "thepricer.org",
+ "pub_date": "2026-12-15",
+ "reading_time": "11 min read",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "ככל שכלי AI הפכו לחלק מרכזי מהעבודה, ספקים משנים את מכסות השימוש, כך שמנוי קבוע קונה פחות יכולת צפויה ממה שהיה קודם.",
+ "tldr_en": "As AI tools became essential to work, providers changed usage limits, so a fixed subscription now buys less predictable capacity than it used to.",
+ "bullets_he": [
+  "ChatGPT הושק בחינם בנובמבר 2022, ומנוי Plus עלה 20 דולר לחודש בפברואר 2023.",
+  "מחקר של Anthropic על 960 חוקרים: אחרי חודשיים חינם של Claude Max, 31% מהמקבלים שילמו, לעומת 14% מקבוצת ההשוואה.",
+  "מגבלות השימוש השתנו בשנתיים האחרונות. בדצמבר 2026 OpenAI איחדה את המכסה של ChatGPT ו-Codex, כך שעבודה כבדה באחד מהם עלולה לרוקן את השני.",
+  "העוזר Skydive של OpenAI עולה עד 20 דולר לדקה במהירות Fastest אחרי שהמכסה הכלולה נגמרת. זו הערכה לפי מחירי האפליקציה, לא לפי תשלום ישיר.",
+  "המדיניות הציבורית של ארבעת השירותים שנבדקו אינה מפרטת כמה טוקנים מקבלים בשבוע, ולכן מחיר קבוע כבר לא מבטיח יכולת עבודה קבועה."
+ ],
+ "bullets_en": [
+  "ChatGPT launched free in November 2022, and the $20/month Plus plan arrived in February 2023.",
+  "An Anthropic study of 960 researchers: after two free months of Claude Max, 31% of recipients paid, versus 14% of the comparison group.",
+  "Usage limits changed over the past two years. In December 2026 OpenAI merged ChatGPT and Codex into one shared allowance, so heavy use of one can drain the other.",
+  "OpenAI's Skydive Mac assistant can cost up to $20 a minute at Fastest speed once included usage runs out. This is ThePricer's estimate from App Store credit prices.",
+  "None of the four services reviewed publishes how many tokens a subscriber gets per week, so a fixed price no longer guarantees fixed capacity."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של הכתבה",
+ "hero_caption_en": "Article hero image: Artificial Intelligence Was Cheap",
+ "status": "ok"
+}

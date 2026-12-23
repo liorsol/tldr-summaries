@@ -1,0 +1,33 @@
+{
+ "id": "277",
+ "title": "Don't Pay Claude API Rates",
+ "source_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+ "site": "lukasschwab.me",
+ "pub_date": "2026-12-15",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "הכותב משווה מחירי API של מודלים עם ציוני Artificial Analysis Intelligence Index וטוען שכמעט כל מודל של Claude נשלט על ידי מודלים אחרים גם במחיר וגם באינטליגנציה. רק Claude Fable 5.2 נמצא על חזית ה-Pareto, והוא עושה זאת בעיקר בזכות ציון מעט גבוה יותר.",
+ "tldr_en": "The author compares API prices with Artificial Analysis Intelligence Index scores and argues that nearly every Claude model is beaten on both cost and intelligence by other models. Only Claude Fable 5.2 sits on the Pareto frontier, and only because it has the highest index score.",
+ "bullets_he": [
+  "רק Claude Fable 5.2 נמצא על חזית העלות-אינטליגנציה מבין מודלים של Anthropic; שאר המודלים מנוצחים בשני הממדים",
+  "Fable 5.2 מוסיף +0.74 נקודות אינדקס תמורת מחיר פי 4.3 מ-GPT-6.3 Astra",
+  "Fable ו-Astra גובים אותו מחיר לטוקן ($8 למיליון קלט, $40 למיליון פלט), וההבדל נובע ממספר הטוקנים שClaude צורך למשימה",
+  "GPT-6.2 Sol (max) מציע +20 נקודות אינדקס וזול ב-38% מ-Sonnet 5.5 (high)",
+  "הכותב ממליץ להציג עלות לפי משימה בסקאלה לינארית ולא לוגריתמית, ולספק נתוני rollout גולמיים"
+ ],
+ "bullets_en": [
+  "Only Claude Fable 5.2 sits on the cost-intelligence Pareto frontier among Anthropic models; the rest are beaten on both cost and intelligence",
+  "Fable 5.2 adds +0.74 index points for 4.3× the price of GPT-6.3 Astra",
+  "Fable and Astra charge the same per-token price ($8/M input, $40/M output); the cost gap comes from how many more tokens Claude uses per task",
+  "GPT-6.2 Sol (max) offers +20 index points and is 38% cheaper than Sonnet 5.5 (high)",
+  "The author suggests plotting cost per task on a linear scale instead of a log scale, and publishing raw rollout-level data"
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "257",
+ "title": "Introducing GPT-Live-1.2 with full-duplex video",
+ "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+ "site": "openai.com",
+ "pub_date": "2026-12-18",
+ "reading_time": "7 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "OpenAI השיקה את GPT-Live-1.2, מודל קול שמאזין, מדבר ורואה דרך מצלמה או מסך משותף בו זמנית. המודל הוא כעת ברירת המחדל לקול ב-ChatGPT בתוכניות בתשלום, וזמין למפתחים דרך ה-API.",
+ "tldr_en": "OpenAI released GPT-Live-1.2, a voice model that listens, speaks and sees through a camera or shared screen at the same time. It is now the default voice in ChatGPT for paid plans and is available to developers in the API.",
+ "bullets_he": [
+  "וידאו full-duplex מקורי: המודל מעבד פריימים מהמצלמה או מהמסך בזמן שהוא מקשיב ומדבר, ומחליט מתי לדבר ומתי להעביר משימות חשיבה מורכבות למודלים החזיתיים.",
+  "ברירת המחדל לקול בתוכניות Plus, Pro, Business ו-Enterprise; GPT-Live-1.2 Quip היא ברירת המחדל למשתמשי Free ו-Go.",
+  "במדדי ההערכה של OpenAI, המודל קיבל ציון גבוה או שווה לכל מודל אחר ב-4 מתוך 5 מדדי וידאו, ו-4 מתוך 5 מדדי קול.",
+  "נוספו 15 קולות חדשים ל-ChatGPT, לסך של 41 קולות ב-11 שפות; ב-API נוספו 10 קולות, לסך של 40.",
+  "מגבלות שהחברה מציינת: המודל עלול לפספס תנועות מהירות, לקרוא טקסט קטן לא נכון, או לטעון שהשלמתם שלב שדילגתם עליו."
+ ],
+ "bullets_en": [
+  "Native full-duplex video: the model processes frames from the camera or shared screen while it listens and speaks, and decides when to talk or hand complex reasoning to frontier models.",
+  "Default voice for Plus, Pro, Business and Enterprise users; GPT-Live-1.2 Quip is the default for Free and Go users.",
+  "In OpenAI's evaluations, it scored higher than or tied every other model on 4 of 5 video benchmarks, and higher than every other model on 4 of 5 voice benchmarks.",
+  "15 new voices in ChatGPT bring the total to 41 across 11 languages; the API adds 10 voices, for 40 in total.",
+  "Stated limitations: the model may miss quick movements, misread small text, or claim you completed a step you skipped."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

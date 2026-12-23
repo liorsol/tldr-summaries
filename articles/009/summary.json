@@ -1,0 +1,31 @@
+{
+ "id": "009",
+ "title": "I found dozens of re-used images in Alzheimer's papers",
+ "source_url": "https://science.caseyhandmer.com/alzheimers",
+ "site": "science.caseyhandmer.com",
+ "pub_date": "2026-12-10",
+ "reading_time": "",
+ "tags": [
+  "science",
+  "ai"
+ ],
+ "tldr_he": "הכותב הריץ כלי AI על מאמרי אלצהיימר של 200 החוקרים המצוטטים ביותר, ומצא תמונות משוכפלות בין מאמרים אצל 17 קבוצות מחקר, בעלות של פחות מ-100 דולר.",
+ "tldr_en": "Casey Handmer ran an AI image-matching tool over Alzheimer's papers from the 200 most-cited researchers, found reused figures across papers in 17 groups, for under $100 in compute.",
+ "bullets_he": [
+  "הבדיקה כיסתה כ-86 אלף תמונות מ-14,700 מאמרים פתוחים, והכלי העלה כ-1,300 זוגות מועמדים שנבדקו ידנית.",
+  "הכותב מדגיש שאין כאן הוכחה לכוונה להונות: שכפול כזה יכול לנבוע מטעויות בהרכבת איורים, מקבצים שהתערבבו או משימוש בקבוצת ביקורת משותפת.",
+  "בעשרים השנים האחרונות לפחות שמונה חוקרים בולטים בתחום נחקרו, פרשו או נפסלו מאמריהם, וחלקם בגלל תמונות חשודות.",
+  "לדעת הכותב, רוב שגיאות המחקר בתחום נשארות לא מזוהות, ועלות הבדיקה הייתה פחות משנייה אחת מתקציב ה-NIH לאלצהיימר."
+ ],
+ "bullets_en": [
+  "The check covered about 86,000 figures from 14,700 open-access papers, and the tool surfaced roughly 1,300 candidate pairs that were then reviewed by hand.",
+  "The author stresses this is not proof of intent: duplication can come from figure-assembly mistakes, mislabelled files or a shared control group.",
+  "At least eight prominent Alzheimer's researchers have had work retracted, investigated or found wanting over the past two decades, some over image concerns.",
+  "By the author's estimate, most research errors in the field remain undiscovered, and the audit cost less than one second of NIH's Alzheimer's spending."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

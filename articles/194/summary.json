@@ -1,0 +1,34 @@
+{
+ "id": "194",
+ "title": "Is It Time to Build a New Vulkan Runtime?",
+ "source_url": "https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/",
+ "site": "collabora.com",
+ "pub_date": "2026-12-16",
+ "reading_time": "10 min",
+ "tags": [
+  "devtools",
+  "infra",
+  "hardware"
+ ],
+ "tldr_he": "Mesa כבר מכילה runtime משותף ל-Vulkan, אבל הוא בנוי כערימת שכבות לא מסודרת שמגבילה את ההתפתחות שלו. Faith Ekstrand מציעה להפוך את ה-runtime כך שיישב בין ה-API לבין הדרייברים, בדומה ל-Gallium ב-OpenGL, אף שהמעבר צפוי להימשך 5 עד 10 שנים.",
+ "tldr_en": "Mesa already has a shared Vulkan runtime, but it is a tangle of layering violations that is starting to limit it. Faith Ekstrand proposes flipping it so it sits cleanly between the API and the drivers, much like Gallium did for OpenGL, though converting existing drivers could take 5 to 10 years.",
+ "bullets_he": [
+  "Mesa Vulkan drivers התחילו להיכתב ב-2015, וההחלטה להימנע מ-Gallium עבור Vulkan התקבלה בשני נימוקים: אי-התאמה בין המודלים ו-Vulkan שנועד להיות קרוב לחומרה.",
+  "ה-runtime הנוכחי מורכב: חלקים כמו WSI מבודדים היטב, בעוד שחלקים אחרים מוטמעים ישירות בתוך כל דרייבר, וכל רכיב מניח הנחות על האחרים.",
+  "רוב הרכיבים ב-runtime הם אופציונליים, ולכן אף מפתח לא יכול להניח שרכיב מסוים קיים.",
+  "כל דרייבר מממש בעצמו את vkCreateImage, ולכן קשה לבצע בזמן אמת שינויים כמו emulation של YCbCr ב-runtime.",
+  "Gallium הופיע ב-Mesa במאי 2007, ו-Iris של Intel נחת רק בפברואר 2019, כ-12 שנים מאוחר יותר, ולכן המעבר הצפוי ל-runtime חדש ארוך במיוחד."
+ ],
+ "bullets_en": [
+  "Mesa Vulkan drivers began in 2015, when the team decided against a Gallium-style state tracker for Vulkan, citing an API mismatch and Vulkan being meant to stay close to the hardware.",
+  "The current runtime is messy: pieces like WSI sit cleanly outside the driver, while others are embedded into each driver, and each layer makes assumptions about the others.",
+  "Almost every runtime component is optional, so no one working on the core runtime can assume any given piece is actually present.",
+  "Every driver implements vkCreateImage directly, so the runtime cannot do things like YCbCr emulation for multi-plane images.",
+  "Gallium landed in Mesa in May 2007 and Intel's Iris driver only in February 2019, nearly 12 years later, so the new runtime's transition is expected to be slow."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

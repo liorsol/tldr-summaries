@@ -1,0 +1,34 @@
+{
+ "id": "193",
+ "title": "Five Years and 100 GB of Offline Web Browsing",
+ "source_url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+ "site": "ploum.net",
+ "pub_date": "2026-12-17",
+ "reading_time": "6 min",
+ "tags": [
+  "devtools",
+  "web",
+  "other"
+ ],
+ "tldr_he": "פלום, מחבר ומהנדס, מתעד חמש שנים של גלישה אופליין עם Offpunk, דפדפן טקסט ל-Gemini ול-web שמוריד מראש RSS וקישורים. המטמון הגיע ל-100GB, כמעט כולם מ-https, ורובם מאתרי חדשות שהוא כמעט לא קורא.",
+ "tldr_en": "Ploum, a writer and engineer, documents five years of offline browsing with Offpunk, a text browser for Gemini and the web that prefetches RSS feeds and their links. The cache reached 100GB, almost all of it https, and most of it from news sites he rarely reads.",
+ "bullets_he": [
+  "המטמון מכיל כ-100GB אחרי 5 שנים, כ-53MB ביום בממוצע",
+  "כ-88GB מתוכם הם https, לעומת 4.4GB ב-gemini ו-3.7GB ב-http",
+  "rtbf.be ו-lavenir.net לבדם תפסו יותר מ-30GB, כולל 18.2GB שנמחקו מ-lavenir.net",
+  "Offpunk מוריד מראש גם כל קישור בעמוד בעומק 1, ולכן ויקיפדיה ו-GitHub תופסים מקום רב",
+  "76 תשובות שנשלחו דרך הפיצ'ר reply, אל כ-75 אנשים"
+ ],
+ "bullets_en": [
+  "The cache holds about 100GB after 5 years, roughly 53MB per day on average",
+  "About 88GB of it is https, versus 4.4GB for gemini and 3.7GB for http",
+  "rtbf.be and lavenir.net alone took over 30GB, including 18.2GB of lavenir.net he deleted earlier",
+  "Offpunk prefetches every link on a page at depth 1, so Wikipedia and GitHub take up a lot of space",
+  "He sent 76 replies through its reply feature, to about 75 people"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

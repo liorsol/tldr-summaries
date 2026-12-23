@@ -1,0 +1,33 @@
+{
+ "id": "063",
+ "title": "Intelligence Disrupts Every Industry, Especially Its Own",
+ "source_url": "https://docs.google.com/document/d/1K9_Ng7fDzeHeIVLpCgAPODJBbWodgcXoJk3TdWjTo8E/edit",
+ "site": "docs.google.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "המאמר טוען שיכולות AI מתפשטות משלב המעבדות הסגורות דרך מודלים פתוחים ועד להרצה מקומית, וההתפשטות הזאת שוחקת את הרווחים של המעבדות המובילות.",
+ "tldr_en": "The essay argues that AI capabilities diffuse from closed frontier labs to open models and then to local hardware, which erodes the margins of the leaders.",
+ "bullets_he": [
+  "הכותב מחלק את ההתפשטות לשלושה שלבים: מעבדות סגורות, מודלים פתוחים שרצים בענן, ומודלים שרצים על חומרה מקומית.",
+  "לפי הכותב, קודינג אג'נטי הגיע לנקודת מפנה לפני כשנה, כשההחזר על דולר של הסקה עלה על ההחזר על שכר מהנדסים.",
+  "מודלים פתוחים חדשים מגיעים כיום לרמה דומה לזו של Opus 4.5 על מחשבים אישיים, ומחירי החומרה הצרכנית עלו בעקבות זאת.",
+  "הכותב טוען שהמעבדות הסגורות מתמקדות ביכולת, המודלים הפתוחים מתמקדים בקיבולת, ושיפור עצמי רקורסיבי (RSI) הוא החוליה שמחברת ביניהם.",
+  "לדעתו, תקציבי המחקר של המודלים הפתוחים עלולים בסופו של דבר לעלות על אלה של המעבדות הסגורות."
+ ],
+ "bullets_en": [
+  "The author splits the diffusion into three stages: closed frontier labs, open models served in the cloud, and open models running on local hardware.",
+  "He says agentic coding passed its turning point about a year ago, when the return on an inference dollar beat the return on an engineer's salary.",
+  "New open models now reach roughly Opus 4.5 level on laptops and workstations, and consumer hardware prices have risen as a result.",
+  "The author argues closed labs focus on capability while open projects focus on capacity, and recursive self-improvement (RSI) is what links the two.",
+  "He concludes that open-source R&D budgets could eventually exceed those of the closed labs."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת התצוגה המקדימה של המסמך",
+ "hero_caption_en": "Preview image of the document",
+ "status": "not an article: Google Doc (essay)"
+}

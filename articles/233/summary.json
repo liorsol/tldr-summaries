@@ -1,0 +1,34 @@
+{
+ "id": "233",
+ "title": "Benchmarks are a good filter and a bad decision",
+ "source_url": "https://efficientagent.substack.com/p/benchmarks-are-a-good-filter-and",
+ "site": "efficientagent.substack.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "10 min",
+ "tags": [
+  "ai",
+  "data",
+  "devtools"
+ ],
+ "tldr_he": "ציון benchmark מודד יחד את המודל, ה-harness שסביבו והגריידר שמדרג אותו, ולכן הוא לא משקף את המערכת שרצה בפרודקשן. הכותב ממליץ להשתמש בלוחות תוצאות רק לצמצום המועמדים לשלושה, ואז לבנות eval משלכם על תעבורה אמיתית, לכייל את הגריידר ולקרוא traces לפני החלטה.",
+ "tldr_en": "A benchmark score measures the model, the harness around it and the grader together, so it does not describe the system you run in production. Use leaderboards only to shortlist about three models, then build your own evals on real traffic, calibrate the grader and read traces before deciding.",
+ "bullets_he": [
+  "ב-Terminal-Bench מודל אחד עלה מ-63% ל-89% בלי שום שינוי, אחרי שמישהו סיפק את הדרישות הלא-כתובות של המשימה.",
+  "שדרוג למודל חדש של OpenAI עבר את כל ה-evals הפנימיים, אבל השיחות התארכו, מספר הטורנים עלה והמעורבות ירדה, כי המודל שאל יותר שאלות המשך.",
+  "Epoch AI מדרגת 12 מתוך 19 benchmarks פופולריים כ-Flawed, והכותב מציין ש-93% מהציונים שמצוטטים לא כוללים את תקציב הטוקנים.",
+  "בהרצה על GSM8K עם מודלים אמיתיים (300 משימות, חמש הרצות לכל תא, כ-1.22 דולר לפי מחיר המחירון) הפער שנמדד בגישה בסגנון לוח התוצאות היה 35.5 נקודות, ובאיבל המותאם הוא ירד ל-3.8 נקודות.",
+  "לפני שסומכים על גריידר: לתייג ידנית 50 traces, להריץ כל מועמד לפחות 5 פעמים, להשוות זוגות עם רווח סמך, ולקרוא traces לפחות שעה."
+ ],
+ "bullets_en": [
+  "On Terminal-Bench one model went from 63% to 89% without any change, after someone supplied the unstated requirements of the task.",
+  "An upgrade to a newer OpenAI model passed every internal eval, but conversations got longer, turn counts rose and engagement fell, because the model asked more follow-up questions.",
+  "Epoch AI rates 12 of 19 popular benchmarks as Flawed, and the author notes that 93% of cited scores omit the token budget.",
+  "In a GSM8K run with real models (300 tasks, five runs per cell, about $1.22 at list price) the leaderboard-style gap was 35.5 points, while the author's own eval measured 3.8 points.",
+  "Before trusting a grader: hand-label 50 traces, run each candidate at least five times, compare pairs with a confidence interval, and read traces for at least an hour."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

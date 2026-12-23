@@ -1,0 +1,33 @@
+{
+ "id": "016",
+ "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
+ "source_url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash",
+ "site": "grafana.com",
+ "pub_date": "2026-12-10",
+ "reading_time": "14 min read",
+ "tags": [
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "Grafana Labs השיקה מודל שפה פתוח בשם Grafana O11y-1 Flash, שמכוון לעבודה עם LGTM Stack ונועד לעזור לסוכני AI לבנות דשבורדים, לכתוב שאילתות ולחקור תקלות על התשתית של הארגון עצמו.",
+ "tldr_en": "Grafana Labs released Grafana O11y-1 Flash, an open weight observability model fine-tuned on Qwen3.8-27B that helps agents build dashboards, write queries and investigate incidents on self-hosted LGTM stacks.",
+ "bullets_he": [
+  "המודל מבוסס על Qwen3.8-27B עם התאמה בשיטת LoRA, ומשוחרר תחת רישיון Apache 2.0 בגרסאות BF16 ו-FP8.",
+  "בבנצ'מרק הפנימי o11y-bench הוא פתר 52 מתוך 64 משימות דשבורדינג, חקירה ושאילתות בכל שלושת הניסיונות, לעומת 41 מתוך 64 למודל הבסיס הטוב ביותר בלוח המובילים.",
+  "היתרון המרכזי הוא הרצה עצמית: אין צורך לשלוח נתוני טלמטריה רגישים לספק מודל חיצוני, וזה חשוב במיוחד בתחומי בריאות ופיננסים.",
+  "המודל הוא חלק ממערכת סוכן ולא אפליקציה עצמאית: צריך שרת מודלים, סוכן התומך ב-MCP, שרת Grafana MCP וחשבון שירות מצומצם.",
+  "הכותבים ממליצים להתייחס לתוצרים כאל טיוטה לאימות, כי המודל עלול לייצר שאילתות שגויות או מסקנות לא מבוססות."
+ ],
+ "bullets_en": [
+  "The model is a LoRA fine-tune of Qwen3.8-27B, released under Apache 2.0 in BF16 and FP8 versions.",
+  "On the o11y-bench benchmark it solved 52 of 64 dashboarding, investigation and query tasks in all three attempts, versus 41 of 64 for the top-ranked Qwen3.8-27B result on the leaderboard.",
+  "The main advantage is self-hosting: telemetry does not have to go to a third-party model API, which matters for healthcare and finance teams.",
+  "It is one part of an agent setup, not a standalone app: you need a model server, an MCP-capable agent, the Grafana MCP server and a narrowly scoped service account.",
+  "The authors advise treating outputs as drafts to verify, since the model can write wrong queries or draw unsupported conclusions."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של ההכרזה על Grafana O11y-1 Flash",
+ "hero_caption_en": "Header image for the Grafana O11y-1 Flash announcement",
+ "status": "ok"
+}

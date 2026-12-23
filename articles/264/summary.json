@@ -1,0 +1,34 @@
+{
+ "id": "264",
+ "title": "The Risk of Discoveries Spreading",
+ "source_url": "https://urlahmed.com/2026/12/21/the-risk-of-discoveries-spreading/",
+ "site": "urlahmed.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "30 min",
+ "tags": [
+  "ai",
+  "science",
+  "business"
+ ],
+ "tldr_he": "הכותב טוען שהגבלת השימוש ב-Claude למחקר על pre-training, לצד השימוש הפנימי של Anthropic במודלים שלא שוחררו, מעניקה למעבדות החזית יתרון לא הוגן במדע, במתמטיקה ובביולוגיה. הוא קורא לשיתוף נתונים פתוח, לגישה עצמאית למודלים שטרם הופצו ולמימון ציבורי לתשתיות פתוחות.",
+ "tldr_en": "The author argues that Anthropic's restrictions on Claude for pre-training research, together with its internal use of unreleased models, give frontier labs an unfair head start in science, mathematics and biology. He calls for open data, independent access to unreleased models and public funding for open infrastructure.",
+ "bullets_he": [
+  "Anthropic הריצה 100 עותקים של Model 7 על דאטהסטים ביולוגיים במשך 24 שעות; לעותק יחיד של אותו מודל היו נדרשים כחודשיים כדי להפיק מספר דומה של מסקנות מחקריות מדורגות גבוה.",
+  "מתוך 270 ההשערות שנוצרו במחקר, אחת מהן, על קולטני ריח בכרישים, נבדקת כעת על ידי אוניברסיטת שיקגו.",
+  "בשלושת הרבעונים הראשונים של 2026 הוציאה Anthropic 18.808 מיליארד דולר על מחשוב ותשתיות; עלות ההכנסות עמדה על 4.812 מיליארד דולר, כ-25.6% מהסכום.",
+  "לפי ה-S-1 של Anthropic, שווי השימוש הפנימי ב-Claude לפי מחירון גדל ביותר מפי 250 בין ינואר לספטמבר 2026.",
+  "הגבלת המחקר על pre-training תחול החל מה-Opus הבא; הכותב מציע לחייב מעבדות לפרסם את התאריך שבו הן החלו להשתמש במודל במחקר ואת העלות של מחקר חיצוני דומה, ולהמתין 60 עד 90 יום לפני שימוש במודל חדש לפיתוח הדור הבא שלו."
+ ],
+ "bullets_en": [
+  "Anthropic ran 100 instances of Model 7 on existing biological datasets for 24 hours; extrapolating from shorter runs, one instance would need about two months to produce as many top-rated research leads.",
+  "Of the 270 conjectures from Anthropic's research program, one about shark olfactory receptors is now being tested by the University of Chicago.",
+  "In the first nine months of 2026 Anthropic spent $18.808 billion on compute and infrastructure; its cost of revenue was $4.812 billion, or 25.6% of that sum.",
+  "According to Anthropic's S-1, the monthly value of its own internal use of Claude at list prices grew more than 250-fold between January and September 2026.",
+  "The pre-training research restriction applies from the next Opus model; the author proposes that labs publish when outsiders could start the same research and what it would cost, and that new models wait 60 to 90 days before use on successors."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

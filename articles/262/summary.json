@@ -1,0 +1,33 @@
+{
+ "id": "262",
+ "title": "Nemotron-Labs Cascade-3",
+ "source_url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+ "site": "research.nvidia.com",
+ "pub_date": "2026-12-18",
+ "reading_time": "1 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Nvidia הציגה את Nemotron-Labs Cascade-3, מודל Mixture-of-Experts פתוח בגודל 30B פרמטרים, מתוכם 3B פעילים בכל רגע, שנועד לקידוד אג'נטי מתקדם. לשם כך נבנו כמעט מיליון סביבות ומשימות בתחומי SWE, שימוש בטרמינל, קידוד front-end, סייבר ויצירת תלת-ממד.",
+ "tldr_en": "Nvidia introduced Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts model with 3B active parameters, aimed at best-in-class agentic coding. It was trained on nearly 1M environments and tasks across SWE, terminal use, front-end coding, cybersecurity and 3D creation.",
+ "bullets_he": [
+  "מודל Mixture-of-Experts פתוח עם 30B פרמטרים סך הכל ו-3B פרמטרים פעילים.",
+  "כמעט מיליון סביבות ומשימות לאימון, מעבר לקידוד בלבד: SWE, טרמינל, front-end, סייבר ותלת-ממד.",
+  "האימון משלב Cascade RL ו-multi-domain on-policy distillation (MOPD).",
+  "המודל בנוי על העבודה הקודמת בסדרה: Nemotron-Cascade ו-Cascade-2.",
+  "הדוח הטכני עם פרטי איסוף הנתונים והאימון עדיין לא פורסם; התוצאות המפורטות מופיעות בכרטיס המודל ב-Hugging Face."
+ ],
+ "bullets_en": [
+  "Open Mixture-of-Experts model with 30B total parameters, 3B activated.",
+  "Nearly 1M training environments and tasks, beyond coding alone: SWE, terminal use, front-end, cybersecurity and 3D creation.",
+  "Training combines Cascade RL and multi-domain on-policy distillation (MOPD).",
+  "Builds on the earlier Nemotron-Cascade and Cascade-2 work.",
+  "The full technical report on data curation and training is not out yet; detailed results are in the Hugging Face model card."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תוצאות עיקריות של Cascade-3 (מתוך הכתבה)",
+ "hero_caption_en": "Cascade-3 main results (from the article)",
+ "status": "ok"
+}

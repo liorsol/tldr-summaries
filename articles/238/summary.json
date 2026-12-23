@@ -1,0 +1,33 @@
+{
+ "id": "238",
+ "title": "Cinetic (GitHub repo)",
+ "source_url": "https://github.com/Leonxlnx/cinetic",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "web"
+ ],
+ "tldr_he": "Cinetic v3 הוא skill למודלי קוד (coding agents) שיוצר סרטוני השקה, הדגמות פיצ'ר והסברים מתוך brief כתוב. ה-Studio כותב את התסריט, מנפיש את העבודה הגרפית, מתאים לקצב המוזיקה ובודק את הייצוא, והמשתמש מקבל גם את הסרט וגם את הקוד הניתן לעריכה.",
+ "tldr_en": "Cinetic v3 is a motion design skill for coding agents that turns a brief into a launch film, feature demo or explainer. Its Studio writes the script, animates the artwork, cuts to music and checks the export, and you get both the film and editable code.",
+ "bullets_he": [
+  "מותקן כ-skill עם `npx skills add Leonxlnx/cinetic --skill cinetic-studio`, או כתוסף ל-Codex CLI ול-Claude Code",
+  "תומך ברינדור מקומי עם Python 3.10+ ו-FFmpeg (libx264 ו-ffprobe)",
+  "ברירת המחדל: פורמט 1920×1080 ב-60 fps, ניתן לשנות בתיאור ה-brief",
+  "שמונה אפקטי compositing עם דוגמאות ניתנות להרצה, וכלי tempo.py לניתוח קצב של חיתוכים",
+  "רישיון MIT; רשומות הצלילים בקטלוג Studio מגיעות עם תנאי רישיון משלהן"
+ ],
+ "bullets_en": [
+  "Installs as a skill with `npx skills add Leonxlnx/cinetic --skill cinetic-studio`, or as a plugin for Codex CLI and Claude Code",
+  "Local rendering uses Python 3.10+ and FFmpeg with libx264 and ffprobe",
+  "Default output is 1920×1080 at 60 fps, configurable in the brief",
+  "Eight compositing effects with runnable examples, plus tempo.py for pacing review of a rough cut",
+  "MIT licensed; sound recordings in the Studio catalog carry their own license terms"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: GitHub repo"
+}

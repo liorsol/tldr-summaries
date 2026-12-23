@@ -1,0 +1,33 @@
+{
+ "id": "148",
+ "title": "How scientists really use AI, according to new data",
+ "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+ "site": "blog.google",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "science",
+  "ai"
+ ],
+ "tldr_he": "מחקר משותף של Google, Google DeepMind ו-MIT FutureTech מראה שמדענים משתמשים ב-AI באופן נרחב, חוסכים בממוצע כ-8 שעות בשבוע ומתחילים לחקור שאלות שקודם נחשבו בלתי מעשיות.",
+ "tldr_en": "A joint Google, Google DeepMind and MIT FutureTech study finds scientists use AI widely, save about 8 hours a week, and now pursue questions they once considered impractical.",
+ "bullets_he": [
+  "הממצאים מבוססים על מיליון אינטראקציות מדעיות אנונימיות עם Gemini, כ-185 אלף תהליכי עבודה סוכניים ב-Antigravity, ועל סקר של יותר מ-1,600 מדענים.",
+  "כמעט 4 מתוך 5 מדענים שמשתמשים ב-AI מדווחים על חיסכון בזמן, ומשקיעים רוב החיסכון במחקר.",
+  "שני שליש אומרים שהם יכולים לחקור כעת שאלות שקודם נחשבו בלתי אפשריות, ו-74% מדווחים על תובנות בין-תחומיות.",
+  "ה-AI נוגע בכ-94% מתתי-התחומים המדעיים ובכ-54% מכלל המשימות המדעיות, ויותר בתחומים חישוביים כמו מתמטיקה ומדעי המחשב.",
+  "צוואר הבקבוק עבר לניסויים פיזיים ולאימות: 50% מהמדענים מבלים כרבע מהזמן שנחסך בבדיקת התוצרים."
+ ],
+ "bullets_en": [
+  "The findings draw on over 1 million de-identified Gemini science interactions, about 185,000 Antigravity agentic workflows, and a survey of more than 1,600 scientists.",
+  "Nearly 4 in 5 scientists who use AI report saving time, and most of that time goes back into research.",
+  "Two-thirds say they can now pursue questions they previously considered impractical, and 74% report more cross-disciplinary insights.",
+  "AI touches about 94% of scientific subfields and 54% of scientific tasks, with higher use in computational fields like math and computer science.",
+  "The bottleneck has moved to physical experiments and validation: 50% of scientists spend a quarter of their saved time verifying outputs."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

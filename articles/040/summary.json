@@ -1,0 +1,33 @@
+{
+ "id": "040",
+ "title": "Making the web a better place to discover and install apps",
+ "source_url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps",
+ "site": "blogs.windows.com",
+ "pub_date": "2026-12-10",
+ "reading_time": "",
+ "tags": [
+  "web",
+  "devtools"
+ ],
+ "tldr_he": "Microsoft Edge וכרומיום מוסיפים את Web Install API, שמאפשר לאפליקציות ווב ולחנויות אפליקציות להציג כפתור התקנה משלהן, כשהדפדפן עדיין שולט בתהליך ההתקנה.",
+ "tldr_en": "Microsoft Edge and other Chromium browsers add the Web Install API, letting web apps and app stores offer their own install button while the browser keeps control of the installation flow.",
+ "bullets_he": [
+  "ה-API מאפשר לאפליקציית ווב להציג כפתור התקנה בתוך הממשק שלה, ולהעביר את המשתמש לחוויית ההתקנה המוכרת של הדפדפן.",
+  "אתרי חנויות יכולים להפעיל התקנה של אפליקציות אחרות מתוך קטלוג, גם בדומיין אחר, באמצעות כתובת ה-manifest.",
+  "למפתחים יש שתי דרכים: אלמנט <install> הצהרתי, או navigator.install() לשליטה מלאה בממשק ההתקנה, שכפוף לאישור המשתמש.",
+  "אפליקציה מותקנת מקבלת אייקון נפרד בתפריט Start ובשורת המשימות, אבל רצה בדפדפן מאחורי הקלעים ונשארת תחת מדיניות הארגון.",
+  "הפיצ'ר זמין מגרסה 158 ומעלה ב-Edge ובכרומיום, בכל מערכות ההפעלה הנתמכות. מנהלי IT יכולים לכבות אותו דרך המדיניות WebAppInstallByUserEnabled."
+ ],
+ "bullets_en": [
+  "The API lets a web app show an install button inside its own UI, handing the user off to the browser's familiar installation experience.",
+  "Store sites can trigger installs of other web apps from a curated catalog, even across origins, by passing the app's manifest URL.",
+  "Developers have two options: the declarative install element, or navigator.install() for full control of the UI, which requires user permission.",
+  "An installed app gets its own Start menu and taskbar icon and window, but still runs inside the browser and respects organization policies.",
+  "Available from Edge and Chrome 158 onward on Windows, macOS, Linux and ChromeOS. IT admins can disable user installs with the WebAppInstallByUserEnabled policy."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "130",
+ "title": "ilogs: 26x Faster Lossless Compression with LLMs",
+ "source_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+ "site": "blog.voyageai.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "data"
+ ],
+ "tldr_he": "ilogs הוא חבילת דחיסה חסרת אובדן מבוססת מודל שפה קטן, שרצה מהר פי 26 מהבסיס החזק ביותר ודוחסת טוב ב-1.4 פעמים על לוגים של סוכני קוד ועל Wikipedia.",
+ "tldr_en": "ilogs makes LLM-based lossless text compression practical: 26x faster than the best baseline and 1.4x better compression on agent logs and Wikipedia.",
+ "bullets_he": [
+  "המודל מקוצר מ-28 ל-13 שכבות (על בסיס Qwen3-0.6B-Base) ומכוונן על לוגים של סוכנים, לוגי מערכת וטקסט כללי.",
+  "לעומת paq8px -8 הוא מציג דחיסה טובה פי 1.4 ומהירות גבוהה פי 26 על לוגים של סוכנים ו-Wikipedia.",
+  "ביחס דחיסה של 10x הוא מהיר פי 138 מהמתחרה הכי מהיר שמגיע לאותו יחס.",
+  "הארכיון זהה בייט לבייט בין GPU של H100 ללפטופ Mac, כך שאפשר לדחוס בשרת ולפתוח במחשב אחר.",
+  "עדיין איטי בהרבה מ-gzip, ולכן הכדאיות היא במקרים שבהם יחס הדחיסה חשוב יותר מעלות החישוב."
+ ],
+ "bullets_en": [
+  "The model is cut from 28 to 13 layers (from Qwen3-0.6B-Base) and fine-tuned on agent logs, system logs and general text.",
+  "Against paq8px -8, it reaches 1.4x better compression and 26x the speed on agent logs and Wikipedia.",
+  "At a 10x compression ratio it is 138x faster than the fastest baseline that reaches the same ratio.",
+  "Archives are byte-identical between an H100 GPU and an M5 Max laptop, so zipping on a server and unzipping on a laptop works.",
+  "It is still far slower than gzip, so it only pays off when a higher compression ratio is worth the compute cost."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

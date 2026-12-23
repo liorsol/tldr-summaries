@@ -1,0 +1,30 @@
+{
+ "id": "186",
+ "title": "Grok 1.7T Is in RL",
+ "source_url": "https://x.com/elonmusk/status/2133743338071212488",
+ "site": "x.com",
+ "pub_date": "",
+ "reading_time": "1 min",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "אילון מאסק הודיע שמודל Grok בשם 1.7T נמצא כעת באימון RL, ושגרסה 4.8 שמבוססת עליו תשוחרר בשבוע הבא. לפי הפוסט, מדובר בשיפור משמעותי על פני Grok 4.7, אך המודל עדיין אינו נחשב למודל מוביל.",
+ "tldr_en": "Elon Musk said the Grok 1.7T model is in RL training and will ship next week as Grok 4.8. The post describes a major improvement over Grok 4.7, but says the model is not yet a leading one.",
+ "bullets_he": [
+  "המודל Grok 1.7T נמצא בשלב RL (Reinforcement Learning)",
+  "Grok 4.8 צפוי להשתחרר בשבוע הבא",
+  "Grok 4.9 צפוי בעוד 3-4 שבועות",
+  "לפי הפוסט, אימון המודל הבא יתחיל בערב חג המולד ויכלול הקשר (context) בגודל כפול מזה של Grok 4.9"
+ ],
+ "bullets_en": [
+  "The Grok 1.7T model is in the RL (Reinforcement Learning) stage",
+  "Grok 4.8 is expected to be released next week",
+  "Grok 4.9 is expected in three to four weeks",
+  "According to the post, training of the next model starts on Christmas Eve and uses double the context length of Grok 4.9"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: social media post"
+}

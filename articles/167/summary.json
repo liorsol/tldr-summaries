@@ -1,0 +1,33 @@
+{
+ "id": "167",
+ "title": "Introducing Claude Conjectures",
+ "source_url": "https://www.anthropic.com/conjectures",
+ "site": "anthropic.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "10 min",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "Anthropic פרסמה קטלוג פתוח בשם Claude Conjectures: מאות השערות מבוססות-ראיות שנמצאו על ידי צוותי סוכני Claude בניתוח נתונים גנומיים ציבוריים. לצד הקטלוג היא מציעה תוכנית מענקים של עד 100 מיליון דולר שתאפשר למדענים לבחון אותן בניסויים.",
+ "tldr_en": "Anthropic has published Claude Conjectures, an open catalog of several hundred evidence-backed biology candidates that Claude agents found by analyzing public genomics data. Alongside it, a grant program offers up to $100 million for scientists to test these conjectures experimentally.",
+ "bullets_he": [
+  "התהליך התבצע על ידי צוותים של אלפי סוכני Claude שניתחו נתוני גנומים ומבני חלבונים ציבוריים; מתוך עשרות אלפי מועמדים לגילוי נבחרו כמה מאות.",
+  "שיטת \"genome gazing\": Claude מקבל עד 64,000 אותיות DNA גולמיות ומזהה דפוסים בלי תוכנה מתמחה.",
+  "הקטלוג כולל השערות על קודים גנטיים שנקראים 4, 8 או 16 אותיות בכל פעם, במקום שלוש, וכן על גן שנשכח שפעיל במוח האנושי.",
+  "Anthropic בדקה ניסיונית ארבע מהשערות, ופרסמה את הממצאים במאמר טכני נלווה.",
+  "בנוסף שוחררה VIA-align, כלי קוד פתוח להשוואת מבני חלבונים: דיוק דומה לכלים איטיים, במהירות קרובה לכלים מהירים."
+ ],
+ "bullets_en": [
+  "Teams of thousands of Claude agents analyzed public genome and protein-structure data; tens of thousands of candidates were produced and several hundred were curated.",
+  "\"Genome gazing\": Claude is given up to 64,000 letters of raw DNA and asked to find noteworthy patterns without specialist software.",
+  "The catalog includes conjectures on genetic codes read 4, 8, or 16 letters at a time instead of three, and on a previously overlooked gene active in the human brain.",
+  "Anthropic has tested four conjectures in its own lab with preliminary evidence and published a technical paper with the results.",
+  "The team also released VIA-align, an open-source protein-shape comparison tool that matches slow-tool accuracy at near fast-tool speed."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

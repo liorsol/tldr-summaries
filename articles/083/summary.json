@@ -1,0 +1,32 @@
+{
+ "id": "083",
+ "title": "Meet the new Gemini agent, built to stay steps ahead",
+ "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+ "site": "blog.google",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "גוגל משיקה את סוכן Gemini החדש, שמנהל משימות יומיומיות באפליקציה אחת ומתחיל בארבע מדינות, בזמן ש-Gemini Live מקבל יכולות סוכניות בחינם בעולם.",
+ "tldr_en": "Google is launching a new Gemini agent that handles everyday tasks in one continuous conversation, starting in four countries, while Gemini Live gains agentic abilities worldwide for free.",
+ "bullets_he": [
+  "הסוכן החדש זמין מתחילה בארה\"ב, קנדה, אוסטרליה ודרום קוריאה, דרך לשונית Agent באפליקציית Gemini.",
+  "השיחה רציפה: שאלות מהירות, תוכניות ארוכות ומשימות ברקע נמצאות באותו שרשור.",
+  "הסוכן פועל ברקע על גבי Gmail, Calendar ו-Drive, ומבקש אישור לפני פעולות כמו שליחת הודעה או רכישה.",
+  "ב-Gemini Live נוספו יכולות סוכניות בחינם ב-70+ שפות, כולל שיתוף מצלמה או מסך כדי לבצע פעולות בזמן אמת.",
+  "ההטמעה מתבצעת ב-Google Cloud Agent Compute Engine, ובמכונות וירטואליות מבודדות לחלוטין לעבודה ברקע באינטרנט."
+ ],
+ "bullets_en": [
+  "The new agent rolls out first in the U.S., Canada, Australia and South Korea, via the Agent tab in the Gemini app.",
+  "One continuous thread holds quick questions, ongoing plans and background errands together.",
+  "The agent works in the background across Gmail, Calendar and Drive, and asks for a voice or one-tap approval before sending messages or completing purchases.",
+  "Gemini Live gets agentic abilities free in 70+ languages, including sharing your camera or screen to turn what it sees into actions.",
+  "Background web work runs in hardware-isolated virtual machines on Google Cloud's Agent Compute Engine."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונה ממאמר ההשקה של Google",
+ "hero_caption_en": "Image from Google's launch post",
+ "status": "ok"
+}

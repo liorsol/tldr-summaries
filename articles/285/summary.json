@@ -1,0 +1,34 @@
+{
+ "id": "285",
+ "title": "Bob (GitHub repo)",
+ "source_url": "https://github.com/Bndrwe/bob",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "data",
+  "other"
+ ],
+ "tldr_he": "Bob הוא מנוע מודלים תלת-ממדיים, תאורה ורינדור בקובץ Python יחיד של כ-1.16 MB, ללא תלויות, שנבנה במיוחד כדי שסוכני AI יכתבו ויתקנו בו מודלים. הוא מחזיר לסוכן בדיקות קומפקטיות על כל חלק (סגירות, חורים, נפח, גודל וחלקים שכמעט נוגעים) ומייצא ל-GLB, STL, OBJ, 3MF, PNG ו-GIF.",
+ "tldr_en": "Bob is a 3D modeling, lighting and rendering engine in a single 1.16 MB file with no dependencies, built so AI agents can write and fix models in it. It returns compact checks for every part (closed solid, holes, volume, size, near-touching parts) and exports to GLB, STL, OBJ, 3MF, PNG and GIF.",
+ "bullets_he": [
+  "קובץ בינארי סטטי יחיד של 1,163,344 בייט, ללא תלויות",
+  "לפי הרפרנס של המחבר, עד 403 פעמים מהר מ-Blender על סט של 31 חלקים (192 בממוצע)",
+  "רינדור path tracing על CPU עם HDRI, מתכות, זכוכית ו-subsurface scattering",
+  "ה-DSL הבסיסי נכנס למסך אחד (כ-1,000 טוקנים, פקודת bob spec)",
+  "אותו מיקרו-סיכום של 20 וריאציות דרך MCP חוסך כ-70% מהטוקנים לכל מודל לעומת 20 קריאות נפרדות"
+ ],
+ "bullets_en": [
+  "Single static binary of 1,163,344 bytes, no dependencies",
+  "Per the author's benchmark, up to 403x faster than Blender on a 31-part set (192x on average)",
+  "CPU path tracer with HDRI, real metals, glass and subsurface scattering",
+  "The core language fits on one screen (about 1,000 tokens, via bob spec)",
+  "Through MCP, 20 variants of one part cost about 70% fewer tokens per model than 20 separate calls"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת התצוגה של המאגר ב-GitHub",
+ "hero_caption_en": "The repo's GitHub social preview image",
+ "status": "not an article: GitHub repo"
+}

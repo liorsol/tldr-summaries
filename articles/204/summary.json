@@ -1,0 +1,34 @@
+{
+ "id": "204",
+ "title": "Governing your AI workloads on AWS at scale: operating model, account foundation, and agent access",
+ "source_url": "https://aws.amazon.com/blogs/mt/governing-your-ai-workloads-on-aws-at-scale-operating-model-account-foundation-and-agent-access/",
+ "site": "aws.amazon.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "10 min",
+ "tags": [
+  "ai",
+  "infra",
+  "security"
+ ],
+ "tldr_he": "הפוסט של AWS ממליץ על מודל תפעול משולב (federated): מרכז מצוינות AI (AI CoE) מרכזי קובע את הכללים ומנהל את החשבונות המשותפים, ויחידות עסקיות בונות שימושים בחשבונות עבודה שיורשים את מדיניות הארגון. הפוסט מראה איך לאכוף זאת באמצעות AWS Organizations, Agent Registry ו-AgentCore Gateway, כך שסוכנים וכלים מאושרים נגישים דרך נתיב אחד מבוקר.",
+ "tldr_en": "AWS recommends a federated AI operating model: a central AI Center of Excellence sets the rules and runs the shared accounts, while business units build use cases in workload accounts that inherit the organization's policies. The post shows how to enforce this with AWS Organizations policies, Agent Registry and AgentCore Gateway, so approved agents and tools are reachable through one governed path.",
+ "bullets_he": [
+  "מומלץ מודל federated: ה-AI CoE אחראי על הסטנדרטים, אישור מודלים ותשתיות משותפות, ויחידות עסקיות אחראיות על ה-use cases שלהן.",
+  "SCP יכולים להגביל אילו מודלי Foundation מותר להפעיל ובאילו Regions. ב-cross-Region inference יש לאפשר את כל ה-Regions ליעד, כי חסימת Regions בשמם לא מגבילה inference profiles גלובליים.",
+  "מדיניות declarative של Amazon Bedrock מחילה guardrail אחד מחשבון הניהול על כל קריאות ה-model בחשבונות החברים; guardrail שכולל Automated Reasoning לא ניתן לאכיפה בדרך זו.",
+  "AgentCore Gateway בודק כל קריאה לכלי מול מדיניות Cedar וחוסם אותה אלא אם יש היתר. מומלץ להתחיל במצב LOG_ONLY ולעבור ל-ENFORCE לפני production.",
+  "אישור משתמש ב-AWS Quick מתעד הסכמה בלבד ואינו מאשר את הפעולה; מדיניות ה-Cedar היא שמחליטה בסופו של דבר."
+ ],
+ "bullets_en": [
+  "The post recommends a federated model: the AI CoE owns standards, model approval and shared platform services, while business units own their use cases.",
+  "SCPs can restrict which foundation models may be invoked and in which Regions. With cross-Region inference, allow every destination Region, because denying named Regions does not limit global inference profiles.",
+  "Amazon Bedrock declarative policies apply one guardrail from the management account to every model invocation in member accounts; a guardrail that includes an Automated Reasoning policy cannot be enforced this way.",
+  "AgentCore Gateway evaluates each tool call against Cedar policies and blocks it unless a policy permits it. Start the policy engine in LOG_ONLY mode and switch to ENFORCE before production.",
+  "An approval in AWS Quick records that a user agreed to an action but does not authorize it; the gateway's Cedar policy still decides."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

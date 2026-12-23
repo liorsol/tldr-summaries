@@ -1,0 +1,29 @@
+{
+ "id": "301",
+ "title": "Amazon's robot built for household chores is clumsy but charming",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming",
+ "site": "bloomberg.com",
+ "pub_date": "2026-12-18",
+ "reading_time": "6 min",
+ "tags": [
+  "hardware",
+  "ai"
+ ],
+ "tldr_he": "Amazon הציגה את הרובוט Sprout, שנועד לעבודות בית, ומראה את הפוטנציאל של רובוטיקה אישית ואת האתגרים שנותרו. הרובוט עדיין מסתמך על מפעיל מרוחק (teleoperator) בסביבה הקרובה, ומחירו 50,000 דולר.",
+ "tldr_en": "Amazon's Sprout household-chore robot shows the promise of personal robotics and the challenges still ahead. It still relies on a nearby teleoperator and sells for $50,000.",
+ "bullets_he": [
+  "הרובוט Sprout מדגים את הפוטנציאל של רובוטיקה אישית לעבודות בית",
+  "הוא עדיין מסתמך על מפעיל מרוחק (teleoperator) הנמצא בקרבת מקום",
+  "מחירו 50,000 דולר"
+ ],
+ "bullets_en": [
+  "The Sprout robot demonstrates the promise of personal robotics for household chores",
+  "It still relies on a nearby teleoperator",
+  "It sells for $50,000"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: bot challenge (403 'Are you a robot?'); summary from newsletter blurb only"
+}

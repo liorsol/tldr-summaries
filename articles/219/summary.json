@@ -1,0 +1,36 @@
+{
+ "id": "219",
+ "title": "Encrypted Inference on OpenRouter with :tee",
+ "source_url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+ "site": "openrouter.ai",
+ "pub_date": "2026-12-21",
+ "reading_time": "3 min",
+ "tags": [
+  "security",
+  "infra",
+  "ai"
+ ],
+ "tldr_he": "OpenRouter הוסיפה מצב הצפנת הסקה (inference) שבו הספק המריץ את המודל לא יכול לקרוא את הפרומפטים. הוספת ':tee' לשם המודל, או provider.tee: true, מנתבת את הבקשה רק לספקים שמריצים את המודל בסביבת TEE מבודדת מבחינת החומרה, ואם אין כזו הבקשה נכשלת במקום לעבור לנתב רגיל.",
+ "tldr_en": "OpenRouter added encrypted inference where the provider running the model can't read your prompts. Appending ':tee' to a model slug (or setting provider.tee: true) routes the request only to providers running the model in hardware-isolated Trusted Execution Environments, and if none is available the request fails instead of falling back.",
+ "bullets_he": [
+  "ספקי ה-TEE מפרסמים attestation חתום מהשבב, ו-OpenRouter בודקת אותו באופן רציף ומשתמשת רק במפתחות enclave שעוברים את הבדיקה",
+  "הבקשה מוצפנת ל-enclave המאומת לפני שהיא יוצאת מתשתית OpenRouter; תעבורת הספק נשארת ciphertext בלבד",
+  "OpenRouter עדיין רואה את הבקשה בטקסט גלוי לפני ההצפנה, ולכן זו הצפנה מ-OpenRouter ל-enclave של הספק ולא end-to-end מהמכשיר",
+  "ה-:tee זמין כיום ב-16 מודלים מארבעה ספקים: NEAR AI, Chutes, Cohere ו-Tinfoil",
+  "מאז ה-2 בדצמבר נתיב ה-:tee שירת יותר מ-1.1 מיליון בקשות ובערך 76 מיליארד טוקנים; אין תוספת מחיר של OpenRouter, אבל ה-time to first token גבוה יותר",
+  "TEE הוא שכבה מעל ZDR ולא תחליף לו: מרבית המודלים הסגורים המובילים עדיין אינם רצים ב-TEE"
+ ],
+ "bullets_en": [
+  "TEE providers publish a hardware attestation signed by the chip; OpenRouter re-verifies it on a schedule and only uses enclave keys that pass",
+  "Requests are sealed to the attested enclave key before leaving OpenRouter's infrastructure, so the provider's hosts, network and staff only handle ciphertext",
+  "OpenRouter still sees the request in plaintext before sealing, so this is encryption from OpenRouter to the provider's enclave, not end-to-end from your device",
+  ":tee is live on 16 models across four providers: NEAR AI, Chutes, Cohere and Tinfoil",
+  "Since December 2, :tee has served over 1.1 million requests and roughly 76 billion tokens; there is no OpenRouter surcharge, but time to first token is higher than standard endpoints",
+  "TEE sits on top of ZDR rather than replacing it: most frontier closed models don't run in TEEs yet, so ZDR remains the control for them"
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

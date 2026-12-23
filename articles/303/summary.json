@@ -1,0 +1,33 @@
+{
+ "id": "303",
+ "title": "Rattle",
+ "source_url": "https://github.com/anthropics/rattle",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "lang",
+  "security"
+ ],
+ "tldr_he": "Rattle היא שפה בסגנון Rust עם טיפוסים תלויים (dependent types) מבית Anthropic, שנועדה לאימות מקצה לקצה של תוכניות כלליות, עד לבייטים של קובץ ההרצה ב-x86. זהו פרויקט במצב research preview: הוא לא מתוחזק, לא מקבל תרומות חיצוניות ולא עבר ביקורת אבטחה.",
+ "tldr_en": "Rattle is Anthropic's Rust-like language with dependent types, aimed at end-to-end verified programs down to the x86 executable's bytes. It is a research preview: unmaintained, not accepting contributions, and not security audited.",
+ "bullets_he": [
+  "החוזים (requires/ensures) נכתבים ב-AnTT, מערכת הוכחות ותורת טיפוסים תלויים, והם מתורגמים ל-proof obligations על ה-MIR של המהדר.",
+  "המהדר עצמו מקומפל ישירות מ-AnTT, וה-backends המאומתים מורידים את ה-MIR ל-x86 Linux ומוכיחים שהשמירה על הסמנטיקה נשמרת.",
+  "היעדים: בניות debug מהירות פי 10 מ-Rust וקומפילציה מחדש מתחת ל-100ms במצב incremental, עם ביצועי בינארי תחרותיים מול LLVM O3.",
+  "הדגמות: קומפיילר מאומת משפת ביטויים ל-x86, zlib מאומת שמפענח בערך פי 1.5 מהר מ-libdeflate לפי בנצ'מארק מקדים, ו-ray tracer שהוכח מפיזיקה על שדה הממשיים ועד floating point, SIMD ו-threads.",
+  "אזהרה: הקומפילציה מקוד המקור ל-MIR נשארת מחוץ לאימות, כי לשפת המקור אין כרגע סמנטיקה מוגדרת, ולכן הפרויקט לא מיועד לקוד לא מהימן או לפריסה."
+ ],
+ "bullets_en": [
+  "Contracts (requires/ensures) are written in AnTT, a proof assistant and dependent type theory, and turned into proof obligations over the compiler's MIR.",
+  "The compiler is bootstrapped directly from AnTT, and its verified backends lower MIR to x86 Linux executables, each proving it preserves the program's semantics.",
+  "Targets: debug builds 10x faster than Rust, under 100ms from edit to binary in incremental mode, and optimized binaries competitive with LLVM O3.",
+  "Demos: a verified compiler from an expression language to x86, a verified zlib decompressing about 1.5x faster than libdeflate in a preliminary benchmark, and a verified ray tracer proved from real-number physics down to floating point, SIMD and threads.",
+  "Caveat: the compilation from Rattle source to MIR stays outside the proofs, since the surface language has no defined semantics yet, so the project is not meant for untrusted code or deployment."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: GitHub repo"
+}

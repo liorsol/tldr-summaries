@@ -1,0 +1,31 @@
+{
+ "id": "095",
+ "title": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google",
+ "source_url": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/?utm_source=tldrnewsletter",
+ "site": "forbes.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "ai"
+ ],
+ "tldr_he": "מערכת הנתונים של Mercor, חברת תיוג הנתונים לאימון AI שעריכתה 20 מיליארד דולר, נפרצה בסוף נובמבר, לפי חמישה מקורות. הפרצה כנראה השפיעה על לקוחות כמו OpenAI ו-Google, וגוגל השעתה את העבודה איתה. טבע הפרצה ומידת הנזק עדיין לא ברורים.",
+ "tldr_en": "Mercor, the $20 billion data-labeling startup, was hit by a major hack in late November, according to five sources. The attack may have affected customers including OpenAI and Google, and Google paused its work with Mercor. The nature of the hack and what data was breached remain unclear.",
+ "bullets_he": [
+  "הפרצה החלה בסוף נובמבר; קבלני Mercor דיווחו על הפסקות שירות במשך ימים רבים",
+  "Google השעתה את העבודה עם Mercor וחוקרת אירוע הקשור לחברה",
+  "זו לא הפעם הראשונה: במרץ Mercor נפגעה בהאקינג רחב היקף הקשור לפרויקט הקוד הפתוח LiteLLM, ו-Meta השעתה את עבודתה איתה",
+  "Mercor, OpenAI ו-Google סירבו להגיב"
+ ],
+ "bullets_en": [
+  "The breach began in late November; Mercor contractors reported platform outages lasting days",
+  "Google paused its work with Mercor and is investigating an incident involving the company",
+  "This is Mercor's second major breach: in March it was hit in a wide attack tied to the open-source LiteLLM project, and Meta still has not resumed work with it",
+  "Mercor, OpenAI and Google declined to comment"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok (browser)"
+}

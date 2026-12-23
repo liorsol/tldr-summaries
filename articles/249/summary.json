@@ -1,0 +1,33 @@
+{
+ "id": "249",
+ "title": "San Francisco and the AI Gold Rush: What It Feels Like Living Here",
+ "source_url": "https://www.startingfromnix.com/p/what-living-in-san-francisco-feels",
+ "site": "startingfromnix.com",
+ "pub_date": "2026-12-16",
+ "reading_time": "14 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "הכותב, תושב סן פרנסיסקו, מתאר עיר שחווה \"קדחת זהב\" של AI: חברות נמכרות במיליארדים תוך חודשים, וקריירות מתקצרות לשנה או פחות. לצד ההתלהבות מורגשת דיסוננס קוגניטיבי חד, בין מי שחושב שהעבודה תיעלם תוך שנה לבין מי שרואה את הטכנולוגיה כאיטית ליישום בתעשייה.",
+ "tldr_en": "The author, who has lived in San Francisco for five years, describes a city in an AI gold rush: companies sell for billions within months, and careers now last a year or less. Alongside the excitement sits sharp cognitive dissonance, between people who expect their jobs to vanish within a year and those who see industry adoption as slow.",
+ "bullets_he": [
+  "חברות נמכרות בעשרות מיליארדים בתוך חודשים, ועובדים רגילים יכולים להתעשר בזמן קצר יותר מאשר בעבר.",
+  "מסלולי הקריירה התקצרו: אנשים מחליפים מעבדה, מעבדת גבול או מעבדת AI כל כמה חודשים, ובוגרי מכללות כבר לא חולמים על גולדמן או מקנזי.",
+  "הכותב מציין שהתרבות של AI מקדמת הפצה ותוכן: כשכל אחד יכול לבנות, הפצה הופכת למשאב הנדיר.",
+  "הכותב מתאר את המתח בין נסיון \"הפנטזיה\" של הטכנולוגיה, כמו תוכנות אישיות שמזמינות רכבות ומתכננות טיולים, לבין מחאות ודאגות ציבוריות סביב AI, כולל שביתת רעב מחוץ למשרדי Anthropic.",
+  "בעקבות הוכחות מתמטיות שנכתבו בעזרת AI, הכותב מביא את טרנס טאו: העולם עובר מ\"הוכחות נדירות\" ל\"הוכחות בשפע\", והקשר בין הוכחה להבנה נותק."
+ ],
+ "bullets_en": [
+  "Companies are sold for billions within months, and workers can get rich faster than in previous decades.",
+  "Career spans have shrunk: people move between frontier labs and start wet-labs every few months, and college graduates no longer aim for Goldman or McKinsey.",
+  "The author argues that once anyone can build, distribution becomes the scarce resource, which is why blogging and newsletters are back.",
+  "He contrasts the magic of personal agents, which booked his rail tickets and planned his days, with public distress over AI, including a hunger strike outside Anthropic's offices.",
+  "Citing Terence Tao, he says mathematics is moving from a \"proof scarce\" to a \"proof abundant\" world, and that proof and understanding have been decoupled."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "פאוול סטריט בשנות ה-60",
+ "hero_caption_en": "Powell Street of the 1960s",
+ "status": "ok"
+}

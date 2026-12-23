@@ -1,0 +1,33 @@
+{
+ "id": "272",
+ "title": "Three bugs in Anthropic's verified Rattle parser",
+ "source_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+ "site": "modulovalue.com",
+ "pub_date": "2026-12-19",
+ "reading_time": "4 min",
+ "tags": [
+  "lang",
+  "security"
+ ],
+ "tldr_he": "המחבר מצא שלושה באגים בפרסר של Rattle, שפה דמויית Rust מ-Anthropic שהפרסר שלה מאומת פורמלית. הפרסר דוחה תוכניות תקינות כי המפרט עצמו מנוסח אחרת ממה שהמחברים התכוונו, ולכן אימות פורמלי מוכיח התאמה למפרט בלבד ולא נכונות כוונתית.",
+ "tldr_en": "The author found three bugs in the parser of Rattle, a Rust-like language from Anthropic whose parser is formally verified. The parser rejects valid programs because the specification is worded differently than its authors intended, so formal verification proves agreement with the spec, not that the spec is what was meant.",
+ "bullets_he": [
+  "שלושה באגים, שלכל אחד מהם יש תוכנית ביקורת שמתקבלת: הינט #[allow(...)] לפני תבנית char מופיע כשגיאה, trait עם bound בשם spec, וסעיף target 'for' אחרי רשימת bounds.",
+  "הינט לפני literal של char או byte נדחה כי הטוקן שאחרי ה-] נבדק כמחרוזת, בעוד שמספר עובר בלי בעיה.",
+  "המילים always, canceled, panics_only_if, spec ו-total_if נחשבות לתחילת סעיף חוזה גם כשהן שמות רגילים, ולכן trait Shown : spec {} נדחה.",
+  "הפרסר מתייחס ל-for כתחילת bound נוסף, ולכן הסעיף for \"x86-64-v3\" נקרא בטעות כ-bound והקובץ נכשל. בדיקה של < אחרי for הייתה מספיקה.",
+  "שניים מהבאגים תוקנו ב-Open Rattle, fork קהילתי; באג מילת החוזה עדיין פתוח. המחבר מצא באגים דומים ב-parser של Dart וב-SQLite parser של drift."
+ ],
+ "bullets_en": [
+  "Three bugs, each with a control program that is accepted: a hint like #[allow(...)] before a char literal in a match arm is rejected, a trait with a bound named spec fails, and a for target clause after bounds is misread as a bound.",
+  "A hint before a char, byte or string literal is refused because the check looks at the token after the closing ], while a number literal passes.",
+  "The words always, canceled, panics_only_if, spec and total_if start contract clauses even where they are ordinary names, so trait Shown : spec {} is rejected.",
+  "The parser treats for as the start of another bound, so for \"x86-64-v3\" is misread as a bound and the file fails. Checking for < after a bound's for would have been enough.",
+  "Two of the bugs are fixed in Open Rattle, a community fork; the contract keyword bug is still open. The author has found similar bugs in Dart's parser and in drift's SQLite parser."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

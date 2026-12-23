@@ -1,0 +1,4119 @@
+{
+ "emails": [
+  {
+   "date": "2026-12-21T11:32:35Z",
+   "from": "TLDR",
+   "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+  },
+  {
+   "date": "2026-12-21T12:14:19Z",
+   "from": "TLDR DevOps",
+   "subject": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦"
+  },
+  {
+   "date": "2026-12-21T12:18:00Z",
+   "from": "TLDR Dev",
+   "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+  },
+  {
+   "date": "2026-12-21T14:43:15Z",
+   "from": "TLDR AI",
+   "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+  },
+  {
+   "date": "2026-12-22T11:28:13Z",
+   "from": "TLDR",
+   "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+  },
+  {
+   "date": "2026-12-22T12:14:28Z",
+   "from": "TLDR Dev",
+   "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+  },
+  {
+   "date": "2026-12-22T14:29:52Z",
+   "from": "TLDR AI",
+   "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+  },
+  {
+   "date": "2026-12-18T12:14:20Z",
+   "from": "TLDR DevOps",
+   "subject": "Redis Breach 🔓, AWS WAF Update 🛡️, Cilium Fixes ☸️"
+  },
+  {
+   "date": "2026-12-18T12:17:40Z",
+   "from": "TLDR Dev",
+   "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+  },
+  {
+   "date": "2026-12-18T14:41:31Z",
+   "from": "TLDR AI",
+   "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+  },
+  {
+   "date": "2026-12-18T11:29:57Z",
+   "from": "TLDR",
+   "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+  },
+  {
+   "date": "2026-12-17T12:15:05Z",
+   "from": "TLDR Dev",
+   "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+  },
+  {
+   "date": "2026-12-16T14:40:45Z",
+   "from": "TLDR AI",
+   "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+  },
+  {
+   "date": "2026-12-16T12:17:24Z",
+   "from": "TLDR Dev",
+   "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+  },
+  {
+   "date": "2026-12-16T12:13:16Z",
+   "from": "TLDR DevOps",
+   "subject": "Cloudflare Gets Programmable 🛡️, Microsoft’s Outage ⚠️, Cheaper AI Routing 🔀"
+  },
+  {
+   "date": "2026-12-16T11:31:35Z",
+   "from": "TLDR",
+   "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+  },
+  {
+   "date": "2026-12-15T14:28:02Z",
+   "from": "TLDR AI",
+   "subject": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡"
+  },
+  {
+   "date": "2026-12-15T12:17:56Z",
+   "from": "TLDR Dev",
+   "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+  },
+  {
+   "date": "2026-12-15T11:30:04Z",
+   "from": "TLDR",
+   "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+  },
+  {
+   "date": "2026-12-14T14:41:43Z",
+   "from": "TLDR AI",
+   "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+  },
+  {
+   "date": "2026-12-14T12:19:02Z",
+   "from": "TLDR Dev",
+   "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+  },
+  {
+   "date": "2026-12-14T11:32:03Z",
+   "from": "TLDR",
+   "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+  },
+  {
+   "date": "2026-12-14T12:15:07Z",
+   "from": "TLDR DevOps",
+   "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody",
+   "title": "A Language For Nobody (6 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    },
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    }
+   ],
+   "id": "001"
+  },
+  {
+   "url": "https://wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9",
+   "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push (2 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    }
+   ],
+   "id": "002"
+  },
+  {
+   "url": "https://bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking",
+   "title": "Apple Plans Its Biggest Product Frenzy Ever for the iPhone's 20th Birthday (17 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    }
+   ],
+   "id": "003"
+  },
+  {
+   "url": "https://cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+   "title": "Amazon's Fauna wants to build ‘robots for everyone.' Its humanoids still have a way to go (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    }
+   ],
+   "id": "004"
+  },
+  {
+   "url": "https://scottaaronson.blog",
+   "title": "The Superhuman Era in Quantum Computing Theory (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    }
+   ],
+   "id": "005"
+  },
+  {
+   "url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers",
+   "title": "AI cyberattacks will be good for software engineers (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    }
+   ],
+   "id": "006"
+  },
+  {
+   "url": "https://wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+   "title": "The World's Hardest Math Class Has a Brutal New Problem—and AI Can't Solve It (17 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    }
+   ],
+   "id": "007"
+  },
+  {
+   "url": "https://michaelrbock.com/most",
+   "title": "The most interesting question in the world right now (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    }
+   ],
+   "id": "008"
+  },
+  {
+   "url": "https://science.caseyhandmer.com/alzheimers",
+   "title": "I found dozens of re-used images in Alzheimer's papers (38 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    }
+   ],
+   "id": "009"
+  },
+  {
+   "url": "https://genaipod.substack.com/p/migration-factory",
+   "title": "How long does a Rust rewrite take with AI? (11 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    }
+   ],
+   "id": "010"
+  },
+  {
+   "url": "https://portablemarkdown.com",
+   "title": "Portable Markdown (Website)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    }
+   ],
+   "id": "011"
+  },
+  {
+   "url": "https://safe-c-project.github.io",
+   "title": "Memory safe C and C++ (Website)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    }
+   ],
+   "id": "012"
+  },
+  {
+   "url": "https://isambrooks.com/p/ais-unused-gigawatts",
+   "title": "AI's Unused Gigawatts (26 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    }
+   ],
+   "id": "013"
+  },
+  {
+   "url": "https://lethain.com/everything-that-hasnt-changed",
+   "title": "Everything that hasn't changed (11 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T11:32:03Z",
+     "from": "TLDR",
+     "subject": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻"
+    }
+   ],
+   "id": "014"
+  },
+  {
+   "url": "https://spacelift.io/blog/lessons-from-the-hashicorp-ci-incident",
+   "title": "Lessons From the HashiCorp CI Incident (10 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:15:07Z",
+     "from": "TLDR DevOps",
+     "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+    }
+   ],
+   "id": "015"
+  },
+  {
+   "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash",
+   "title": "Introducing Grafana O11y-1 Flash (12 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:15:07Z",
+     "from": "TLDR DevOps",
+     "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+    }
+   ],
+   "id": "016"
+  },
+  {
+   "url": "https://datadoghq.com/blog/introducing-dogbase",
+   "title": "Introducing Dogbase (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:15:07Z",
+     "from": "TLDR DevOps",
+     "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+    }
+   ],
+   "id": "017"
+  },
+  {
+   "url": "https://harness.io/blog/ai-vulnerability-remediation-bottleneck",
+   "title": "AI Vulnerability Remediation: Fixing Lags Finding (14 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:15:07Z",
+     "from": "TLDR DevOps",
+     "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+    }
+   ],
+   "id": "018"
+  },
+  {
+   "url": "https://cloudnativenow.com/contributed-content/configuration-drift-is-an-incident-class-not-a-nuisance",
+   "title": "Configuration Drift Is an Incident Class (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:15:07Z",
+     "from": "TLDR DevOps",
+     "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+    }
+   ],
+   "id": "019"
+  },
+  {
+   "url": "https://github.com/therandomsecurityguy/aperture",
+   "title": "Aperture (GitHub Repo)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:15:07Z",
+     "from": "TLDR DevOps",
+     "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+    }
+   ],
+   "id": "020"
+  },
+  {
+   "url": "https://supabase.com/blog/supabase-cli-v3-agentic-debugging",
+   "title": "Introducing Supabase CLI v3 with Agentic Debugging (8 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:15:07Z",
+     "from": "TLDR DevOps",
+     "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+    }
+   ],
+   "id": "021"
+  },
+  {
+   "url": "https://infoq.com/news/2026/12/linkedin-kubernetes-bare-metal",
+   "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers (3 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:15:07Z",
+     "from": "TLDR DevOps",
+     "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+    }
+   ],
+   "id": "022"
+  },
+  {
+   "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta",
+   "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta (8 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:15:07Z",
+     "from": "TLDR DevOps",
+     "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+    }
+   ],
+   "id": "023"
+  },
+  {
+   "url": "https://incident.io/blog/starting-out-as-an-engineer-in-2027",
+   "title": "Starting out as an engineer in 2027 (15 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:15:07Z",
+     "from": "TLDR DevOps",
+     "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+    }
+   ],
+   "id": "024"
+  },
+  {
+   "url": "https://cd.foundation/blog/2026/12/10/project-updates-dec-2026",
+   "title": "CD Foundation – Project Updates December 2026 (12 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:15:07Z",
+     "from": "TLDR DevOps",
+     "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+    }
+   ],
+   "id": "025"
+  },
+  {
+   "url": "https://supabase.com/blog/realtime-replay-generally-available",
+   "title": "Realtime Replay is now generally available (6 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:15:07Z",
+     "from": "TLDR DevOps",
+     "subject": "HashiCorp CI Breach 🔓, Grafana’s AI 📊, 500K Servers ☸️"
+    }
+   ],
+   "id": "026"
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+   "title": "GPT-6.3 Astra Is a Beast at Video Creation (6 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    },
+    {
+     "date": "2026-12-15T14:28:02Z",
+     "from": "TLDR AI",
+     "subject": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡"
+    }
+   ],
+   "id": "027"
+  },
+  {
+   "url": "https://randalolson.com/2026/12/12/superpowers-plugin-coding-agent",
+   "title": "The Superpowers plugin is probably making your AI coding agent worse (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    },
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "028"
+  },
+  {
+   "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
+   "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point (11 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    },
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "029"
+  },
+  {
+   "url": "https://shopify.engineering/rust",
+   "title": "Making the internet faster: Shopify's 90-day Storefront Renderer rewrite in Rust (22 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    }
+   ],
+   "id": "030"
+  },
+  {
+   "url": "https://miro.com/articles/engineering/how-miro-got-rid-of-angular-in-thirty-working-days",
+   "title": "How Miro got rid of a 12-year-old Angular.js legacy in 30 working days (14 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    }
+   ],
+   "id": "031"
+  },
+  {
+   "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is",
+   "title": "Teaching distributed SQLite to agree on what time it is (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    }
+   ],
+   "id": "032"
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "title": "Introducing GPT-6.3 Astra (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    },
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "033"
+  },
+  {
+   "url": "https://tui-sdk.dev",
+   "title": "tui (Website)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    }
+   ],
+   "id": "034"
+  },
+  {
+   "url": "https://github.com/AgnesAI-Labs/agnes-harness",
+   "title": "Agnes Harness (GitHub Repo)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    }
+   ],
+   "id": "035"
+  },
+  {
+   "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150-4ee",
+   "title": "The Pulse: New gig offers devs $150 to $250 an hour to train AI models (8 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    }
+   ],
+   "id": "036"
+  },
+  {
+   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
+   "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot (9 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    }
+   ],
+   "id": "037"
+  },
+  {
+   "url": "https://sid.ai/research/llm-output-vs-human-text",
+   "title": "AI is writing the equivalent of the public internet every 15 days (18 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    }
+   ],
+   "id": "038"
+  },
+  {
+   "url": "https://htmhell.dev/adventcalendar/2026/12",
+   "title": "Displaying structured data: HTML table vs. CSS grid (13 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    }
+   ],
+   "id": "039"
+  },
+  {
+   "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps",
+   "title": "Making the web a better place to discover and install apps (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    }
+   ],
+   "id": "040"
+  },
+  {
+   "url": "https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp",
+   "title": "What startTransition can and can't do for INP (9 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T12:19:02Z",
+     "from": "TLDR Dev",
+     "subject": "GPT-6.3 Astra 🔥, Shopify’s Rust rewrite 🛒, devs train AI for cash 💰"
+    }
+   ],
+   "id": "041"
+  },
+  {
+   "url": "https://thinkingmachines.ai/news/inkling-2-mini-base",
+   "title": "Inkling 2 Mini Base (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "042"
+  },
+  {
+   "url": "https://research.meta.ai/blog/psival",
+   "title": "PSIVal: Measuring Personal Superintelligence Over Long Horizons (36 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "043"
+  },
+  {
+   "url": "https://lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model",
+   "title": "Can You Recover a Base Model From Its Chat Model? (15 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "044"
+  },
+  {
+   "url": "https://fermionresearch.com/research/phonon-nano",
+   "title": "Introducing Phonon Nano (11 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "045"
+  },
+  {
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "title": "OpenAI Presents a Proposed Proof of the ABC Conjecture (120 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "046"
+  },
+  {
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai",
+   "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI (6 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "047"
+  },
+  {
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "048"
+  },
+  {
+   "url": "https://openface.co",
+   "title": "OpenFace (Website)",
+   "emails": [
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "049"
+  },
+  {
+   "url": "https://ispcol.potaroo.net/2026-12/bdn.html",
+   "title": "Big Dumb Networks (23 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "050"
+  },
+  {
+   "url": "https://runtimenotes.com/blog/beyond-tokens-per-second-qwen4-35b-a3b-on-a-gb10",
+   "title": "Beyond tokens per second: Qwen4-35B-A3B on a GB10 (13 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "051"
+  },
+  {
+   "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
+   "title": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs (37 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "052"
+  },
+  {
+   "url": "https://cryptography-letter.ai",
+   "title": "A Statement from Cryptography Researchers (10 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "053"
+  },
+  {
+   "url": "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim",
+   "title": "LLM Citations: The API Guarantees the Pointer, Not the Claim (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-14T14:41:43Z",
+     "from": "TLDR AI",
+     "subject": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐"
+    }
+   ],
+   "id": "054"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "title": "I Don't Want Your Goddamn Claude Output (Hacker News Thread)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    },
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    },
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "055"
+  },
+  {
+   "url": "https://rfd.shared.oxide.computer/rfd/0801",
+   "title": "Technical Review at Oxide (14 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    },
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    }
+   ],
+   "id": "056"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+   "title": "OpenAI's Skydive offers high-speed voice-controlled computer use (2 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    }
+   ],
+   "id": "057"
+  },
+  {
+   "url": "https://wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241",
+   "title": "Google Unveils Redesigned Personal Agent for Gemini (2 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    }
+   ],
+   "id": "058"
+  },
+  {
+   "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space",
+   "title": "The looming shortage of astronaut transportation is no longer theoretical (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    }
+   ],
+   "id": "059"
+  },
+  {
+   "url": "https://chinatalk.media/p/manhattan-project-tech-for-rare-earths",
+   "title": "Chromatography for Rare Earths (22 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    }
+   ],
+   "id": "060"
+  },
+  {
+   "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+   "title": "GPUI Kit 1.0.0 (52 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    }
+   ],
+   "id": "061"
+  },
+  {
+   "url": "https://stratechery.com/2026/ai-computers",
+   "title": "AI Computers (26 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    }
+   ],
+   "id": "062"
+  },
+  {
+   "url": "https://docs.google.com/document/d/1K9_Ng7fDzeHeIVLpCgAPODJBbWodgcXoJk3TdWjTo8E/edit",
+   "title": "Intelligence Disrupts Every Industry, Especially Its Own (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    }
+   ],
+   "id": "063"
+  },
+  {
+   "url": "https://kevinkelly.substack.com/p/tokens-as-commodities",
+   "title": "Tokens as Commodities (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    }
+   ],
+   "id": "064"
+  },
+  {
+   "url": "https://wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2",
+   "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations (1 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    }
+   ],
+   "id": "065"
+  },
+  {
+   "url": "https://lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set",
+   "title": "Your Postmortems Are Your Best Eval Set (11 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    }
+   ],
+   "id": "066"
+  },
+  {
+   "url": "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai",
+   "title": "Why Is It So Hard to Build a Company in the Era of AI? (3 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    }
+   ],
+   "id": "067"
+  },
+  {
+   "url": "https://jonathannen.com/principles-of-loop-engineering",
+   "title": "Principles of Loop Engineering (13 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T11:30:04Z",
+     "from": "TLDR",
+     "subject": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟"
+    }
+   ],
+   "id": "068"
+  },
+  {
+   "url": "https://go.dev/blog/llm-era",
+   "title": "Go Contributions in the LLM Era (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    },
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "069"
+  },
+  {
+   "url": "https://octri.dev/blog/how-a-response-preview-buffered-an-entire-download",
+   "title": "How a tiny HTTP response preview ended up buffering a 64 MB download (9 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    }
+   ],
+   "id": "070"
+  },
+  {
+   "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3",
+   "title": "WebKit Features for Safari 27.3 (53 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    },
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "071"
+  },
+  {
+   "url": "https://tabishapps.com/blog/http-cache-control-test",
+   "title": "HTTP cache control tested: only 1 of 8 setups was both fast and fresh after a deploy (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    }
+   ],
+   "id": "072"
+  },
+  {
+   "url": "https://binaryheap.com/posts/react-native-expo-share-code-web-mobile",
+   "title": "React Native in 2026: Why Sharing Code with Web Still Wins (11 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    }
+   ],
+   "id": "073"
+  },
+  {
+   "url": "https://jyn.dev/rust-needs-to-decentralize",
+   "title": "Rust needs to decentralize (11 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    }
+   ],
+   "id": "074"
+  },
+  {
+   "url": "https://openai.com/index/meet-skydive",
+   "title": "Meet Skydive (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    },
+    {
+     "date": "2026-12-15T14:28:02Z",
+     "from": "TLDR AI",
+     "subject": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡"
+    }
+   ],
+   "id": "075"
+  },
+  {
+   "url": "https://astryx.atmeta.com",
+   "title": "Astryx Design System (Website)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    }
+   ],
+   "id": "076"
+  },
+  {
+   "url": "https://github.com/comet-ml/opik",
+   "title": "Opik: Open-Source LLM Observability, Evaluation & AI Agent Tracing (GitHub Repo)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    }
+   ],
+   "id": "077"
+  },
+  {
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+   "title": "GitLab Pushes a Prompt Injection to Every Instance (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    }
+   ],
+   "id": "078"
+  },
+  {
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium (6 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    }
+   ],
+   "id": "079"
+  },
+  {
+   "url": "https://github.com/jesdga95/basalt",
+   "title": "Basalt (GitHub Repo)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    }
+   ],
+   "id": "080"
+  },
+  {
+   "url": "https://github.com/LewisOrton/tailremote",
+   "title": "TailRemote (GitHub Repo)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    }
+   ],
+   "id": "081"
+  },
+  {
+   "url": "https://peachsim.com/why",
+   "title": "Simulating iOS and Android (21 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T12:17:56Z",
+     "from": "TLDR Dev",
+     "subject": "ChatGPT Skydive 🖥, AI anxiety 😰, using React Native in 2026 📱"
+    }
+   ],
+   "id": "082"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+   "title": "The New Gemini Agent (6 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T14:28:02Z",
+     "from": "TLDR AI",
+     "subject": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡"
+    }
+   ],
+   "id": "083"
+  },
+  {
+   "url": "https://perplexity.ai/hub/blog/collaboration-beats-routing",
+   "title": "Collaboration beats routing (23 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T14:28:02Z",
+     "from": "TLDR AI",
+     "subject": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡"
+    }
+   ],
+   "id": "084"
+  },
+  {
+   "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card",
+   "title": "GPT-6.3 Astra's System Card (12 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T14:28:02Z",
+     "from": "TLDR AI",
+     "subject": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡"
+    }
+   ],
+   "id": "085"
+  },
+  {
+   "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+   "title": "Code Proof For Everybody (13 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T14:28:02Z",
+     "from": "TLDR AI",
+     "subject": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡"
+    }
+   ],
+   "id": "086"
+  },
+  {
+   "url": "https://sakana.ai/sakana-code-release",
+   "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents (57 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T14:28:02Z",
+     "from": "TLDR AI",
+     "subject": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡"
+    }
+   ],
+   "id": "087"
+  },
+  {
+   "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+   "title": "The Shrinking Half-Life of an Inference Advantage (9 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T14:28:02Z",
+     "from": "TLDR AI",
+     "subject": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡"
+    },
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "088"
+  },
+  {
+   "url": "https://claude.com/resources/articles/auto-model-router",
+   "title": "A Model Router for Claude Enterprise (3 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T14:28:02Z",
+     "from": "TLDR AI",
+     "subject": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡"
+    }
+   ],
+   "id": "089"
+  },
+  {
+   "url": "https://claude.com/resources/articles/make-widgets",
+   "title": "Claude Can Now Make Phone Widgets (2 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T14:28:02Z",
+     "from": "TLDR AI",
+     "subject": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡"
+    }
+   ],
+   "id": "090"
+  },
+  {
+   "url": "https://testingcatalog.com/muse-to-get-meeting-bot-games-and-video-editing-features",
+   "title": "Muse to get Meeting bot, Games, and video editing features (3 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T14:28:02Z",
+     "from": "TLDR AI",
+     "subject": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡"
+    }
+   ],
+   "id": "091"
+  },
+  {
+   "url": "https://xinmingtu.cn/blog/2026/compressing-the-world",
+   "title": "Compressing the World (17 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-15T14:28:02Z",
+     "from": "TLDR AI",
+     "subject": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡"
+    }
+   ],
+   "id": "092"
+  },
+  {
+   "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview",
+   "title": "GitHub Pull Request Artifacts Enter Public Preview (3 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    },
+    {
+     "date": "2026-12-16T12:13:16Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Gets Programmable 🛡️, Microsoft’s Outage ⚠️, Cheaper AI Routing 🔀"
+    }
+   ],
+   "id": "093"
+  },
+  {
+   "url": "https://bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work",
+   "title": "Anthropic CEO Spending More Time on AI Lab's Biology Work (3 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    }
+   ],
+   "id": "094"
+  },
+  {
+   "url": "https://links.tldrnewsletter.com/VeAzKR",
+   "title": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google (3 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    }
+   ],
+   "id": "095"
+  },
+  {
+   "url": "https://bloomberg.com/news/features/2026-12-15/inside-boston-dynamics-ceo-s-push-for-commercial-humanoids",
+   "title": "Boston Dynamics' Next Big Bet Goes Beyond ‘Spot' to Humanoids (8 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    }
+   ],
+   "id": "096"
+  },
+  {
+   "url": "https://pcmag.com/news/new-design-means-reflect-orbitals-space-mirror-will-fly-closer-to-earth",
+   "title": "New Design Means Reflect Orbital's Space Mirror Will Fly Closer to Earth (6 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    }
+   ],
+   "id": "097"
+  },
+  {
+   "url": "https://paradigm.xyz/writing/nanocode",
+   "title": "Introducing Nanocode 1.0: Frontier harness for durable agents (9 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    }
+   ],
+   "id": "098"
+  },
+  {
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html",
+   "title": "My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    }
+   ],
+   "id": "099"
+  },
+  {
+   "url": "https://axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+   "title": "OpenAI pitches new federal, global AI agencies (3 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    }
+   ],
+   "id": "100"
+  },
+  {
+   "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
+   "title": "Wikipedia's AI woes: Hardware demand triples costs, while scraping strains servers (3 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    }
+   ],
+   "id": "101"
+  },
+  {
+   "url": "https://blog.comma.ai/1.0release",
+   "title": "openpilot 1.0: Release Notes (8 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    }
+   ],
+   "id": "102"
+  },
+  {
+   "url": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
+   "title": "Inside Microsoft's AI Agent Platform (26 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    }
+   ],
+   "id": "103"
+  },
+  {
+   "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview",
+   "title": "GitHub Noodles is in technical preview (2 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    }
+   ],
+   "id": "104"
+  },
+  {
+   "url": "https://newsletter.chipstrat.com/p/peak-nvidia",
+   "title": "Peak Nvidia? (11 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    }
+   ],
+   "id": "105"
+  },
+  {
+   "url": "https://petros-papatheodorou.dev/writing/nak/who-crippled-the-modern-web",
+   "title": "Who Crippled the Modern Web? A Whodunit Down the Stack (19 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T11:31:35Z",
+     "from": "TLDR",
+     "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 "
+    }
+   ],
+   "id": "106"
+  },
+  {
+   "url": "https://blog.cloudflare.com/programmable-flow-protection-ga",
+   "title": "Cloudflare Programmable Flow Protection Is Generally Available (12 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:13:16Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Gets Programmable 🛡️, Microsoft’s Outage ⚠️, Cheaper AI Routing 🔀"
+    }
+   ],
+   "id": "107"
+  },
+  {
+   "url": "https://infoq.com/news/2026/12/microsoft-outage-resilience",
+   "title": "Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:13:16Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Gets Programmable 🛡️, Microsoft’s Outage ⚠️, Cheaper AI Routing 🔀"
+    }
+   ],
+   "id": "108"
+  },
+  {
+   "url": "https://thenewstack.io/ai-straining-cloud-infrastructure",
+   "title": "\"Supply will always trail demand\": 11 leaders on AI's pressure on cloud infrastructure (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:13:16Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Gets Programmable 🛡️, Microsoft’s Outage ⚠️, Cheaper AI Routing 🔀"
+    }
+   ],
+   "id": "109"
+  },
+  {
+   "url": "https://github.com/weave-os/router",
+   "title": "Router (GitHub Repo)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:13:16Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Gets Programmable 🛡️, Microsoft’s Outage ⚠️, Cheaper AI Routing 🔀"
+    }
+   ],
+   "id": "110"
+  },
+  {
+   "url": "https://github.com/gradiated/grad",
+   "title": "Grad (GitHub Repo)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:13:16Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Gets Programmable 🛡️, Microsoft’s Outage ⚠️, Cheaper AI Routing 🔀"
+    }
+   ],
+   "id": "111"
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/how-amazon-cloudfront-helped-deliver-grand-theft-auto-vi-to-players",
+   "title": "How Amazon CloudFront helped deliver Grand Theft Auto VI to players (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:13:16Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Gets Programmable 🛡️, Microsoft’s Outage ⚠️, Cheaper AI Routing 🔀"
+    }
+   ],
+   "id": "112"
+  },
+  {
+   "url": "https://blog.railway.com/p/senpi-railway",
+   "title": "Senpi Scaled to 11,000 Personal AI Trading Agents on Railway in Two Weeks (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:13:16Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Gets Programmable 🛡️, Microsoft’s Outage ⚠️, Cheaper AI Routing 🔀"
+    }
+   ],
+   "id": "113"
+  },
+  {
+   "url": "https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy",
+   "title": "The AI that logged in as me (9 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:13:16Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Gets Programmable 🛡️, Microsoft’s Outage ⚠️, Cheaper AI Routing 🔀"
+    }
+   ],
+   "id": "114"
+  },
+  {
+   "url": "https://buoyant.io/newsroom/buoyant-announces-kinference-an-open-source-inference-serving-platform-for-kubernetes",
+   "title": "Buoyant Announces Kinference: An Open Source Inference Serving Platform for Kubernetes (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:13:16Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Gets Programmable 🛡️, Microsoft’s Outage ⚠️, Cheaper AI Routing 🔀"
+    }
+   ],
+   "id": "115"
+  },
+  {
+   "url": "https://techcommunity.microsoft.com/blog/azurecompute/announcing-public-preview-for-windows-remote-recovery-on-azure-vms/4576401",
+   "title": "Announcing public preview for Windows Remote Recovery on Azure VMs (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:13:16Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Gets Programmable 🛡️, Microsoft’s Outage ⚠️, Cheaper AI Routing 🔀"
+    }
+   ],
+   "id": "116"
+  },
+  {
+   "url": "https://wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+   "title": "ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:13:16Z",
+     "from": "TLDR DevOps",
+     "subject": "Cloudflare Gets Programmable 🛡️, Microsoft’s Outage ⚠️, Cheaper AI Routing 🔀"
+    }
+   ],
+   "id": "117"
+  },
+  {
+   "url": "https://jo3-l.dev/posts/chonky-sdk",
+   "title": "How Two SDKs Added 75 MB to a Go Binary (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "118"
+  },
+  {
+   "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160",
+   "title": "What's New in WebGPU in Chrome 157 to 160 (6 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "119"
+  },
+  {
+   "url": "https://dhruvahuja.me/posts/python-function-inspection",
+   "title": "The Limits of Python Function Inspection (12 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "120"
+  },
+  {
+   "url": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
+   "title": "Why Developers Shouldn't Concatenate Translated Strings (3 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "121"
+  },
+  {
+   "url": "https://quin.fyi/posts/paperback-rust.html",
+   "title": "Rewriting Paperback in Rust, Mostly by Hand (12 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "122"
+  },
+  {
+   "url": "https://github.com/amElnagdy/delegate-skills",
+   "title": "delegate-skills (GitHub Repo)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "123"
+  },
+  {
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "title": "Rusty Teams (GitHub Repo)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "124"
+  },
+  {
+   "url": "https://github.com/HaD0Yun/CozyClay",
+   "title": "CozyClay (GitHub Repo)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "125"
+  },
+  {
+   "url": "https://anthropic.com/institute/scaling-agents",
+   "title": "How Agent Teams Scale at Anthropic (27 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "126"
+  },
+  {
+   "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem",
+   "title": "A Bird Hidden in the Gaussian Primes (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "127"
+  },
+  {
+   "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+   "title": "AI Was Cheap Until We Couldn't Work Without It (11 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "128"
+  },
+  {
+   "url": "https://docs.fly.io/sprites/sprites-2/overview",
+   "title": "Sprites 2 (Website)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "129"
+  },
+  {
+   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+   "title": "Faster Lossless Compression With Language Models (20 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "130"
+  },
+  {
+   "url": "https://amplifying.ai/research/coding-agents-2026",
+   "title": "Coding Agents in 2026 (21 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "131"
+  },
+  {
+   "url": "https://github.com/lostfnm/hotd0g",
+   "title": "hotd0g (GitHub Repo)",
+   "emails": [
+    {
+     "date": "2026-12-16T12:17:24Z",
+     "from": "TLDR Dev",
+     "subject": "Agent teams at Anthropic 📦, WebGPU’s new atomics 🎨, a bird in the primes 🐦"
+    }
+   ],
+   "id": "132"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+   "title": "Lyria 4 (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "133"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+   "title": "Gemini Decision 2 (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "134"
+  },
+  {
+   "url": "https://metr.org/blog/2026-12-15-monitorability",
+   "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions (14 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "135"
+  },
+  {
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "title": "The judgement bubble (14 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "136"
+  },
+  {
+   "url": "https://anthropic.com/research/economic-index-december-2026-report",
+   "title": "Anthropic Economic Index report: Undercurrents (37 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "137"
+  },
+  {
+   "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training",
+   "title": "Nibbling: Open-source post-training of Inkling 2 Small (42 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "138"
+  },
+  {
+   "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+   "title": "OpenAI Presents a Proposed Proof of Beal's Conjecture (111 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "139"
+  },
+  {
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "title": "Diffusers.js: Local Image, Video and Music Generation (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "140"
+  },
+  {
+   "url": "https://beren.io/2026-12-15-Rereading-Vetta",
+   "title": "Rereading Vetta (14 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "141"
+  },
+  {
+   "url": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design",
+   "title": "All Models Are Hardware Co-Design (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "142"
+  },
+  {
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "title": "OpenAI's Dynamic Weird Machine Programming (9 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "143"
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+   "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents (8 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    },
+    {
+     "date": "2026-12-18T12:14:20Z",
+     "from": "TLDR DevOps",
+     "subject": "Redis Breach 🔓, AWS WAF Update 🛡️, Cilium Fixes ☸️"
+    }
+   ],
+   "id": "144"
+  },
+  {
+   "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+   "title": "MCP events are now in beta in Claude Code (2 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "145"
+  },
+  {
+   "url": "https://developers.openai.com/plugins",
+   "title": "OpenAI Plugins (Website)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "146"
+  },
+  {
+   "url": "https://openrouter.ai/blog/announcements/decisions-api-v1",
+   "title": "OpenRouter's Decisions API v1 (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "147"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+   "title": "How scientists really use AI, according to new data (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-16T14:40:45Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+    }
+   ],
+   "id": "148"
+  },
+  {
+   "url": "https://snyk.io/blog/building-snyk-software-factory-ai-agents",
+   "title": "What Building Snyk's Software Factory Taught Us (10 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "149"
+  },
+  {
+   "url": "https://planetscale.com/blog/go-vs-rust",
+   "title": "Go vs. Rust Under the Hood (15 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "150"
+  },
+  {
+   "url": "https://blog.master.dev/overshooting-linear",
+   "title": "Overshooting 1.0 in CSS linear() (10 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "151"
+  },
+  {
+   "url": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well",
+   "title": "You Have to Be Disagreeable to Use AI Well (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "152"
+  },
+  {
+   "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class",
+   "title": "Lessons From a Graduate Programming Languages Class (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "153"
+  },
+  {
+   "url": "https://dev.meta.ai/models/muse-ember",
+   "title": "Muse Ember 1.1 (Website)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "154"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+   "title": "Gemini Live 1 and Gemini Live Duplex 1 (8 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "155"
+  },
+  {
+   "url": "https://sebastienros.github.io/SharpFlare",
+   "title": "SharpFlare (Website)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "156"
+  },
+  {
+   "url": "https://blog.peng.ly/ai-fake-customers-are-real-people",
+   "title": "AI's Favorite Fake Customers Are Twelve Real People (6 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "157"
+  },
+  {
+   "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+   "title": "What's Using All My System Data on iOS? (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "158"
+  },
+  {
+   "url": "https://fast.ai/posts/2026-12-09-problem-finding",
+   "title": "What AI Misses About Problem Solving (8 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "159"
+  },
+  {
+   "url": "https://claude.com/changelog/rust-sdk-for-claude-api",
+   "title": "The Claude API Gets a Rust SDK (1 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "160"
+  },
+  {
+   "url": "https://pydantic.dev/articles/frontend-observability-launch",
+   "title": "Tracing a Slow Click in Pydantic Logfire (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "161"
+  },
+  {
+   "url": "https://tanstack.com/blog/announcing-tanstack-hotkeys-v1",
+   "title": "TanStack Hotkeys 1.0 (14 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "162"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+   "title": "Advancing Frontier Cyber Defense With Gemini Titanium (9 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-17T12:15:05Z",
+     "from": "TLDR Dev",
+     "subject": "Be disagreeable to AI 🙋, Claude Rust SDK 🌱, Go vs Rust under the hood ⬇️"
+    }
+   ],
+   "id": "163"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+   "title": "NVIDIA PROPOSES NEW REVENUE-SHARING TERMS TO CLOUD PROVIDERS (4 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    }
+   ],
+   "id": "164",
+   "minutes": "4 minute read"
+  },
+  {
+   "url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80",
+   "title": "NYC COUNCIL PASSES LAW THAT CHANGES HOW AMAZON DELIVERS PACKAGES (5 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    }
+   ],
+   "id": "165",
+   "minutes": "5 minute read"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+   "title": "MODERNA, MERCK SAY INDIVIDUALIZED CANCER VACCINE SHOWED PROMISING EARLY SIGNS IN BLADDER CANCER TRIAL (5 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    }
+   ],
+   "id": "166",
+   "minutes": "5 minute read"
+  },
+  {
+   "url": "https://www.anthropic.com/conjectures",
+   "title": "CLAUDE CONJECTURES (10 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    },
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    }
+   ],
+   "id": "167",
+   "minutes": "10 minute read"
+  },
+  {
+   "url": "https://www.paradigm.xyz/writing/liquid-software",
+   "title": "THE DAWN OF LIQUID SOFTWARE (6 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    }
+   ],
+   "id": "168",
+   "minutes": "6 minute read"
+  },
+  {
+   "url": "https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job/",
+   "title": "MY NEW JOB IS FIGURING OUT MY NEW JOB (19 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    }
+   ],
+   "id": "169",
+   "minutes": "19 minute read"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/",
+   "title": "IS THE AI TAKEOVER JUST SIX MONTHS AWAY? (12 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    }
+   ],
+   "id": "170",
+   "minutes": "12 minute read"
+  },
+  {
+   "url": "https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/",
+   "title": "ANTHROPIC & MICROSOFT TEAMING UP TO STOP CAPABLE OPEN MODELS? (12 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    }
+   ],
+   "id": "171",
+   "minutes": "12 minute read"
+  },
+  {
+   "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+   "title": "REFLECTIONS ON XKCD'S \"INTERNET FRIENDS\" (5 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    }
+   ],
+   "id": "172",
+   "minutes": "5 minute read"
+  },
+  {
+   "url": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
+   "title": "'WORLD'S LARGEST OPEN LIBRARY' GOES OFFLINE UNEXPECTEDLY, SERVERS HIT BY MYSTERY ENFORCEMENT ACTION (2 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    }
+   ],
+   "id": "173",
+   "minutes": "2 minute read"
+  },
+  {
+   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "title": "GOOGLE SEARCH NOW FORCING LOGIN AFTER 30 RESULTS - BREAKING MORE TOOLS (3 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    }
+   ],
+   "id": "174",
+   "minutes": "3 minute read"
+  },
+  {
+   "url": "https://tjoresearchnotes.wordpress.com/2026/12/14/ten-predictions-for-2027/",
+   "title": "TEN PREDICTIONS FOR 2027 (6 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    }
+   ],
+   "id": "175",
+   "minutes": "6 minute read"
+  },
+  {
+   "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+   "title": "EVOLVING A CODING FONT FOR ASTIGMATISM (9 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    },
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "176",
+   "minutes": "9 minute read"
+  },
+  {
+   "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+   "title": "AN INTERVIEW WITH AMAZON CEO ANDY JASSY ABOUT AI INVESTMENT AND AGENTIC COMMERCE (57 MINUTE READ)",
+   "emails": [
+    {
+     "date": "2026-12-18T11:29:57Z",
+     "from": "TLDR",
+     "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻"
+    }
+   ],
+   "id": "177",
+   "minutes": "57 minute read"
+  },
+  {
+   "url": "https://mistral.ai/news/mistral-5/",
+   "title": "Mistral 5 Nano and Flash (8 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    },
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "178",
+   "minutes": "8 minute read"
+  },
+  {
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "title": "Inkling Interaction (12 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    }
+   ],
+   "id": "179",
+   "minutes": "12 minute read"
+  },
+  {
+   "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+   "title": "What Happens After an Agent Pull Request Merges (22 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    },
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "180",
+   "minutes": "22 minute read"
+  },
+  {
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "title": "Neon vs Opus: We Measured What Benchmarks Can't Tell You (10 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    }
+   ],
+   "id": "181",
+   "minutes": "10 minute read"
+  },
+  {
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness (15 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    }
+   ],
+   "id": "182",
+   "minutes": "15 minute read"
+  },
+  {
+   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+   "title": "Perplexity for Engineering (6 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    }
+   ],
+   "id": "183",
+   "minutes": "6 minute read"
+  },
+  {
+   "url": "https://research.meta.ai/blog/muse-realtime-voice",
+   "title": "Meta's Muse Realtime Voice (2 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    }
+   ],
+   "id": "184",
+   "minutes": "2 minute read"
+  },
+  {
+   "url": "https://huggingface.co/blog/smolswarm",
+   "title": "SmolSwarm: Learning to Collaborate Through Self-Distillation (12 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    }
+   ],
+   "id": "185",
+   "minutes": "12 minute read"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2133743338071212488",
+   "title": "Grok 1.7T Is in RL (1 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    }
+   ],
+   "id": "186",
+   "minutes": "1 minute read"
+  },
+  {
+   "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview",
+   "title": "Salesforce Has Debuted at #1 on the Artificial Analysis Decision Index v2.1, With Koa Decisions (Preview) Scoring 81 (3 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    }
+   ],
+   "id": "187",
+   "minutes": "3 minute read"
+  },
+  {
+   "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+   "title": "Make an Audio Model Yours: Introducing Signature Models (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    }
+   ],
+   "id": "188",
+   "minutes": "7 minute read"
+  },
+  {
+   "url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "title": "Claude Brings Voice to More Apps and Languages (3 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    }
+   ],
+   "id": "189",
+   "minutes": "3 minute read"
+  },
+  {
+   "url": "https://hermesagent.com/mobile",
+   "title": "Hermes Mobile Lets You Control Your Hermes Agent From Your Phone, Whether It Runs on Your PC, Laptop, or in Hermes Cloud (2 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    }
+   ],
+   "id": "190",
+   "minutes": "2 minute read"
+  },
+  {
+   "url": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/",
+   "title": "Google Prepares Gemini Helium and Antigravity Agents Menu (3 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T14:41:31Z",
+     "from": "TLDR AI",
+     "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻"
+    }
+   ],
+   "id": "191",
+   "minutes": "3 minute read"
+  },
+  {
+   "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+   "title": "How Much Web Crawling Goes to Waste? (13 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "192",
+   "minutes": "13 minute read"
+  },
+  {
+   "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+   "title": "Five Years and 100 GB of Offline Web Browsing (6 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "193",
+   "minutes": "6 minute read"
+  },
+  {
+   "url": "https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/",
+   "title": "Is It Time to Build a New Vulkan Runtime? (10 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "194",
+   "minutes": "10 minute read"
+  },
+  {
+   "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+   "title": "Announcing TypeScript 7.1 (17 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "195",
+   "minutes": "17 minute read"
+  },
+  {
+   "url": "https://whiteboard.build/",
+   "title": "Whiteboard (website)",
+   "emails": [
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "196",
+   "minutes": ""
+  },
+  {
+   "url": "https://www.bxfoundry.com/bx3d/",
+   "title": "A 3D Engine for the NES (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "197",
+   "minutes": "5 minute read"
+  },
+  {
+   "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+   "title": "Pixel Art for an Incompetent Artist (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "198",
+   "minutes": "7 minute read"
+  },
+  {
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "title": "OpenCode Trades Electron for Rune (website)",
+   "emails": [
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "199",
+   "minutes": ""
+  },
+  {
+   "url": "https://cloud-lab-lovis.vercel.app/",
+   "title": "Cloud Lab (website)",
+   "emails": [
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "200",
+   "minutes": ""
+  },
+  {
+   "url": "https://go.dev/doc/go1.28",
+   "title": "Go 1.28 Draft Release Notes (website)",
+   "emails": [
+    {
+     "date": "2026-12-18T12:17:40Z",
+     "from": "TLDR Dev",
+     "subject": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓"
+    }
+   ],
+   "id": "201",
+   "minutes": ""
+  },
+  {
+   "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+   "title": "GitHub adds public credential leak counts to enterprise risk assessments",
+   "emails": [
+    {
+     "date": "2026-12-18T12:14:20Z",
+     "from": "TLDR DevOps",
+     "subject": "Redis Breach 🔓, AWS WAF Update 🛡️, Cilium Fixes ☸️"
+    }
+   ],
+   "id": "202",
+   "minutes": "1 minute read"
+  },
+  {
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+   "title": "AWS WAF expands its IP reputation rules for AI-driven attacks",
+   "emails": [
+    {
+     "date": "2026-12-18T12:14:20Z",
+     "from": "TLDR DevOps",
+     "subject": "Redis Breach 🔓, AWS WAF Update 🛡️, Cilium Fixes ☸️"
+    }
+   ],
+   "id": "203",
+   "minutes": "2 minute read"
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/mt/governing-your-ai-workloads-on-aws-at-scale-operating-model-account-foundation-and-agent-access/",
+   "title": "Governing your AI workloads on AWS at scale: operating model, account foundation, and agent access",
+   "emails": [
+    {
+     "date": "2026-12-18T12:14:20Z",
+     "from": "TLDR DevOps",
+     "subject": "Redis Breach 🔓, AWS WAF Update 🛡️, Cilium Fixes ☸️"
+    }
+   ],
+   "id": "204",
+   "minutes": "10 minute read"
+  },
+  {
+   "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
+   "title": "The platform must account for what its agents do",
+   "emails": [
+    {
+     "date": "2026-12-18T12:14:20Z",
+     "from": "TLDR DevOps",
+     "subject": "Redis Breach 🔓, AWS WAF Update 🛡️, Cilium Fixes ☸️"
+    }
+   ],
+   "id": "205",
+   "minutes": "12 minute read"
+  },
+  {
+   "url": "https://github.com/cilium/cilium/releases/tag/v1.20.6",
+   "title": "Cilium 1.20.6 (GitHub release)",
+   "emails": [
+    {
+     "date": "2026-12-18T12:14:20Z",
+     "from": "TLDR DevOps",
+     "subject": "Redis Breach 🔓, AWS WAF Update 🛡️, Cilium Fixes ☸️"
+    }
+   ],
+   "id": "206",
+   "minutes": ""
+  },
+  {
+   "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+   "title": "GitHub Copilot brings personal dotfiles to cloud sessions",
+   "emails": [
+    {
+     "date": "2026-12-18T12:14:20Z",
+     "from": "TLDR DevOps",
+     "subject": "Redis Breach 🔓, AWS WAF Update 🛡️, Cilium Fixes ☸️"
+    }
+   ],
+   "id": "207",
+   "minutes": "1 minute read"
+  },
+  {
+   "url": "https://newrelic.com/blog/news/federated-logs-data-residency",
+   "title": "New Relic Federated Logs: data residency",
+   "emails": [
+    {
+     "date": "2026-12-18T12:14:20Z",
+     "from": "TLDR DevOps",
+     "subject": "Redis Breach 🔓, AWS WAF Update 🛡️, Cilium Fixes ☸️"
+    }
+   ],
+   "id": "208",
+   "minutes": "5 minute read"
+  },
+  {
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+   "emails": [
+    {
+     "date": "2026-12-18T12:14:20Z",
+     "from": "TLDR DevOps",
+     "subject": "Redis Breach 🔓, AWS WAF Update 🛡️, Cilium Fixes ☸️"
+    }
+   ],
+   "id": "209",
+   "minutes": "10 minute read"
+  },
+  {
+   "url": "https://cd.foundation/announcement/2026/12/15/ortelius-moves-to-the-openssf/",
+   "title": "Ortelius moves to the OpenSSF",
+   "emails": [
+    {
+     "date": "2026-12-18T12:14:20Z",
+     "from": "TLDR DevOps",
+     "subject": "Redis Breach 🔓, AWS WAF Update 🛡️, Cilium Fixes ☸️"
+    }
+   ],
+   "id": "210",
+   "minutes": "2 minute read"
+  },
+  {
+   "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+   "title": "Joint statement on Sorona.xyz and vulnerability disclosures",
+   "emails": [
+    {
+     "date": "2026-12-18T12:14:20Z",
+     "from": "TLDR DevOps",
+     "subject": "Redis Breach 🔓, AWS WAF Update 🛡️, Cilium Fixes ☸️"
+    }
+   ],
+   "id": "211",
+   "minutes": "2 minute read"
+  },
+  {
+   "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+   "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+   "emails": [
+    {
+     "date": "2026-12-18T12:14:20Z",
+     "from": "TLDR DevOps",
+     "subject": "Redis Breach 🔓, AWS WAF Update 🛡️, Cilium Fixes ☸️"
+    }
+   ],
+   "id": "212",
+   "minutes": "106 minute read"
+  },
+  {
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    },
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "213",
+   "minutes": "18"
+  },
+  {
+   "url": "https://openai.com/index/voyager/",
+   "title": "OpenAI Voyager",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    }
+   ],
+   "id": "214",
+   "minutes": "22"
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "title": "GPT-6.2 Cyber",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    }
+   ],
+   "id": "215",
+   "minutes": "9"
+  },
+  {
+   "url": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/",
+   "title": "LLMs Do Lossy Lookups",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    }
+   ],
+   "id": "216",
+   "minutes": "5"
+  },
+  {
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "title": "Updating Claude's Constitution",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    }
+   ],
+   "id": "217",
+   "minutes": "11"
+  },
+  {
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "title": "GPT-Ada Helps Physicists Make Progress on Decades-Old Problems",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    }
+   ],
+   "id": "218",
+   "minutes": "5"
+  },
+  {
+   "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+   "title": "Encrypted Inference on OpenRouter",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    }
+   ],
+   "id": "219",
+   "minutes": "3"
+  },
+  {
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "title": "Kimi K3.2 Flash",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    }
+   ],
+   "id": "220",
+   "minutes": "5"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "title": "Earendil Releases Pi Roam, an Open Source Agentic Operating System",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    }
+   ],
+   "id": "221",
+   "minutes": "6"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "title": "Amazon Strikes AI Shopping Deal with Instinct, Ending Ban on Outside Agents",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    }
+   ],
+   "id": "222",
+   "minutes": "3"
+  },
+  {
+   "url": "https://antigravity.google/blog/antigravity-mobile/",
+   "title": "Introducing Google Antigravity on Android and iOS",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    },
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "223",
+   "minutes": "2"
+  },
+  {
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+   "title": "Meta's Muse Network",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    }
+   ],
+   "id": "224",
+   "minutes": "3"
+  },
+  {
+   "url": "https://cimeister.github.io/blog/in-scaling-we-trust/",
+   "title": "In Scaling We Trust?",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    }
+   ],
+   "id": "225",
+   "minutes": "140"
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.32598",
+   "title": "Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    }
+   ],
+   "id": "226",
+   "minutes": "2"
+  },
+  {
+   "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+   "title": "Chinese AI Developers Tailor Models to Domestic Chips as US Curbs Tighten",
+   "emails": [
+    {
+     "date": "2026-12-22T14:29:52Z",
+     "from": "TLDR AI",
+     "subject": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐"
+    }
+   ],
+   "id": "227",
+   "minutes": "1"
+  },
+  {
+   "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+   "title": "Working on Servo and improving the web platform for everyone",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "228",
+   "minutes": "5"
+  },
+  {
+   "url": "https://00f.net/2026/12/21/beating-hardware-accelerated-encryption-with-plain-old-webassembly/",
+   "title": "Beating hardware-accelerated encryption with plain old WebAssembly",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "229",
+   "minutes": "9"
+  },
+  {
+   "url": "https://meyerweb.com/eric/thoughts/2026/12/21/how-should-we-line-clamp-not-lines/",
+   "title": "How should we line-clamp not-lines?",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "230",
+   "minutes": "6"
+  },
+  {
+   "url": "https://tangenteffect.com/posts/the-chefs-won/",
+   "title": "The chefs won: why AI made generalists the winners in engineering",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "231",
+   "minutes": "8"
+  },
+  {
+   "url": "https://newsletter.posthog.com/p/your-product-is-a-feature-of-claude",
+   "title": "Your product is a feature of Claude. It doesn't have to be",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "232",
+   "minutes": "9"
+  },
+  {
+   "url": "https://efficientagent.substack.com/p/benchmarks-are-a-good-filter-and",
+   "title": "Benchmarks are a good filter and a bad decision",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "233",
+   "minutes": "10"
+  },
+  {
+   "url": "https://bun.com/blog/bun-v1.5",
+   "title": "Bun 1.5",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "234",
+   "minutes": ""
+  },
+  {
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "title": "LeaderboardCoup: 9,100 malicious skills on skills.sh deliver a Windows infostealer",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "235",
+   "minutes": "15"
+  },
+  {
+   "url": "https://blog.euhe.eu/posts/your-5g-router-is-two-computers/",
+   "title": "Your 5G router is two computers. The one you can't see is running Linux from 2010",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "236",
+   "minutes": "8"
+  },
+  {
+   "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+   "title": "AI and the infinite beach of mathematics",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "237",
+   "minutes": "12"
+  },
+  {
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "title": "Cinetic (GitHub repo)",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "238",
+   "minutes": ""
+  },
+  {
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "title": "Knolo (GitHub repo)",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "239",
+   "minutes": ""
+  },
+  {
+   "url": "https://pi.dev/roam",
+   "title": "Pi Roam (website)",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "240",
+   "minutes": ""
+  },
+  {
+   "url": "https://words.filippo.io/yubikey-agent-pqc/",
+   "title": "yubikey-agent, now with post-quantum SSH keys",
+   "emails": [
+    {
+     "date": "2026-12-22T12:14:28Z",
+     "from": "TLDR Dev",
+     "subject": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳"
+    }
+   ],
+   "id": "241",
+   "minutes": "6"
+  },
+  {
+   "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent constitution",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "242",
+   "minutes": "20"
+  },
+  {
+   "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+   "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "243",
+   "minutes": "2"
+  },
+  {
+   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+   "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "244",
+   "minutes": "3"
+  },
+  {
+   "url": "https://www.newcomer.co/p/drug-discovery-startups-aim-to-show",
+   "title": "Drug discovery startups aim to show how AI can save lives. Expectations & valuations are sky-high",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "245",
+   "minutes": "7"
+  },
+  {
+   "url": "https://github.com/githubnext/pdd-kit",
+   "title": "PDD Kit (GitHub repo)",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "246",
+   "minutes": ""
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50993690",
+   "title": "Ask HN: So, where is all the improvement?",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "247",
+   "minutes": ""
+  },
+  {
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "title": "We are entering the software singularity",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "248",
+   "minutes": "11"
+  },
+  {
+   "url": "https://www.startingfromnix.com/p/what-living-in-san-francisco-feels",
+   "title": "San Francisco and the AI gold rush: what it feels like living here",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "249",
+   "minutes": "14"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzkxODgzNywiZXhwIjoxNzk4NTIzNjM3LCJhcnRpY2xlSWQiOiJUUUU3WURLR1pBSjEwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.sZ5beMJs_WCp7wkLPZZomUD6kbbFtz0fMLUVm95P-Nc",
+   "title": "AI giants are rushing to recruit energy experts to meet massive power needs",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "250",
+   "minutes": "5"
+  },
+  {
+   "url": "https://www.tanayj.com/p/specialist-models-in-the-age-of-generalists",
+   "title": "Specialist models in the age of generalists",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "251",
+   "minutes": "8"
+  },
+  {
+   "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+   "title": "Machines I built in my sleep",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "252",
+   "minutes": "16"
+  },
+  {
+   "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=e3AemU&reflink=desktopwebshare_permalink",
+   "title": "Google's AI-powered answers are squeezing its cash-cow ad business",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "253",
+   "minutes": "7"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+   "title": "Nvidia CEO Jensen Huang vows to work 'tirelessly' to regain trust. Here's his holiday letter to employees",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "254",
+   "minutes": "5"
+  },
+  {
+   "url": "https://tomtunguz.com/security-saves-saas",
+   "title": "Security saves SaaS?",
+   "emails": [
+    {
+     "date": "2026-12-22T11:28:13Z",
+     "from": "TLDR",
+     "subject": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"
+    }
+   ],
+   "id": "255",
+   "minutes": "4"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "title": "Gemini Helium (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "256",
+   "minutes": "7"
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "title": "GPT-Live-1.2 with full-duplex video (7 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "257",
+   "minutes": "7"
+  },
+  {
+   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+   "title": "Meta's Muse Glimmer 1.5 (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "258",
+   "minutes": "4"
+  },
+  {
+   "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+   "title": "The Bitter Lesson is still upon us (42 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "259",
+   "minutes": "42"
+  },
+  {
+   "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+   "title": "How OpenAI built Streamed Intelligent UI inside ChatGPT (18 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "260",
+   "minutes": "18"
+  },
+  {
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "title": "Mistral 5 architecture notes (8 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "261",
+   "minutes": "8"
+  },
+  {
+   "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+   "title": "Nemotron-Labs Cascade-3 (1 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "262",
+   "minutes": "1"
+  },
+  {
+   "url": "https://thinkingmachines.ai/news/tinkerbench/",
+   "title": "TinkerBench: measuring agent performance on fine-tuning tasks (4 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "263",
+   "minutes": "4"
+  },
+  {
+   "url": "https://urlahmed.com/2026/12/21/the-risk-of-discoveries-spreading/",
+   "title": "The risk of discoveries spreading (30 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "264",
+   "minutes": "30"
+  },
+  {
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "title": "Expanding our safeguards on AI research (11 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "265",
+   "minutes": "11"
+  },
+  {
+   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q (1 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "266",
+   "minutes": "1"
+  },
+  {
+   "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a",
+   "title": "OpenAI reverses summer safety shake-up after researcher clashes (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "267",
+   "minutes": "5"
+  },
+  {
+   "url": "https://singularity-index.org/",
+   "title": "Singularity Index (website)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "268",
+   "minutes": ""
+  },
+  {
+   "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+   "title": "Self-hosted agent proxy for Claude Code (1 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "269",
+   "minutes": "1"
+  },
+  {
+   "url": "https://threadreaderapp.com/thread/2134011578966216936.html",
+   "title": "Neel Nanda resigned from Google today (5 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "270",
+   "minutes": "5"
+  },
+  {
+   "url": "https://www.conspicuouscognition.com/p/what-did-you-think-the-singularity",
+   "title": "What did you think the singularity would look like? (32 minute read)",
+   "emails": [
+    {
+     "date": "2026-12-21T14:43:15Z",
+     "from": "TLDR AI",
+     "subject": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
+    }
+   ],
+   "id": "271",
+   "minutes": "32"
+  },
+  {
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "272",
+   "minutes": "4"
+  },
+  {
+   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+   "title": "A 17-year-old macOS bug",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "273",
+   "minutes": "14"
+  },
+  {
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "title": "TypeScript's new Content Mapper API is a big deal",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "274",
+   "minutes": "9"
+  },
+  {
+   "url": "https://dev.to/mame/which-programming-language-is-best-for-claude-code-508a",
+   "title": "Which programming language is best for Claude Code?",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "275",
+   "minutes": "7"
+  },
+  {
+   "url": "https://craftbettersoftware.com/p/2026-the-end-of-coding-by-hand",
+   "title": "2026: The end of coding by hand",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "276",
+   "minutes": "6"
+  },
+  {
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "title": "Don't pay Claude API rates",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "277",
+   "minutes": "5"
+  },
+  {
+   "url": "https://github.com/PostHog/tastelab",
+   "title": "TasteLab (GitHub repo)",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "278",
+   "minutes": ""
+  },
+  {
+   "url": "https://luxir.org/",
+   "title": "Luxir (website)",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "279",
+   "minutes": ""
+  },
+  {
+   "url": "https://sshu.sh/",
+   "title": "SSHush (website)",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "280",
+   "minutes": ""
+  },
+  {
+   "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft-3ae",
+   "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "281",
+   "minutes": "7"
+  },
+  {
+   "url": "https://fin.ai/blog/building-the-react-future-inside-the-ember-app",
+   "title": "Building the React future, inside the Ember app we have",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "282",
+   "minutes": "10"
+  },
+  {
+   "url": "https://quin.fyi/posts/what-code-looks-like.html",
+   "title": "What code looks like when you're blind",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "283",
+   "minutes": "7"
+  },
+  {
+   "url": "https://github.com/lymvista/DeskDive",
+   "title": "DeskDive (GitHub repo)",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "284",
+   "minutes": ""
+  },
+  {
+   "url": "https://github.com/Bndrwe/bob",
+   "title": "BOB (GitHub repo)",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "285",
+   "minutes": ""
+  },
+  {
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "title": "How I got a live feed of everyone's Gemini chat titles",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    }
+   ],
+   "id": "286",
+   "minutes": "5"
+  },
+  {
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "title": "GitLab.com now supports post-quantum SSH keys",
+   "emails": [
+    {
+     "date": "2026-12-21T12:18:00Z",
+     "from": "TLDR Dev",
+     "subject": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧"
+    },
+    {
+     "date": "2026-12-21T12:14:19Z",
+     "from": "TLDR DevOps",
+     "subject": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦"
+    }
+   ],
+   "id": "287",
+   "minutes": "4"
+  },
+  {
+   "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+   "title": "Kubernetes v1.38: The Lotus of the Heart",
+   "emails": [
+    {
+     "date": "2026-12-21T12:14:19Z",
+     "from": "TLDR DevOps",
+     "subject": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦"
+    }
+   ],
+   "id": "288",
+   "minutes": "20"
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/",
+   "title": "AWS CloudFormation Now Supports Stack Aliases to Rename Stacks Without Recreating Them",
+   "emails": [
+    {
+     "date": "2026-12-21T12:14:19Z",
+     "from": "TLDR DevOps",
+     "subject": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦"
+    }
+   ],
+   "id": "289",
+   "minutes": "7"
+  },
+  {
+   "url": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
+   "title": "How We Upgraded Thousands of Databases to MySQL 8.4 at Databricks",
+   "emails": [
+    {
+     "date": "2026-12-21T12:14:19Z",
+     "from": "TLDR DevOps",
+     "subject": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦"
+    }
+   ],
+   "id": "290",
+   "minutes": "17"
+  },
+  {
+   "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+   "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+   "emails": [
+    {
+     "date": "2026-12-21T12:14:19Z",
+     "from": "TLDR DevOps",
+     "subject": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦"
+    }
+   ],
+   "id": "291",
+   "minutes": "9"
+  },
+  {
+   "url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/",
+   "title": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
+   "emails": [
+    {
+     "date": "2026-12-21T12:14:19Z",
+     "from": "TLDR DevOps",
+     "subject": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦"
+    }
+   ],
+   "id": "292",
+   "minutes": "3"
+  },
+  {
+   "url": "https://planetscale.com/blog/announcing-external-shards-in-neki",
+   "title": "Announcing External Shards in Neki",
+   "emails": [
+    {
+     "date": "2026-12-21T12:14:19Z",
+     "from": "TLDR DevOps",
+     "subject": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦"
+    }
+   ],
+   "id": "293",
+   "minutes": "4"
+  },
+  {
+   "url": "https://spacelift.io/blog/running-spacelift-with-your-own-backend",
+   "title": "Own Your State, Stay Resilient: Running Spacelift With Your Own Backend",
+   "emails": [
+    {
+     "date": "2026-12-21T12:14:19Z",
+     "from": "TLDR DevOps",
+     "subject": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦"
+    }
+   ],
+   "id": "294",
+   "minutes": "5"
+  },
+  {
+   "url": "https://incident.io/blog/evals-for-agentic-data-systems",
+   "title": "Trust Verdicts, Not Vibes: Evals for Agentic Data Systems",
+   "emails": [
+    {
+     "date": "2026-12-21T12:14:19Z",
+     "from": "TLDR DevOps",
+     "subject": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦"
+    }
+   ],
+   "id": "295",
+   "minutes": "17"
+  },
+  {
+   "url": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/",
+   "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+   "emails": [
+    {
+     "date": "2026-12-21T12:14:19Z",
+     "from": "TLDR DevOps",
+     "subject": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦"
+    }
+   ],
+   "id": "296",
+   "minutes": "4"
+  },
+  {
+   "url": "https://cd.foundation/blog/2026/12/16/fosdem2027-schedule-testing-and-cd-devroom/",
+   "title": "FOSDEM 2027 Schedule: Testing and CD Devroom",
+   "emails": [
+    {
+     "date": "2026-12-21T12:14:19Z",
+     "from": "TLDR DevOps",
+     "subject": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦"
+    }
+   ],
+   "id": "297",
+   "minutes": "1"
+  },
+  {
+   "url": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
+   "title": "What's on the Agenda in Barcelona? KubeCon + CloudNativeCon Europe 2027 Schedule Is Live",
+   "emails": [
+    {
+     "date": "2026-12-21T12:14:19Z",
+     "from": "TLDR DevOps",
+     "subject": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦"
+    }
+   ],
+   "id": "298",
+   "minutes": "5"
+  },
+  {
+   "url": "https://tej.as/blog/who-controls-ai",
+   "title": "Who controls AI?",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "299",
+   "minutes": "21"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+   "title": "OpenAI halts experimental AI after agents pursue own goals",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "300",
+   "minutes": "2"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming",
+   "title": "Amazon's robot built for household chores is clumsy but charming",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "301",
+   "minutes": "6"
+  },
+  {
+   "url": "https://snscratchpad.com/posts/the-asymmetry-of-fire/",
+   "title": "The asymmetry of fire and new physics of cyber",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "302",
+   "minutes": "5"
+  },
+  {
+   "url": "https://github.com/anthropics/rattle",
+   "title": "Rattle (GitHub repo)",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "303",
+   "minutes": ""
+  },
+  {
+   "url": "https://lethain.com/eval-eng-perf-2026/",
+   "title": "Has evaluating engineering performance changed in 2026?",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "304",
+   "minutes": "6"
+  },
+  {
+   "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+   "title": "My first hardware project in Shenzhen",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "305",
+   "minutes": "5"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50977627",
+   "title": "Ask HN: What are your predictions for 2027?",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "306",
+   "minutes": ""
+  },
+  {
+   "url": "https://www.natemeyvis.com/fictional-software/",
+   "title": "Fictional software",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "307",
+   "minutes": "5"
+  },
+  {
+   "url": "https://blog.luap.info/llms-wont-kill-saas-or-developers.html",
+   "title": "LLMs won't kill SaaS. Or developers",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "308",
+   "minutes": "9"
+  },
+  {
+   "url": "https://www.alexhyett.com/newsletter/smart-engineers-are-going-to-be-needed",
+   "title": "Smart engineers are going to be needed",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "309",
+   "minutes": "11"
+  },
+  {
+   "url": "https://addyo.substack.com/p/testing-for-coding-agents",
+   "title": "Testing for coding agents",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "310",
+   "minutes": "14"
+  },
+  {
+   "url": "https://www.sitongpeng.com/writing/how-to-influence-your-coworkers-agents",
+   "title": "How to influence your coworker's agents",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "311",
+   "minutes": "4"
+  },
+  {
+   "url": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "title": "It's already too late",
+   "emails": [
+    {
+     "date": "2026-12-21T11:32:35Z",
+     "from": "TLDR",
+     "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️"
+    }
+   ],
+   "id": "312",
+   "minutes": "3"
+  }
+ ]
+}

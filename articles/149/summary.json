@@ -1,0 +1,33 @@
+{
+ "id": "149",
+ "title": "What Building Our Software Factory Taught Us",
+ "source_url": "https://snyk.io/blog/building-snyk-software-factory-ai-agents",
+ "site": "snyk.io",
+ "pub_date": "2026-12-16",
+ "reading_time": "10 min read",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "סניק מתארת איך שינתה את תהליך הפיתוח הפנימי שלה כדי שסוכני AI יבנו תוכנה במהירות, ואיך זה הפך את Evo לפלטפורמה מוצרית.",
+ "tldr_en": "Snyk describes how it restructured its own R&D around AI agents, and how that speed helped turn its Evo vision into a shipped platform.",
+ "bullets_he": [
+  "הכלל המרכזי: הסוכן שכותב קוד לא יכול לשמש גם כמאמת שלו, ולכן נדרשת בדיקה מגורם אחר.",
+  "שיעור המאגרים עם קובץ AGENTS.md זינק מפחות מחצי באוגוסט ליותר מ-95% בספטמבר.",
+  "מספר ה-pull requests הממוזגים לאדם ביום עבודה כמעט הכפיל את עצמו: מ-0.44 במאי ל-0.94 בספטמבר.",
+  "לפי מדד DX החיצוני, קצב השיפור של החברה היה בערך כפול מזה של הממוצע בתעשייה.",
+  "החברה גם הסירה עבודה ללא עדיפות ומחקה קוד מת, כדי שהאצה לא תגביר עבודה מיותרת."
+ ],
+ "bullets_en": [
+  "Core rule: the agent that writes code cannot be its own validator, so a check from something else is required.",
+  "Repos with an AGENTS.md file rose from under half in August to over 95% in September.",
+  "Merged pull requests per person per working day more than doubled, from 0.44 in May to 0.94 in September.",
+  "Against DX's external benchmark, the company's median PR throughput improved roughly twice as fast as the industry rate.",
+  "The company also cut deprioritized work and dead code so that faster building would not amplify waste."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

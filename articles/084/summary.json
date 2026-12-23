@@ -1,0 +1,32 @@
+{
+ "id": "084",
+ "title": "Collaboration beats routing",
+ "source_url": "https://perplexity.ai/hub/blog/collaboration-beats-routing",
+ "site": "perplexity.ai",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "במשימות סוכן (agentic), מודל מוביל חזק שמעביר תתי-משימות פשוטות למודל שותף זול ויעיל משיג ציון גבוה יותר בעלות נמוכה יותר ממנתב שבוחר בין אותם שני מודלים.",
+ "tldr_en": "On agentic tasks, a strong lead model that hands simpler subtasks to a cheaper partner beats a router that picks one model per task, at about half the cost.",
+ "bullets_he": [
+  "על פני 158 משימות ושלושה מבחנים, הצמד Gemini 4 Neon + DeepSeek-V4.1-Flash הגיע ל-53.1% בעלות של 3.32 דולר למשימה.",
+  "המודל המוביל מעביר עבודה תוך כדי המשימה, ולכן אין צורך לחזות את הקושי מראש מהפרומפט בלבד.",
+  "מול שני הנתבים המתוזמנים, הצמד היה מקדים ב-11.7 ו-12.2 נקודות, בעלות של כ-47% ו-48% מעלותם.",
+  "מול Gemini 4 Neon לבדו הפער היה 0.1 נקודות לטובת הצמד, בעלות של כ-52% בלבד.",
+  "מסקנה מעשית: מודל מוביל חלש שומר כמעט את כל העבודה ומפגר מאוד, ולכן כדאי שהחזק יוביל."
+ ],
+ "bullets_en": [
+  "Across 158 tasks on three benchmarks, Gemini 4 Neon leading DeepSeek-V4.1-Flash scored 53.1% at $3.32 per task.",
+  "Handoffs happen as the task unfolds, so the system does not have to predict difficulty from the prompt alone.",
+  "Against the two hosted routers, the pair scored 11.7 and 12.2 points higher at roughly 47% and 48% of their cost.",
+  "Against Gemini 4 Neon alone, the pair was 0.1 points ahead at about 52% of the cost.",
+  "Practical takeaway: let the stronger model lead, since a weaker lead keeps most of the work and falls far behind."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

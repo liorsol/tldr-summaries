@@ -1,0 +1,33 @@
+{
+ "id": "008",
+ "title": "The most interesting question in the world right now",
+ "source_url": "https://michaelrbock.com/most",
+ "site": "michaelrbock.com",
+ "pub_date": "2026-12-13",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "המחבר שאל כ-40 חברות למה AI עדיין לא מבצע לבד את כל עבודת הידע, והציע שתי תשובות מתחרות: בעיית הטמעה לעומת בעיית מודלים.",
+ "tldr_en": "After talking to about 40 companies, the author argues the bottleneck to automating knowledge work is either diffusion (adoption and context) or training (environments and tasks), and that both paths lead to recursive self-improvement.",
+ "bullets_he": [
+  "השאלה המרכזית: למה עדיין שוכרים בני אדם ולא סוכנים, אם AI כבר מסוגל לעבודות רבות?",
+  "מסלול ההטמעה: חברות שמכניסות FDE-ים ל-enterprises, קונות חברות (PE roll-up) או מאמנות מודלים קטנים על נתונים פרטיים; המחבר לא מאמין שמודלים קטנים ינצחו את המודלים הגדולים.",
+  "מסלול האימון: חברות שמוכרות משימות וסביבות RL למעבדות, החל מאיסוף דאטה ועד יצירת משימות סינתטיות; לפי המחבר משימות שוות כיום פי 5-10 מדאטה גולמי.",
+  "התחזית: יש 'עודף יכולת' גדול שטרם אומץ, ובטווח הארוך רק אימון סינתטי מאפשר מודלים על-אנושיים, ולכן כל המסלולים מובילים ל-RSI.",
+  "אזהרה: המחבר מציין שיש שיקולי בטיחות משמעותיים שלא נדונו בפוסט."
+ ],
+ "bullets_en": [
+  "Central question: why are companies still hiring humans instead of agents if AI can already do much knowledge work?",
+  "Diffusion path: deploy forward-deployed engineers inside enterprises, roll up companies through PE, or post-train small models on proprietary data; the author doubts small custom models will beat frontier ones.",
+  "Training path: sell tasks and RL environments to labs, from raw data licensing to synthetic task generation; the author says tasks are worth 5-10x raw data as of Dec 2026.",
+  "Forecast: a large capability overhang exists, and in the long run only synthetic self-play training gets models beyond human data, so all paths lead to RSI.",
+  "Caveat: the author flags significant safety issues that the post deliberately leaves out."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת ה-Open Graph של הפוסט",
+ "hero_caption_en": "The post's Open Graph image",
+ "status": "ok"
+}

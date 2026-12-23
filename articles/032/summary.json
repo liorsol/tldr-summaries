@@ -1,0 +1,32 @@
+{
+ "id": "032",
+ "title": "Teaching distributed SQLite to agree on what time it is",
+ "source_url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is",
+ "site": "philipotoole.com",
+ "pub_date": "2026-12-07",
+ "reading_time": "",
+ "tags": [
+  "data"
+ ],
+ "tldr_he": "rqlite 10.9.0 מבטיחה שכל הצמתים בקלאסטר יראו את אותו ערך ל-CURRENT_TIMESTAMP, על ידי שליטה בשעון של SQLite במקום כתיבה מחדש של שאילתות SQL.",
+ "tldr_en": "rqlite 10.9.0 makes every node in a cluster agree on CURRENT_TIMESTAMP by controlling SQLite's clock, instead of rewriting SQL statements.",
+ "bullets_he": [
+  "הבעיה: rqlite משכפלת פקודות SQL כמות שהן, ולכן datetime('now') או ברירת מחדל של CURRENT_TIMESTAMP מחזירים ערך שונה בכל צומת.",
+  "הגישה הישנה כתבה מחדש את ה-SQL בצומת שקיבל את הבקשה, אבל הייתה שבירה: הפרסר לא כיסה את כל התחביר, וזמן שמועבר כפרמטר מאוגד לא נתמך.",
+  "הגישה החדשה רושמת את הזמן יחד עם הפקודה ביומן Raft, וכל צומת מצמיד את השעון של SQLite לזמן הזה רק למשך ביצוע הפקודה.",
+  "ההצמדה חלה רק על חיבור הכתיבה; חיבורי הקריאה אינם מוצמדים לזמן.",
+  "נשארו מגבלות: localtime עם אזורי זמן שונים, הרחבות SQLite שקוראות שעון ישירות, וסחיפת שעונים בין צמתים שנשארת באחריות המפעיל."
+ ],
+ "bullets_en": [
+  "The problem: rqlite replicates SQL statements as received, so datetime('now') or a CURRENT_TIMESTAMP default yields a different value on each node.",
+  "The old fix rewrote the SQL on the receiving node, but was brittle: the parser did not cover all syntax, and a bound time parameter was not supported.",
+  "The new approach records the time with the statement in the Raft log, and each node pins SQLite's clock to that time only while the statement runs.",
+  "Pinning applies only to the write connection; read-only connections are never pinned.",
+  "Remaining limits: localtime across different time zones, SQLite extensions that read the clock directly, and clock skew between nodes, which is an operator concern."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של הכתבה",
+ "hero_caption_en": "Article header image",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "302",
+ "title": "The asymmetry of fire and new physics of cyber",
+ "source_url": "https://snscratchpad.com/posts/the-asymmetry-of-fire/",
+ "site": "snscratchpad.com",
+ "pub_date": "2026-12-20",
+ "reading_time": "5 min",
+ "tags": [
+  "security",
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "AI מוצא פגיעויות מהר יותר משניתן לתקן אותן, והתוקפים מנצלים אותן מהר יותר בשטח, כך שההגנה נעשית כמעט בלתי אפשרית בלי שינוי יסודי. הכותב קורא לנותני תשתית ולמעבדות AI לזהות ולשבש התקפות שמקורן בפלטפורמות שלהם, ולבנות מערכות מאובטחות מהיסוד.",
+ "tldr_en": "AI models find vulnerabilities faster than they can be fixed, and attackers exploit them faster in the wild, so defense is losing ground. The author urges infrastructure providers to detect and disrupt attacks originating from their platforms, and to build verifiable-by-design systems.",
+ "bullets_he": [
+  "התוקף צריך למצוא פגיעות אחת בלבד, והמגן חייב לאתר ולתקן את כולן ואת כל הווריאנטים שלהן",
+  "תיקון קריטי שפעם לקח שבוע לבדיקה עשוי להידרש כעת בתוך דקות, כי התוקפים כבר מנצלים את הפגיעות בשטח",
+  "הכותב מציע מערכת סייבר שמתזמרת את כל מודלי הגבול ומתומחרת לפי עלות חישוב ולא לפי טוקנים עם רווחים גבוהים",
+  "המלצות לשינוי: מתן גישה מוקדמת למגנים, הפחתת 'המס' שכל שחרור מודל חדש מטיל על העסקים, וצמצום החשיפה דרך בידוד רשתות",
+  "הכותב מציין כי צריך להפוך את הערוצים הדיפלומטיים ואכיפה נגד פושעי סייבר למנגנון ברור לכל תוקף מדינתי"
+ ],
+ "bullets_en": [
+  "An attacker needs to find only one vulnerability, while defenders must find and fix every one along with all its variants",
+  "A critical patch that once had a week to be tested may now have only minutes to reach production, because attackers may already be exploiting it",
+  "The author proposes a cyber model system that orchestrates all frontier models and is priced at compute cost rather than high-margin tokens",
+  "Recommendations: give defenders early access to advanced models, reduce the 'tax' each new model release imposes on businesses, and shrink exposure through network isolation",
+  "He argues governments should make clear through diplomatic and national security channels that state attacks have consequences, with strong enforcement against cyber criminals"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

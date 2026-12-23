@@ -1,0 +1,33 @@
+{
+ "id": "206",
+ "title": "Cilium 1.20.6 (GitHub release)",
+ "source_url": "https://github.com/cilium/cilium/releases/tag/v1.20.6",
+ "site": "github.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "",
+ "tags": [
+  "infra",
+  "devtools"
+ ],
+ "tldr_he": "Cilium 1.20.6 הוא גרסת patch לתוכנת הרשתות וה-eBPF של Kubernetes, ומרכזת תיקוני באגים בלבד ללא פיצ׳רים חדשים. התיקונים הבולטים עוסקים בתקיעות של מנגנון ה-FQDN, בהפרעה קצרה לתעבורה באתחול ה-agent, ובנתוני Hubble ו-BGP.",
+ "tldr_en": "Cilium 1.20.6 is a patch release of the Kubernetes eBPF networking software that contains bug fixes only, no new features. The notable fixes cover FQDN policy stalls, a brief service-traffic disruption at agent startup, stale Hubble flow log fields, and BGP advertisements on multi-interface hosts.",
+ "bullets_he": [
+  "תיקון ביצועים במנגנון ה-FQDN שגרם לתקיעות כשהרבה hostnames מתורגמים לכמה כתובות IP בודדות.",
+  "תיקון ב-StateDB של ה-load balancer: בעלייה של ה-agent מצב ה-BPF של השירותים עלול היה להתנקות זמנית וליצור הפרעה קצרה לתעבורת השירותים.",
+  "Hubble flow log exporters לא ישמרו עוד שדות L7 ישנים מזרימות קודמות.",
+  "תיקון הכרזות BGP (interface advertisement) בהוסטים עם כמה ממשקי רשת.",
+  "שרתי HTTP מוגדרים כעת עם timeouts ומגבלות headers, והרשאות הקריאה ל-/var/run/cilium צומצמו למשתמשים וקבוצות הנחוצים בלבד."
+ ],
+ "bullets_en": [
+  "Performance fix in the FQDN subsystem that caused stalls when many hostnames resolved to a few IPs.",
+  "Fix in the load-balancer StateDB: during agent start, BPF service state could be temporarily pruned, causing a short service-traffic disruption.",
+  "Hubble flow log exporters no longer retain stale L7 fields from previous flows.",
+  "Fix for BGP interface advertisement on hosts with multiple interfaces.",
+  "HTTP servers now have timeouts and header limits, and read permissions on /var/run/cilium were reduced to the users and groups that need them."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: GitHub release page"
+}

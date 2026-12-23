@@ -1,0 +1,34 @@
+{
+ "id": "232",
+ "title": "Your product is a feature of Claude. It doesn't have to be",
+ "source_url": "https://newsletter.posthog.com/p/your-product-is-a-feature-of-claude",
+ "site": "newsletter.posthog.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "9 min",
+ "tags": [
+  "ai",
+  "business",
+  "devtools"
+ ],
+ "tldr_he": "PostHog טוענת ש-Claude ו-ChatGPT הפכו לוולמארט של התוכנה: המוצר שלך מונח על מדף של מישהו אחר, והפלטפורמות עלולות לשכפל פופולריים כמותג פרטי. המאמר ממליץ להופיע במקומות רבים, לשמור על טביעת כלים קטנה, ולהפוך למותג שאנשים מבקשים בשמו.",
+ "tldr_en": "PostHog argues that Claude and ChatGPT have become the Walmart of software: your product sits on a shelf you don't control, and popular products risk being copied as store brands. Its advice is to show up in many AI apps and directories, keep your tool footprint small, and become the brand people ask for by name.",
+ "bullets_he": [
+  "פלטפורמות AI מביאות מוצרים פנימה (MCP Apps מאפשר לכלים לרנדר UI בתוך Claude ו-ChatGPT), ואז מעתיקות את הפיצ'רים הפופולריים שלהם, כמו Sherlock שדרס את Watson ב-2002.",
+  "הדוגמאות לשנה הזו: Figma ירדה כ-7% בהשקת Claude Design; CrowdStrike, Cloudflare, Okta ו-SailPoint ירדו 8-9% בהשקת Claude Code Security.",
+  "PostHog מופיעה ב-70+ מדריכים, אך רשמה רשמית כ-12 בלבד; רוב השאר מעתיקים תיאורים שמתיישנים.",
+  "אחוז הארגונים ששולחים נתונים אחרי הרשמה תוך שבועיים: 30% מ-Cursor, 14% מ-Claude Code, 9% מ-ChatGPT, לעומת 65% מהאתר של החברה עצמה.",
+  "תוסף Claude Code של PostHog ישב שבועות בתור סקירה שאינה בשליטתה, גם אחרי שהתיקון לתלונה הנפוצה ביותר כבר נכנס לענף הראשי."
+ ],
+ "bullets_en": [
+  "Platforms bring products inside (MCP Apps lets tools render their own UI in Claude and ChatGPT), then copy popular features, as Apple's Sherlock did to the Watson app in 2002.",
+  "Examples this year: Figma's stock fell about 7% when Anthropic launched Claude Design; CrowdStrike, Cloudflare, Okta and SailPoint dropped 8-9% on Claude Code Security.",
+  "PostHog appears in 70+ directories but has officially claimed only about a dozen; the rest copy each other's descriptions, which go stale.",
+  "Share of orgs that send PostHog data within two weeks of signing up: 30% from Cursor, 14% from Claude Code, 9% from ChatGPT, versus 65% from its own website.",
+  "PostHog's Claude Code plugin sat for weeks in a review queue it doesn't control, even though the fix for its most common complaint had already shipped to the main branch."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

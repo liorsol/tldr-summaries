@@ -1,0 +1,31 @@
+{
+ "id": "093",
+ "title": "Pull request artifacts are now in public preview",
+ "source_url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview",
+ "site": "blog.github.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "3 min read",
+ "tags": [
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "GitHub הפעילה בתצוגה מקדימה ציבורית לשונית Artifacts בבקשות Pull, שבה אנשים, אפליקציות וסוכנים יכולים לצרף ניתוחים, דמואים והוכחות אינטראקטיביות לשינוי.",
+ "tldr_en": "GitHub has launched a public preview of an Artifacts tab on pull requests, where people, apps and agents can attach analysis, demos and interactive evidence about a change.",
+ "bullets_he": [
+  "הארטיפקט הוא קובץ Markdown או HTML מצורף ל-PR, וכל אחד מהם יכול להיות מקושר ל-commit מסוים.",
+  "שימושים אפשריים: השוואות ויזואליות לפני ואחרי, ניתוח ביצועים, דיאגרמות ארכיטקטורה, סיורי קוד וסיכומי code review.",
+  "המטרה: לקצר זמן סקירה ולרכז את כל ההוכחות במקום אחד, במיוחד כשסוכנים כותבים ובודקים קוד.",
+  "הפעלה: הפעלת הפיצ'ר דרך Feature Preview, ופרסום דרך REST API, ‏gh-pr-artifact או GitHub MCP Server בגרסה 2.3.0 ומעלה."
+ ],
+ "bullets_en": [
+  "An artifact is a Markdown or HTML attachment on a PR, and each one can be tied to a specific commit.",
+  "Typical uses: before-and-after visual comparisons, performance analysis, architecture diagrams, code tours and code review summaries.",
+  "The goal is faster reviews and one place for evidence, especially when agents write and review code.",
+  "To try it: enable \"Pull Request Artifacts\" under Feature Preview, then publish via the REST API, the gh-pr-artifact CLI extension, or GitHub MCP Server v2.3.0+."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "176",
+ "title": "Evolving a Coding Font for Astigmatism",
+ "source_url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+ "site": "healeycodes.com",
+ "pub_date": "2026-12-13",
+ "reading_time": "9 min",
+ "tags": [
+  "devtools",
+  "ai",
+  "other"
+ ],
+ "tldr_he": "הכותב פיתח בעזרת לולאת אבולוציה (Claude Opus 5.5) את Astigmo, פונט קוד אישי עם 538 גליפים ותמיכה ב-bold/italic, שמותאם לראייה עם אסטיגמטיזם אנכי. הפונט נבחר דרך מודל רשת נוירונים שמדמה את הטשטוש בעין, ומדורג גבוה יותר מפונטים מוכרים באותו מדד.",
+ "tldr_en": "The author evolved Astigmo, a personal coding font with 538 glyphs and bold/italic support, to ease mild vertical astigmatism. A loop run by Claude Opus 5.5 scored candidate fonts against a simulated blur using a small neural reader, and Astigmo ranked above real fonts on that scorer.",
+ "bullets_he": [
+  "Astigmo: 538 גליפים, תמיכה ב-bold ו-italic; מיועד לקריאות טובה יותר על מסך עם טשטוש אנכי",
+  "הציון מבוסס על מודל טשטוש קצר כמעט-אנכי ועל קורא נוירוני שאומן על 465 פונטים אמיתיים; כל תו נקרא בשורה של 3 תווים",
+  "לולאת האבולוציה הניבה 243 צאצאים לאורך כ-10 שעות; פונט נשמר רק אם עבר את הטוב ביותר מסוגו",
+  "הכותב הוסיף כיוונונים ידניים: הגבהת הגבעול של d, החלקת הגרש היחיד והשלמת הכוכבית; הוא גם ניקה את הקצוות המחוספסים",
+  "לשימוש 'production ready' הכותב ממליץ על Atkinson Hyperlegible Mono, ואחריו על Fira Code"
+ ],
+ "bullets_en": [
+  "Astigmo: 538 glyphs with bold and italic support, designed for legibility under vertical blur",
+  "Scoring uses a simulated near-vertical blur and a small neural reader trained on 465 real fonts, reading the middle character of 3-character strips",
+  "The evolution loop produced 243 children over ~10 hours; a child was kept only if it beat the best font of its kind",
+  "The author manually tweaked the d stalk, the single quote, and the asterisk, and smoothed scuffed edges",
+  "For a production-ready alternative the author recommends Atkinson Hyperlegible Mono, then Fira Code"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

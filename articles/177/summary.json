@@ -1,0 +1,34 @@
+{
+ "id": "177",
+ "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+ "source_url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+ "site": "stratechery.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "57 min",
+ "tags": [
+  "ai",
+  "business",
+  "infra"
+ ],
+ "tldr_he": "ראיון של Ben Thompson עם אנדי ג'אסי, ה-CEO של Amazon, על הדרך שהוביל מ-AWS לתפקיד ה-CEO, על ההשקעה העצומה של Amazon ב-AI ועל ההשלכות של ה-overbuild שבוצע בתקופת COVID. בשיחה נדונים גם הקשר עם Anthropic ומה הופך את agentic commerce לטוב או לרע עבור הלקוחות.",
+ "tldr_en": "Ben Thompson interviews Amazon CEO Andy Jassy about his path from leading AWS to becoming CEO, Amazon's large AI investment and the lessons from the COVID-era overbuild. They also discuss the Anthropic relationship and whether agentic commerce is good for customers.",
+ "bullets_he": [
+  "ג'אסי מספר ש-AWS התחיל ממודל של כ-57 עובדים שאושרו לבנות את הפלטפורמה, ושההכנסה השנתית מ-AI גנרטיבי של AWS עברה 25 מיליארד דולר בשלוש השנים הראשונות של הגל.",
+  "Amazon צפויה להשקיע כ-220 מיליארד דולר ב-capex בשנת 2026, ולהוציא יותר משמעותית ב-2027. ג'אסי טוען שהביקוש ל-AI עדיין בתחילת הדרך.",
+  "בתקופת COVID Amazon הכפילה את רשת ההפצה שלה ב-18 חודשים ובנתה רשת last-mile בגודל UPS ב-20 חודשים. ג'אסי אומר שההשקעה הזו הובילה לארכיטקטורת רשת טובה יותר, וכי עלות השירות ירדה ארבע שנים ברצף.",
+  "מכירות המזון הטריים הגלובליות של Amazon ב-12 החודשים האחרונים הגיעו ל-250 מיליארד דולר GMV, והתפתחו מרשת ה-same-day facilities.",
+  "ג'אסי מציג את Amazon כחברת ה-AI שמשקיעה בתשתית, ומציין שחלק גדול מעומסי Bedrock רצים על Trainium, וששירות Bedrock מאפשר ללקוחות להחליף בין מודלים שונים."
+ ],
+ "bullets_en": [
+  "Jassy says AWS started with about 57 people approved to build the platform, and that its AI business has passed $25 billion in annual revenue run rate within the first three years of the generative AI wave.",
+  "Amazon expects to spend close to $220 billion of capex in 2026 and meaningfully more in 2027. Jassy argues that AI demand is still in very early days.",
+  "During COVID, Amazon doubled its fulfillment network in 18 months and built a last-mile network the size of UPS in about 20 months. Jassy says the overbuild led to a better network architecture and four straight years of falling cost to serve.",
+  "Amazon's worldwide grocery business reached $250 billion of gross merchandise sales in the last 12 months, growing out of its same-day facilities network.",
+  "Jassy presents Amazon as an infrastructure builder: most of Bedrock runs on Trainium, and Bedrock lets customers swap between models, including Amazon's own Ergo model."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "100",
+ "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
+ "source_url": "https://axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+ "site": "axios.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "3 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "סם אלטמן וגרג' ברוקמן מציעים לקונגרס ולממשל טראמפ להקים סוכנות פדרלית חדשה לבינה מלאכותית, שתפעל לצד גוף בינלאומי מקביל. המטרה המוצהרת היא להגן על אנשים מפני נזקים חמורים מ-AI ולאפשר לכולם ליהנות ממנו, עם סמכות להגביל יכולות של מערכות החזקות ביותר ולבדוק פיתוח מודלים ישירות. ב-OpenAI מדגישים שאם לא יהיה פעולה פדרלית, הם ימשיכו לעבוד עם מדינות כמו קליפורניה.",
+ "tldr_en": "Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a new AI-focused federal agency, paired with an international counterpart. OpenAI frames its dual mandate as protecting people from serious AI harms while spreading the benefits, with power to cap the most capable systems and inspect development. OpenAI says it will also work with states such as California if federal action stalls.",
+ "bullets_he": [
+  "הצעה: סוכנות פדרלית חדשה לבינה מלאכותית, בשיתוף גוף בינלאומי שיבסס תקני בטיחות משותפים",
+  "סמכויות מוצעות: גבולות ליכולות של המערכות החזקות, נקודות בדיקה בטיחותיות, ובדיקה ישירה של פיתוח AI",
+  "חברות שלא יעמדו בתקנים יצטרכו לטפל בסיכונים לפני המשך פעילות",
+  "הרקע: אזהרות מצד מנהלי JPMorgan ו-Microsoft על סייבר מבוסס AI, וקריאה של Anthropic ל'מפסק חשמל' ל-AI שמשפר AI",
+  "במקביל: OpenAI פונה למדינות, והצעת חוק SB 27 בקליפורניה מבקשת להגביל את חלק המחשוב של המפתחים הגדולים"
+ ],
+ "bullets_en": [
+  "Proposal: a new federal AI agency plus an international companion body to set shared safety standards",
+  "Proposed powers: limits on the most capable systems, safety checkpoints, and direct or expert inspection of AI development",
+  "Companies that fail the standards would have to address risks before moving ahead",
+  "Context: JPMorgan and Microsoft warned Congress about AI-enabled cyberattacks; Anthropic's Amodei called for a 'circuit breaker' and 'speed limit'",
+  "In parallel: OpenAI is turning to states, and California's SB 27 would cap compute used for R&D by the largest developers"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok (browser)"
+}

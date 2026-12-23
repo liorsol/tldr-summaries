@@ -1,0 +1,33 @@
+{
+ "id": "153",
+ "title": "Some final thoughts for the students in my grad PL class",
+ "source_url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class",
+ "site": "decomposition.al",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "lang",
+  "science"
+ ],
+ "tldr_he": "לינדזי קופר מסכמת את הקורס שלה על תוכניות שפועלות על תוכניות, וטוענת שהבנת התנהגות תוכנה והקשרים בין אנשים חשובים יותר מתמיד, גם בעידן ה-LLM.",
+ "tldr_en": "Lindsey Kuper closes her first grad PL course by arguing that understanding software behavior, and the people who study it, matters more than ever, even as LLMs generate code.",
+ "bullets_he": [
+  "הקורס הציג חשיבה של \"תוכניות שפועלות על תוכניות\" כמו מפרשנים, מהדרים ומנתחי קוד, ותכנון שפות כמשימה בכל בעיית מחשוב.",
+  "לפי קופר, חוקר PL רואה בשפת התכנות מרכז לפתרון בעיות, ומבין את התנהגות התוכנה בדרך מדויקת וכללית.",
+  "ככל שמכונות כותבות יותר קוד, מפרטים וטיפוסים הופכים לחשובים יותר, כי הם מאפשרים לאמת ולהסיק תוכנה.",
+  "קופר רואה בלימוד PL פעולה של התנגדות לחברות שמעדיפות שהמשתמשים לא יבינו תוכנה וישלמו מנוי עבורה.",
+  "לדבריה, הדבר החשוב ביותר בלימודים הוא בניית קשרים אנושיים ואינטלקטואליים עם אחרים."
+ ],
+ "bullets_en": [
+  "The course taught a \"programs that operate on programs\" mindset, covering interpreters, compilers, and analyzers, and framing computing problems as language design.",
+  "Kuper defines a PL researcher as someone who treats the programming language as central to solving problems and studies software behavior rigorously.",
+  "As machines generate more code, specifications and types matter more, because they let us reason about and infer what software does.",
+  "Kuper presents studying PL as resistance to tech companies that would rather users not understand software and rent that ability by subscription.",
+  "Her main advice: spend your time in school building healthy, trusting relationships, because people matter more than the ideas."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

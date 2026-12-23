@@ -1,0 +1,32 @@
+{
+ "id": "075",
+ "title": "Meet Skydive",
+ "source_url": "https://openai.com/index/meet-skydive",
+ "site": "openai.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "OpenAI השיקה את Skydive, ממשק שמפעיל את המחשב לפי פקודות דיבור או טקסט בזמן אמת, מהיר פי 10 ויותר מ-computer use הקיים ב-ChatGPT.",
+ "tldr_en": "OpenAI launched Skydive, a real-time interface that operates your computer from spoken or typed commands, over 10x faster than ChatGPT's existing computer use.",
+ "bullets_he": [
+  "המערכת רואה וידאו חי של כל שולחן העבודה ולא מצלמת צילומי מסך בלולאה, מה שמקצר את זמן התגובה.",
+  "בבדיקות OSWorld 2.1 משימה נמשכה כ-2 דקות במקום 11, עם דיוק דומה, לעומת 1.6 שעות של זמן אנושי חציוני.",
+  "בכל רגע אפשר לעצור את Skydive או להשתלט עליו בתנועת עכבר, והוא מבקש אישור לפעולות כמו שליחת הודעה או מחיקה קבועה.",
+  "הזמינות: אפליקציית ChatGPT ל-macOS בלבד, למשתמשי Pro מחוץ לאיחוד האירופי, בריטניה ושווייץ, ולמשתמשי Business Premium בכל העולם.",
+  "המגבלה העיקרית היא מהירות האפליקציות והאתרים עצמם, לא המודל. OpenAI מבטיחה שהגרסה לווינדוס תגיע בהמשך."
+ ],
+ "bullets_en": [
+  "The system streams live video of the whole desktop instead of looping through screenshots, which cuts response time.",
+  "On OSWorld 2.1, a task took about 2 minutes instead of 11 at similar accuracy, against a median human time of 1.6 hours.",
+  "You can stop Skydive or take over with the mouse at any time, and it asks for review before actions like sending a message or deleting files.",
+  "Availability: the ChatGPT macOS app only, for Pro users outside the EEA, UK and Switzerland, and Business Premium users worldwide.",
+  "The main limit is how fast apps and websites respond, not the model. OpenAI says a Windows version is coming soon."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הפתיחה של OpenAI לכתבה על Skydive",
+ "hero_caption_en": "OpenAI's header image for the Skydive announcement",
+ "status": "ok"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "146",
+ "title": "Plugin development for ChatGPT and Codex | OpenAI Developers",
+ "source_url": "https://developers.openai.com/plugins",
+ "site": "developers.openai.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "מדריך המפתחים של OpenAI מסביר איך לבנות, לבדוק ולפרסם תוספים ל-ChatGPT ול-Codex שמשלבים Skills, שרתי MCP וממשק משתמש אופציונלי.",
+ "tldr_en": "OpenAI's developer docs explain how to build, test and publish plugins for ChatGPT and Codex that combine skills, MCP servers and an optional UI.",
+ "bullets_he": [
+  "התוסף בנוי משלושה רכיבים: Skills להוראות ולסקריפטים, שרת MCP לחיבור לכלים ולנתונים, וחבילה אחת שניתנת להתקנה.",
+  "התהליך מחולק לשלבים: תכנון מקרי שימוש, בניית היכולות, בדיקה ופרסום, עם מדריכים לכל שלב.",
+  "המדריכים כוללים אימות משתמשים, הנחיות ל-UI, אבטחה ופרטיות, ואופטימיזציה של המטא-דאטה.",
+  "כדי לפרסם בקטלוג יש לעבור תהליך הגשה ובדיקה, ויש דף נפרד לשגיאות הגשה נפוצות."
+ ],
+ "bullets_en": [
+  "A plugin bundles three parts: skills for instructions and scripts, an MCP server that connects to tools and data, and a single installable package.",
+  "The workflow has stages: plan use cases, build capabilities, test and publish, with a guide for each stage.",
+  "Guides cover user authentication, UI guidelines, security and privacy, and metadata optimization.",
+  "Publishing requires a submission and review step, and a separate page lists common submission errors."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "OpenAI Developers - פיתוח תוספים",
+ "hero_caption_en": "OpenAI Developers - plugin development",
+ "status": "ok"
+}

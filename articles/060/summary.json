@@ -1,0 +1,31 @@
+{
+ "id": "060",
+ "title": "Chromatography for Rare Earths",
+ "source_url": "https://chinatalk.media/p/manhattan-project-tech-for-rare-earths",
+ "site": "chinatalk.media",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "business",
+  "science"
+ ],
+ "tldr_he": "הכתבה בוחנת אם שיטת הכרומטוגרפיה שפיתח פרנק ספדינג במהלך מנהטן פרויקט, להפרדת יסודות נדירים, יכולה לעזור לארה\"ב להשיג את סין בתעשיית היסודות הנדירים, אף שהתעשייה עברה מזמן לשיטת תמיסי הפרדה רציפה.",
+ "tldr_en": "The article asks whether Frank Spedding's wartime ion-exchange chromatography for separating rare earths could help the US catch up with China, even though industry moved to solvent extraction.",
+ "bullets_he": [
+  "ספדינג, פרופסור באיווה סטייט, פיתח בשנות ה-40 שיטה לייצור מתכת אורניום שאפשרה את פצצת האטום, והפך אותה לתוצר לוואי של עבודתו על יסודות נדירים.",
+  "הכרומטוגרפיה של חילופי יונים מפרידה יסודות נדירים בתוך ימים או שבועות, לעומת חודשים בשיטת הגירה חוזרת של גבישים.",
+  "בשנות ה-50 הדחיקה ההפרדה בתמיסי הפרדה (Solvent Extraction) את הכרומטוגרפיה בזכות פעולה רציפה ומהירות גבוהה יותר.",
+  "הכותב מציג שאלה פתוחה: הספקנים עדיין רבים מהמאמינים, והתעניינות חדשה בשיטה נרשמת בתעשייה ב-2026."
+ ],
+ "bullets_en": [
+  "Spedding, an Iowa State professor, developed a uranium metal process in the 1940s that supported the atomic bomb, while his real focus was rare earths.",
+  "Ion-exchange chromatography separates rare earths in days or weeks, versus months for repeated fractional crystallization.",
+  "By the 1950s, solvent extraction displaced chromatography in commercial refining because it runs continuously and faster.",
+  "The author frames the open question: skeptics still outnumber believers, though interest in the method has returned in 2026."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

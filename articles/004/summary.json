@@ -1,0 +1,33 @@
+{
+ "id": "004",
+ "title": "Amazon's Fauna wants to build 'robots for everyone.' Its humanoids still have a way to go",
+ "source_url": "https://cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+ "site": "cnbc.com",
+ "pub_date": "2026-12-12",
+ "reading_time": "",
+ "tags": [
+  "hardware",
+  "business"
+ ],
+ "tldr_he": "אמזון רכשה במרץ את Fauna Robotics, שמפתחת את רובוט הבית Sprout, אבל היכולות שלו עדיין רחוקות מהחזון של רובוט בכל בית.",
+ "tldr_en": "Amazon bought Fauna Robotics in March, but its Sprout humanoid is still early, limited to developers and labs, and far from the goal of a robot in every home.",
+ "bullets_he": [
+  "אמזון רכשה את Fauna Robotics במרץ; תנאי העסקה לא פורסמו.",
+  "Sprout הוא רובוט הומנואידי בגובה כ-107 ס\"מ ומשקל כ-23 ק\"ג, שנבדק כבר על ידי Nvidia ו-Disney.",
+  "כרגע הרובוט זמין רק למפתחים ולמעבדות מחקר, והחברה מספקת חומרה וערכת פיתוח תוכנה.",
+  "המחיר לפני הרכישה היה 50,000 דולר ליחידה, ותחילה צפוי לרדת משמעותית כדי להגיע ללקוחות רגילים.",
+  "בהדגמה Sprout הפיל פחית קפה, סימן לכך שהיכולות הבסיסיות עדיין לא אמינות במלואן."
+ ],
+ "bullets_en": [
+  "Amazon acquired Fauna Robotics in March; the deal terms were not disclosed.",
+  "Sprout is a humanoid about 3.5 feet (107 cm) tall, weighing about 50 pounds (23 kg), already tested by Nvidia and Disney.",
+  "For now the robot is available only to developers and labs, and Fauna supplies the hardware plus a software development kit.",
+  "Before the acquisition Sprout sold for $50,000, and the price will likely need to fall sharply to reach mainstream buyers.",
+  "In a demo Sprout dropped a can of coffee, a sign that basic manipulation is still not reliable."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "הרובוט Sprout של Fauna Robotics רוקד בהדגמה ל-CNBC",
+ "hero_caption_en": "Fauna Robotics' Sprout humanoid dancing during a CNBC demo",
+ "status": "ok"
+}

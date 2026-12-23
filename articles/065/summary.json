@@ -1,0 +1,33 @@
+{
+ "id": "065",
+ "title": "Apple delaying Siri Recap and Live Rewind for Apple Watch",
+ "source_url": "https://wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2",
+ "site": "9to5mac.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "2 min",
+ "tags": [
+  "ai",
+  "hardware"
+ ],
+ "tldr_he": "אפל דוחה את ההשקה הציבורית של Siri Recap ו-Live Rewind בשעון, שני פיצ'רים שמאזינים לשיחות, ולא כללה אותם ב-watchOS 27.3. לפי אפל הם לא מבוטלים, יישארו בבטות, והדחייה נועדה לשפר ולטפל במשוב.",
+ "tldr_en": "Apple is delaying the public release of Siri Recap and Live Rewind for Apple Watch, two features that listen to conversations, leaving them out of watchOS 27.3. Apple says they are not cancelled, will stay in the betas, and need refinement and feedback handling.",
+ "bullets_he": [
+  "Siri Recap מסכם את שיחות היום; Live Rewind מציג תמלול של 15 השניות האחרונות בלחיצה כפולה על הכתר.",
+  "הפיצ'רים הוכרזו בספטמבר עם Series 12 ו-Ultra 4 ויועדו ל'עדכון בהמשך השנה'.",
+  "אפל: הדחייה נועדה לחדד את הפיצ'רים ולטפל במשוב הלקוחות והקהילה.",
+  "אפל טוענת שהעיבוד רץ ב-Secure Exclave בשבב S11 והאודיו נמחק; היו ביקורות פרטיות."
+ ],
+ "bullets_en": [
+  "Siri Recap summarizes the day's conversations; Live Rewind shows a transcript of the last 15 seconds via a double press of the Digital Crown.",
+  "Announced in September with Watch Series 12 and Ultra 4 for release later this year.",
+  "Apple says it is delaying to refine the features and address customer and community feedback.",
+  "Apple says processing runs in the S11 Secure Exclave and audio is deleted; privacy criticism followed."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok (alt source: 9to5Mac (own report, not a copy of WSJ))",
+ "alt_url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
+ "original_url": "https://wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2"
+}

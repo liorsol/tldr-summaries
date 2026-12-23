@@ -1,0 +1,21 @@
+{
+ "id": "101",
+ "title": "Wikipedia publishers' hardware costs tripled as AI data centers drive up prices",
+ "source_url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
+ "site": "arstechnica.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "hardware",
+  "ai"
+ ],
+ "tldr_he": "לא הצלחנו לטעון את הכתבה; לפי הכותרת בלבד, עלויות החומרה של מפרסמי ויקיפדיה זינקו פי שלושה בשל ביקוש מצד מרכזי נתונים של AI.",
+ "tldr_en": "The article could not be fetched; going by the title only, Wikipedia publishers' hardware costs reportedly tripled as AI data centers raised prices.",
+ "bullets_he": [],
+ "bullets_en": [],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: AWS WAF human-verification CAPTCHA, then 403 Forbidden on retry"
+}

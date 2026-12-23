@@ -1,0 +1,33 @@
+{
+ "id": "183",
+ "title": "Introducing Perplexity for Engineering",
+ "source_url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+ "site": "perplexity.ai",
+ "pub_date": "2026-12-17",
+ "reading_time": "6 min",
+ "tags": [
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "Perplexity השיקה את Perplexity for Engineering, סוכן קוד שעובד על מחשב מקומי, שרתים מרוחקים וענן, ומאפשר להשתמש במודלים של כמה ספקים בתוך אותו harness ולהחליף מודל באמצע משימה. לפי החברה, הסוכן מדורג ראשון ב-Artificial Analysis Coding Agent Index, אבל אלו טענות של הספק עצמו.",
+ "tldr_en": "Perplexity launched Perplexity for Engineering, a coding agent that runs on local machines, remote servers and the cloud, and lets you use models from several providers in one harness and switch models mid-task. The company says it ranks first on the Artificial Analysis Coding Agent Index, but these are the vendor's own claims.",
+ "bullets_he": [
+  "Code Mode: מודלים של כמה ספקים בתוך harness אחד, עם שמירת היסטוריית המשימה בעת החלפת מודל.",
+  "Connected Devices: הרצת משימה על לפטופ, workstation או שרת Linux/GPU מרוחק; אפשר לייבא הגדרות SSH קיימות.",
+  "Teammates: סוכנים מתמשכים שממשיכים לעבוד על משימות ארוכות גם כשהלפטופ סגור, ולא מבצעים פעולות משמעותיות בלי אישור.",
+  "ציון 60.2 ב-Artificial Analysis Coding Agent Index (322 משימות); התצורה המרובת-מודלים: Gemini 4 Carbon כותב קוד ו-Claude Opus 5.5 סוקר.",
+  "לפי הדף, ב-Terminal-Bench 4.1 העלות לכל משימה נמוכה ב-21% מ-Codex וב-28% מ-Claude Code, עם שיעורי הצלחה קרובים לה-harness המקורי של כל ספק."
+ ],
+ "bullets_en": [
+  "Code Mode: models from several providers inside one harness, with task history kept when you switch models mid-task.",
+  "Connected Devices: run a task on a laptop, workstation or remote Linux/GPU server; existing SSH configs can be imported.",
+  "Teammates: persistent agents that keep working on long tasks after the laptop closes, and don't take consequential actions without approval.",
+  "Scored 60.2 on the Artificial Analysis Coding Agent Index (322 tasks); the multi-model setup has Gemini 4 Carbon write code and Claude Opus 5.5 review it.",
+  "Per the page, on Terminal-Bench 4.1 cost per task is 21% lower than Codex and 28% lower than Claude Code, with pass rates within two points of each provider's native harness."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

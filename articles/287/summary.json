@@ -1,0 +1,38 @@
+{
+ "id": "287",
+ "title": "GitLab.com now supports post-quantum SSH keys",
+ "source_url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+ "site": "about.gitlab.com",
+ "pub_date": "2026-12-18",
+ "reading_time": "4 min",
+ "tags": [
+  "security",
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "GitLab.com מאפשר כעת מפתחות SSH עמידים לקוונטים (ML-DSA) ולהחלפת מפתחות ML-KEM, כך שגם החיבור, מפתח השרת והמפתח האישי של המשתמש מוגנים מפני תוקפים עתידיים עם מחשבים קוונטיים. המדריך מסביר כיצד להוסיף מפתח כזה בכ-5 דקות, דורש OpenSSH 10.6 ומעלה.",
+ "tldr_en": "GitLab.com now accepts post-quantum SSH keys, using ML-DSA for user and host keys and ML-KEM for key exchange, so pushes and pulls can resist future quantum attacks. The guide covers adding a key in about five minutes, and requires OpenSSH 10.6 or later.",
+ "bullets_he": [
+  "שלושה חלקים בחיבור SSH מוגנים כעת: החלפת מפתחות (mlkem768x25519-sha256), מפתח השרת (ssh-mldsa44-ed25519) והמפתח האישי (ssh-mldsa44-ed25519).",
+  "האלגוריתמים הם היברידיים: ML-KEM/ML-DSA לצד אלגוריתם קלאסי, כך שתוקף צריך לשבור את שניהם.",
+  "נדרש OpenSSH 10.6 ומעלה; ה-OpenSSH המובנה ב-macOS ישן מדי, וגרסה 10.5 יוצרת מפתחות בפורמט ניסיוני ש-GitLab דוחה.",
+  "המפתח הציבורי הפוסט-קוונטי ארוך מאוד (כ-1,800 תווים) לעומת Ed25519, וזה תקין.",
+  "מומלץ לאמת את טביעת האצבע של מפתח השרת לפני הוספתו ל-known_hosts, ולהשאיר את המפתח הישן עד סיום הבדיקות.",
+  "המפתחות החדשים נתמכים ב-GitLab מגרסה 19.7 בכל הרמות, כולל חתימת commits.",
+  "לפי המאמר, ה-NSA הורה בדצמבר 2026 לארגונים לרשום איפה הם משתמשים ב-SSH ולעבור מאלגוריתמים ישנים."
+ ],
+ "bullets_en": [
+  "Three parts of an SSH connection are now post-quantum: key exchange (mlkem768x25519-sha256), host key (ssh-mldsa44-ed25519) and the user's own key (ssh-mldsa44-ed25519).",
+  "The algorithms are hybrids: ML-KEM/ML-DSA paired with a classical algorithm, so an attacker has to break both.",
+  "Requires OpenSSH 10.6 or later; macOS's built-in OpenSSH is too old, and 10.5 creates an experimental key format that GitLab rejects.",
+  "The post-quantum public key is about 1,800 characters, much longer than Ed25519, which is normal.",
+  "Verify the host key fingerprint before adding it to known_hosts, and keep the existing key until testing is complete.",
+  "The key type has been supported on GitLab since 19.7 across all tiers, including commit signing.",
+  "According to the article, in December 2026 the U.S. NSA told organizations to inventory their SSH use and move off older algorithms."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

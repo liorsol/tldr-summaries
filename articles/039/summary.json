@@ -1,0 +1,32 @@
+{
+ "id": "039",
+ "title": "Displaying structured data: HTML table vs. CSS grid",
+ "source_url": "https://htmhell.dev/adventcalendar/2026/12",
+ "site": "htmhell.dev",
+ "pub_date": "2026-12-12",
+ "reading_time": "",
+ "tags": [
+  "web"
+ ],
+ "tldr_he": "מי שמציג נתונים טבלאיים עם CSS grid מקבל רספונסיביות נוחה, אבל הנגישות נשברת בלי role attributes, ו-display: grid על אלמנט table שומר על הסמנטיקה.",
+ "tldr_en": "A CSS grid can mimic a responsive table better than a scrollable table, but screen readers lose the row and column structure unless you add ARIA roles or keep a real table element.",
+ "bullets_he": [
+  "ב-<table> רוחב הטבלה מותאם לתוכן ברירת המחדל, ו-display: grid הופך את הבלוק לרוחב מלא.",
+  "CSS grid מאפשר לעבור במובייל לפורמט רשימה בלי גלילה אופקית, דבר שטבלה רגילה לא מאפשרת בקלות.",
+  "בבדיקות עם NVDA ו-JAWS, grid שטוח בלי roles לא נתן ניווט טבלאי, ו-NVDA הכריז על 'column' גם כשהתצוגה הייתה של שורות.",
+  "grid עם role=table, row, columnheader ו-cell כן משחזר את המבנה, אבל colspan עדיין שובר את הקשר שורה-עמודה.",
+  "המסקנה: אם הנתונים הם טבלה אמיתית, עדיף <table> עם display: grid לעיצוב, ולא לוותר על הסמנטיקה."
+ ],
+ "bullets_en": [
+  "By default a <table> sizes to its content, while display: grid makes the block full width.",
+  "CSS grid can collapse into a list-like layout on small screens without horizontal scrolling, which a regular table cannot do easily.",
+  "In tests with NVDA and JAWS, a flat grid without roles gave no table navigation, and NVDA announced 'column' while the visuals showed rows.",
+  "A grid with role=table, row, columnheader and cell restores the structure, but colspan still breaks the row-column relationship.",
+  "Takeaway: for real tabular data, use a <table> and style it with display: grid rather than giving up the semantics."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "כרטיס ה-OG של יום 12 בלוח האדוונט של HTMHell",
+ "hero_caption_en": "HTMHell Advent Calendar 2026, day 12 card",
+ "status": "ok"
+}

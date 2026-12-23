@@ -1,0 +1,33 @@
+{
+ "id": "114",
+ "title": "How to secure AI agent access to your Tailscale network",
+ "source_url": "https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy",
+ "site": "tailscale.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "ai"
+ ],
+ "tldr_he": "סוכני AI שמתחברים לרשת Tailscale יורשים כברירת מחדל את הזהות וההרשאות המלאות של המשתמש, ולכן כדאי לתת להם זהות משלהם עם תגיות וכללי גישה מצומצמים.",
+ "tldr_en": "AI agents that join a tailnet inherit the user's identity and full access by default, so they should get their own tagged identity, auth keys, and grants that limit them to specific ports and tools.",
+ "bullets_he": [
+  "סוכן שמתחבר דרך כניסה עם דפדפן מופיע ברשת כמשתמש עצמו, עם כל ההרשאות שלו, ולכן אי אפשר לחסום אותו בלי לחסום את המשתמש",
+  "הכלל הבסיסי של הרשת מאפשר לכל מכשיר מתויג לגשת לכל מקום; יש להחליף אותו בכללי grants מפורשים",
+  "auth key ו-tags נותנים לסוכן זהות משלו, וכך אפשר לראות ביומנים מי באמת ניגש",
+  "בדוגמה המחברת מוגבלת לפורט 80 בשרת אחד ולשני כלים בלבד; בדיקות בפוליסה מונעות הרחבה עתידית של ההרשאות",
+  "Device approval מונע ממכשיר חדש לקבל גישה לפני שמנהל מתייג ומאשר אותו"
+ ],
+ "bullets_en": [
+  "An agent that signs in through a browser appears on the tailnet as the user, with all of the user's permissions, so blocking it means blocking the user",
+  "The default allow-all grant lets tagged nodes reach everything; replace it with explicit grants",
+  "An auth key and tags give the agent its own identity, so audit logs show what the agent actually did",
+  "The example limits the agent to port 80 on one connector and two tools; policy tests stop later edits from widening that access",
+  "Device approval keeps a new device without access until an admin tags and approves it"
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

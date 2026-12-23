@@ -1,0 +1,31 @@
+{
+ "id": "099",
+ "title": "My 2027 AI prediction: old drugs, new breakthrough treatments",
+ "source_url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html",
+ "site": "marginalrevolution.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "3 min",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "הכותב אלכס טבארוק צופה שב-2027 AI יסייע לגלות שימוש חדש בתרופה ישנה, ככל הנראה נגד סרטן, ושזו תהיה פריצה בטיפול ולא תרופה חדשה. הוא טוען שפטנטים לא מספיקים לתמרץ בדיקות של שימושים חדשים בתרופות גנריות, ולכן יש לבנות מנגנוני תמריץ כמו פרסים וציבורי מימון ניסויים קליניים.",
+ "tldr_en": "Alex Tabarrok predicts that in 2027 AI will help find a new use for an old drug, probably against cancer, rather than a new molecule. He argues that patent incentives are missing for generic drugs, so prizes, advance market commitments and publicly funded trials are needed to test the candidates.",
+ "bullets_he": [
+  "הטענה: פריצת דרך של AI ב-2027 תהיה שימוש חדש בתרופה קיימת, כנראה באונקולוגיה, כי תוצאה על גידול נמדדת בשבועות.",
+  "ARPA-H תמכה ב-Every Cure בסכום של עד 124 מיליון דולר; lenalidomide נמצאה כמועמדת ומתקדמת לניסוי שלב 2 בסרקומה אנגיוגנית.",
+  "הבעיה: אחרי שתרופה הופכת לגנרית, קשה להחזיר את עלות ניסוי השימוש החדש, ולכן נוצר 'שוק חסר'.",
+  "הפתרון שהוצע: פרסים, התחייבויות שוק מראש וניסויים קליניים במימון ציבורי."
+ ],
+ "bullets_en": [
+  "Prediction: AI's first big 2027 win will likely be a new use for an existing drug, probably in oncology, because tumor response can be measured in weeks.",
+  "ARPA-H committed up to $124 million to Every Cure; lenalidomide, one AI-identified candidate, is headed for a Phase 2 trial in angiosarcoma.",
+  "The problem: once a drug is generic, the firm that funded a new-use trial cannot recoup the cost, creating a 'missing market'.",
+  "Proposed fix: prizes, advance market commitments and publicly funded clinical trials."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok (browser)"
+}

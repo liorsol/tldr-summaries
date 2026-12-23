@@ -1,0 +1,33 @@
+{
+ "id": "181",
+ "title": "Neon vs Opus: we measured what benchmarks can't tell you",
+ "source_url": "https://devin.ai/blog/neon-vs-opus",
+ "site": "devin.ai",
+ "pub_date": "2026-12-17",
+ "reading_time": "10 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "דווין שילבה את Gemini 4 Neon של גוגל ב-harness שלה, והעבירה אליו חלק ממשימות שנשלחו קודם ל-Opus 5.5. למרות ציוני בנצ'מרק דומים, משתמשים דיווחו על חוויה טובה יותר עם Neon: פחות תיקונים, פחות חריגה מהיקף המשימה ויותר עבודה שהושלמה.",
+ "tldr_en": "Devin integrated Google's Gemini 4 Neon into its harness, routing tasks previously sent to Opus 5.5. Despite similar coding benchmark scores, users reported a better experience with Neon: fewer corrections, less scope overreach, and more completed work.",
+ "bullets_he": [
+  "בבדיקת A/B על סשנים שאינם ארגוניים, ל-Neon היו 22.1% פחות תלונות על חריגה מהיקף המשימה ו-17.3% פחות תלונות על עבודה חלקית, לעומת Opus 5.5.",
+  "שיעור השלמת המשימות עלה ב-4.8% ושיעור הסשנים עם PR ממוזג עלה ב-4.4%, אבל הקוד עצמו לא היה טוב יותר: אחרי פתיחת PR, שיעור המיזוג היה זהה בשני המודלים.",
+  "כשסוקר אישר PR, Opus הכניס אותו ל-merge queue ב-10 מתוך 10 הרצות; Neon לא עשה זאת אף פעם ושאל קודם. לאחר שניסוח כלי המיזוג הובהר, שני המודלים שואלים קודם.",
+  "ב-CI שנכשל כשהלוגים כבר פגו, Neon שחזר את בדיקת mypy מקומית ב-12 מתוך 12 הרצות; Opus ביקש אישור ב-9 מתוך 12.",
+  "ב-Devin Bots, משתמשים חזרו על הוראות ב-25.1% פחות מקרים עם Neon. Opus עדיין חזק יותר באימות (מריץ בדיקות מקומיות ב-28% יותר) ובעבודת UI."
+ ],
+ "bullets_en": [
+  "In an A/B test on non-enterprise sessions, Neon had 22.1% fewer scope overreach complaints and 17.3% fewer under-delivery complaints than Opus 5.5.",
+  "Task completion rose 4.8% and sessions with a merged PR rose 4.4%, but the code was not better: once a PR was open, it merged at the same rate on both models.",
+  "When a reviewer approved a PR, Opus put it in the merge queue in 10 of 10 runs; Neon never did and asked first. After Devin's merge tool wording was made explicit, both models ask first.",
+  "On a CI run whose logs had expired, Neon reproduced the mypy check locally in 12 of 12 runs; Opus asked for permission in 9 of 12.",
+  "On Devin Bots, users repeated instructions 25.1% less often with Neon. Opus is still stronger at verification (runs local tests 28% more often) and frontend polish."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

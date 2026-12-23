@@ -1,0 +1,33 @@
+{
+ "id": "225",
+ "title": "In Scaling We Trust?",
+ "source_url": "https://cimeister.github.io/blog/in-scaling-we-trust/",
+ "site": "cimeister.github.io",
+ "pub_date": "2026-12-21",
+ "reading_time": "140 min",
+ "tags": [
+  "ai",
+  "data"
+ ],
+ "tldr_he": "המאמר טוען שחוקי scaling משמשים להחלטות יקרות מאוד בלמידת מכונה, אבל התאמה טובה לריצות קטנות לא מבטיחה שהחיזויים לגדולות יהיו מדויקים. המחברים מראים עם ריצות אימון ציבוריות איך נהלים סטטיסטיים סבירים מובילים למסקנות שגויות, ומציעים רשימת בדיקות לפני שסומכים על חוק scaling.",
+ "tldr_en": "The essay argues scaling laws drive costly ML decisions, yet a good fit to small runs does not guarantee accurate predictions for larger models. Using public training runs, the authors show how reasonable-looking procedures lead to wrong conclusions, and offer a checklist to run before relying on a scaling law.",
+ "bullets_he": [
+  "בניסוי placebo על ריצות Gemstones, שימוש בנקודות checkpoint כאילו הן בלתי תלויות גרם ל-92% מהמשתנים הפיקטיביים להיראות מובהקים, במקום כ-5% הצפויים.",
+  "מפתח שאימן 7 ריצות בלבד, כל אחת בתקציב אחר ובאותו יחס טוקנים-לפרמטר, קיבל התאמה מצוינת (שגיאה של 0.04%), אבל המליץ על 38–43% מהטוקנים האופטימליים בשלושה תקציבים מתוך שבעה.",
+  "חוק Chinchilla עם residual ממוצע של 0.6% חזה את המודל הגדול ביותר בשגיאה של מעל 11%, בעוד שגישת Delphi על אותן ריצות הייתה מדויקת עד 0.4% באותו מודל.",
+  "בבחירת מתכון אימון מתוך 25 מתכוני DataDecide, אקסטרפולציה של חוקי scaling גרמה ליותר מפי 4 בחירות שגויות מאשר השוואה ישירה של מודלים קטנים יותר, במדד C4.",
+  "ההמלצה המרכזית: להגדיר לפני ההתאמה איזו מסקנה רוצים (פרמטר, חיזוי או החלטה), לבדוק חיזוי על מודלים שלא נכללו בהתאמה, ולהשוות מול פתרון פשוט. התאמה טובה והערכת אי-ודאות גדולה אינן הוכחה למסקנה."
+ ],
+ "bullets_en": [
+  "In a placebo test on Gemstones runs, treating checkpoints as independent made 92% of fake variables look significant, versus the roughly 5% expected.",
+  "A developer who trained only seven runs, one per budget at a fixed 20 tokens per parameter, got a near-perfect fit (0.04% error) but recommended only 38–43% of the optimal token count at three of seven budgets.",
+  "A Chinchilla fit with a 0.6% residual predicted the largest model with over 11% error, while the Delphi approach on the same runs was within 0.4% for that model.",
+  "When choosing among 25 DataDecide recipes, extrapolating scaling laws led to more than four times as many wrong choices as directly ranking smaller models, on the C4 metric.",
+  "Core advice: define the conclusion first (a parameter, a prediction, or a decision), check predictions on held-out larger models, and compare against a simple baseline. A good fit and tight confidence intervals do not establish the conclusion."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

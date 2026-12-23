@@ -1,0 +1,33 @@
+{
+ "id": "110",
+ "title": "GitHub - weave-os/router: Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+ "source_url": "https://github.com/weave-os/router",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "זהו מאגר GitHub של Weave Router, פרוקסי שבוחר לכל בקשת API מודל שפה מתאים, עם טענה לחיסכון של 40-70% בעלויות בשינוי נקודת קצה אחת בלבד.",
+ "tldr_en": "This is the GitHub repo for Weave Router, a proxy that picks the right model for each API request and claims 40-70% cost savings with only an endpoint change.",
+ "bullets_he": [
+  "סוג הדף: מאגר קוד פתוח (Apache-2.0) ולא מאמר; הכלי מיועד לעבודה עם Anthropic, OpenAI ו-Gemini API.",
+  "הפרוקסי משתמש במדיניות סיווג HMM לבחירת מודל מתוך המודלים המופעלים, ותומך ב-streaming, קריאות כלים ותמונות.",
+  "התקנה מהירה דרך npx @weave-os/router, עם תמיכה ישירה ב-Claude Code, Codex, Copilot, OpenCode ו-Pi.",
+  "ניתן להשתמש בראוטר המנוהל של Weave או להריץ אותו בעצמכם עם מפתחות ספקים משלכם באמצעות Docker ו-Go.",
+  "הטענות על ביצועים (<50ms) וחיסכון בעלויות מופיעות בתיאור המאגר, ולא נבדקו מול מקור עצמאי."
+ ],
+ "bullets_en": [
+  "Page type: an open-source repo (Apache-2.0), not an article; the tool works with the Anthropic, OpenAI and Gemini APIs.",
+  "The proxy uses an HMM classifier policy to pick a model from the enabled ones, and supports streaming, tool calls and vision.",
+  "Quick install via npx @weave-os/router, with direct setup for Claude Code, Codex, Copilot, OpenCode and Pi.",
+  "You can use the managed Weave router or self-host it with your own provider keys, using Docker and Go.",
+  "The performance (<50ms) and cost-saving (40-70%) claims come from the repo description and were not verified against an independent source."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של המאגר בגיטהאב",
+ "hero_caption_en": "The repo's GitHub social preview image",
+ "status": "not an article: GitHub repository"
+}

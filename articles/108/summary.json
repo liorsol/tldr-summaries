@@ -1,0 +1,32 @@
+{
+ "id": "108",
+ "title": "Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response",
+ "source_url": "https://infoq.com/news/2026/12/microsoft-outage-resilience",
+ "site": "infoq.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "3 min read",
+ "tags": [
+  "infra"
+ ],
+ "tldr_he": "כשל Microsoft 365 בנובמבר 2026 התפשט לכל העולם כי באג נעילה בשערי הרשת של Windows נפגש עם קיבולת מופחתת והפניית תעבורה אוטומטית.",
+ "tldr_en": "Microsoft's November 2026 Microsoft 365 outage spread globally because a latent Windows lock-contention bug collided with reduced capacity and automatic traffic redistribution.",
+ "bullets_he": [
+  "הבאג הגיע עם שינוי בטיפול בחיבורים בשערי הרשת של Microsoft 365 ביולי, ולא זוהה בבדיקות עומס שלא שיחזרו חומרה חדשה ותעבורה אמיתית.",
+  "שלושה תנאים חשפו אותו: כ-14% מקיבולת השערים הייתה בתחזוקה, תעבורת Teams הופנתה לתשתית משותפת עם Exchange Online, והעומס בצפון אמריקה התקרב לשיא היומי.",
+  "ההפניה האוטומטית העמיסה על השרתים שנותרו פעילים, ובקשות שהצטברו בזמן החזרה לשירות הציפו אותם שוב.",
+  "תגובת ההנדסה התפזרה על פני 11 שיחות Teams ויותר מ-11,000 הודעות, ולכן קשה היה לשמור על תמונה משותפת של התקלה.",
+  "Code Red נועד לקצר זמני התאוששות ולהגיע לפתרון עולמי תוך שעה, בעוד שתיקונים דחופים לעיתים לוקחים ימים להגיע לכל הפריסה."
+ ],
+ "bullets_en": [
+  "The bug came with a July change to connection handling on Microsoft 365 networking gateways and escaped load tests that did not reproduce newer hardware under real traffic.",
+  "Three conditions exposed it: about 14% of gateway capacity was in maintenance, Teams traffic was moved onto infrastructure shared with Exchange Online, and North American load neared its daily peak.",
+  "Automatic failover pushed more work onto the surviving servers, and queued requests overwhelmed them again as they came back online.",
+  "The engineering response fragmented across 11 Teams conversations and more than 11,000 messages, so no shared picture of the fault held together.",
+  "Microsoft's Code Red effort targets resolution worldwide within an hour and faster rollout of urgent fixes, which have previously taken days to reach the global fleet."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

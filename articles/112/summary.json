@@ -1,0 +1,32 @@
+{
+ "id": "112",
+ "title": "How Amazon CloudFront helped deliver Grand Theft Auto VI to players",
+ "source_url": "https://aws.amazon.com/blogs/networking-and-content-delivery/how-amazon-cloudfront-helped-deliver-grand-theft-auto-vi-to-players",
+ "site": "aws.amazon.com",
+ "pub_date": "2026-11-23",
+ "reading_time": "",
+ "tags": [
+  "infra"
+ ],
+ "tldr_he": "CloudFront ספגה חלק גדול מהורדות המשחק GTA VI, החל מה-pre-load ועד הלאנץ', והגיעה לשיא של 122 Tbps של תעבורת גיימינג בדקה אחת.",
+ "tldr_en": "CloudFront absorbed much of the GTA VI download surge, from the pre-load through launch, peaking at 122 Tbps of gaming traffic in one minute.",
+ "bullets_he": [
+  "הפתיחה לפי שעון מקומי יצרה שורה של שיאים אזוריים במקום פיק גלובלי אחד.",
+  "בתקופת ה-pre-load הביקוש הגיע ל-3.6 מהשיא היומי הרגיל, ובלילה של ה-18 בנובמבר ל-4.1 מהשיא היומי.",
+  "שרתי מטמון בתוך ספקיות האינטרנט (embedded POPs) שירתו את רוב התעבורה ללא עומס על קישורי השדרה.",
+  "בשרתים הפנימיים 99.5% מהבקשות נענו מהמטמון, וזמן ה-TTFB החציוני היה נמוך בכ-18%.",
+  "Request collapsing מאפשר לשמור על המקור עם בקשה אחת לכל chunk, גם בשניות הראשונות של הלאנץ'."
+ ],
+ "bullets_en": [
+  "Regional unlocks at local midnight turned one global peak into a series of regional peaks.",
+  "Pre-load demand reached 3.6x the normal daily peak on November 10, and launch day reached 4.1x on the evening of November 18.",
+  "Embedded POPs inside ISPs served most game-download traffic in the busiest hour at several large European ISPs, avoiding peering and transit links.",
+  "Embedded POPs served 99.5% of requests from cache, against 98.4% from edge locations, with median time to first byte about 18% lower.",
+  "Request collapsing with Origin Shield keeps origin load to as few as one request per chunk, even before anything is cached."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של הפוסט על CloudFront ו-GTA VI",
+ "hero_caption_en": "Header image for the AWS post on CloudFront and GTA VI",
+ "status": "ok"
+}

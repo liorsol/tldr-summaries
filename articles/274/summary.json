@@ -1,0 +1,34 @@
+{
+ "id": "274",
+ "title": "TypeScript's new Content Mapper API is a big deal",
+ "source_url": "https://colinhacks.com/essays/typescript-content-mappers",
+ "site": "colinhacks.com",
+ "pub_date": "2026-12-20",
+ "reading_time": "9 min",
+ "tags": [
+  "devtools",
+  "lang",
+  "web"
+ ],
+ "tldr_he": "TypeScript 7.1 מוסיף את Content Mappers, מערכת תוספים רשמית ל-tsc שמאפשרת לבדוק טיפוסים של קבצים שאינם JS (כמו SQL, TOML ו-Vue) ישירות מתוך TypeScript, כאשר שינויים בקבצים מתעדכנים מיד ללא codegen או watchers. הכותב מסביר שזה מחליף עשור של עקיפות כמו codegen daemons ו-wrapper compilers.",
+ "tldr_en": "TypeScript 7.1 adds Content Mappers, a first-party plugin system that lets tsc type-check non-JS files such as SQL, TOML and Vue directly, with edits picked up immediately. The author argues it replaces a decade of workarounds like codegen watchers and wrapper compilers.",
+ "bullets_he": [
+  "המפות רצות כתהליך חיצוני ומדברות עם tsc ועם העורך דרך JSON-RPC על stdio, ומוגדרות ב-tsconfig.json תחת contentMappers.",
+  "ה-mapper מחזיר מודול TypeScript וירטואלי, וכן diagnostics (שגיאות בשורה ובעמודה המדויקות בקובץ המקור) ו-span mappings שמאפשרים hover, go-to-definition ו-rename.",
+  "Reylo, אחד הדוגמאות, בודק קבצי .sql מול מסד נתונים אמיתי (Postgres, MySQL, SQLite, ClickHouse, SQL Server) ומסיק טיפוסי פרמטרים, עמודות ו-nullability.",
+  "Vue, Svelte, Astro ו-MDX מקבלים תמיכה דרך המנגנון הזה, כך שאין צורך עוד ב-vue-tsc או ב-wrappers מקבילים.",
+  "המנגנון לא מבצע emit ל-JS, ולכן צריך לשלב אותו עם bundler plugin או loader של Node לזמן ריצה. CLI דורש --runExternalCode בגלל שהמapper מריץ קוד חיצוני."
+ ],
+ "bullets_en": [
+  "Mappers run as an external process and talk to tsc and the editor over JSON-RPC on stdio, registered in tsconfig.json under contentMappers.",
+  "A mapper returns a virtual TypeScript module plus diagnostics (errors at exact line and column in the source file) and span mappings that enable hover, go-to-definition and rename.",
+  "Reylo, one example, checks .sql files against a real dev database (Postgres, MySQL, SQLite, ClickHouse, SQL Server) to infer parameter types, column types and nullability.",
+  "Vue, Svelte, Astro, Ember and MDX can use this mechanism, so they no longer need vue-tsc or parallel wrapper CLIs.",
+  "Mappers do not emit JS, so they still need a bundler plugin or a Node loader at runtime. CLI runs need --runExternalCode because the mapper executes external code."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

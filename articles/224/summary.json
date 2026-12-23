@@ -1,0 +1,35 @@
+{
+ "id": "224",
+ "title": "Muse Network: Connect Your Muses and Get More Done Together",
+ "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+ "site": "about.fb.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "3 min",
+ "tags": [
+  "ai",
+  "security"
+ ],
+ "tldr_he": "Meta השיקה את Muse Network, שמאפשרת לסוכני Muse של אנשים קרובים לעבוד יחד כדי לתאם לוחות זמנים, לתכנן טיולים ולטפל במעקבים. השירות כולל בקרות פרטיות ואבטחה, ומאפשר גם לשתף Spaces עם אנשי הרשת.",
+ "tldr_en": "Meta launched Muse Network, which lets the Muse agents of people you trust work together to compare calendars, plan trips and handle follow-ups. It comes with privacy and security controls, and you can also share Spaces with your network.",
+ "bullets_he": [
+  "הרשת מחברת את ה-Muse שלך עם ה-Muse של בן/בת הזוג, המשפחה, חברים קרובים ועמיתים לעבודה, והם עובדים ברקע על מטרה משותפת.",
+  "דוגמאות לשימוש: תיאום איסוף מבית הספר, עדכון תוכנית נסיעה כשטיסה מתעכבת, תכנון יום הולדת או טיול שבועי, והכנת לוח תוכן או מעקבי לקוחות לאישור.",
+  "החיבור נעשה דרך לשונית Network בתפריט הצד של אפליקציית Muse, או על ידי בקשה מה-Muse לשלוח הזמנה. לאחר האישור מתחיל חיבור בין ה-Muses.",
+  "ה-Muses מתקשרים ביניהם דרך ערוץ מוצפן, ואפשר לעקוב בזמן אמת אחרי השיחה המלאה בדף החיבור ולהנחות את הסוכן.",
+  "לפי ברירת המחדל ה-Muse מתאם תוכניות משותפות ובודק איתך לפני ששיתוף פרטים חורג ממה שאישרת לחיבור. אפשר לשנות את רמת השיתוף לכל אדם בכל רגע.",
+  "גם Spaces ניתנים לשיתוף, פרטיים או ציבוריים, לצורך רשימות קניות, תכנון טיולים ומעקב אחרי הופעות. הרשת תהיה זמינה גם ישירות בוואטסאפ."
+ ],
+ "bullets_en": [
+  "The network connects your Muse with the Muses of your partner, family, close friends and colleagues, and they work in the background toward a shared goal.",
+  "Examples: coordinating school pickups, adjusting travel plans when a flight is delayed, planning a birthday dinner or week-long trip, and preparing content calendars or customer follow-ups for approval.",
+  "You connect via the Network tab in the Muse app's side menu, or by asking your Muse to send an invite. Once the other person accepts, the two Muses meet.",
+  "Muses talk over an encrypted channel, and you can follow the full conversation in real time on the connection page and guide your Muse.",
+  "By default, your Muse coordinates shared plans and checks with you before sharing anything beyond what you allowed for that connection. You can change sharing per person at any time.",
+  "Spaces can also be shared, private or public, for shopping lists, trip planning and concert tracking. Muse Network will also be available directly in WhatsApp."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

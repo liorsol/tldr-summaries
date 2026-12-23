@@ -1,0 +1,33 @@
+{
+ "id": "079",
+ "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+ "source_url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+ "site": "blog.cloudflare.com",
+ "pub_date": "2026-12-10",
+ "reading_time": "",
+ "tags": [
+  "infra",
+  "security"
+ ],
+ "tldr_he": "קלאודפלייר תפסיק לספק את שרת ה-DNS הציבורי 1.1.1.1 במדינת בלגיה ב-9 בינואר 2027, בעקבות צו בית משפט שמחייב חסימת אתרים פוגעניים דרך פותרני DNS ציבוריים.",
+ "tldr_en": "Cloudflare will stop serving its public DNS resolver 1.1.1.1 in Belgium on January 9, 2027, because a Brussels court ordered DNS-level blocking of allegedly infringing sites under threat of daily fines.",
+ "bullets_he": [
+  "מ-9 בינואר 2027, 1.1.1.1 יחזיר שגיאת DNS ללקוחות עם כתובת IP מזוהה בבלגיה, וכתוצאה מכך אתרים ואפליקציות ייכשלו בטעינה.",
+  "הצו של בית המשפט המסחרי בבריסל, לבקשת DAZN ו-The 12th Player, מחייב את קלאודפלייר, גוגל וסיסקו לחסום אתרים דרך הפותרנים הציבוריים שלהן, עם קנס של 100,000 אירו ליום.",
+  "קלאודפלייר ערערה על הצו וצופה שההסרה תהיה לפחות זמנית עד לדיון בערעור.",
+  "הארגונים המסתמכים רק על 1.1.1.1 (בתי חולים, בנקים, גופים ממשלתיים ומוסדות אקדמיים) כנראה לא יבינו מה קרה, ולקלאודפלייר אין דרך ליידע אותם ישירות.",
+  "לדעת קלאודפלייר, חסימת אתרים דרך פותרני DNS לא מונעת פיראטיות באופן משמעותי, ולכן המשתמשים צריכים לעבור לפותרן אחר לפני התאריך."
+ ],
+ "bullets_en": [
+  "From January 9, 2027, 1.1.1.1 will return a DNS error to clients geolocated to Belgium, so websites and apps there will fail to load.",
+  "A Brussels Commercial Court order, requested by DAZN and The 12th Player, directs Cloudflare, Google and Cisco to block allegedly infringing sites through their public resolvers, with €100,000 per day in penalties.",
+  "Cloudflare has appealed and expects the removal to be at least temporary while the appeal is heard.",
+  "Organizations that rely solely on 1.1.1.1, including hospitals, banks, government bodies and universities, will likely see failures without knowing the cause, and Cloudflare cannot notify them directly.",
+  "Cloudflare argues DNS blocking is ineffective against piracy, so affected users should switch to another resolver before the date."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

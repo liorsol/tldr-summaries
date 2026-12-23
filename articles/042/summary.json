@@ -1,0 +1,32 @@
+{
+ "id": "042",
+ "title": "Inkling 2 Mini Base",
+ "source_url": "https://thinkingmachines.ai/news/inkling-2-mini-base",
+ "site": "thinkingmachines.ai",
+ "pub_date": "2026-12-11",
+ "reading_time": "",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "Thinking Machines שחררה את Inkling 2 Mini Base, מודל בסיס פתוח (open weights) שנועד למחקר על אופי המודל ויישור ערכים לפני שלב ה-post-training.",
+ "tldr_en": "Thinking Machines released Inkling 2 Mini Base, an open-weights base checkpoint meant for researching model character and alignment before post-training.",
+ "bullets_he": [
+  "מודל בסיס מייצר המשכים של טקסט ולא משיב כעוזר, ולכן מתאים לחקר האופן שבו post-training מעצב את הפרסונה של מודל.",
+  "המודל חולק ארכיטקטורה עם Inkling 2 Mini: 26.4 מיליארד פרמטרים בסך הכול, עם כ-3.4 מיליארד פעילים לכל טוקן ב-Mixture-of-Experts שחוזר על עצמו.",
+  "בתהליך נגזמו שני שלישים מהמומחים, והקיבולת שאבדה שוחזרה בשלב ריפוי בזיקוק ממודל בסיס פנימי גדול יותר.",
+  "הפלט נשאר מגוון בין הרצות על אותו prompt, ולא מתכנס למצב קבוע כמו במודלי צ'אט מאומנים.",
+  "המודל מיועד לכוונון עדין ולניסויים ולא לצ'אט מוכן לשימוש; המשקלים זמינים ברישיון Apache 2.0 ב-Hugging Face וגם דרך Tinker."
+ ],
+ "bullets_en": [
+  "A base model continues raw text rather than answering as an assistant, which makes it useful for studying how post-training shapes a model's persona.",
+  "It shares the architecture of Inkling 2 Mini: 26.4B parameters total, about 3.4B active per token in a looped Mixture-of-Experts design.",
+  "Two-thirds of the experts were pruned during training, and the lost capacity was recovered in a healing phase distilled from a larger internal base model.",
+  "Outputs stay diverse across repeated samples from the same prompt instead of collapsing to a fixed answer, as post-trained chat models often do.",
+  "It is meant for fine-tuning and experiments, not out-of-the-box chat; weights are under Apache 2.0 on Hugging Face and available on Tinker."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השער הרשמית של ההכרזה על Inkling 2 Mini Base",
+ "hero_caption_en": "Official cover image for the Inkling 2 Mini Base announcement",
+ "status": "ok"
+}

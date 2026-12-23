@@ -1,0 +1,36 @@
+{
+ "id": "295",
+ "title": "Trust Verdicts, Not Vibes: Evals for Agentic Data Systems",
+ "source_url": "https://incident.io/blog/evals-for-agentic-data-systems",
+ "site": "incident.io",
+ "pub_date": "2026-12-15",
+ "reading_time": "17 min",
+ "tags": [
+  "data",
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "צוות incident.io בנה evals לסוכן הנתונים הפנימי שלו, כי תשובות שנראות תקינות לא מספיקות. מתוך 214 ניסיונות כושלים, 94% רצו בלי שגיאה והחזירו שורות, כלומר ניטור רגיל היה מסמן אותם כתקינים.",
+ "tldr_en": "The incident.io team built evals for their internal data agent, because answers that look fine are not enough. Of 214 failed trials, 94% ran cleanly and returned rows, so standard monitoring would have marked them healthy.",
+ "bullets_he": [
+  "ה-evals הם כמו unit tests, אבל כל ניסיון נבדק מול תשובה ידועה ורץ יותר מפעם אחת, כי הסוכן אינו דטרמיניסטי.",
+  "שאילתות לא-חד-משמעיות ל'win rate' נתנו תוצאות שהפרש ביניהן עד 2.5×, והכל רץ בלי שגיאה.",
+  "מאגר הבדיקות גדל מ-~60 ל-~100 מקרים, כ-80% מהם רב-טבלאיים, והם נשאבו משאילתות אמיתיות של משתמשים.",
+  "סוגי שאלות: לא-חד-משמעיות נבדקות על ידי LLM judge עם רובריקה, ויש לו כיול מול תיוג אנושי (הסף: כ-90% הסכמה).",
+  "ניטור אונליין מדרג כל סשן לפי התנהגות בלבד (לא רואה את התשובה הסופית), ומזין לולאה שבה משפרים הנחיות ומוסיפים מקרה evals שנכשל בלעדיהן.",
+  "ניתוח שורש לכשלים מחולק לארבע קטגוריות: פער הקשר, שונות מודל, הנחיות מיושנות ומקרה בדיקה רועש; איננו מיישמים שינויים אוטומטית ובני אדם ממזגים."
+ ],
+ "bullets_en": [
+  "Evals are like unit tests, but each case is graded against a known-good answer and run several times, because the agent is non-deterministic.",
+  "Ambiguous 'win rate' queries returned results 2.5× apart, and all of them ran cleanly.",
+  "The case set grew from ~60 to ~100 cases, about 80% multi-table, mostly sampled from real production queries.",
+  "Unambiguous cases are graded by plain Python comparing result sets; ambiguous ones by an LLM judge against a rubric, calibrated to about 90% agreement with human labels.",
+  "Online grading scores each session from behaviour only (it never sees the final answer), feeding a loop that fixes guidance and adds a failing eval case.",
+  "Failures are sorted into four root causes (context gap, model variance, stale guidance, noisy gold); nothing merges automatically, a person approves every change."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

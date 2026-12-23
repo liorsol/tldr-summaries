@@ -1,0 +1,30 @@
+{
+ "id": "044",
+ "title": "Base Model Reversion - Can you really recover a base model from its chat model?",
+ "source_url": "https://lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model",
+ "site": "lesswrong.com",
+ "pub_date": "2026-12-12",
+ "reading_time": "",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "המחברים ניסו לשחזר מודל בסיס (OLMo 3 7B) על ידי כוונון המודל המותאם לצ'אט בטקסט גולמי. השחזור סגר כ-60-70% מפער ה-loss, אבל המשקלים זזו חזרה לבסיס בצורה איטית מאוד, והמודל שנוצר הוא מודל חדש שמחקה את הבסיס ולא הבסיס עצמו.",
+ "tldr_en": "The authors tried to recover a base model (OLMo 3 7B) by fine-tuning its chat version on plain text. Reversion closes about 60-70% of the loss gap, but the weights move back toward the base very slowly, so the result is a new model that imitates the base rather than the base itself.",
+ "bullets_he": [
+  "כוונון מחדש על טקסט קרוב לאימון הקדם סוגר כ-60-70% מפער ה-loss, ואפילו אורקל עם 250M טוקנים מגיע ל-83%",
+  "המשקלים זזים חזרה לבסיס לאט מאוד: עד 1.4% מהשינוי של post-training, ולכן חציית השינוי דורשת בערך 10B טוקנים",
+  "המודלים המשוחזרים עדיין מגיבים כמו עוזר בכ-10-20% מהמקרים, וסימני ה-chat token נשארים",
+  "המחברים ממליצים לא להשתמש במודל משוחזר כתחליף לבסיס האמיתי במחקר, אלא אם תימצא שיטה טובה יותר"
+ ],
+ "bullets_en": [
+  "Fine-tuning on near-pretraining text closes about 60-70% of the loss gap; a 250M-token oracle reaches 83%",
+  "Weights move back toward the base very slowly: at most 1.4% of the post-training change is undone, so halving it would take roughly 10B tokens",
+  "Reverted models still give assistant-like replies 10-20% of the time, and the chat end token persists",
+  "The authors advise against using a reverted model as a stand-in for the real base in research unless a better method is found"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok (browser)"
+}

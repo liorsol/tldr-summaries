@@ -1,0 +1,33 @@
+{
+ "id": "223",
+ "title": "Introducing Google Antigravity on Android and iOS",
+ "source_url": "https://antigravity.google/blog/antigravity-mobile/",
+ "site": "antigravity.google",
+ "pub_date": "2026-12-21",
+ "reading_time": "2 min",
+ "tags": [
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "Google השיקה את Antigravity כאפליקציה מקורית ל-Android ול-iOS, שמאפשרת לנהל סוכני AI ממכשיר נייד, להריץ משימות מקומית או מרחוק, ולעקוב אחרי ההתקדמות בזמן אמת. האפליקציה מתמקדת באישורים מהירים ביד אחת, בהתראות על סוכן שנתקע או סיים, ובבדיקת שינויי קוד ותוכניות.",
+ "tldr_en": "Google has launched Antigravity as a native app for Android and iOS, letting you manage AI agents from a phone, run tasks locally or remotely, and follow their progress live. The app focuses on quick one-handed approvals, notifications when an agent is blocked or done, and reviewing code diffs and plans.",
+ "bullets_he": [
+  "ממשק אחיד עם מעבר בלחיצה אחת בין All devices, Remote Agents ומכונות Remote Control מזווגות",
+  "לוח בקרה מאוחד שמציג מה ממתין להחלטה, מה רץ ומה הסתיים ברקע, עם הצמדת שרשורים חשובים למעלה",
+  "התראות push מקומיות רק כשסוכן נחסם או מסיים, גם כשהמכשיר נעול",
+  "סקירת Review Changes עם diff מודגש תחביר, הערות inline על תוכניות, ואישור או דחייה של פקודות טרמינל",
+  "הפריסה מתרחבת למסך מפוצל במכשירים מתקפלים, טאבלטים ו-iPad, כך שניתן לצפות במשימות מקבילות לצד הצ'אט"
+ ],
+ "bullets_en": [
+  "One-tap switcher between All devices, Remote Agents and paired Remote Control machines on iOS and Android",
+  "Unified dashboard showing what needs input, what is running and what finished in the background, with pinned threads at the top",
+  "Native push notifications fire only when an agent is blocked or finished, even while the device is locked",
+  "Review Changes with syntax-highlighted line-by-line diffs, inline comments on plans, and approve or deny for terminal commands",
+  "Side-by-side split layout on foldables, Android tablets and iPad, for reviewing parallel runs next to the chat"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

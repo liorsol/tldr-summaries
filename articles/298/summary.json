@@ -1,0 +1,34 @@
+{
+ "id": "298",
+ "title": "What's on the Agenda in Barcelona? KubeCon + CloudNativeCon Europe 2027 Schedule Is Live",
+ "source_url": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
+ "site": "cncf.io",
+ "pub_date": "2026-12-15",
+ "reading_time": "5 min",
+ "tags": [
+  "infra",
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "לוח הזמנים של KubeCon + CloudNativeCon Europe 2027 פורסם, והכנס יתקיים בברצלונה ב-15–18 במרץ 2027, עם 13 מסלולים ו-16 אירועים נלווים של CNCF. התוכנית מתמקדת בהפעלה אמינה, מאובטחת וכלכלית של סוכני AI ועומסי AI, לצד היסודות של פיתוח ואספקת תוכנה בקנה מידה גדול.",
+ "tldr_en": "The KubeCon + CloudNativeCon Europe 2027 schedule is live, covering 13 tracks and 16 CNCF co-located events in Barcelona, 15–18 March 2027. The program focuses on running AI agents and inference reliably, securely and economically, alongside core platform engineering and security topics.",
+ "bullets_he": [
+  "הכנס יתקיים ב-15–18 במרץ 2027 בברצלונה, עם 13 מסלולי כנס ו-16 אירועים נלווים של CNCF ביום שני, 15 במרץ.",
+  "מסלול Agentic AI עוסק בתזמור סוכנים, בידוד בזמן ריצה, זהות, הרשאות ופיקוח אנושי.",
+  "מסלול AI Inference and Infrastructure כולל ניצולת GPU, תזמון מודע-עומסים, ביצועי KV-cache ו-distributed model serving.",
+  "דוגמה למסלול פיתוח: Inditex מציגה הרצה של עד 5,000 סביבות פיתוח מוכנות ל-AI על KubeVirt.",
+  "נושא אבטחה: SNCF תציג אכיפת מדיניות כקוד על 140,000 מאגרי OCI. ההרשמה הרגילה נסגרת ב-4 בפברואר 2027."
+ ],
+ "bullets_en": [
+  "The event runs 15–18 March 2027 in Barcelona, with 13 conference tracks and 16 CNCF-hosted co-located events on Monday, 15 March.",
+  "The Agentic AI track covers agent orchestration, runtime isolation, identity, authorization and human oversight.",
+  "The AI Inference and Infrastructure track covers GPU utilization, workload-aware scheduling, KV-cache performance and distributed model serving.",
+  "Example from the development track: Inditex will share how it runs up to 5,000 AI-ready dev environments on KubeVirt.",
+  "Security: SNCF will present policy as code applied to 140,000 OCI repositories. Standard registration closes 4 February 2027."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

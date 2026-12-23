@@ -1,0 +1,33 @@
+{
+ "id": "001",
+ "title": "A Language For Nobody",
+ "source_url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody",
+ "site": "lucumr.pocoo.org",
+ "pub_date": "2026-12-13",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "lang"
+ ],
+ "tldr_he": "מפתחים כבר לא רק כותבים שפות לסוכני AI, אלא הסוכנים עצמם בונים שפות, מה שמעלה שאלה על עתיד הקהילות האנושיות סביב שפות תכנות.",
+ "tldr_en": "Agents are no longer just the users of new programming languages; they are now building the languages themselves, which raises questions about the future of human language communities.",
+ "bullets_he": [
+  "Anthropic העבירה את שרת ה-API שלה מ-Python ל-Rust, ברובו בעזרת אוטומציה, בלי שהצוות הכיר את השפה קודם",
+  "Rust נהנית מאימות מוקדם יותר (טיפוסים ובודק השאילה), וזה מתאים לקוד שנכתב על ידי סוכנים",
+  "זמני הקומפילציה והנפח הדיסקי של Rust הפכו לכאב בעומסים אג'נטיים, ולכן נולדו פורקים רבים של הקומפיילר",
+  "שפות חדשות כמו Blood נבנות במהירות על ידי סוכנים, עם מאות אלפי שורות של בדיקות מול מימוש קיים כמצפן",
+  "הקוד שסוכנים כותבים נראה זר לבני אדם, אבל הוא יעיל יותר לאסימונים, והמחבר חושש שקהילות אנושיות יתפוגגו"
+ ],
+ "bullets_en": [
+  "Anthropic moved its API server from Python to Rust, largely automated, without the team knowing Rust beforehand",
+  "Rust's type system and borrow checker give agents more verification before running code, which suits agent-written code",
+  "Rust's slow compiles and large disk footprint hurt high-concurrency agent workflows, spawning many compiler forks",
+  "New languages such as Blood are being built quickly by agents, using a known-good reference implementation as an oracle",
+  "Agent-written code looks alien to humans but is more token-efficient, and the author worries human language communities will fade"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "כרטיס השיתוף של הכתבה (תמונת Open Graph)",
+ "hero_caption_en": "The article's social share card (Open Graph image)",
+ "status": "ok"
+}

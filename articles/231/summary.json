@@ -1,0 +1,33 @@
+{
+ "id": "231",
+ "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
+ "source_url": "https://tangenteffect.com/posts/the-chefs-won/",
+ "site": "tangenteffect.com",
+ "pub_date": "2026-12-16",
+ "reading_time": "8 min",
+ "tags": [
+  "ai",
+  "other"
+ ],
+ "tldr_he": "מהנדסים שעבדו על פני כמה שכבות של המערכת (generalists) הפכו ליתרון בעידן ה-AI, כי מודלים מחזיקים כעת את כל \"ספרי המתכונים\" של ההתמחות, והתפקיד עובר מכתיבת קוד לניהול סוכנים ולבדיקת התוצר שלהם. הכותב מדגיש שעדיין צריך עומק מספיק כדי לזהות מתי הסוכן טועה.",
+ "tldr_en": "Engineers who worked across several layers of the stack (generalists) have become the advantage in the AI era, because models now hold every 'recipe book' that specialists used to memorize, and the job shifts from writing code to directing agents and reviewing their output. The author stresses that you still need enough depth to catch when an agent is wrong.",
+ "bullets_he": [
+  "GitHub Octoverse: נכון לספטמבר, מפתחים פותחים מעל 40% מה-pull requests עם סוכן, לעומת 17% במרץ.",
+  "Stack Overflow 2026: 72.9% מהמפתחים אמרו שהעבירו כתיבת קוד לכלי AI או לסוכן ב-30 הימים האחרונים.",
+  "ניסוי שדה עם Procter & Gamble: אנשים שעבדו עם AI הגיעו לביצועים של צוותים ללא AI, וההבדל בין מומחים לגנרליסטים כמעט נעלם.",
+  "במחקר על עובדי call center, ה-AI העלה את הפרודוקטיביות ב-34% עבור מתחילים ועובדים פחות מיומנים, עם השפעה מינימלית על המנוסים.",
+  "במחקר BCG עם חוקרי Harvard, יועצים שהשתמשו ב-AI במשימה מחוץ לתחום יכולתו היו פחות ב-19% להגיע לפתרון נכון."
+ ],
+ "bullets_en": [
+  "GitHub Octoverse: as of September, developers start over 40% of pull requests with an agent, up from 17% in March.",
+  "Stack Overflow 2026: 72.9% of developers said they handed off code writing to an AI tool or agent in the last 30 days.",
+  "Field experiment with Procter & Gamble: individuals working with AI matched teams working without it, and the gap between specialists and generalists virtually disappeared.",
+  "In a call center study, AI raised productivity 34% for novices and low-skilled workers, with minimal impact on experienced ones.",
+  "In a BCG study with Harvard researchers, consultants using AI on a task outside its strengths were 19% less likely to produce correct solutions."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "126",
+ "title": "Evidence from scaling agents at Anthropic",
+ "source_url": "https://anthropic.com/institute/scaling-agents",
+ "site": "anthropic.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "צוותי סוכני Claude גדולים מסיימים משימות מחקר והנדסה מהר בהרבה, בתוספת חישוב קטנה, ובאנתרופיק סוכנים כבר מספרם גדול בהרבה ממספר העובדים.",
+ "tldr_en": "Larger Claude agent teams finish research and engineering tasks much faster for a little extra compute, and at Anthropic agents now far outnumber employees.",
+ "bullets_he": [
+  "באוקטובר 2026 רצו בפלטפורמה הפנימית כ-43,000 סוכנים בו-זמנית, לעומת כ-5,300 עובדים.",
+  "שיעור העבודה הממושכת והפתוחה של הסוכנים עלה מ-4% ל-70% בין מרץ לאוקטובר.",
+  "גורם קנה המידה של הצוות מודד כמה מהר צוות גדול מגיע לרמת ביצוע נתונה לעומת צוות קטן, וצוותים קטנים מגיעים בסוף לאותה תוצאה.",
+  "בניסוי דמוי פיתוח תרופות, צוות של 100 סוכנים השיג איכות תכנון נוגדנים כמו צוות של 10, בערך בחצי מהזמן.",
+  "כמעט כל התקשורת הציבורית באנתרופיק כבר מתבצעת מול סוכנים, ולא מול בני אדם."
+ ],
+ "bullets_en": [
+  "By October 2026, about 43,000 agents ran at once on the most-used internal platform, versus about 5,300 employees.",
+  "The share of long-running, open-ended agent work rose from 4% to about 70% between March and October.",
+  "The team scaling factor measures how much faster a larger team reaches a given performance level; smaller teams eventually match it.",
+  "In a drug-development-style test, a team of 100 agents matched the predicted antibody design quality of a team of 10 in about half the time.",
+  "Over 99% of public internal messages in October involved an agent, compared with 97% involving a person in March."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של הפוסט",
+ "hero_caption_en": "Article header image",
+ "status": "ok"
+}

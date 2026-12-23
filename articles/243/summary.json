@@ -1,0 +1,32 @@
+{
+ "id": "243",
+ "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+ "source_url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+ "site": "engadget.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "2 min",
+ "tags": [
+  "ai",
+  "security",
+  "business"
+ ],
+ "tldr_he": "Meta השיקה את Muse Network, שמאפשרת לסוכני ה-AI האישיים של משתמשים לתאם ביניהם משימות, כמו השוואת לוחות זמנים ותכנון טיולים, מול סוכנים של אנשים שהם סומכים עליהם. הרשת זמינה כעת באפליקציית Muse ותגיע בהמשך ל-WhatsApp.",
+ "tldr_en": "Meta launched Muse Network, which lets users' personal agents coordinate with agents owned by trusted people to plan and share information, with user-control safeguards. It is available in the Muse app now and is rolling out to WhatsApp later.",
+ "bullets_he": [
+  "הסוכנים יכולים לטפל במשימות אדמיניסטרטיביות כמו השוואת לוחות זמנים ועדכון תכנוני נסיעה למשפחה, לקבוצת חברים או לצוות עבודה.",
+  "בהרשאה, סוכן יכול לגשת למרחבים שבבעלות אנשי הקשר כדי לשתף מידע נוסף.",
+  "באוקטובר Meta השביתה תכונה לשיתוף צ'אטים של Muse לאחר שחוקרים מצאו פגיעות שחשפה מידע פרטי של משתמשים.",
+  "שיתוף פעולה בין שני סוכנים יוצר שכבת חשש חדשה לפרטיות, ו-Meta פרסמה עדכון טכני על אמצעי ההגנה והשליטה של המשתמש."
+ ],
+ "bullets_en": [
+  "Agents can handle administrative tasks such as comparing schedules and adjusting travel plans for a family, friend group or work team.",
+  "If granted permission, an agent can access spaces owned by your connections to share more information.",
+  "In October Meta disabled the Muse chat-sharing feature after researchers found a vulnerability that exposed users' private information.",
+  "Agent-to-agent collaboration adds a new privacy layer; Meta published a technical update on the user-control and protection measures."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

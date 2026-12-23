@@ -1,0 +1,32 @@
+{
+ "id": "022",
+ "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
+ "source_url": "https://infoq.com/news/2026/12/linkedin-kubernetes-bare-metal",
+ "site": "infoq.com",
+ "pub_date": "2026-12-10",
+ "reading_time": "2 min read",
+ "tags": [
+  "infra"
+ ],
+ "tldr_he": "LinkedIn מריצה Kubernetes מנוהל בעצמה על יותר מ-500,000 שרתי bare-metal, ומתאמת תחזוקת מכונות מול זמינות היישומים דרך APIs פנימיים.",
+ "tldr_en": "LinkedIn runs self-managed Kubernetes across more than 500,000 bare-metal servers, coordinating machine maintenance with workload availability behind internal APIs.",
+ "bullets_he": [
+  "הפלטפורמה מחליפה את ה-container runtime והסקדולר הפנימיים הישנים, שהתקשו להתפתח והתייקרו.",
+  "כל מרכז נתונים מחולק ל-20 אזורי תחזוקה, ושינויים מתגלגלים אזור אחר אזור; כשל נשאר מוגבל לכ-5% מהקיבולת.",
+  "פרוטוקול תחזוקה מתאם בין cordon וניקוז של כל handler לבין אישור המערכת להעביר את המכונה לתחזוקה, ובעומסים stateful בודק מול Application Cluster Manager.",
+  "האשכולות בנויים בסביבות 6,000 nodes, מעל ההמלצה של Kubernetes (5,000), עם etcd על SSD ומגבלת 32 GiB; זה לא כלל כללי לגודל.",
+  "צוותי היישומים עובדים דרך משאבים מותאמים כמו LiDeployment ו-LiStatefulSet, בלי לנהל ישירות את תשתית Kubernetes."
+ ],
+ "bullets_en": [
+  "The platform replaces LinkedIn's older in-house container runtime and scheduler, which had become hard and costly to evolve.",
+  "Each data centre is split into 20 maintenance zones, and fleet-wide changes roll out one zone at a time, capping the blast radius of a bad change at about 5%.",
+  "A disruption protocol has cluster management cordon the node, each handler drain its own workloads, and only then hand the machine to maintenance.",
+  "Clusters are sized around 6,000 nodes, above the 5,000 upstream guidance, with SSD-backed etcd at a 32 GiB quota; the author notes this is not a general sizing recommendation.",
+  "Application teams use custom resources (LiDeployment, LiStatefulSet) so the platform handles cluster selection, quota checks and deployment status."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "כותרת הכתבה ב-InfoQ",
+ "hero_caption_en": "InfoQ article header image",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "266",
+ "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+ "source_url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+ "site": "github.com",
+ "pub_date": "2026-12-19",
+ "reading_time": "1 min",
+ "tags": [
+  "science",
+  "ai"
+ ],
+ "tldr_he": "OpenAI מפרסמת הוכחה לכך שלכל עקומה אליפטית E מעל הרציונליים, הדרגה של E(Q) שווה לסדר האפס של L(E,s) בנקודה s=1, כלומר זו הצהרת דרגה של השערת Birch ו-Swinnerton-Dyer. המאמר מוכיח את שני אי-השוויונות בנפרד, ומסתמך על תוצאות ממאמרים קודמים על חזקות סימטריות (symmetric powers) וקבוצות Tate–Shafarevich.",
+ "tldr_en": "OpenAI publishes a proof that for every elliptic curve E over the rationals, the rank of E(Q) equals the order of vanishing of L(E,s) at s=1, which is the rank statement of the Birch and Swinnerton-Dyer conjecture. The paper proves both inequalities separately, relying on results from earlier papers on symmetric powers and Tate–Shafarevich groups.",
+ "bullets_he": [
+  "הצהרת הדרגה של השערת Birch ו-Swinnerton-Dyer מוכחת לכל עקומה אליפטית מעל Q.",
+  "שני אי-השוויונות מוכחים בנפרד, ולא כשוויון אחד בלבד.",
+  "ההוכחה נשענת על שני מאמרים קודמים מאותה סדרה: על symmetric powers ועל קבוצות Tate–Shafarevich.",
+  "השוויון בדרגה לא קובע בדרך כלל את המקדם המוביל; הנוסחה המלאה מופיעה במאמר קודם לדרגות Selmer corank אפס ואחת.",
+  "המאמר מלווה בהפורמליזציה ב-Lean, והיקפה מתואר במדריך נפרד בריפו."
+ ],
+ "bullets_en": [
+  "The rank statement of the Birch and Swinnerton-Dyer conjecture is proved for every elliptic curve over Q.",
+  "The two inequalities are proved separately rather than as a single equality.",
+  "The proof relies on two earlier papers in the same series: one on symmetric powers and one on Tate–Shafarevich groups.",
+  "The rank equality generally leaves the leading coefficient undetermined; the full formula is given in an earlier paper for Selmer corank zero and one.",
+  "The result comes with a Lean formalization, whose scope is described in a separate guide in the repo."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: preprint repository folder (README and paper.pdf; the paper PDF itself was not read)"
+}

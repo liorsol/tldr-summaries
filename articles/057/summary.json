@@ -1,0 +1,32 @@
+{
+ "id": "057",
+ "title": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+ "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+ "site": "techcrunch.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "OpenAI השיקה את Skydive, תכונה באפליקציית ChatGPT לדסקטופ שמאפשרת לשלוט במחשב בקול, ולפי החברה היא מהירה פי 17 ממצב הקול הקיים שלה.",
+ "tldr_en": "OpenAI launched Skydive, a desktop ChatGPT feature that lets you control your computer by voice at speeds it says are 17 times faster than its current Voice mode.",
+ "bullets_he": [
+  "התכונה זמינה למשתמשי Pro בלבד, והיא צורכת הרבה טוקנים: במנוי של 100 דולר בחודש מדובר בכ-5 שעות שימוש בשבוע.",
+  "במצב המהיר Skydive יכולה ללחוץ 300 פעמים בדקה, בערך פי 26 מהר יותר ממודל Terra ב-ChatGPT.",
+  "היתרון הוא שילוב של מודל יכולת גבוהה, רשת ולקוח שכולם חייבים לרוץ מהר, כי רכיב איטי אחד מאט את כל המערכת.",
+  "מערכת הבטיחות היא דו-שלבית: בודק פנימי מסמן התנהגות חשודה לבדיקה נוספת של מערכת נמקה שנייה, כי בדיקה לכל פרומפט לא מתאימה לזמן אמת.",
+  "הכיוון הנגישותי בולט: שחקן וכותב שסובל מכאבי ידיים עורך וידאו באמצעות קול, והצוות רואה בזה שינוי של ממש."
+ ],
+ "bullets_en": [
+  "Skydive is for Pro users only and burns tokens quickly: on the  plan it works out to about 5 hours a week.",
+  "In its fastest mode it can click 300 times per minute, about 26x faster than the Terra model in ChatGPT.",
+  "The hard part is combining a capable model, a network and a client that all run fast, since one slow link slows the whole system.",
+  "The safety stack is two-stage: a probe reads the model internals and flags suspicious behavior for review by a second reasoning system, because per-prompt checks cannot keep up in real time.",
+  "Accessibility is a central use case: an actor and writer with a hand condition edits video by voice, which the team presents as a major step forward."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

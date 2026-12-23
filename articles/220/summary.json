@@ -1,0 +1,33 @@
+{
+ "id": "220",
+ "title": "Kimi K3.2 Flash",
+ "source_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+ "site": "kimi.ai",
+ "pub_date": "2026-12-22",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Moonshot AI השיקה את Kimi K3.2 Flash, המודל הראשון מסדרת ה-Flash שלה: מודל קטן יותר שמתמקד במהירות וביעילות עלות לשימוש יומיומי. המודל תומך בחלון הקשר של מיליון טוקנים וקלט תמונה ווידאו מקורי, אבל K3.1 Pro עדיין חזק ממנו במשימות התובעניות יותר.",
+ "tldr_en": "Moonshot AI launched Kimi K3.2 Flash, the first model in its Flash line: a smaller model focused on speed and cost efficiency for everyday use. It has a 1M-token context window and native image and video input, but K3.1 Pro is still stronger on more demanding tasks.",
+ "bullets_he": [
+  "חלון הקשר של מיליון טוקנים, ותמיכה מקורית בקלט תמונה ווידאו",
+  "תמחור API: 0.30 דולר למיליון טוקני קלט, 1.20 דולר למיליון טוקני פלט; קלט שנשמר ב-cache עולה 0.006 דולר למיליון, 98% פחות מקלט רגיל",
+  "זמין כבר היום ב-Kimi.ai, באפליקציית Kimi, ב-Kimi Work וב-Kimi Code; גישת API ופתיחת המשקלים מתוכננות בשבועות הקרובים",
+  "מותאם ומאופטם לשבבים כמו Huawei Ascend 950DT ו-T-Head Zhenwu M890 בלי לפגוע באיכות המודל",
+  "מגבלות ידועות: נוטה להסביר יותר מדי, נוטה לחשוב יתר על המידה ב-reasoning effort מסוג Max, ועלול לחרוג מהיקף המשימה בחיפוש קבצים"
+ ],
+ "bullets_en": [
+  "1M-token context window with native image and video input",
+  "API pricing: $0.30 per million input tokens and $1.20 per million output tokens; cached input costs $0.006 per million, 98% less than uncached input",
+  "Available now on Kimi.ai, the Kimi app, Kimi Work and Kimi Code; API access and open weights are due in the coming weeks",
+  "Optimized for chips including Huawei Ascend 950DT and T-Head Zhenwu M890 without loss in model quality",
+  "Known limitations: over-explains, overthinks at Max reasoning effort, and may explore files outside the task scope"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

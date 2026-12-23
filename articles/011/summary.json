@@ -1,0 +1,33 @@
+{
+ "id": "011",
+ "title": "Portable Markdown (PMD) – Markdown with a fixed page layout",
+ "source_url": "https://portablemarkdown.com",
+ "site": "portablemarkdown.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "web"
+ ],
+ "tldr_he": "Portable Markdown (PMD) הוא פורמט מסמכים בקובץ טקסט אחד שמשמר פריסת עמוד קבועה, גופנים ותמונות, וניתן לצפייה ולעריכה בדפדפן.",
+ "tldr_en": "Portable Markdown (PMD) is a plain-text document format where one .pmd file holds text, styles, fonts and images so viewers reproduce the same page layout.",
+ "bullets_he": [
+  "קובץ .pmd יחיד בקידוד UTF-8 מכיל מטא-דאטה, גוף מסמך בפורמט Markdown וסקשנים אופציונליים לטופס, הערות ופריסה.",
+  "הסגנון מוגדר בתת-קבוצה של CSS, והגופנים מוטמעים בקובץ כך שאין צורך להתקין אותם.",
+  "הצופה בדפדפן מאפשר לבחור ולחפש טקסט, למלא טפסים ולייצא PDF מתויג, SVG של העמוד הראשון או מבנה JSON.",
+  "מימוש הייחוס נכתב ב-Rust וכולל את פקודת pmd לבדיקה והמרה משורת הפקודה.",
+  "הצופה דורש JavaScript ו-WebAssembly, ולכן בלעדיהם ניתן לקרוא את המסמך רק כטקסט רגיל."
+ ],
+ "bullets_en": [
+  "A single UTF-8 .pmd file holds metadata, a Markdown body, and optional sections for forms, comments and layout.",
+  "Styling uses a CSS subset, and fonts are embedded so the same typefaces show without installation.",
+  "The browser viewer lets you select and search text, fill in forms, and export a tagged PDF, an SVG of page one, or JSON.",
+  "The reference implementation is written in Rust and ships a pmd command for checking and converting files.",
+  "The viewer needs JavaScript and WebAssembly; without them you can only read the sample content as plain text."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: product site / file-format documentation (no og:image, logo or publication date found)"
+}

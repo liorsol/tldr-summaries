@@ -1,0 +1,33 @@
+{
+ "id": "104",
+ "title": "GitHub Noodles is in technical preview",
+ "source_url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview",
+ "site": "blog.github.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "2 min read",
+ "tags": [
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "GitHub השיקה ב-technical preview את Noodles, מרחב עבודה חי בתוך GitHub שבו בני אדם וסוכני קוד עובדים יחד והחלטות נשמרות עם הנימוק שלהן.",
+ "tldr_en": "GitHub launched Noodles in technical preview, a living workspace beside your repos where people and coding agents share plans, decisions and context.",
+ "bullets_he": [
+  "נודל הוא מרחב עבודה חי ב-GitHub לצד המאגרים, מיועד לבני אדם וסוכני קוד יחד.",
+  "החלטות נשמרות כפריט מרכזי עם בעלים, דדליין ונימוק, כך שחבר צוות או סוכן חדש לא צריך לשחזר דיון ישן.",
+  "הכלים כוללים עמודי Markdown עם הערות משותפות, אב-טיפוס HTML אינטראקטיבי, צ'קליסטים שמתחברים ל-issues ולוח ציור.",
+  "סוכנים יכולים להתחבר דרך תוסף עם שרת MCP, לקרוא את הדרישות ולדווח על התקדמות בתוך המרחב.",
+  "הגישה בהזמנה בלבד דרך רשימת המתנה, ותכונות Copilot דורשות קרדיטים של GitHub AI."
+ ],
+ "bullets_en": [
+  "A noodle is a living workspace on GitHub, next to your repositories, built for humans and coding agents working together.",
+  "Decisions are a first-class item with an owner, a deadline and the reasoning, so a new teammate or agent does not have to rediscover old debates.",
+  "Tools include shared Markdown pages with inline comments, interactive HTML prototypes, checklists that turn into GitHub issues, and Doodle whiteboards.",
+  "Local agents connect through a plugin with an MCP server, so they can read the workspace, pick up tasks and post progress.",
+  "Access is by invitation via a waitlist, and Copilot features consume GitHub AI Credits and may need a separate plan."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "בתוך נודל",
+ "hero_caption_en": "Inside a noodle",
+ "status": "ok"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "096",
+ "title": "Inside Boston Dynamics CEO's push for commercial humanoids",
+ "source_url": "https://bloomberg.com/news/features/2026-12-15/inside-boston-dynamics-ceo-s-push-for-commercial-humanoids",
+ "site": "bloomberg.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "hardware",
+  "business"
+ ],
+ "tldr_he": "לא הצלחנו לשלוף את הכתבה של Bloomberg, והסיכום מבוסס רק על כתובת ה-URL, שעל פיה מדובר בפרופיל על המאמץ של מנכ\"ל Boston Dynamics להביא הומנואידים לשימוש מסחרי.",
+ "tldr_en": "The Bloomberg page could not be fetched, so this summary is based only on the URL, which points to a feature on Boston Dynamics' CEO pushing commercial humanoid robots.",
+ "bullets_he": [
+  "העמוד החזיר דף אימות בוטים (\"Are you a robot?\") במקום גוף הכתבה, גם בניסיון חוזר.",
+  "הכותרת נגזרה מכתובת ה-URL ולא מדף שנשלף, ולכן עשויה שלא להיות זהה לכותרת המקורית.",
+  "לא נשלפו תאריך פרסום, תמונות או נתונים, ולכן לא נכתבו עובדות מהכתבה עצמה."
+ ],
+ "bullets_en": [
+  "The page returned a bot challenge (\"Are you a robot?\") instead of the article body, including on a retry.",
+  "The title was derived from the URL slug, not from a fetched page, so it may differ from the original headline.",
+  "No publication date, images or figures were retrieved, so no facts from the article itself are stated."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: bot check"
+}

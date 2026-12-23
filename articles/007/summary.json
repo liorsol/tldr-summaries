@@ -1,0 +1,31 @@
+{
+ "id": "007",
+ "title": "Harvard math class AI future (title taken from URL; page returned 404)",
+ "source_url": "https://wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+ "site": "wsj.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "הקישור הזה מחזיר עמוד 404 של WSJ ולכן לא נמצא תוכן כתבה לסיכום.",
+ "tldr_en": "The link returns a WSJ 404 page, so no article content was available to summarize.",
+ "bullets_he": [
+  "העמוד שהתקבל הוא \"Page Not Found\" ואין בו גוף כתבה.",
+  "הניסיון השני להורדה החזיר גם הוא את עמוד ה-404, כלומר אין גרסה תקינה של הכתבה.",
+  "אין תאריך פרסום, תמונה מרכזית או לוגו שניתן לחלץ מהעמוד.",
+  "הקטגוריות נקבעו לפי כותרת הכתובת בלבד."
+ ],
+ "bullets_en": [
+  "The page received is a \"Page Not Found\" WSJ page with no article body.",
+  "The retry returned a 404 page as well, so no valid version of the article is available.",
+  "No publication date, hero image or logo could be extracted from the page.",
+  "Tags were chosen from the URL slug only."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: 404 page not found"
+}

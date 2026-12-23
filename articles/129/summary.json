@@ -1,0 +1,33 @@
+{
+ "id": "129",
+ "title": "Sprites 2 overview",
+ "source_url": "https://docs.fly.io/sprites/sprites-2/overview",
+ "site": "docs.fly.io",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "Sprites 2 היא גרסה חדשה של סביבות Linux מתמשכות שנרדמות כשאין עבודה, עם כתובות לכל שירות, רשת פנימית, forking מ-checkpoint ותוכניות גישה והגבלות שכדאי לבדוק לפני מעבר.",
+ "tldr_en": "Sprites 2 is a rebuilt version of persistent, auto-sleeping Linux environments that adds per-service URLs, a private network, checkpoint forking and custom images, but with a different API and a single region.",
+ "bullets_he": [
+  "כל שירות בתוך Sprite יכול לקבל כתובת ציבורית או פרטית משלו, בלי reverse proxy.",
+  "אפשר לצלם checkpoint אחד ולשכפל ממנו הרבה Sprites עצמאיים, כאשר ה-fork מעתיק את הדיסק בלבד.",
+  "ה-API שונה מ-Sprites 1, חלק מה-endpoints לא קיימים, ואין endpoint של /proxy.",
+  "הפעילות זמינה רק בצפון אמריקה (Virginia, iad), אין תמיכה ב-SOC 2 או ב-EU DPA עדיין.",
+  "אין כלי מעבר אוטומטי: צריך ליצור Sprite חדש ולהעתיק ידנית את מה שנדרש."
+ ],
+ "bullets_en": [
+  "Each named service in a Sprite gets its own public or private URL, so no reverse proxy is needed.",
+  "One checkpoint can be forked into many independent Sprites; a fork copies the disk, not memory or running processes.",
+  "The API differs from Sprites 1: some endpoints are gone, and there is no /proxy endpoint.",
+  "Sprites 2 runs only in North America (Virginia, iad) and is not yet covered by SOC 2 or EU data processing terms.",
+  "There is no automatic migration tool; you create a new Sprite and copy over what you need."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "כרטיס הכותרת שמייצר Fly.io לעמוד התיעוד",
+ "hero_caption_en": "Fly.io's generated title card for the docs page",
+ "status": "not an article: documentation page"
+}

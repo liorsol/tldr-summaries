@@ -1,0 +1,33 @@
+{
+ "id": "118",
+ "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+ "source_url": "https://jo3-l.dev/posts/chonky-sdk",
+ "site": "jo3-l.dev",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "lang",
+  "devtools"
+ ],
+ "tldr_he": "הכותב גילה ש-75 מ״ב מתוך יותר מ-100 מ״ב של בינארי Go נובעים מ-SDK של Anthropic ו-OpenAI, כי השימוש ב-reflection מונע מהלינקר להסיר קוד שאינו בשימוש.",
+ "tldr_en": "The author found that 75 MB of a 100+ MB Go binary came from the Anthropic and OpenAI SDKs, because Go's reflection use keeps the linker from removing unused code.",
+ "bullets_he": [
+  "הפרויקט השתמש רק בקריאות LLM בסיסיות, אך הבינארי כלל כ-500 מתודות שירות של שני ה-SDK-ים בגלל ש-html/template משתמש ב-reflection.",
+  "הסרת html/template הורידה את תרומת ה-SDK של Anthropic מ-25 ל-8 מ״ב, ואת ה-SDK של OpenAI מ-51 ל-25 מ״ב.",
+  "השאר נובע מפונקציות init שרושמות טיפוסי union בזמן ריצה, כך שטיפוסים שאינם בשימוש נשארים בבינארי.",
+  "הכותב הסיר את ה-SDK-ים והחליף בקריאות HTTP ישירות, והבנייה חזרה להיות מהירה.",
+  "לדעתו, ספקי ה-API יכולים לצמצם את נפח ה-SDK-ים גם אם מגבלת הלינקר תורמת לבעיה."
+ ],
+ "bullets_en": [
+  "The project only made basic LLM calls, yet the binary linked about 500 service methods from both SDKs because html/template relies on reflection.",
+  "Removing html/template cut the Anthropic SDK's contribution from 25 to 8 MB and the OpenAI SDK's from 51 to 25 MB.",
+  "The remaining bloat comes from init functions that register union types at runtime, so unused types stay in the binary.",
+  "The author dropped both SDKs in favor of direct HTTP calls, and the build became fast again.",
+  "He argues the providers can shrink their SDKs even though the Go linker limitation contributes to the problem."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

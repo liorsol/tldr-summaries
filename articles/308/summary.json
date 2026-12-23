@@ -1,0 +1,34 @@
+{
+ "id": "308",
+ "title": "LLMs Won't Kill SaaS. Or Developers",
+ "source_url": "https://blog.luap.info/llms-wont-kill-saas-or-developers.html",
+ "site": "blog.luap.info",
+ "pub_date": "2026-12-19",
+ "reading_time": "9 min",
+ "tags": [
+  "ai",
+  "business",
+  "devtools"
+ ],
+ "tldr_he": "הכותב, CTO של סטארטאפ SaaS, טוען שמודלי שפה משנים את הדרך שבה משתמשים בתוכנה, אבל לא את הסיבה שבגללה משלמים עליה. לדבריו, כתיבת קוד מעולם לא הייתה המוצר עצמו: השיפוט, המבנה, ההרשאות וה-seat הם מה שנשאר.",
+ "tldr_en": "The author, CTO of a SaaS startup, argues that LLMs change how we use software but not why we pay for it. Code was never the product: judgment, structure, permissions and the per-seat identity are what companies buy, and they survive LLMs.",
+ "bullets_he": [
+  "ה-LLM הופך ביצוע להזול, אבל לא שיפוט או מבנה: הרשאות, אבטחה, כללים עסקיים ונתיבי ביקורת.",
+  "העסקת מפתחים בגילאי 22-25 נמצאת כ-20% מתחת לרמת סוף 2022, אבל 71% מהצמיחה במודעות דרושים בארה״ב בין מאי 2025 למאי 2026 הגיעה מתפקידים בכירים.",
+  "הכותב צופה שממשקים יהפכו ל-business widgets שבעלי התוכנה מגדירים ומרנדרים בתוך השיחה, כמו MCP Apps שהושקו בינואר 2026.",
+  "לדעתו תמחור per-seat לא ייעלם: הרישיון משלם על זהות והרשאות, ולכן מחיר ה-seat עשוי דווקא לעלות.",
+  "Duolingo הגיעה ל-64.9 מיליון משתמשים יומיים ב-Q3 2026 (+29% לשנה) ו-13.1 מיליון מנויים משלמים (+14%). LLM מחליף לדעתו תרגום, חיפוש וסיכום מידע, אך לא את התוכנה כולה."
+ ],
+ "bullets_en": [
+  "LLMs make execution cheap but not judgment or structure: permissions, security, business rules and audit trails.",
+  "Employment of software developers aged 22-25 is about 20% below its late-2022 level, yet 71% of US software postings growth from May 2025 to May 2026 came from senior roles.",
+  "The author expects interfaces to become business widgets, owned by the software vendor and rendered inside the conversation, like the MCP Apps launched in January 2026.",
+  "He expects per-seat pricing to survive, since a seat pays for identity and permissions; the price per seat may even rise.",
+  "Duolingo reached 64.9M daily active users in Q3 2026 (+29% YoY) and 13.1M paying subscribers (+14%). He argues LLMs replace translation, search and summarizing, but not software as a whole."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

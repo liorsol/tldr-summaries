@@ -1,0 +1,32 @@
+{
+ "id": "071",
+ "title": "WebKit Features for Safari 27.3",
+ "source_url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3",
+ "site": "webkit.org",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "web"
+ ],
+ "tldr_he": "Safari 27.3 מוסיפה תמיכה ב-Temporal ב-JavaScript, בפונקציות CSS חדשות כמו @function ו-if(), ובמצב Dark אדפטיבי, יחד עם 87 תכונות חדשות ו-435 תיקוני באגים.",
+ "tldr_en": "Safari 27.3 ships Temporal in JavaScript, new CSS features such as @function and if(), and Adaptive Dark Mode, alongside 87 new features and 435 bug fixes.",
+ "bullets_he": [
+  "Temporal: ממשק תאריכים ושעות מובנה עם טיפוסים נפרדים לתאריך יומן, רגע מדויק ושעה באזור זמן, כך שנגמרים באגים של המרת UTC.",
+  "CSS: @function מאפשר להגדיר פונקציות משלכם, ו-if() מאפשר תנאים ישירות בתוך ערך של מאפיין, לדוגמה לפי media query, supports או משתנה מותאם.",
+  "random-item() ו-attr() עם type: עיצובים אקראיים בלי JavaScript, וערכים מ-data-attributes שנקראים ישירות ב-CSS.",
+  "JavaScript: Iterator helpers חדשים, Explicit Resource Management עם using, import defer ו-import של קובץ טקסט כמחרוזת.",
+  "למשתמשים: Vertical Tabs, Adaptive Dark Mode שמכהה אתרים בהירים, ו-Siri שיכול לענות על שאלות לגבי כל העמוד ולנהל טאבים והיסטוריה."
+ ],
+ "bullets_en": [
+  "Temporal: built-in date and time API with separate types for calendar dates, exact instants and zoned times, which avoids UTC conversion bugs.",
+  "CSS: @function defines reusable functions, and if() puts conditions inside a declaration, using media(), supports() or style() checks.",
+  "random-item() and attr() with a type: randomized designs without JavaScript, and data-attribute values read directly in CSS.",
+  "JavaScript: new iterator helpers, Explicit Resource Management via using, import defer, and importing a text file as a string.",
+  "For users: Vertical Tabs, Adaptive Dark Mode that darkens light sites, and Siri that answers questions about a whole page and manages tabs and history."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "Adaptive Dark Mode: אתר בהיר שמוצג במצב כהה",
+ "hero_caption_en": "Adaptive Dark Mode: a light website shown in dark mode",
+ "status": "ok"
+}

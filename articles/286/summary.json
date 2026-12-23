@@ -1,0 +1,31 @@
+{
+ "id": "286",
+ "title": "How I Got a Live Feed of Everyone's Gemini Chat Titles",
+ "source_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+ "site": "paul.koeck.dev",
+ "pub_date": "2026-12-19",
+ "reading_time": "5 min",
+ "tags": [
+  "security",
+  "ai"
+ ],
+ "tldr_he": "החוקר פול קוק מצא שאפשר להירשם לעדכוני כותרות צ'אט של Gemini של משתמשים אחרים בלי חשבון Google ובלי מזהה משתמש, דרך שירות ה-subscription הפנימי של Google בשם Punctual. התיקון של Google נכנס לתוקף ב-19 בנובמבר, והחוקר מציע לבדוק גם את מי שהבעלים של הצ'אט מקבל את העדכון.",
+ "tldr_en": "Researcher Paul Köck found he could subscribe, while signed out, to Gemini chat-title updates from other users, via Google's internal Punctual subscription service, without any user ID or account. Google fixed it on November 19; the author suggests regression tests should also check that the chat owner, not only unauthorized clients, receives the update.",
+ "bullets_he": [
+  "המסנן במסלול האירוע כלל את מזהה המשתמש, אבל הוא היה רק סינון התאמה ולא בקרת הרשאות. כל האירועים של ההתראות הפרטניות הוגדרו עם בעלים ריק.",
+  "האירועים כללו כותרת הצ'אט, מזהה הצ'אט, מזהה הפנייה וסטטוס כמו in_progress או completed, לא את תוכן ההנחיות או התשובות.",
+  "הבאג דווח ל-Google, תוקן ב-19 בנובמבר, ובבדיקה חוזרת מ-28 בנובמבר ה-watch נפתח אבל לא הגיעו אירועים.",
+  "המחבר ממליץ לבדוק בבדיקת רגרסיה שהבעלים של הצ'אט אכן מקבל את העדכון, כי מלקוח לא מחובר אי אפשר לדעת אם ההרשאות תקינות."
+ ],
+ "bullets_en": [
+  "The user-ID filter in the watch path was only a match filter, not an access check. Per-user Gemini notifications had their owner set to empty.",
+  "Events included the chat title, chat ID, turn ID and status such as in_progress or completed, not the prompt or the reply text.",
+  "Reported to Google, fixed on November 19; on the November 28 retest, the watch still opened but no conversation events arrived.",
+  "The author recommends a regression test that also confirms the chat owner receives the update, since a signed-out client alone cannot prove the access check works."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

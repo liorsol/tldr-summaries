@@ -1,0 +1,33 @@
+{
+ "id": "284",
+ "title": "DeskDive (GitHub repo)",
+ "source_url": "https://github.com/lymvista/DeskDive",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "DeskDive הוא כלי קוד פתוח שנכתב ב-Rust ומאפשר לכל מודל AI או סוכן קוד לשלוט בשולחן העבודה ב-Linux, macOS ו-Windows. הוא מורכב מבינארי יחיד של כ-10–14 MB, ללא Electron וללא דרישת CUDA, ומספק צפייה במסך, שליטה בעכבר ובמקלדת ושכבות-על שקופות ללחיצה.",
+ "tldr_en": "DeskDive is an open-source desktop control tool written in Rust that lets any AI model or coding agent observe the screen and control the pointer and keyboard on Linux, macOS and Windows. It ships as a single ~10–14 MB binary with no Electron shell and no CUDA requirement.",
+ "bullets_he": [
+  "שליטה אנושית קודמת: הזזת עכבר מעבר לסף או לחיצת מקש משהים את האוטומציה מיד ומשחררת קלטים שנלחצו",
+  "פעולות מסוכנות ממתינות ללחיצת Confirm מקומית על שכבת-העל; בקשות מ-MCP חיצוני לא יכולות לאשר אותן",
+  "אינטגרציה כשרת MCP עם 6 כלים (desktop_observe, desktop_act, overlay_annotate ועוד), שנרשם ב-Claude Code, Codex, OpenCode, Cursor ו-Antigravity",
+  "תמיכה ב-X11 ו-Wayland ב-Linux, וכן ב-macOS וב-Windows דרך ארבעה backends מאוחדים",
+  "ההתקנה היא דרך סקריפט curl או cargo install; הגרסאות הרשמיות מפורסמות רק ב-GitHub Releases ומומלץ לאמת מול SHA256SUMS"
+ ],
+ "bullets_en": [
+  "Physical takeover: moving the mouse past a deadband or pressing any key pauses automation immediately and releases held inputs",
+  "Risky actions wait for a local Confirm click on the overlay; MCP callers and synthetic events cannot approve them",
+  "Ships as an MCP server with 6 tools (desktop_observe, desktop_act, overlay_annotate and more), registered with Claude Code, Codex, OpenCode, Cursor and Antigravity",
+  "Supports X11 and Wayland on Linux, plus macOS and Windows, through four unified desktop backends",
+  "Install via a curl script or cargo install; official binaries are published only on GitHub Releases, so verify against SHA256SUMS. Windows binaries are not Authenticode-signed yet"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: GitHub repo"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "045",
+ "title": "Introducing Phonon Nano",
+ "source_url": "https://fermionresearch.com/research/phonon-nano",
+ "site": "fermionresearch.com",
+ "pub_date": "2026-12-11",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "hardware"
+ ],
+ "tldr_he": "Fermion Research הציגה את Phonon Nano, מודל זיהוי דיבור באנגלית בגודל 8.4 MB שמדייק יותר ממודלים גדולים ממנו פי תשעה ופועל מהר במיוחד על מחשבים מקומיים.",
+ "tldr_en": "Fermion Research released Phonon Nano, an 8.4 MB English speech-recognition model that beats models up to nine times its size and runs far faster than real time on a laptop.",
+ "bullets_he": [
+  "המודל שוקל 8.4 MB, פחות מדקה של אודיו איכותי בפורמט CD, ומשיג ממוצע WER של 14.59% על שבע קבוצות בדיקה ציבוריות באנגלית.",
+  "בישיבות (מאגר AMI) הוא מדייק יותר מ-Whisper-base שגודלו 145 MB, וברעש הוא עדיף על כל המודלים הקטנים שנבדקו.",
+  "על שקט דיגיטלי ועל צלילי סביבה הוא כמעט לא מייצר טקסט מומצא, בניגוד ל-Whisper שכתב טקסט בכל הקלטה.",
+  "במחשב MacBook עם M5 הוא מתמלל שעה של אודיו ב-1.8 שניות, ועל H100 מגיע ל-4,348 פעמים מהירות זמן אמת.",
+  "הדמו רץ בדפדפן דרך WebAssembly, אבל הגרסה הזו איטית בהרבה מהקרנלים הנייטיביים שהחברה מספקת דרך חבילת pip."
+ ],
+ "bullets_en": [
+  "The model is 8.4 MB, smaller than one minute of CD audio, and averages 14.59% WER across seven public English test sets.",
+  "On the AMI meeting corpus it beats both 145 MB Whisper-base checkpoints, and under noise it outperforms every small model tested.",
+  "On digital silence and environmental sound it almost never produces made-up text, while every Whisper checkpoint tested did.",
+  "On an M5 MacBook it transcribes an hour of audio in 1.8 seconds, and on one H100 it reaches 4,348x real time.",
+  "The in-browser demo is single-threaded WebAssembly and much slower than the native kernels shipped through the pip package."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "כרטיס השיתוף של המאמר: Phonon Nano, זיהוי דיבור באנגלית ב-8.4 MB עם משקלים פתוחים",
+ "hero_caption_en": "Phonon Nano: English speech recognition in 8.4 MB, open weights",
+ "status": "ok"
+}

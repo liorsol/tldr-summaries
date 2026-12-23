@@ -1,0 +1,33 @@
+{
+ "id": "187",
+ "title": "Salesforce's Koa Decisions (Preview) debuts at #1 on the Decision Index",
+ "source_url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview",
+ "site": "artificialanalysis.ai",
+ "pub_date": "2026-12-17",
+ "reading_time": "3 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "Salesforce Agentforce הציגה את Koa Decisions (Preview), מודל החלטות חדש שקיבל 81 ב-Artificial Analysis Decision Index v2.1 והוביל את הדירוג יחד עם GLiDE v1.3 ו-Gemini Decision 2. המודל זמין בחינם בתצוגה מקדימה דרך Agentforce Labs API, עם מגבלות קצב.",
+ "tldr_en": "Salesforce Agentforce released Koa Decisions (Preview), a new decision model that scored 81 on the Artificial Analysis Decision Index v2.1, tying for the lead with GLiDE v1.3 and Gemini Decision 2. It is free in preview through the Agentforce Labs API, with rate limits.",
+ "bullets_he": [
+  "ציון 81 ב-Decision Index, שווה לשני המודלים GLiDE v1.3 ו-Gemini Decision 2 במקום הראשון.",
+  "הציון הגבוה ביותר ב-AA-Paperclip (87, מבחן פרטי של Artificial Analysis) וב-EvalSafe-O*NET-AA (94).",
+  "שווה למקום הראשון ב-HLE-MultiChoice v1.1 עם 51 נקודות, ומקום שני ב-AA-Omniscience-Decision v1.1 עם 69 נקודות (מאחורי Gemini Decision 2 עם 79).",
+  "זמן ממוצע של 251 אלפיות שנייה למשימה ב-Decision Index: כפול מ-Gemini Decision 2 (123 אלפיות שנייה), ו-0.7x מ-GLiDE v1.3 (351 אלפיות שנייה).",
+  "חלון הקשר של 128k טוקנים, קלט טקסט, תמונה ואודיו; המודל קנייני וזמין בחינם בתצוגה מקדימה עם מגבלות קצב."
+ ],
+ "bullets_en": [
+  "Scores 81 on the Decision Index, tied for the top spot with GLiDE v1.3 and Gemini Decision 2.",
+  "Highest score on AA-Paperclip (87, Artificial Analysis's first-party private benchmark) and EvalSafe-O*NET-AA (94).",
+  "Equal #1 on HLE-MultiChoice v1.1 with 51 points, and #2 on AA-Omniscience-Decision v1.1 with 69 points (behind Gemini Decision 2 at 79).",
+  "Time per Decision Index task of 251 ms: 2x Gemini Decision 2 (123 ms) and 0.7x GLiDE v1.3 (351 ms). On research-paper tasks it is much slower (median 12.7 s vs 3.3 s and 0.5 s).",
+  "128k-token context window, text, image and audio input; proprietary model, free in preview with rate limits via Agentforce Labs API."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

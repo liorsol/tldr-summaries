@@ -1,0 +1,33 @@
+{
+ "id": "102",
+ "title": "openpilot 1.0: Release Notes",
+ "source_url": "https://blog.comma.ai/1.0release",
+ "site": "blog.comma.ai",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "hardware"
+ ],
+ "tldr_he": "openpilot 1.0 הוא השחרור הראשון עם נהיגה מקצה לקצה מלאה, והוא יוצא מהשלב הניסיוני ומופעל כברירת מחדל.",
+ "tldr_en": "openpilot 1.0 is the first release with full end-to-end driving, taking autospeed out of beta so it is on by default.",
+ "bullets_he": [
+  "שני מודלים חדשים: Springbok גדול לשבבי chestnut ו-Scarab מזוקק לביצוע על המכשיר.",
+  "אימון דו-שלבי: pre-training על 2M קטעי נסיעה ו-RL בתוך סימולטור עולם מודל שאומן על 10M קטעים.",
+  "מעקב אחרי רכב מלפנים משלב את מנבא המודל עם מדידות הראדאר, לחיבור חלק יותר ופחות בלימות מיותרות.",
+  "אישיות נהיגה חלה גם על כבישים פתוחים, ו-Sleep detection חדש ב-DM מזהה שינה טוב יותר.",
+  "AGNOS 20 מקצר את אתחול המערכת פי 3 וחותך את גודל התמונה מ-4.7GB ל-2.1GB."
+ ],
+ "bullets_en": [
+  "Two new models: Springbok, a large model for chestnut-equipped devices, and Scarab, a distilled model that runs on-device.",
+  "Two-stage training: pre-training on 2M driving segments, then RL inside a world model trained on 10M segments.",
+  "The lead planner fuses the model's predictions with radar, giving smoother following and less unnecessary braking.",
+  "Driving personalities now also affect open roads, and new sleep detection in driver monitoring catches sleeping drivers better.",
+  "AGNOS 20 boots about 3x faster and cuts the system image from 4.7 GB to 2.1 GB."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של הודעת השחרור openpilot 1.0",
+ "hero_caption_en": "Cover image for the openpilot 1.0 release notes",
+ "status": "ok"
+}

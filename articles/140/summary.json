@@ -1,0 +1,33 @@
+{
+ "id": "140",
+ "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+ "source_url": "https://huggingface.co/blog/diffusersjs",
+ "site": "huggingface.co",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "web"
+ ],
+ "tldr_he": "Hugging Face השיקה את Diffusers.js, ספריית JavaScript שמריצה מודלי דיפוזיה לייצור תמונות, וידאו ומוזיקה ישירות בדפדפן דרך WebGPU, בלי שרת ובלי מפתח API.",
+ "tldr_en": "Hugging Face released Diffusers.js, a JavaScript library that runs diffusion models for images, video and music locally in the browser over WebGPU, with no server or API key.",
+ "bullets_he": [
+  "שמונה משפחות מודלים רצות מקומית: תמונה (Qwen-Image 2.1, FLUX.3 Klein ועוד), וידאו (Wan 2.1) ומוזיקה (ACE-Step 1.5).",
+  "ה-API דומה ל-Diffusers של Python: from_pretrained, LoRA, schedulers, CPU offload ו-Generator עם seed התואם ל-PyTorch.",
+  "המודלים נטענים ישירות מה-Hub בפורמטים המקוריים (safetensors, GGUF, MLX, bitsandbytes NF4), בלי שלב המרה.",
+  "הקרנלים מבוססי WebGPU דרך @huggingface/kernels, שכוללת כעת 257 קרנלים. הגרסה במצב preview ודורשת דפדפן עם WebGPU (מומלץ Chrome או Edge).",
+  "המשקלים הם בדרך כלל כמה ג'יגה-בייט, ונשמרים במטמון לביקורים הבאים. הקוד פתוח ב-huggingface/diffusers.js."
+ ],
+ "bullets_en": [
+  "Eight model families run locally: images (Qwen-Image 2.1, FLUX.3 Klein and others), video (Wan 2.1) and music (ACE-Step 1.5).",
+  "The API mirrors Python Diffusers: from_pretrained, LoRAs, schedulers, CPU offload, and seeded Generators that match PyTorch.",
+  "Models load straight from the Hub in their published formats (safetensors, GGUF, MLX, bitsandbytes NF4), with no conversion step.",
+  "Kernels come from @huggingface/kernels, now 257 WebGPU kernels. The package is a preview and needs WebGPU (Chrome or Edge recommended).",
+  "Model weights are typically several gigabytes and are cached after the first run. Source is at huggingface/diffusers.js."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונה ממוזערת של ההכרזה על Diffusers.js",
+ "hero_caption_en": "Thumbnail of the Diffusers.js announcement post",
+ "status": "ok"
+}

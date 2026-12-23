@@ -1,0 +1,33 @@
+{
+ "id": "154",
+ "title": "Muse Ember | Meta",
+ "source_url": "https://dev.meta.ai/models/muse-ember",
+ "site": "dev.meta.ai",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Muse Ember 1.1 הוא מודל multimodal קטן וזול של Meta, שנועד לעבודות סוכנים בנפח גבוה כמו תת-משימות קוד, קריאות לכלים וחילוץ מסמכים.",
+ "tldr_en": "Muse Ember 1.1 is Meta's smallest, cheapest multimodal model, aimed at high-volume agent workloads such as coding subtasks, tool calls and document extraction.",
+ "bullets_he": [
+  "חלון הקשר של מיליון טוקנים, ומחיר של 0.07 דולר למיליון טוקנים קלט ו-0.35 דולר למיליון טוקנים פלט",
+  "בבנצ'מארק Terminal-Bench 4.1-AA המודל קיבל 54.0, לעומת 41.9 לגרסה 1.0 ו-33.3 ל-Claude Haiku 5.5",
+  "הדף ממליץ לשלב אותו עם מודלים גדולים יותר: Ember מבצע, והמודלים הגדולים מתכננים ומתזמרים",
+  "לקוחות כמו Box ו-Cline מדווחים על דיוק, מהירות ויעילות בטוקנים, אבל אלה עדויות של הלקוחות עצמם",
+  "תוכניות Muse Code נעות בין 5 ל-200 דולר לחודש"
+ ],
+ "bullets_en": [
+  "1M-token context window, priced at $0.07 per million input tokens and $0.35 per million output tokens",
+  "On Terminal-Bench 4.1-AA it scores 54.0, versus 41.9 for Muse Ember 1.0 and 33.3 for Claude Haiku 5.5",
+  "The page suggests pairing it with larger models: Ember executes while the larger ones plan and orchestrate",
+  "Customers such as Box and Cline report accuracy, speed and token efficiency, but these are the customers' own claims",
+  "Muse Code subscription plans range from $5 to $200 per month"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "כרטיס השיתוף של Muse Ember",
+ "hero_caption_en": "Muse Ember social card",
+ "status": "not an article: product page"
+}

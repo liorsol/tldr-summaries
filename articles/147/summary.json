@@ -1,0 +1,33 @@
+{
+ "id": "147",
+ "title": "Decisions API v1: Judgments and Extractions in one request",
+ "source_url": "https://openrouter.ai/blog/announcements/decisions-api-v1",
+ "site": "openrouter.ai",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Decisions API v1 של OpenRouter מאחד שאלות שיפוטיות וחילוץ ערכים מטקסט לבקשה אחת עם סכמה אחת וחיוב אחד.",
+ "tldr_en": "OpenRouter's Decisions API v1 merges judgment questions and value extraction into one request with one schema and one bill.",
+ "bullets_he": [
+  "נקודת קצה אחת: POST /api/v1/decisions מחליפה את שני ה-endpoints הנפרדים של Decisions ו-Extractions.",
+  "השאלות נשלחות כמפה לפי מפתחות, וכל תשובה חוזרת תחת אותו מפתח.",
+  "סך הכול 16 סוגי שאלות: הסתברות, בחירה וציון מול ערכים כמו טקסט, מספר, תאריך ומערכים.",
+  "בדוגמת החשבונית שבע שאלות נענו בקריאה אחת במודל liquid/d1.2, בעלות של כ-1.3 סנט לאלף חשבוניות.",
+  "כל תשובה כוללת מיקום במסמך והסתברות לערך ריק, וגם תשובה ריקה נחשבת תשובה תקינה."
+ ],
+ "bullets_en": [
+  "One endpoint: POST /api/v1/decisions replaces the separate Decisions and Extractions endpoints from the alpha.",
+  "Questions go in a keyed map, and each answer comes back under the same key.",
+  "16 question types in total: judgments such as probability, choice and score, plus text, number, date and list extraction.",
+  "In the invoice example, seven questions were answered in one call on liquid/d1.2, at about 1.3 cents per 1,000 invoices.",
+  "Each answer includes its span in the document and a p_null probability, and a null value counts as a valid answer."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "פוסטר ההשקה של Decisions API v1",
+ "hero_caption_en": "Decisions API v1 launch poster",
+ "status": "ok"
+}

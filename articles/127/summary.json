@@ -1,0 +1,33 @@
+{
+ "id": "127",
+ "title": "I found a bird in Gaussian primes, 16,658,629,816,256,936,467 from the origin",
+ "source_url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem",
+ "site": "garyrobinson.net",
+ "pub_date": "2026-12-09",
+ "reading_time": "",
+ "tags": [
+  "science",
+  "ai"
+ ],
+ "tldr_he": "גארי רובינסון מצא, בעזרת קוד שנכתב על ידי AI, מסלול של 24 צעדים בין ראשוניים גאוסיאניים ואשכול של 27 ראשוניים, שניהם הארוכים הידועים לפי הכותב, והם קשורים לבעיית החפיר (moat) של המספרים הגאוסיאניים.",
+ "tldr_en": "Gary Robinson, using AI-written search code, found a 24-step route through Gaussian primes and a 27-prime cluster, which he believes are the longest known examples, linked to the Gaussian moat problem.",
+ "bullets_he": [
+  "אשכול של 27 ראשוניים גאוסיאניים המחוברים בצעדי √2, כולל מסלול של 24 צעדים שלא חוזר על ראשוני, לפי הכותב הארוך הידוע עד כה.",
+  "הממצא נמצא במרחק של כ-1.67·10^19 מהראשית על הציר הממשי.",
+  "הקוד לחיפוש נכתב על ידי ChatGPT על בסיס ספרות מחקרית, ורץ על מחשב אישי כמה דקות בלבד.",
+  "לפי ספר מ-1976 ומאמר מ-2001, המסלול המקסימלי התיאורטי הוא 40 צעדים, אך לא ידוע אם הוא קיים בפועל.",
+  "מסלולים ארוכים יותר צפויים להיות קשים למציאה מאוד, ואולי ייקחו חודשים של חישוב."
+ ],
+ "bullets_en": [
+  "A cluster of 27 Gaussian primes joined by √2 steps, including a 24-step route that never revisits a prime, which the author believes is the longest known.",
+  "The find lies about 1.67×10^19 from the origin on the real axis.",
+  "The search code was written by ChatGPT from the published literature and ran on a personal computer in a few minutes.",
+  "Per a 1976 paper and a 2001 paper, the theoretical maximum is 40 steps, but it is not known whether such a walk exists.",
+  "Longer routes are expected to be much harder to find, possibly taking months of computation."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "אשכול של 27 ראשוניים גאוסיאניים המחוברים בצעדי √2",
+ "hero_caption_en": "A cluster of 27 Gaussian primes connected by √2 steps",
+ "status": "ok"
+}

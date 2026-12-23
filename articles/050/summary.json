@@ -1,0 +1,33 @@
+{
+ "id": "050",
+ "title": "Big Dumb Networks",
+ "source_url": "https://ispcol.potaroo.net/2026-12/bdn.html",
+ "site": "ispcol.potaroo.net",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "infra",
+  "ai"
+ ],
+ "tldr_he": "המאמר של Geoff Huston טוען שרשתות AI לאימון מודלים חוזרות לגישת \"רשת טיפשה\" - המתג פשוט והחכמה נמצאת ב-endpoints - כדי להשיג מהירות ואמינות שרשתות אינטרנט מורכבות לא מספקות.",
+ "tldr_en": "Geoff Huston argues that AI training networks are returning to a \"big dumb network\" design, keeping switches simple and moving intelligence to the endpoints to reach speed and reliability that complex networks cannot.",
+ "bullets_he": [
+  "רשתות אינטרנט צברו מורכבות גדולה (QoS, MPLS, VPN, L4S ועוד), וכך נוצרו רשתות שדורשות תחזוקה מתמדת.",
+  "OpenAI בונה רשתות אימון בטופולוגיית Clos דו-שכבתית מרובת מישורים, עם מתגים של 51 Tb/s שמפוצלים ל-512 פורטים של 100 Gb/s, מה שמאפשר כ-131,000 GPU בתשתית אחת.",
+  "התעבורה סינכרונית ומתפרצת: כל זרימה איטית מאטה את כל משימת האימון, ולכן המטרה היא איזון עומסים מושלם וזמן השהיה זנב נמוך.",
+  "הפרוטוקולים עוברים מ-TCP ל-RoCEv2 (RDMA מעל Ethernet), והחכמה לאיזון עומסים ולעקיפת כשלים מועברת לקצה הרשת.",
+  "הגישה מתאימה לאימון AI, אבל לא לכל סוג רשת - הכותב מציג זאת כתזכורת שלא כל רשת צריכה להיות כזו."
+ ],
+ "bullets_en": [
+  "Internet networks have accumulated heavy complexity (QoS, MPLS, VPNs, L4S and more), which makes them costly to run and fragile.",
+  "OpenAI builds training fabrics as a two-tier multi-plane Clos network: 51 Tb/s switches split into 512 x 100 Gb/s ports, enough for about 131,000 GPUs in one facility.",
+  "Training traffic is synchronous and bursty: the slowest flow sets the pace, so the design aims for near-perfect load balancing and low tail latency.",
+  "The stack moves from TCP to RoCEv2 (RDMA over Ethernet), and the smarts for load balancing and failure handling live at the network edge.",
+  "The author says this suits AI training but not every network."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "דיאגרמה של מודל רשת לאימון (מתוך מצגתו של Mark Handley)",
+ "hero_caption_en": "Training network model diagram (from Mark Handley’s presentation)",
+ "status": "ok"
+}

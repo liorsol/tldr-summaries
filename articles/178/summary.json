@@ -1,0 +1,34 @@
+{
+ "id": "178",
+ "title": "Mistral 5 Nano and Flash",
+ "source_url": "https://mistral.ai/news/mistral-5/",
+ "site": "mistral.ai",
+ "pub_date": "2026-12-17",
+ "reading_time": "10 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "security"
+ ],
+ "tldr_he": "מיסטרל הציגה בתצוגה מקדימה שני מודלים פתוחים (open-weight): Mistral 5 Nano (95B פרמטרים, 7B פעילים) ו-Mistral 5 Flash (422B, 24B פעילים), שפותחו בשיתוף NVIDIA. לפי החברה, Flash מקבל 40.4 ב-Artificial Analysis Intelligence Index ומציג את האיזון הטוב ביותר בין אינטליגנציה, מהירות, עלות ואמון ל-90% מעומסי ה-AI.",
+ "tldr_en": "Mistral previewed two open-weight models, Mistral 5 Nano (95B parameters, 7B active) and Mistral 5 Flash (422B, 24B active), developed with NVIDIA. Per the company, Flash scores 40.4 on the Artificial Analysis Intelligence Index and offers the best balance of intelligence, speed, cost and trust for 90% of AI workloads.",
+ "bullets_he": [
+  "Nano רץ על GPU יחיד מסוג NVIDIA Hopper, או דרך ה-API של מיסטרל.",
+  "מחירי התצוגה המקדימה: Flash ב-$0.21 לכל מיליון טוקני קלט ו-$0.60 לכל מיליון טוקני פלט; Nano ב-$0.105 קלט ו-$0.30 פלט.",
+  "במבחן קוד על 200 PRs ממוזגים מה-monorepo של החברה (נתונים שלא שימשו לאימון): Devstral 2 פתר 6% מהמשימות, Mistral Large 4 פתר 60% ו-Mistral 5 Flash פתר 77%.",
+  "במבחן פנימי של 301 משימות רב-שלביות לסוכנים, Flash קיבל ציון גבוה ב-45 נקודות אחוז מ-Mistral Large 4.",
+  "בהערכות של Surge AI (blind), Flash זכה ב-68% מההשוואות מול Kimi K3.1 וב-64% מול DeepSeek V4.1 Flash 1214 במשימות קוד אגנטי."
+ ],
+ "bullets_en": [
+  "Nano runs on a single NVIDIA Hopper GPU, or can be consumed via Mistral's API.",
+  "Preview pricing: Flash at $0.21 per M input and $0.60 per M output tokens; Nano at $0.105 input and $0.30 output.",
+  "On 200 held-out merged PRs from the company's monorepo used as coding tasks: Devstral 2 solved 6%, Mistral Large 4 solved 60%, Mistral 5 Flash solved 77%.",
+  "On an internal benchmark of 301 multi-turn agent tasks, Flash scores 45 percentage points higher than Mistral Large 4.",
+  "In Surge AI blind evaluations, Flash won 68% of comparisons against Kimi K3.1 and 64% against DeepSeek V4.1 Flash 1214 on agentic coding."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "279",
+ "title": "Luxir: open source hybrid search engine",
+ "source_url": "https://luxir.org/",
+ "site": "luxir.org",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "data",
+  "infra"
+ ],
+ "tldr_he": "Luxir הוא מנוע חיפוש קוד-פתוח שנכתב בקוד native, ומשלב full-text, חיפוש וקטורי וחיפוש מבוסס facets במנוע אחד ובבינארי אחד. הפרויקט נוצר על ידי Yonik Seeley, אחד ממחברי Apache Solr, ומכוון לשימוש יעיל יותר בליבות, בזיכרון ובעלויות ענן.",
+ "tldr_en": "Luxir is an open source search engine written in native code that combines full-text, vector and faceted search in a single engine and binary. It was created by Yonik Seeley, an original author of Apache Solr, and is designed to get more search throughput out of each core, gigabyte and dollar.",
+ "bullets_he": [
+  "מנוע בינארי אחד עם API מבוסס HTTP/JSON בפורט 9400, בלי שכבת cluster נפרדת; אפשר להתחיל עם curl בלבד",
+  "ללא garbage collector ובלי heap ceiling; הסגמנטים הם immutable וממופים לזיכרון (memory-mapped)",
+  "scheduler עם work-stealing שחולק אינדוקס, merge וביצוע שאילתות בין כל הליבות",
+  "חישובי postings, scoring ומרחק וקטורי רצים על מסלולי SIMD, וחיפוש top-k משתמש ב-block-max pruning",
+  "חיפוש, facets ו-analytics באותה בקשה ובאותו index view, עם ספירות מדויקות כשמבקשים אותן",
+  "תמיכה ב-infinite streaming של NDJSON וב-gRPC לתוצאות בפורמט עמודות, בנוסף לשאילתות geo"
+ ],
+ "bullets_en": [
+  "A single binary with an HTTP/JSON API on port 9400 and no separate cluster layer; curl alone is enough to start",
+  "No garbage collector and no heap ceiling; segments are immutable and memory-mapped",
+  "A work-stealing scheduler shares indexing, merging and query execution across all cores",
+  "Postings decoding, scoring and vector distance use SIMD paths; top-k queries prune with block-max bounds",
+  "Search, facets and analytics run in one request over the same index view, with exact counts on request",
+  "Infinite NDJSON streaming in and out, columnar result streams over gRPC, and geo bounding-box and radius queries"
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: product website"
+}

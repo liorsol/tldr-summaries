@@ -1,0 +1,34 @@
+{
+ "id": "197",
+ "title": "BX3D Engine for NES",
+ "source_url": "https://www.bxfoundry.com/bx3d/",
+ "site": "bxfoundry.com",
+ "pub_date": "",
+ "reading_time": "5 min",
+ "tags": [
+  "hardware",
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "BX3D הוא מנוע תלת-ממד ניסיוני ל-NES שמאפשר לשחקן לרוץ על אי ולסובב את המצלמה על חומרה מקורית. המנוע מציג כל מבט מתוך ספריית אריחים של 8×8 פיקסלים משותפת ל-32 זוויות מצלמה מחושבות מראש, והפרויקט עדיין אב-טיפוס מוקדם.",
+ "tldr_en": "BX3D is an experimental 3D engine for the NES that lets a player run across an island and rotate the camera on original hardware. It draws each view from a shared library of 8×8 tiles covering 32 precomputed camera angles, and the project is still an early prototype.",
+ "bullets_he": [
+  "הדמו River Fork מציג את הגנום Oblo רץ על אי ומסובב את המצלמה, והכול רץ על NES מקורי בלי האצת חומרה מעבר ל-MMC5.",
+  "קובץ המשחק שומר 32 מבטים מוכנים מראש של האי, וכולם חולקים סט אחד של אריחים בגודל 8×8 פיקסלים.",
+  "הצללת הגבעות מתבצעת בטכניקת dithering, תבנית של פיקסלים בהירים וכהים, וה-MMC5 מאפשר לכל אריח לבחור פלטת צבעים משלו.",
+  "ה-sprite של Oblo מאוחסן ב-16 גדלים שונים, וה-NES מחליף ביניהם לפי המרחק מהמצלמה.",
+  "הכותב מתכנן לפרסם ROM בהמשך, והדמו דורש כרטיס פלאש התומך ב-MMC5, כמו EverDrive N8 Pro."
+ ],
+ "bullets_en": [
+  "The River Fork demo has the gnome Oblo run across an island and turn the camera, all running on an original NES with no hardware acceleration beyond the MMC5 mapper.",
+  "The cartridge stores 32 precomputed views of the island, and all of them share one set of 8×8 pixel tiles.",
+  "Hill shading uses dithering, a pattern of light and dark pixels, and the MMC5 lets each tile pick its own palette.",
+  "Oblo's sprite is stored in 16 sizes, and the NES switches between them based on his distance from the camera.",
+  "The author plans to release a ROM later, and the demo needs a flash cartridge with MMC5 support such as the EverDrive N8 Pro."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

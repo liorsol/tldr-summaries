@@ -1,0 +1,35 @@
+{
+ "id": "280",
+ "title": "SSHush: a policy-aware SSH agent for macOS",
+ "source_url": "https://sshu.sh/",
+ "site": "sshu.sh",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "devtools"
+ ],
+ "tldr_he": "SSHush הוא SSH agent ל-macOS שמציג בכל בקשה להשתמש במפתחות מי מבקש, איזה תהליך שרשרת הפעולות שלו, לאיזה שרת ולאיזה repo, ומאפשר לאשר עם Touch ID לפי היקף וזמן. הוא תומך במפתחות רגילים, במפתחות Secure Enclave וב-YubiKey, ומתאים במיוחד לסוכני קוד כמו Claude Code.",
+ "tldr_en": "SSHush is a macOS SSH agent that shows who is asking to use your keys, including the full process chain, target server and repo, and lets you approve with Touch ID for a chosen scope and duration. It works with regular keys, Secure Enclave keys and YubiKeys, and is aimed at coding agents such as Claude Code.",
+ "bullets_he": [
+  "כל בקשה מציגה את המבקש, שרשרת התהליכים עם חותמי הקוד, השרת (נבדק מול ה-host key המוצמד) וה-repository",
+  "אישור Touch ID אחד מכסה session של terminal או אפליקציה עד נעילת ה-Mac, אפשר להגביל לרפו אחד בלבד",
+  "סוכני קוד כמו Claude Code, Codex ו-Cursor Agent מזוהים לפי שם ואפשר להגדיר שישאלו בכל פעם",
+  "בקשות לשרתים שלא שויכו למפתח מסוים נדחות לפני שהמפתח נדרש",
+  "התקנה: הוספת שורת Include אחת ל-~/.ssh/config, בלי לשנות את ה-agent הקיים עבור שאר השרתים",
+  "תואם לכל Git host ולחתימת commits דרך SSH, ללא שינוי בשרת"
+ ],
+ "bullets_en": [
+  "Every request shows the caller, the full process chain with code signers, the server (checked against its pinned host key) and the repository",
+  "One Touch ID approval covers a terminal session or an app until the Mac locks, optionally limited to a single repository",
+  "Coding agents such as Claude Code, Codex and Cursor Agent are recognized by name and can be set to ask every time",
+  "Requests for servers not assigned to a given key are refused before the key is used",
+  "Setup is one Include line in ~/.ssh/config; the existing agent keeps handling every other host",
+  "Works with any Git host and with SSH commit signing, with no server-side changes"
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

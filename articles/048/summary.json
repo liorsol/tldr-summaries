@@ -1,0 +1,33 @@
+{
+ "id": "048",
+ "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act.",
+ "source_url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+ "site": "impidev.substack.com",
+ "pub_date": "2026-12-11",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "הכותב טוען שחוק TRACE שהוצע בקונגרס האמריקאי פוגע במודלים פתוחים שמפותחים בסין, ושיש קשרים כספיים ופוליטיים בין החוקים לבין Anthropic.",
+ "tldr_en": "The author argues that the TRACE Act proposed in Congress would hit open models, especially Chinese ones, and points to financial and policy ties between Anthropic and the bill's sponsors.",
+ "bullets_he": [
+  "חוק TRACE הוצג ב-9 בדצמבר כתגובה להאקרים סינים שמשתמשים ב-AI, אך הניסוח הרחב עלול לכלול מודלים סיניים פתוחים שמשמשים לשימוש לגיטימי.",
+  "מודלים נגזרים כמו fine-tunes, distillations ו-quantizations נכללים בהיקף, כך שגם המרה ל-GGUF או כוונון מחוץ לסין לא פוטרים מהחוק.",
+  "Qwen הוא המודל הנפוץ ביותר להרצה מקומית לפי הנתונים שמצטטים, עם 39.6 מיליון הורדות GGUF חודשיות, לעומת 20.8 מיליון ל-Gemma ו-7.5 מיליון ל-Llama.",
+  "הכותב מונה תרומות של לפחות 45,750 דולר מעובדי Anthropic לקמפיינים של שני חברי הקונגרס שהגישו את החוק, ותמיכה של ארגון פעילות שהחברה מימנה ב-40 מיליון דולר.",
+  "לדברי הכותב, השאלה המעשית היא גישה למודלים פתוחים לקוד, מחקר והסקה מקומית, והמחבר קורא לפרסם את תהליך ההתייעצות שהוביל לחוק."
+ ],
+ "bullets_en": [
+  "The TRACE Act was announced on December 9 as a response to Chinese hackers using AI, but its broad wording could sweep in ordinary Chinese open models used for lawful work.",
+  "Derivatives such as fine-tunes, distillations and quantizations fall within scope, so converting a Chinese model to GGUF or fine-tuning it abroad does not take it out of reach.",
+  "Per the cited Hugging Face data, Qwen had 39.6 million monthly GGUF downloads, ahead of Gemma at 20.8 million and Llama at 7.5 million, so restrictions would touch many local users.",
+  "The author tallies at least $45,750 in personal donations from people reporting Anthropic as their employer to the two sponsors' campaigns, plus $40 million Anthropic gave to an advocacy group that backed both lawmakers.",
+  "The author's practical concern is continued access to open models for coding, research and local inference, and asks the sponsors to publish the consultation record behind the bill."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכתבה מ-Substack",
+ "hero_caption_en": "Article image from Substack",
+ "status": "ok"
+}

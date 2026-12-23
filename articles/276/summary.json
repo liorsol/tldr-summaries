@@ -1,0 +1,36 @@
+{
+ "id": "276",
+ "title": "2026: The End of Coding by Hand",
+ "source_url": "https://craftbettersoftware.com/p/2026-the-end-of-coding-by-hand",
+ "site": "craftbettersoftware.com",
+ "pub_date": "2026-12-20",
+ "reading_time": "6 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "business"
+ ],
+ "tldr_he": "דניאל מוקה מסכם את 2026 כשנה שבה הפסיק לכתוב קוד ביד: אחרי Opus 4.8 הסוכנים הפכו לאחראים על רוב עבודת הקוד, והאדם נשאר עם הארכיטקטורה, השיפוט והביקורת. לדבריו, בשוק שבו קוד זול להעתקה, הטעם והקהל הם היתרון שנשאר.",
+ "tldr_en": "Daniel Moka recaps 2026 as the year he stopped writing code by hand: after Opus 4.8, agents took over most coding work while he kept architecture, judgment and review. He argues that when code is cheap to copy, taste and audience are what remain hard to replicate.",
+ "bullets_he": [
+  "Shopify: כ-15,000 pull requests בשבוע באמצע 2025, וכ-70,000 בנובמבר 2026; אירועים חמורים ל-10,000 PR ירדו מ-3 ל-0.08 (לפי הכותב).",
+  "לפי הכותב, 75% מהקוד החדש בגוגל נוצר על ידי AI ואושר על ידי מהנדסים.",
+  "ספירת cyber incidents שנתית: כ-4,000 ב-2025 לעומת קצב מונפש של 9,800 בנובמבר 2026 (הערכת Bridgewater, לפי הכותב).",
+  "מספר משרות ההנדסה הפתוחות בחברות טק ירד לכ-65,351 באוקטובר 2026, וקצב הצמיחה השנתי ירד מ-29% ל-2.5%; משרות כניסה היוו 4.5% ממודעות התוכנה בארה\"ב ב-Q1 2026.",
+  "בספטמבר 2026 יותר מ-40% מ-pull requests ב-GitHub התחילו מטיוטה ראשונית של סוכן, לעומת 17% במרץ.",
+  "הכותב טוען שלוש יכולות קשות להעתקה: טעם, קהל, והבנה מה שווה לבנות."
+ ],
+ "bullets_en": [
+  "Shopify: about 15,000 pull requests per week in mid-2025 and about 70,000 in November 2026; serious incidents per 10,000 PRs fell from 3 to 0.08 (per the author).",
+  "According to the author, 75% of new code at Google is AI-generated and approved by engineers.",
+  "Cyber incidents: about 4,000 per year in 2025 vs. an annualized 9,800 in November 2026 (Bridgewater estimate, per the author).",
+  "Open engineering roles at tech companies were 65,351 in October 2026; yearly growth fell from 29% to 2.5%. Entry-level roles were 4.5% of US software job postings on Indeed in Q1 2026.",
+  "In September 2026, over 40% of GitHub pull requests started from an agent's first draft, up from 17% in March.",
+  "The author names three things that stay hard to copy: taste, audience, and knowing what is worth building."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

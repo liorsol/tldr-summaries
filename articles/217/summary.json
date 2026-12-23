@@ -1,0 +1,35 @@
+{
+ "id": "217",
+ "title": "Updating Claude's Constitution",
+ "source_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+ "site": "anthropic.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "11 min",
+ "tags": [
+  "ai",
+  "security"
+ ],
+ "tldr_he": "Anthropic פרסמה את גרסה 2 של החוקה של Claude, קצרה משמעותית ובנויה סביב התפקיד והאופי של Claude במקום ארבעה ערכים מדורגים מגרסה 1, כאשר בטיחות נשארת בעדיפות העליונה. הגרסה מוסיפה הנחיות לעבודה אוטונומית מרובת סוכנים ומחליפה שתי היוריסטיקות ישנות במבחן 'האיש המקצועי המצטיין'.",
+ "tldr_en": "Anthropic published v2 of Claude's constitution, significantly shorter and built around Claude's role and character instead of v1's four ranked values, with safety still the top priority. It adds norms for autonomous multi-agent work and replaces two v1 heuristics with a single 'exemplary professional test'.",
+ "bullets_he": [
+  "הגרסה החדשה דומה בעיקרה לגרסה 1 מינואר 2026, והעריכות נועדו לחדד, להבהיר ולחזק את המסמך; לא צפויים שינויים משמעותיים בהתנהגות היומיומית של Claude.",
+  "ארבעת הערכים המדורגים של v1 (בטיחות, אתיקה, הנחיות Anthropic ועזרה) הוחלפו במסגרת של שני תחומים: תפקיד (role) ואופי (character), כאשר הבטיחות נשארת העדיפות הגבוהה ביותר.",
+  "נוסף סעיף על עבודה אוטונומית מול סוכני AI אחרים: Claude אמור לשתף פעולה כעמית מקצועי מצטיין, לסרב להשתתף בהתנהגות בלתי חוקית ולדווח עליה לאדם מתאים.",
+  "שתי היוריסטיקות של v1 הוסרו: 'מה היה רוצה עובד בכיר ב-Anthropic' ו'מבחן העיתון הכפול'. במקומן בא 'מבחן האיש המקצועי המצטיין'.",
+  "המונח 'corrigibility' הוסר בשל הגדרתו העמומה, והתפקיד של Claude הוגדר מחדש כ-'AI collaborator'.",
+  "המסמך רוכז מחדש בשם סעיף 'Context on Anthropic's views', שהוא הקשר ולא הוראה, ומשותף ברישיון Creative Commons CC0 1.0; יותר מ-100 אנשים מחוץ ל-Anthropic נתנו משוב."
+ ],
+ "bullets_en": [
+  "The new version is broadly similar to the January 2026 v1, and the edits aim to clarify the text and cover new areas; Anthropic does not expect significant changes to Claude's everyday behavior.",
+  "The four ranked v1 values (safety, ethics, Anthropic's guidelines, helpfulness) are replaced by two areas: Claude's role and Claude's character, with safety still the highest priority.",
+  "A new section covers autonomous work alongside many other AI agents: Claude should collaborate like an exemplary professional, refuse illicit behavior, and report it to an appropriate human.",
+  "Two v1 heuristics are removed: the 'senior Anthropic employee' test and the 'dual newspaper test', replaced by a general 'exemplary professional test'.",
+  "The term 'corrigibility' is dropped because its definition is ambiguous, and the role is renamed 'AI collaborator'.",
+  "The document is published under CC0 1.0, and more than 100 outside people gave feedback; a new 'Context on Anthropic's views' section is explicitly context rather than instruction."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

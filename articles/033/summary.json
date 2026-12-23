@@ -1,0 +1,33 @@
+{
+ "id": "033",
+ "title": "Introducing GPT-6.3 Astra",
+ "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+ "site": "openai.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "OpenAI השיקה את GPT-6.3 Astra, המודל הדגל החדש שלה למשימות המורכבות ביותר, עם ביצועים טובים יותר בקוד, בעיצוב ובעבודה מקצועית במחיר נמוך יותר למשימה.",
+ "tldr_en": "OpenAI launched GPT-6.3 Astra, its new flagship model for the hardest tasks, with stronger coding, design and professional-work results at a lower cost per task.",
+ "bullets_he": [
+  "ב-Terminal-Bench 4.1 המודל מגיע ל-67.3% בעלות של כ-4.40 דולר למשימה, לעומת כ-49.98 דולר ל-Claude Fable 5.2 שמקבל 65.8%.",
+  "ב-Vals Code Migration, שבודק המרת תוכניות לשפה אחרת בלי לשנות את ההתנהגות, המודל הגיע לשיא חדש של 89.6%.",
+  "ב-ChatGPT Plus, Pro ו-Business השימוש במודל גדל פי 3 לעומת GPT-6.2 Astra, ובממשק ה-API מהירות ההגשה עלתה ב-25%.",
+  "לראשונה המודל מעבד קול ותנועה ישירות כטוקנים, ולכן הוא מזהה דברים שתמלול או פריימים בודדים לא היו מכסים.",
+  "לפי הכתבה, המודל טוב יותר בלמידה מהצוות ובהחלטה מתי לשאול מפתח, ובמקרה של בדיקה שנכשלת הוא ינסה לפתור אותה לבד."
+ ],
+ "bullets_en": [
+  "On Terminal-Bench 4.1, the model scores 67.3% at about $4.40 per task, versus Claude Fable 5.2 at 65.8% and about $49.98 per task.",
+  "On Vals Code Migration, which tests rewriting programs in another language without changing their behavior, the model sets a new high of 89.6%.",
+  "For ChatGPT Plus, Pro and Business users, usage is 3x higher than GPT-6.2 Astra, and API serving speed is up 25%.",
+  "For the first time the model processes sound and motion directly as tokens, catching details that a transcript or still frames would miss.",
+  "According to the post, it follows project conventions better, knows when to involve a developer, and tries to fix a failing test on its own first."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכתבה של OpenAI על GPT-6.3 Astra",
+ "hero_caption_en": "OpenAI article image for GPT-6.3 Astra",
+ "status": "ok"
+}

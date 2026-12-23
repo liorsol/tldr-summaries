@@ -1,0 +1,30 @@
+{
+ "id": "139",
+ "title": "Beals conjecture and primes of order three",
+ "source_url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "science"
+ ],
+ "tldr_he": "זהו קובץ PDF של פרה-פרינט מתמטי בנושא השערת בילס ומספרים ראשוניים מסדר שלוש, שמופץ במאגר openai/math ב-GitHub.",
+ "tldr_en": "This is a mathematics preprint PDF on the Beals conjecture and primes of order three, hosted in the openai/math GitHub repository.",
+ "bullets_he": [
+  "סוג המסמך: פרה-פרינט מתמטי בפורמט PDF, לא מאמר בבלוג או בחדשות.",
+  "הנושא לפי שם הקובץ: השערת בילס ומספרים ראשוניים מסדר שלוש.",
+  "הדף עצמו הוא מציג קבצים של GitHub ואינו כולל טקסט מחולץ, ולכן תקציר התוכן המתמטי לא נכלל כאן.",
+  "תאריך הפרסום אינו מופיע בדף, ולכן השדה נשאר ריק."
+ ],
+ "bullets_en": [
+  "Document type: a mathematics preprint delivered as a PDF, not a blog post or news article.",
+  "Topic, from the file name: the Beals conjecture and primes of order three.",
+  "The page is GitHub's file viewer and exposes no extractable text, so the mathematical content is not summarized here.",
+  "No publication date appears on the page, so the date field is left empty."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת תצוגה של מאגר openai/math ב-GitHub",
+ "hero_caption_en": "GitHub preview card for the openai/math repository",
+ "status": "not an article: PDF paper in a GitHub repository"
+}

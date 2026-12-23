@@ -1,0 +1,33 @@
+{
+ "id": "098",
+ "title": "Introducing Nanocode 1.0: Frontier harness for durable agents",
+ "source_url": "https://paradigm.xyz/writing/nanocode",
+ "site": "paradigm.xyz",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Nanocode 1.0 הוא harness קוד פתוח לסוכני קוד בענן, ששומר את מצב הסשן בצורה עמידה ומתחרה ב-harness הרשמי של כל מעבדה בעלות דומה או נמוכה יותר.",
+ "tldr_en": "Nanocode 1.0 is an open-source durable harness for running frontier coding agents in the cloud, competitive with each lab's own harness while being far more durable and efficient than other harnesses.",
+ "bullets_he": [
+  "הרצת כל מודל בדרך האימון שלו: תמיכה ב-Codex, Claude ו-Antigravity, או לולאה מינימלית כמו Pi, כולם על runtime ושכבת כלים משותפת.",
+  "סשן נשמר כיומן append-only יחיד ב-SQLite, Postgres או Durable Objects, כך שכל worker חסר מצב יכול להמשיך סשן תוך מילישניות.",
+  "Code Mode: הכלים נחשפים כפונקציות JavaScript אסינכרוניות, והמודל מחזיר רק את התשובה המצומצמת להקשר.",
+  "sandboxes עצלים: מחסנית ה-shell, git, JS ו-Python מקומפלת ל-WebAssembly, וקונטיינר עולה רק כשתור באמת צריך אותו.",
+  "פרוטוקול Hands מאפשר למחשב מרוחק להתחבר החוצה בלי פורטים פתוחים או VPN, ותמיכה ב-HTTP 402 מאפשרת לסוכנים לשלם בתוך מדיניות מוגדרת."
+ ],
+ "bullets_en": [
+  "Run each model the way its lab trained it: native Codex, Claude and Antigravity backends, or a minimal loop like Pi, all on one durable runtime and tool layer.",
+  "Each session is one append-only log in SQLite, Postgres or Durable Objects, so any stateless worker can resume a session in milliseconds.",
+  "Code Mode: tools are exposed as async JavaScript functions, and only the reduced answer enters the model's context.",
+  "Lazy sandboxes: the shell, git, JS and Python stack compiles to WebAssembly and a container boots only when a turn needs one.",
+  "The Hands protocol lets a remote machine dial out with no open ports or VPN, and native HTTP 402 (MPP) lets agents pay under strict policy caps."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת ההכרזה על Nanocode 1.0 (Paradigm)",
+ "hero_caption_en": "Nanocode 1.0 announcement image (Paradigm)",
+ "status": "ok"
+}

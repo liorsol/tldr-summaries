@@ -1,0 +1,33 @@
+{
+ "id": "013",
+ "title": "AI's Unused Gigawatts",
+ "source_url": "https://isambrooks.com/p/ais-unused-gigawatts",
+ "site": "isambrooks.com",
+ "pub_date": "2026-12-11",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "חברות החשמל בנו תשתיות חשמל ענקיות למרכזי נתונים של AI, אבל רובן כמעט לא מנוצלות, ולכן הטענה שמחסור בחשמל מעכב את AI נשענת על נרטיב יותר מאשר על נתונים.",
+ "tldr_en": "Utilities have built large power capacity for AI data centers that is barely used, so the claim that a power shortage is holding AI back rests more on narrative than data.",
+ "bullets_he": [
+  "קמפוס של אמזון במרילנד קיבל 300 מגה-וואט מהחברה המקומית, אבל הנתונים מראים שימוש של כ-11 עד 35 מגה-וואט בלבד.",
+  "ב-Ellendale שבדקוטה הצפונית Applied הכריזה על 175 מגה-וואט פעיל, אך נתוני ספק החשמל מרמזים שברבעון השלישי השימוש לא עלה על כ-33 מגה-וואט.",
+  "בטקסס היו 9,850 מגה-וואט של מרכזי נתונים שאושרו או בחיבור, מול צריכה ממוצעת של 3,600 מגה-וואט, כלומר כ-6,250 מגה-וואט לא בשימוש.",
+  "חברות החשמל מתכננות לפי גורם עומס של 80% עד 95%, ולכן פער בין תכנון לשימוש בפועל עלול להעביר את העלות אל משקי הבית.",
+  "הכותב טוען שהנרטיב של צוואר בקבוק בחשמל משרת גם חברות AI וגם חברות חשמל, ושתחזית של 116 ג'יגה-וואט מול 46 ג'יגה-וואט של מורגן סטנלי אינה ריאלית."
+ ],
+ "bullets_en": [
+  "Amazon's Maryland campus was allotted 300 MW by the local utility, but utility data points to only about 11 to 35 MW of actual use.",
+  "At Ellendale, North Dakota, Applied announced 175 MW live, yet utility sales data suggests the campus used at most about 33 MW in Q3.",
+  "Texas grid data shows 9,850 MW of data centers running or approved to energize against 3,600 MW of average demand, roughly 6,250 MW unused.",
+  "Utilities plan around 80% to 95% load factors for data centers; if actual use stays low, the cost of the unused capacity can land on other ratepayers.",
+  "The author argues the power-bottleneck story serves both AI companies and utilities, and calls Morgan Stanley's 116 GW demand versus 46 GW supply projection unrealistic."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

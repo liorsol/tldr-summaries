@@ -1,0 +1,34 @@
+{
+ "id": "296",
+ "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+ "source_url": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/",
+ "site": "infoq.com",
+ "pub_date": "2026-12-16",
+ "reading_time": "4 min",
+ "tags": [
+  "devtools",
+  "infra",
+  "ai"
+ ],
+ "tldr_he": "Jaeger v2.22 מציגה בתצוגה מקדימה ניסיונית כלי תחקור בעזרת AI: עוזר שיחה בתוך המוצר, כלי MCP מקומיים, מיומנויות אבחון לשימוש חוזר ותצוגות מותאמות לעומסי GenAI. המטרה לזהות במהירות את מקור התקלה בתוך traces עמוקים עם מאות או אלפי spans.",
+ "tldr_en": "Jaeger v2.22 previews experimental AI-assisted troubleshooting: an in-product natural-language assistant, native MCP tools, reusable diagnostic skills and GenAI-aware trace views. The goal is to find the cause of a production failure quickly in traces with hundreds or thousands of spans.",
+ "bullets_he": [
+  "העוזר \"Ask Jaeger\" מזרים תשובות לממשק ומציג את קריאות הכלים שמאחורי כל תשובה, כך שניתן לבדוק איך הגיע למסקנה.",
+  "שרת MCP מובנה (opt-in) עם תשעה כלים: גילוי שירותים ו-traces, בדיקת שגיאות, מיפוי טופולוגיה, זיהוי critical path ובדיקת spans בודדים.",
+  "מיומנויות אבחון מובנות לניתוח שורש שגיאות וזיהוי N+1 queries, שסוכני AI יכולים לעקוב אחריהן כתהליכי חקירה חוזרים.",
+  "בנצ'מרק של מתמחה ב-LFX: 72 ניסיונות, עיצוב ה-MCP המדורג פתר 30 מתוך 36 משימות לעומת 14 מתוך 36 לכלי יחיד שמחזיר trace שלם; בהרצה ללא הגבלה, העיצוב הנאיבי צרך בממוצע פי 29 טוקני קלט.",
+  "הכתבה מזהירה מפני מלכודת: מסנן שגיאות ב-MCP מתאים רק ל-spans של השירות המבוקש, ולכן סוכן עלול לסמוך על תוצאה ריקה ולדווח על תשובה שגויה בביטחון."
+ ],
+ "bullets_en": [
+  "\"Ask Jaeger\" streams answers into the UI and shows the tool calls behind each one, so engineers can check how the assistant reached its conclusion.",
+  "An opt-in native MCP endpoint with nine tools: discovering services and traces, examining errors, mapping topology, finding critical paths and inspecting individual spans.",
+  "Built-in diagnostic skills for error root-cause analysis and N+1 query detection, which AI agents can follow as repeatable investigation workflows.",
+  "LFX mentee benchmark over 72 trials: the tiered MCP design solved 30 of 36 tasks vs 14 of 36 for a single tool returning whole traces; in an uncapped run the naive design averaged 29x the input tokens.",
+  "The article flags a trap: the MCP error filter only matches spans of the queried service, so an agent can trust an empty result and report a confident wrong answer."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

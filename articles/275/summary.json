@@ -1,0 +1,34 @@
+{
+ "id": "275",
+ "title": "Which Programming Language Is Best for Claude Code?",
+ "source_url": "https://dev.to/mame/which-programming-language-is-best-for-claude-code-508a",
+ "site": "dev.to",
+ "pub_date": "2026-03-05",
+ "reading_time": "7 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "lang"
+ ],
+ "tldr_he": "Yusuke Endoh ביקש מ-Claude Code לממש גרסה מפושטת של Git ב-13 שפות, 20 הרצות לכל שפה. Ruby, Python ו-JavaScript היו המהירות, הזולות והיציבות ביותר, ושפות עם typing סטטי היו איטיות וייקרות יותר בין 1.4 ל-2.6 פעמים.",
+ "tldr_en": "Yusuke Endoh had Claude Code implement a simplified Git in 13 languages, 20 runs each. Ruby, Python and JavaScript were the fastest, cheapest and most stable, while statically typed languages were 1.4–2.6× slower and more expensive.",
+ "bullets_he": [
+  "מדד: 600 הרצות (15 שפות/וריאנטים × 2 שלבים × 20 ניסיונות), ורק 3 נכשלו (Rust פעמיים, Haskell פעם אחת)",
+  "Ruby: 73.1 שניות בממוצע ו-$0.36 לכל הרצה; Python: 74.6 שניות ו-$0.38; JavaScript: 81.1 שניות ו-$0.39",
+  "Ruby/Steep (type signatures) היה האיטי ביותר: 186.6 שניות ו-$0.84, פי 3.2 מ-Ruby הרגיל",
+  "Python עם mypy --strict היה איטי פי 1.6–1.7 מ-Python הרגיל",
+  "מספר שורות הקוד לא ניבא מהירות: OCaml, Ruby ו-Haskell היו הקומפקטיים ביותר (216–224 שורות), וC הגיע ל-517 שורות"
+ ],
+ "bullets_en": [
+  "Scope: 600 runs (15 languages/variants × 2 phases × 20 trials), only 3 failed (Rust twice, Haskell once)",
+  "Ruby: 73.1 s average and $0.36 per run; Python: 74.6 s and $0.38; JavaScript: 81.1 s and $0.39",
+  "Ruby/Steep (type signatures) was the slowest: 186.6 s and $0.84, 3.2× plain Ruby",
+  "Python with mypy --strict was 1.6–1.7× slower than plain Python",
+  "LOC did not predict speed: OCaml, Ruby and Haskell were the most compact (216–224 lines), while C reached 517"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

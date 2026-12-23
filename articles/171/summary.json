@@ -1,0 +1,33 @@
+{
+ "id": "171",
+ "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+ "source_url": "https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/",
+ "site": "blog.pragmaticengineer.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "12 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "שימוש במודלים פתוחים (open-weight) גדל במהירות וחוסך כסף לחברות, לפי נתוני OpenRouter ו-Vercel. הכותב טוען ש-Anthropic ו-Microsoft דוחפות רגולציה כמו חוק TRACE, שהייתה מחייבת אימות זהות למעלי והורדי מודלים, במטרה לבלום מודלים פתוחים בעיקר מסין.",
+ "tldr_en": "Open-weight models are taking a growing share of AI usage and spend, according to OpenRouter and Vercel data. The author argues that Anthropic and Microsoft are backing regulation such as the TRACE bill, which would require identity checks for model uploads and downloads, to slow capable open models, mostly Chinese, from competing with closed frontier labs.",
+ "bullets_he": [
+  "שיעור המודלים הפתוחים בהוצאות ה-AI בפלטפורמת Vercel עלה ל-31%, לעומת 3% בלבד במאי.",
+  "Uber, Pinterest (הפחתה של 90% בעלויות) ו-AT&T עברו חלקית למודלים פתוחים כדי לצמצם הוצאות.",
+  "מיקרוסופט קראה לחייב ספקי ענן להכיר את הלקוחות שניגשים למודלי AI; חוק TRACE פורסם יום לאחר מכן.",
+  "TRACE מחייב פלטפורמות כמו Hugging Face ו-GitHub לאמת את זהות מי שמעלה או מוריד מודלים, עם קנסות של עד 50,000 דולר, ומכוון למודלים של \"יריבים זרים\" כמו סין.",
+  "מנכ\"ל Anthropic, דריו אמודיי, אמר שהוא \"מעורב מאוד בהטפה למעקות בטיחות חזקים\", כולל חוקים שיאפשרו לחסום שחרור מודלים; הכותב קורא זאת כניסיון למנוע ממודלים פתוחים להתחרות."
+ ],
+ "bullets_en": [
+  "Open models' share of AI spend on Vercel's platform rose to 31%, up from 3% as recently as May.",
+  "Uber, Pinterest (reported 90% reduction) and AT&T partly moved workloads to open models to cut costs.",
+  "Microsoft's CEO called for requiring cloud providers to know the customers accessing AI models; the TRACE bill was published a day later.",
+  "TRACE would require hosting platforms like Hugging Face and GitHub to verify the identities of people uploading or downloading models, with fines up to $50,000, and targets \"foreign adversary models\" from China, Iran and North Korea.",
+  "Anthropic CEO Dario Amodei said he is \"very involved in advocating for strong guardrails\", including bills that would allow blocking model releases; the author reads this as an effort to keep open models from competing."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

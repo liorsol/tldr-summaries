@@ -1,0 +1,33 @@
+{
+ "id": "035",
+ "title": "GitHub - AgnesAI-Labs/agnes-harness: Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
+ "source_url": "https://github.com/AgnesAI-Labs/agnes-harness",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Agnes Harness הוא מסגרת קוד פתוח, בגרסת preview מוקדמת מאוד, שמרכזת את ההתאמות של כל פריסה של סוכני AI בתוך תוספים שניתנים לשימוש חוזר.",
+ "tldr_en": "Agnes Harness is an open-source, pre-alpha agent harness that keeps each customer deployment differences in reusable plugins.",
+ "bullets_he": [
+  "מדובר במסגרת לעבודה מול מערכות לקוח (Forward Deployed Engineering), לא בשירות מאורח: בונים אותה מקוד המקור ומריצים בסביבה משלכם.",
+  "כל התאמה ללקוח נארזת כתוסף: כלים, לולאות סוכן, מתאמי מודלים, פאנלים ב-Web ו-Skills, ושירותים קיימים מחוברים דרך MCP.",
+  "סשנים שמורים ממשיכים עם קוד התוסף שלהם, וקוד חדש נכנס רק לסשנים חדשים. פעולות עם השפעה חיצונית דורשות התאמה לפני שליחה חוזרת.",
+  "הרצת פקודות דורשת אישור כברירת מחדל, וה-Trace מתעד קריאות למודל, כלים ואישורים.",
+  "הפרויקט בשלב pre-alpha ברישיון Apache-2.0, וממשקי ה-API והתוספים עשויים להשתנות."
+ ],
+ "bullets_en": [
+  "This is a framework for Forward Deployed Engineering work, not a hosted service: you build it from source and run it in your own environment.",
+  "Each customer-specific piece ships as a plugin with tools, agent loops, model adapters, Web panels and Skills, and existing services connect through MCP.",
+  "Saved sessions keep their plugin code, and new code only reaches new sessions. Uncertain external effects need reconciliation before another dispatch.",
+  "Running a command asks for approval by default, and the Trace view logs model calls, tools and approvals.",
+  "The project is pre-alpha under Apache-2.0, and its APIs and plugin interfaces may still change."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת התצוגה שגיטהאב מייצרת לריפו",
+ "hero_caption_en": "Preview image GitHub generates for the repository",
+ "status": "not an article: GitHub repository"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "055",
+ "title": "I don't want your goddamn Claude output",
+ "source_url": "https://news.ycombinator.com/item?id=50927814",
+ "site": "news.ycombinator.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "זה דיון ב-Hacker News (1,638 נקודות, 739 תגובות) שבו משתמשים מתלוננים על עמיתים ששולחים טקסטים ארוכים שנכתבו ב-Claude בלי לוודא שהם מבינים אותם, והתגובות עוסקות בהשפעה של זה על תרבות הארגון.",
+ "tldr_en": "A Hacker News thread (1,638 points, 739 comments) where users complain about colleagues flooding conversations with unverified Claude-written walls of text, and debate how this erodes workplace culture.",
+ "bullets_he": [
+  "הפוסט המקורי תוקף אנשים ששולחים פלט של AI בלי להבין אותו, ומבקש שלא יעבירו אליו את עבודת האימות.",
+  "בתגובות מתוארים עובדים שמעדיפים לשאול את ה-AI במקום לדבר עם עמיתים, ומנהלים שממליצים לסכם הודעות בעזרת AI.",
+  "חלק מהדיון עוסק בצ'אט לעומת אימייל: מי שמעדיף צ'אט מדבר על מהירות, ומי שמעדיף אימייל על שמירה וארגון טובים יותר.",
+  "כמה משתתפים מציינים שחברות גדולות מגבילות את שמירת הודעות הצ'אט מסיבות משפטיות, ושחיפוש מבוסס AI נחשב כיום לפתרון לבעיית החיפוש."
+ ],
+ "bullets_en": [
+  "The original post attacks people who send AI-generated output they do not understand, and asks not to be handed the work of verifying it.",
+  "Commenters describe colleagues who ask their AI instead of talking to people, and managers who suggest summarizing messages with AI.",
+  "Part of the debate is chat versus email: fans of chat stress speed, while email fans stress better storage and organization.",
+  "Several users note that large companies limit chat retention for legal reasons, and that AI-based search is now seen as the fix for finding old threads."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: Hacker News discussion page"
+}

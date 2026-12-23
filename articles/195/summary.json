@@ -1,0 +1,34 @@
+{
+ "id": "195",
+ "title": "Announcing TypeScript 7.1",
+ "source_url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+ "site": "devblogs.microsoft.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "17 min",
+ "tags": [
+  "lang",
+  "devtools",
+  "web"
+ ],
+ "tldr_he": "TypeScript 7.1 מאפשר להצהיר בהגדרות מודולים אמביאנטיים על import attributes, כך שכלי פיתוח יודעים אם קובץ CSS נטען כ-text או כ-CSSStyleSheet, ומוסיף תמיכה ב-source phase imports. בנוסף, הגרסה מייצבת את target של es2026 ומספקת API חדש עם לקוחות סינכרוניים ואסינכרוניים.",
+ "tldr_en": "TypeScript 7.1 lets ambient module declarations specify import attributes, so tools can tell whether a CSS import returns a text string or a CSSStyleSheet. It also adds source phase imports and a new compiler API with synchronous and Promise-based clients.",
+ "bullets_he": [
+  "ambient module declarations תומכות כעת ב-import attributes: `declare module \"*\" with { type: \"css\" }` מחזיר CSSStyleSheet, ו-`type: \"text\"` מחזיר string",
+  "הצהרות ה-wildcard הישנות (`*.css`, `*.md`) לא מבחינות ב-attributes ולכן לא עובדות נכון בכל הסביבות, למשל כש-bundler משתמש ב-CSS Modules כברירת מחדל",
+  "Source phase imports (`import source`) מחזירים AbstractModuleSource לפני טעינת התלויות; ב-WebAssembly אפשר להעביר את האובייקט ישירות ל-WebAssembly.instantiate",
+  "`--target es2026` ו-`--lib es2026` הפכו ליציבים, כולל Math.sumPrecise, Iterator.concat, JSON.rawJSON ו-Array.fromAsync",
+  "ה-API החדש מחולק ל-entry points: typescript/sync, typescript/async, typescript/fs, typescript/ast ועוד; אובייקטי API ו-Program הם Disposable ולכן משתמשים בהם עם `using`"
+ ],
+ "bullets_en": [
+  "Ambient module declarations now accept import attributes: `declare module \"*\" with { type: \"css\" }` yields a CSSStyleSheet, and `type: \"text\"` yields a string",
+  "The old wildcard declarations (`*.css`, `*.md`) ignore attributes, so they break in environments where a bundler treats CSS as CSS Modules by default",
+  "Source phase imports (`import source`) return an AbstractModuleSource before the module's imports are loaded; for WebAssembly the result can be passed directly to WebAssembly.instantiate",
+  "`--target es2026` and `--lib es2026` are now stable, including Math.sumPrecise, Iterator.concat, JSON.rawJSON and Array.fromAsync",
+  "The new API is split into entry points such as typescript/sync, typescript/async, typescript/fs and typescript/ast; API and Program objects are Disposable and are used with `using`"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

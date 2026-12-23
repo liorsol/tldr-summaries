@@ -1,0 +1,33 @@
+{
+ "id": "115",
+ "title": "Buoyant Announces Kinference: An Open Source Inference Serving Platform for Kubernetes",
+ "source_url": "https://buoyant.io/newsroom/buoyant-announces-kinference-an-open-source-inference-serving-platform-for-kubernetes",
+ "site": "buoyant.io",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "Buoyant השיקה את Kinference, שכבת בקרה בקוד פתוח שמוסיפה ניתוב, איזון עומסים ומדיניות להסקת מודלי שפה על Kubernetes מעל vLLM.",
+ "tldr_en": "Buoyant released Kinference, an Apache 2.0 open-source inference control plane that adds routing, load balancing and policy on top of vLLM in Kubernetes.",
+ "bullets_he": [
+  "המטרה: לאפשר לארגונים להריץ מודלים פתוחים על GPU משלהם ולצמצם את ההוצאה על טוקנים.",
+  "ניצול GPU: הבחירה בנקודת קצה נעשית לפי נתוני KV cache ותורי בקשות, במקום איזון עומסים רגיל של Kubernetes.",
+  "בנצ'מרק של החברה מדווח על קיצור של 95% בזמן ל-token הראשון (TTFT) החציוני בעומס אחד.",
+  "מדיניות: ניתוב לפי מורכבות הבקשה, שליחה לענן בתנאי רוויה, ושיוך עלויות לפי דייר או צוות.",
+  "הרישיון Apache 2.0, והמערכת אינה תלויה במודל, בספק ענן או בסוג GPU."
+ ],
+ "bullets_en": [
+  "Goal: let organizations run open-weight models on GPUs they control and cut token spend.",
+  "GPU utilization: endpoints are picked using KV cache state and queue depth instead of plain Kubernetes load balancing.",
+  "The vendor's benchmark reports a 95% cut in median time-to-first-token (TTFT) on one workload type.",
+  "Policy: route by request complexity, burst to cloud providers when the GPU pool is saturated, and attribute cost per tenant or team.",
+  "Licensed under Apache 2.0 and agnostic to model, cloud provider and GPU type."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השער של ההכרזה על Kinference",
+ "hero_caption_en": "Cover image for the Kinference announcement",
+ "status": "ok"
+}

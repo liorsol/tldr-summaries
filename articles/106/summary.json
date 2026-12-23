@@ -1,0 +1,33 @@
+{
+ "id": "106",
+ "title": "Who Crippled the Modern Web? A Whodunit Down the Stack",
+ "source_url": "https://petros-papatheodorou.dev/writing/nak/who-crippled-the-modern-web",
+ "site": "petros-papatheodorou.dev",
+ "pub_date": "2026-12-15",
+ "reading_time": "19 min read",
+ "tags": [
+  "web",
+  "devtools"
+ ],
+ "tldr_he": "האינטרנט נעשה כבד ואיטי למרות חומרה מהירה בהרבה, והכותב עובר שכבה אחר שכבה בערימה, מ-React ועד TCP, כדי לברר מי אשם.",
+ "tldr_en": "The modern web feels slower and heavier despite much faster hardware, and the author walks down the stack from React to TCP to find out who is to blame.",
+ "bullets_he": [
+  "דף אינטרנט חציוני עבר 2.5 MB, ובכל ביקור נשלחים בממוצע למעלה מ-600 KB של JavaScript דחוס.",
+  "כמחצית מאתרי המובייל וכ-45% מאתרי הדסקטופ נכשלים במדדי Core Web Vitals של גוגל.",
+  "מסגרות הווב הועברו לשולחנות העבודה ולטלפונים דרך Electron, WebView ו-React Native, כך שכל אפליקציה מביאה מנוע דפדפן או runtime משלה.",
+  "המאמר בוחן את החשודים לפי השכבות: המפתחים, React, HTML/CSS/JS, מנוע הדפדפן, מודל האבטחה והרשת.",
+  "לדעת הכותב, היתרונות של הווב אמיתיים, והשאלה היא מה המחיר שאנחנו משלמים עליהם היום."
+ ],
+ "bullets_en": [
+  "The median web page is past 2.5 MB, and a typical visit ships over 600 KB of compressed JavaScript.",
+  "About half of mobile sites and roughly 45% of desktop sites fail Google's Core Web Vitals.",
+  "Web stacks spread to desktops and phones through Electron, WebViews and React Native, so each app ships its own browser engine or JS runtime.",
+  "The author checks each suspect layer in turn: developers, React, HTML/CSS/JS, the browser engine, the security model and the network.",
+  "The author argues the web's advantages are real, so the open question is what those advantages now cost us."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "208",
+ "title": "Meet Data Residency with Federated Logs",
+ "source_url": "https://newrelic.com/blog/news/federated-logs-data-residency",
+ "site": "newrelic.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "4 min",
+ "tags": [
+  "infra",
+  "data",
+  "security"
+ ],
+ "tldr_he": "New Relic הכריזה על Federated Logs בזמינות כללית: לוגים נשמרים בחשבון הענן ובאזור של הלקוח, ועדיין ניתנים לשאילתה לצד שאר ה-telemetry. התמיכה כרגע ב-AWS בלבד, ו-GCP ו-Azure יגיעו בהמשך.",
+ "tldr_en": "New Relic Federated Logs is now generally available. Logs stay in the customer's own cloud account and region but remain queryable alongside the rest of their telemetry; AWS is supported at launch, with GCP and Azure to follow.",
+ "bullets_he": [
+  "הלוגים מעובדים ב-Pipeline Control Gateway שרץ ב-Kubernetes של הלקוח ונכתבים לאחסון כמו Amazon S3 בפורמט מוכן לשאילתות, ללא indexing.",
+  "מנוע השאילתות מופעל על ידי New Relic באותו אזור ורץ על הנתונים במקום, כך שהלקוח לא צריך לסייז, לתחזק או לתפעל שכבת שאילתות משלו.",
+  "שאילתות ותוצאות עוברות ל-New Relic מחוץ לאזור, מוצפנות בטרנזיט ולא נשמר עליהן עותק ארוך טווח. המאמר מדגיש שזו רזידנסיה של נתונים במנוחה ושאילתות בלבד, לא data sovereignty ולא אישור ציות.",
+  "NRQL, ממשק הלוגים, דשבורדים ו-Scheduled Search עובדים מול Federated Logs, ו-Logs in Context מקשר את ה-partitions לנתוני APM, תשתית ו-OTel.",
+  "כרגע לא נתמכים live tail ו-log patterns על partitions מבוזרים. התמחור מבוסס על bytes שעוברים דרך ה-gateway, עם query allowance כלול."
+ ],
+ "bullets_en": [
+  "Logs are processed by a Pipeline Control Gateway running in the customer's Kubernetes cluster and written to storage such as Amazon S3 in a query-ready format, without indexing.",
+  "The query engine is hosted and operated by New Relic in the same region and reads the data where it rests, so customers don't size, scale or staff a query tier of their own.",
+  "Queries and result sets transit to New Relic outside the region, encrypted in transit, and no long-term copy is kept there. The article stresses this is residency for data at rest and query execution, not data sovereignty or a compliance certification.",
+  "NRQL, the logs UI, dashboards and Scheduled Search work against Federated Logs, and Logs in Context links the partitions to APM, infrastructure and OTel data.",
+  "Live tail and log patterns are not yet supported on federated partitions. Pricing is based on bytes processed by the gateway, with a query allowance included."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

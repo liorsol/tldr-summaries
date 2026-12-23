@@ -1,0 +1,34 @@
+{
+ "id": "252",
+ "title": "Machines I Built in My Sleep",
+ "source_url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+ "site": "oneusefulthing.org",
+ "pub_date": "2026-12-21",
+ "reading_time": "16 min",
+ "tags": [
+  "ai",
+  "business",
+  "devtools"
+ ],
+ "tldr_he": "איתן מוליק מציג פרויקטים שבנה בשבוע האחרון עם Claude Opus 5.6, GPT-6.3 Astra ו-Gemini 4 Carbon: מודל שפה שפועל מגלגלי שיניים ורצועות, סרט בן 49 דקות שנוצר כולו בקוד, ומחקר על 5,327 משימות תעסוקה. לדבריו, היכולות של AI מתקדמות מהר, ומומחיות היא מה שמבדיל בין פרויקט חלקי לפרויקט גמור.",
+ "tldr_en": "Ethan Mollick shows projects he built in the past week with Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Carbon: a language model made of brass gears, a 49-minute film made entirely in code, and a study of 5,327 job tasks. His takeaway: AI ability is climbing fast, and expertise is what separates a partial project from a complete one.",
+ "bullets_he": [
+  "מודל שפה פועל שנבנה מגלגלי שיניים, מיתרים ולוחות עם חריצים; הוא מכיר 24 מילים בלבד, והתשובה מחושבת על ידי תנועת החלקים.",
+  "סרט בן 49 דקות על סיפורו של לאברקראפט, \"קריאת קתולו\", נוצר כולו בקוד מ-87,000 שורות, ללא מחולל תמונות או עורך וידאו.",
+  "למחקר על יזמות הורדו כ-245GB של דוחות חברות בריטניה, וקושרו 8.7 מיליון בעלים ל-11.1 מיליון חברות; התוצאות היו מוכנות לפני שהכותב התעורר.",
+  "במחקר על 5,327 משימות ב-806 מקצועות, 52% מהתוצרים היו מוכנים לשימוש ללא עבודה נוספת, ו-33% נדרשו לכל היותר חצי שעה של תיקון; במשימות הקשות ביותר רק 11%.",
+  "השופטים במחקר היו עותקים של Claude עצמו; שופטים ממודלים של OpenAI, Meta ו-DeepSeek היו מחמירים יותר, עם 42% ו-8% בהתאמה."
+ ],
+ "bullets_en": [
+  "A working language model built from brass gears, pulleys and string tablets; it knows only 24 words, and each answer is computed by the moving parts.",
+  "A 49-minute film of Lovecraft's \"The Call of Cthulhu\" made entirely in code (87,000 lines), with no image generator or movie editor.",
+  "For an entrepreneurship study, about 245GB of UK company accounts were downloaded and 8.7 million owners were linked to 11.1 million companies; results were ready before the author woke up.",
+  "In a study of 5,327 tasks across 806 occupations, 52% of outputs were ready to use with nothing left to do, and 33% needed half an hour or less of fixing; on the hardest tasks only 11% were ready.",
+  "The judges were other Claude copies; judges from OpenAI, Meta and DeepSeek were stricter, at 42% and 8% respectively."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

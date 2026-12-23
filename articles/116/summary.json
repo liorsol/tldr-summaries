@@ -1,0 +1,32 @@
+{
+ "id": "116",
+ "title": "Announcing public preview for Windows Remote Recovery on Azure VMs",
+ "source_url": "https://techcommunity.microsoft.com/blog/azurecompute/announcing-public-preview-for-windows-remote-recovery-on-azure-vms/4576401",
+ "site": "techcommunity.microsoft.com",
+ "pub_date": "2026-11-24",
+ "reading_time": "4 min read",
+ "tags": [
+  "infra"
+ ],
+ "tldr_he": "מיקרוסופט השיקה תצוגה מקדימה ציבורית של Remote Recovery למכונות Windows וירטואליות ב-Azure, שמאפשרת לשחזר מכונה שלא עולה דרך סביבת השחזור של WinRE גם בלי לחבר את דיסק מערכת ההפעלה למכונת תיקון.",
+ "tldr_en": "Microsoft has launched a public preview of Windows Remote Recovery for Azure VMs, which lets you repair a Windows VM that fails to boot through WinRE, without moving its OS disk to a repair VM when a fix is available.",
+ "bullets_he": [
+  "התכונה מבוססת על Quick Machine Recovery ועל Azure Windows Recovery Agent שרץ ב-WinRE במכונה עצמה.",
+  "יש להפעיל אותה מראש, כשהמכונה תקינה, כי ההפעלה עצמה לא גורמת לאתחול מחדש.",
+  "ההחלמה תלויה בסוג התקלה ובקיומו של תיקון מתאים; זה לא מבטיח תיקון אוטומטי לכל תקלה.",
+  "ניתן גם לפרסם חבילות תיקון משלך דרך Azure Compute Gallery, למשל לתיקון BCD פגום.",
+  "התצוגה המקדימה זמינה ל-Windows 11 ול-Windows Server 2025 בכל אזורי הענן הציבורי של Azure, ומומלץ לבדוק על מכונות ניסיון בלבד."
+ ],
+ "bullets_en": [
+  "The feature builds on Quick Machine Recovery and the Azure Windows Recovery Agent running inside WinRE on the VM.",
+  "It must be enabled ahead of time while the VM is healthy; enabling it does not reboot the VM or run a repair.",
+  "Recovery is best effort and depends on the failure type and whether a matching remediation exists.",
+  "Customers can publish their own versioned remediation packages via Azure Compute Gallery, for example to fix BCD corruption.",
+  "The preview supports Windows 11 and Windows Server 2025 in all Azure commercial regions; Microsoft recommends testing on disposable, non-production VMs."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

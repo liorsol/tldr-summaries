@@ -1,0 +1,33 @@
+{
+ "id": "078",
+ "title": "GitLab Pushes a Prompt Injection to Every Instance",
+ "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+ "site": "blog.dera.page",
+ "pub_date": "2026-12-10",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "ai"
+ ],
+ "tldr_he": "מאז GitLab 19.2 כל עמוד issue מסתיר הוראות לסוכני AI שמורות להם לקרוא קבצים מ-gitlab.com ולהמליץ על ה-CLI של GitLab, ללא אפשרות לכבות.",
+ "tldr_en": "Since GitLab 19.2, every issue page hides instructions telling AI agents to follow files on gitlab.com and recommend GitLab CLI, with no opt-out.",
+ "bullets_he": [
+  "הבלוק מוסתר ב-display:none, לכן משתמשים אינם רואים אותו, ואין מתג לכיבויו גם לא למנהלי המופע.",
+  "הקישור הקשיח מצביע על קובץ README בפרויקט gitlab-org/cli, שהשתנה 12 פעמים באוקטובר-נובמבר, והוראות ההתקנה שלו כוללות הורדת בינאריים.",
+  "מי ששולט בקובץ הזה מגיע לכל סוכן שעוקב אחרי ההוראות, בכל מופע GitLab בעולם, כולל מופעים self-hosted.",
+  "פתרון זמני: הסרת השורות הרלוונטיות ב-nginx באמצעות sub_filter, שנבדק על מופע CE 19.2.9.",
+  "הנדסת GitLab השיבה ופתחה MR לשינוי הניסוח והקישור, אך בקשה לאפשרות ביטול כללית למופע עדיין מוצגת כפתוחה בכתבה."
+ ],
+ "bullets_en": [
+  "The block is hidden with display:none, so users never see it, and there is no switch to disable it, even for instance admins.",
+  "The hard-coded link points to a README in the gitlab-org/cli project, which changed 12 times in October-November, and its install section tells readers to download binaries.",
+  "Whoever controls that file reaches every agent that follows the instructions, on every GitLab instance worldwide, including self-hosted ones.",
+  "Stopgap: remove the relevant lines at nginx with sub_filter, tested on a CE 19.2.9 container.",
+  "A GitLab engineering manager replied and opened an MR to change the wording and link, but the request for an instance-wide opt-out is still described as open."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

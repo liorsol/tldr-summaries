@@ -1,0 +1,33 @@
+{
+ "id": "074",
+ "title": "Rust needs to decentralize",
+ "source_url": "https://jyn.dev/rust-needs-to-decentralize",
+ "site": "jyn.dev",
+ "pub_date": "2026-12-12",
+ "reading_time": "",
+ "tags": [
+  "lang",
+  "ai"
+ ],
+ "tldr_he": "הכותב טוען ש-Rust מרוכזת ומואטת מדי בקבלת החלטות, ושהדרך קדימה היא לעודד forks ולפרק את הטולצ'יין לספריות כדי שניסויים יוכלו לקרות בלי להמתין לתהליך ה-RFC.",
+ "tldr_en": "The author argues that Rust's centralized, slow decision-making needs to change, and that encouraging forks and splitting the toolchain into libraries would let people experiment without waiting for the RFC process.",
+ "bullets_he": [
+  "הפרויקט מרוכז מאוד: הרבה החלטות עוברות דרך חמישה אנשים ב-T-lang, וניסוי קטן דורש אישור סקירה.",
+  "לפי מחקר של הכותב, Rust איטית מכל שפה שנמדדה בהחלטה על RFC, וכמעט מחצית מה-RFC של שפה שנפתחו ב-2023 ממתינים מעל 3 שנים.",
+  "כבר נכתבו לפחות 5 קומפיילרים של Rust בעזרת LLM, אך רובם אבות-טיפוס או צעצועים ולא מחליפים ממשיים.",
+  "הכותב מציע לעודד forks של הטולצ'יין (לא של השפה) ולהפוך את הקומפיילר לספריות, כדי לנסות רעיונות כמו hot-reload בלי לשבור תאימות.",
+  "הטיעון המרכזי: כשהמשתמשים לא מקבלים את מה שהם צריכים, חברות יפתחו חלופות, ולכן עדיף להסיט את האנרגיה הזו לתוך הפרויקט."
+ ],
+ "bullets_en": [
+  "The project is highly centralized: many decisions go through five people on T-lang, and even a small experiment needs review approval.",
+  "By the author's measurements, Rust is slower than every other language he measured at deciding RFCs, and nearly half of language RFCs opened in 2023 have waited over 3 years.",
+  "At least five Rust compilers have been vibe-coded with LLMs so far, but most are toys or proofs of concept rather than real replacements.",
+  "The author proposes encouraging forks of the toolchain (not of the language) and turning the compiler into libraries, so ideas like hot-reload can be tried without breaking compatibility.",
+  "Core argument: if users' needs stay unmet, companies will build alternatives, so it is better to channel that energy into the project."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.svg",
+ "hero_caption_he": "גרף עמודות מהכתבה: 75% מ-RFC של T-lang ממתינים להחלטה אחרי שנה.",
+ "hero_caption_en": "Bar chart from the article: 75% of T-lang RFCs were still waiting for a decision after one year.",
+ "status": "ok"
+}

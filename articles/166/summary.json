@@ -1,0 +1,33 @@
+{
+ "id": "166",
+ "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+ "source_url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+ "site": "cnbc.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "5 min",
+ "tags": [
+  "business",
+  "science"
+ ],
+ "tldr_he": "מרק ומודרנה דיווחו על תוצאות מעודדות בניסוי שלב בינוני של חיסון הסרטן המותאם אישית שלהן בשילוב Keytruda, בחולים עם סרטן שלפוחית השתן האגרסיבי. הניתוח המוקדם הראה סימנים לעיכוב חזרת המחלה, והניסוי ימשיך עד לקבלת נתוני יעילות סופיים.",
+ "tldr_en": "Merck and Moderna reported encouraging early signs from a mid-stage trial of their personalized cancer vaccine combined with Keytruda in patients with aggressive bladder cancer. The interim look suggested the combo may delay recurrence, and the trial will continue until there is enough data for a final efficacy readout.",
+ "bullets_he": [
+  "החיסון מבוסס mRNA ומותאם למוטציות הספציפיות בגידול של כל מטופל, והוא משולב עם האימונותרפיה Keytruda.",
+  "הניתוח המוקדם לא כלל מבחן סטטיסטי פורמלי, ולכן הניסוי ימשיך כמתוכנן.",
+  "מדובר בגידול שאינו מלנומה שבו יש לחברות נתונים רנדומליים, לפי דברי מנהלת האונקולוגיה של מרק.",
+  "מדי שנה מאובחנים יותר מ-635,000 חולים בסרטן שלפוחית השתן בעולם; כמחצית מהחולים שעוברים ניתוח מוצלח חוזרים למחלה תוך חמש שנים.",
+  "מניית מודרנה זינקה כ-25% במסחר לפני הפתיחה, ומניית מרק עלתה כ-4%."
+ ],
+ "bullets_en": [
+  "The vaccine is mRNA-based and targets each patient's tumor-specific mutations, combined with the immunotherapy Keytruda.",
+  "The interim look did not include a formal statistical test, so the trial continues as planned.",
+  "This is the first non-melanoma tumor where the companies have randomized data, according to Merck's oncology head.",
+  "More than 635,000 people are diagnosed with bladder cancer globally each year; about half of patients who undergo surgery see their disease return within five years.",
+  "Moderna shares jumped roughly 25% in premarket trading, while Merck's rose about 4%."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

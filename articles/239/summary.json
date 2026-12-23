@@ -1,0 +1,32 @@
+{
+ "id": "239",
+ "title": "knolo-core: an open framework for AI agents to share knowledge",
+ "source_url": "https://github.com/HiveForensics-AI/knolo-core",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools",
+  "data"
+ ],
+ "tldr_he": "Knolo היא מסגרת פתוחה שמאפשרת לסוכני AI לארוז ידע לקובץ Knowledge Image נייד ומאומת, לנעוץ אותו לפי digest ולהרכיב אותו מקומית דרך MCP. הכלי פועל מקומית ובאופן דטרמיניסטי, בלי מסד נתונים וקטורי, ואינו קורא למודל ואינו מריץ את הסוכן בעצמו.",
+ "tldr_en": "Knolo is an open framework that lets AI agents pack knowledge into a portable, verifiable Knowledge Image, pin it by digest and mount it locally over MCP. It is local-first and deterministic with no vector DB, and it neither calls a model nor runs the agent.",
+ "bullets_he": [
+  "הסוכן השני בודק את ה-Knowledge Image שהורכב מול ה-digest שנעוץ לו, כך שהקובץ הוא נכס שניתן לבדיקה ולהעברה.",
+  "כל שאילתה מחזירה מזהה receipt ו-state root. לפי הריפו, ה-receipt הוא בדיקת שלמות בלבד ולא הוכחה שהטענה נכונה.",
+  "גרסה 6.2.0 מוסיפה KAR, שליפה דטרמיניסטית של קבוצת הראיות המינימלית, ו-Knolo Cortex, שליפת ראיות מוגבלת עם trace שניתן לאימות.",
+  "חבילת @knolo/core בגרסה 6.2.7 מפורסמת ב-npm, והפרויקט מופץ ברישיון Apache-2.0 עם כ-1.4k כוכבים ו-383 forks."
+ ],
+ "bullets_en": [
+  "The second agent checks the mounted Knowledge Image against the digest it pinned, so the file is an asset that can be inspected and migrated.",
+  "Each query returns a receipt id and a state root. Per the repo, the receipt is an integrity check only, not proof that a claim is true.",
+  "Version 6.2.0 adds KAR, deterministic retrieval of the minimum evidence set, and Knolo Cortex, bounded evidence retrieval with a verifiable trace.",
+  "The @knolo/core package is at 6.2.7 on npm. The project is Apache-2.0 licensed, with about 1.4k stars and 383 forks at the time of fetching."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: GitHub repo"
+}

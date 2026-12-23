@@ -1,0 +1,34 @@
+{
+ "id": "246",
+ "title": "PDD Kit (GitHub repo)",
+ "source_url": "https://github.com/githubnext/pdd-kit",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools",
+  "security"
+ ],
+ "tldr_he": "PDD Kit הוא כלי קוד פתוח שנותן לסוכני קוד (coding agents) מיומנויות וכלים לאימות פורמלי: הסוכן עוזר לתאר מה הקוד צריך לעשות, להפוך את התיאור לכללים לוגיים, לכתוב הוכחות ולהריץ verifier. הבדיקות נכנסות גם ל-CI כדי שהקוד ימשיך לעמוד בכללים לאורך שינויים.",
+ "tldr_en": "PDD Kit is an open-source toolkit that gives coding agents skills and tools for formal verification: the agent helps turn a description of what the code should do into logical rules, writes proofs that the code satisfies them, and runs a verifier. The proof checks are also added to CI so the code keeps following the rules as it changes.",
+ "bullets_he": [
+  "המטרה: להוכיח מתמטית שהקוד נכון לכל הקלטים, ולא רק לדוגמאות שנבדקו בטסטים",
+  "הדגמה: עמלת משלוח חינם מעל 50$ נבדקת לכל סכום הזמנה אפשרי, כולל מקרי קצה כמו קופון",
+  "האדם אחראי רק על ה-spec: הסוכן שואל שאלות בשפה פשוטה ומציע כללים, והמשתמש מאשר את הכוונה",
+  "הכלי מסמן את ה-trusted code base (פונקציות חיצוניות ללא הוכחה) ומריץ עליהן טסטים מול ה-spec",
+  "המודולריות מאפשרת להוסיף שפות ו-proof tools חדשים, וקוד אחד יכול לערב שפות (למשל TypeScript ו-Rust)"
+ ],
+ "bullets_en": [
+  "Goal: prove mathematically that code is correct for every input, not just the examples tests cover",
+  "Example: free shipping at $50+ is proven for every order total, including edge cases such as a $10 coupon",
+  "The human's only job is the spec: the agent asks plain-language questions and proposes rules, and the user confirms the intent",
+  "The tool lists the trusted code base (external functions without proofs) and runs tests against suggested specs for them",
+  "Modular design: new languages and proof tools can be plugged in, and one codebase can mix languages (e.g. TypeScript frontend, Rust backend)"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

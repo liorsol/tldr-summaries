@@ -1,0 +1,33 @@
+{
+ "id": "070",
+ "title": "How a tiny HTTP response preview ended up buffering a 64 MB download",
+ "source_url": "https://octri.dev/blog/how-a-response-preview-buffered-an-entire-download",
+ "site": "octri.dev",
+ "pub_date": "2026-12-03",
+ "reading_time": "11 min read",
+ "tags": [
+  "web",
+  "lang"
+ ],
+ "tldr_he": "הקלונינג של Response.clone() ב-fetch של Node שומר בזיכרון את כל ההורדה כשהעותק לא נקרא, ומעבר דרך TransformStream שמעתיק רק 4KB ראשונים פותר את הבעיה.",
+ "tldr_en": "Response.clone() in Node's fetch keeps the whole download in memory when the clone is left unread, and capturing a 4 KB preview inline with a TransformStream avoids that.",
+ "bullets_he": [
+  "Response.clone() מפצל את הזרם בעזרת tee, והענף שלא נקרא צובר בתור את כל החתיכות שהגיעו אליו.",
+  "בבדיקה על קובץ של 64MB זיכרון ה-ArrayBuffer עלה כמעט בדיוק בגודל הקובץ (64.07MB), בעוד שה-heap של JavaScript כמעט לא השתנה.",
+  "קריאה מוקדמת של 4KB מהעותק וביטול הזרם הורידו את הזיכרון ל-0.26MB.",
+  "הפתרון הסופי: TransformStream שמעתיק את 4KB הראשונים לתוך מאגר קבוע ומעביר את כל החתיכות הלאה, עם לחץ חזרה (backpressure) תקין ובלי שכפול של הזרם.",
+  "תצוגה מקדימה עלולה לכלול מידע רגיש, לכן יש להפריד בין בדיקה מקומית לבין שליחה לשרת."
+ ],
+ "bullets_en": [
+  "Response.clone() splits the stream with tee, and the unread branch queues every chunk it has not yet been asked for.",
+  "With a 64 MB file, ArrayBuffer memory grew by almost exactly the file size (64.07 MB), while the JavaScript heap barely changed.",
+  "Reading 4 KB off the clone early and cancelling it cut the retained memory to 0.26 MB.",
+  "The final approach is a TransformStream that copies the first 4 KB into a fixed buffer and forwards every chunk, keeping backpressure intact without duplicating the stream.",
+  "A preview can contain sensitive data, so keep local inspection separate from any decision to send data to a server."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של הכתבה",
+ "hero_caption_en": "Article cover image",
+ "status": "ok"
+}

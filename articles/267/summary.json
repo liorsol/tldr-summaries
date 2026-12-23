@@ -1,0 +1,29 @@
+{
+ "id": "267",
+ "title": "OpenAI reverses summer safety shake-up after researcher clashes",
+ "source_url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a",
+ "site": "wsj.com",
+ "pub_date": "",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "מארק צ'ן, Chief Research Officer של OpenAI, יחזור לפקח ישירות על צוותי הבטיחות של החברה. בכך OpenAI מבטלת החלטה שהתקבלה מוקדם יותר בקיץ, לאחר מחלוקות עם חוקר.",
+ "tldr_en": "Mark Chen, OpenAI's chief research officer, will resume direct oversight of the company's safety teams. This reverses a decision made earlier in the summer, after clashes with a researcher.",
+ "bullets_he": [
+  "מארק צ'ן יחזור לפקח ישירות על צוותי הבטיחות של OpenAI",
+  "ההחלטה מבטלת שינוי ארגוני שבוצע בקיץ האחרון",
+  "השינוי הגיע בעקבות מחלוקות עם חוקר בחברה"
+ ],
+ "bullets_en": [
+  "Mark Chen will resume direct oversight of OpenAI's safety teams",
+  "The decision reverses an organizational change made in the summer",
+  "The reversal follows clashes with a researcher"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: HTTP 401 (access denied/paywall); summary from newsletter blurb only"
+}

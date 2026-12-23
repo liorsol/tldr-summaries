@@ -1,0 +1,34 @@
+{
+ "id": "164",
+ "title": "Nvidia proposes new revenue-sharing terms to cloud providers",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+ "site": "bloomberg.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "infra",
+  "business"
+ ],
+ "tldr_he": "אנבידיה מציעה לספקי ענן מודל הכנסות חדש לשבבי Vera Rubin 200: התחייבות של כמה שנים, ושיתוף בהכנסה לפי המחיר שהספקים גובים מהלקוחות שלהם. לפי ההצעה, אנבידיה תיקח בערך את 5 הדולרים הראשונים לשעה, וההסדר חל כרגע רק על משלוחים שאינם לארצות הברית.",
+ "tldr_en": "Nvidia is asking cloud providers for multi-year commitments to its Vera Rubin 200 chips under a new model that splits revenue by the price providers charge customers. It has proposed taking roughly the first $5 per hour, and the arrangement currently covers only non-US shipments.",
+ "bullets_he": [
+  "אנבידיה מבקשת מספקי ענן התחייבויות של מספר שנים לשימוש בשבבי Vera Rubin 200",
+  "ההכנסה מתחלקת לפי מחיר השימוש שהספק גובה מהלקוח",
+  "ההצעה: אנבידיה לוקחת בערך את 5 הדולרים הראשונים לשעה",
+  "ההסדר חל כרגע רק על משלוחי Vera Rubin שאינם לארצות הברית",
+  "אנבידיה שוקלת להשתמש באותו מודל בחלק מהפריסות בארצות הברית"
+ ],
+ "bullets_en": [
+  "Nvidia is seeking multi-year commitments from cloud providers to use Vera Rubin 200 chips",
+  "Revenue is split according to the price the provider charges the customer",
+  "Proposal: Nvidia takes roughly the first $5 per hour",
+  "The arrangement currently applies only to non-US shipments of Vera Rubin chips",
+  "Nvidia is considering the same approach for some US deployments"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: bot challenge (HTTP 403, 'Are you a robot?'); summary written from the newsletter blurb only"
+}

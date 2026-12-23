@@ -1,0 +1,33 @@
+{
+ "id": "184",
+ "title": "Introducing Muse Realtime Voice",
+ "source_url": "https://research.meta.ai/blog/muse-realtime-voice",
+ "site": "research.meta.ai",
+ "pub_date": "2026-12-17",
+ "reading_time": "2 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Meta השיקה את Muse Realtime Voice, מודל דיבור-לדיבור לבניית סוכני קול. המודל מעביר משימות כבדות ברקע למודל הטקסט של Muse או לסוכן של המפתח, כך שהשיחה נמשכת בלי לעצור, והוא זמין כעת למפתחים דרך Meta Model API.",
+ "tldr_en": "Meta released Muse Realtime Voice, a speech-to-speech model for building voice agents. It hands heavier work to a Muse text model or the developer's own agent in the background so the conversation keeps going, and it is available now to developers through the Meta Model API.",
+ "bullets_he": [
+  "הציון ב-Artificial Analysis Speech-to-Speech Index הוא 87, בעלות של 1.41 דולר לשעת אודיו קלט ($1.20 על הקול ו-$0.21 על טוקנים של Ember 1.0), עם ה-backend Muse Ember 1.0 Max",
+  "האצלה אסינכרונית: למשימות הדורשות חשיבה מעמיקה או פעולות של סוכן, המודל שולח האצלה ל-backend טקסטואלי, והתוצאות נכנסות לשיחה בתגובה הבאה בלי לדבר מעל המשתמש",
+  "למפתחים שליטה באישיות, בסגנון הדיבור, ב-200+ קולות מוכנים, בבחירה אילו שאילתות נענות ישירות ואילו מואצלות, ובזמן התגובה אחרי שהמשתמש מפסיק לדבר",
+  "המודל אומן על יותר מ-70 שפות, מתוכן 11 אומתו לעומק; Meta ממליצה לבנות בשלב הראשון רק על השפות המאומתות",
+  "המודל כבר מפעיל מיליוני שיחות במוצרים של Meta, וזמין גם דרך שותפים חיצוניים"
+ ],
+ "bullets_en": [
+  "Scores 87 on the Artificial Analysis Speech-to-Speech Index at $1.41 per hour of input audio ($1.20 for voice plus $0.21 for Ember 1.0 tokens), using the Muse Ember 1.0 Max backend",
+  "Asynchronous delegation: for deeper reasoning or agentic tasks the model delegates to a text backend, and results join the conversation in the next response without talking over the user",
+  "Developers control personality, speaking style, 200+ preset voices, which queries are answered directly vs. delegated, and response latency after the user stops speaking",
+  "Trained on 70+ languages, of which 11 are extensively verified; Meta recommends building on the verified set in the initial release",
+  "Already powers millions of conversations in Meta's own products and is also available through partners"
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

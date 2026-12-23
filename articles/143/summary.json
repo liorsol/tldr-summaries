@@ -1,0 +1,33 @@
+{
+ "id": "143",
+ "title": "Dynamic Weird Machine Programming",
+ "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+ "site": "openai.com",
+ "pub_date": "2026-12-10",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "ai"
+ ],
+ "tldr_he": "OpenAI מראים שמודל חשיבה שמנתח את הזיכרון של שרת חי יכול להפוך פגיעות NGINX קשות לניצול אמין, מה שמחייב את המגינים לבחון מחדש את דירוג הסיכון שלהן.",
+ "tldr_en": "OpenAI shows that a reasoning model that reads a live server's heap at runtime can make a hard-to-exploit NGINX HTTP/2 bug reliably exploitable, so defenders should reassess how urgently such flaws need fixing.",
+ "bullets_he": [
+  "הטכניקה, dynamic weird machine programming, מאפשרת למודל להתאים את ה-payload בזמן ריצה לפי תוכן ה-heap שנחשף",
+  "בבדיקות על פגיעות NGINX HTTP/2 מודל GPT-6 Cyber השיג הרצת קוד בכל ניסיון, לעומת exploit קבוע שנכשל באופן עקבי",
+  "ההצלחה לא תלויה בידיעת מערכת ההפעלה מראש, והמודל מזהה תמיכה ב-AVX-512 בזמן ריצה",
+  "הפגיעה זוהתה כ-CVE-2026-123007, ו-F5 שחררה תיקונים בגרסאות 1.31.9 ו-1.30.7",
+  "המסקנה למגינים: לשלב בדיקות בעזרת AI בתעדוף פגיעויות ולעדכן ציוני CVSS כשהראיות מצביעות על ניצול קל יותר"
+ ],
+ "bullets_en": [
+  "The technique, dynamic weird machine programming, lets a model adjust its payload at runtime based on the heap contents it discloses",
+  "Against an NGINX HTTP/2 bug, GPT-6 Cyber reached code execution in every trial, where a conventional fixed exploit consistently failed",
+  "The model did not need to know the OS in advance and detects AVX-512 support at runtime",
+  "The issue is tracked as CVE-2026-123007; F5 fixed it in NGINX Open Source 1.31.9 and 1.30.7",
+  "For defenders: add AI-assisted testing to vulnerability triage and revise CVSS scores where evidence shows higher exploitability"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

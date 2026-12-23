@@ -1,0 +1,33 @@
+{
+ "id": "199",
+ "title": "Goodbye Electron: Native Desktop and Web on Rune",
+ "source_url": "https://opencode.ai/changelog/v2.6.0",
+ "site": "opencode.ai",
+ "pub_date": "2026-12-17",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "web"
+ ],
+ "tldr_he": "OpenCode עברה מ-Electron ל-Rune, מסגרת שנכתבה ב-Rust, כך שהאפליקציה נפתחת בלי Chromium ומריצה את אותו ממשק גם בדפדפן. התוצאה: עד פי 100 מהירות, צריכת זיכרון נמוכה יותר ומתקין קטן ב-40% לכל היותר.",
+ "tldr_en": "OpenCode moved from Electron to Rune, a Rust-based runtime, so the app launches without Chromium and runs the same interface in a browser. The release claims up to 100x speedups, as little as 40 MB CPU / 90 MB GPU in Windows Task Manager, and installers up to 40% smaller.",
+ "bullets_he": [
+  "האפליקציה נפתחת בלי Chromium. הגרסה מציינת צריכה מינימלית של 40 MB CPU ו-90 MB GPU ב-Windows Task Manager.",
+  "דפדפן מובנה מוריד מנוע של כ-134–186 MB ברקע, וניתן לכבות אותו כדי לדלג על ההורדה.",
+  "הגרסה החדשה דורשת macOS 13.0 ומעלה, Windows 10 1803 ומעלה, או Linux עם glibc 2.31 ומעלה.",
+  "ממשק הווב המוטמע דורש WebAssembly JSPI: Chrome או Edge מגרסה 137, Firefox 153, Safari 27 ו-iOS/iPadOS 27.",
+  "בשינוי שובר: קישורי web נפתחים בדפדפן ברירת המחדל של מערכת ההפעלה, וה-sidebar וה-Inbox הישנים הוסרו לטובת טאבים עליונים כברירת מחדל."
+ ],
+ "bullets_en": [
+  "The app launches without Chromium. The release lists a minimum of 40 MB CPU and 90 MB GPU in Windows Task Manager.",
+  "The built-in browser downloads a ~134–186 MB engine in the background; you can disable it to skip the download.",
+  "The new version requires macOS 13.0+, Windows 10 1803+, or Linux with glibc 2.31+.",
+  "The embedded Web UI requires WebAssembly JSPI: Chrome or Edge 137+, Firefox 153+, Safari 27+, or iOS/iPadOS 27+.",
+  "Breaking change: web links open in the default OS browser, and the legacy sidebar and Inbox are removed in favor of top tabs by default."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

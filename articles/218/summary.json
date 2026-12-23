@@ -1,0 +1,33 @@
+{
+ "id": "218",
+ "title": "GPT-Ada Helps Physicists Make Progress on Decades-Old Problems",
+ "source_url": "https://openai.com/index/gpt-ada-physics/",
+ "site": "openai.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "GPT-Ada, המודל הראשון בתוכנית הגישה המוקדמת של OpenAI, סייע לשני מאמרי preprint בפיזיקה. מאמר אחד מציג את המודל הפשוט ביותר עד כה של יקום מואץ ב-M-theory, והשני מקרב סימולציה של מודל הסטנדרט על רשת מרחבית בזמן רציף.",
+ "tldr_en": "GPT-Ada, the first model in OpenAI's early-access program, helped two physics preprints. One presents the simplest model yet of an accelerating universe in M-theory; the other moves closer to simulating the full Standard Model on a spatial lattice with continuous time.",
+ "bullets_he": [
+  "מודל פשוט יותר של התפשטות יקומית יציבה ומואצת ב-M-theory, שנבנה על ידי G. Bruno De Luca, Eva Silverstein ו-Gonzalo Torroba",
+  "כוח Casimir, הנובע מתנודות קוונטיות בחלל הריק, משמש לשמירה על שיווי המשקל שמונע מהממדים הנוספים להתרחב",
+  "העיקול המרחבי העדין של המודל מאפשר חישובים מדויקים יחסית של התנהגותו",
+  "במאמר השני, עם הפיזיקאי Nathaniel Craig, GPT-Ada הוכיח שאפשר למנוע הופעה של חלקיקי שותף לא רצויים ברשת באנרגיות נמוכות",
+  "הבנייה על רשת מרחבית עם זמן רציף היא הוכחת היתכנות לסימולציה של הדינמיקה המלאה של מודל הסטנדרט, על מחשבים קלאסיים וקוונטיים"
+ ],
+ "bullets_en": [
+  "A simpler model of stable, accelerating expansion in M-theory, built by G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba",
+  "The Casimir force, arising from quantum fluctuations in empty space, helps keep the extra dimensions from growing while the three familiar ones expand",
+  "The model's gentle spacetime curvature allows relatively precise calculations of its behavior",
+  "In the second paper, with physicist Nathaniel Craig, GPT-Ada produced a proof that unwanted partner particles can be kept out of low-energy lattice calculations",
+  "The construction on a spatial lattice with continuous time is a proof of principle for simulating the full real-time dynamics of the Standard Model on classical and quantum computers"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

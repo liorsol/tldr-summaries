@@ -1,0 +1,33 @@
+{
+ "id": "283",
+ "title": "What code looks like when you're blind",
+ "source_url": "https://quin.fyi/posts/what-code-looks-like.html",
+ "site": "quin.fyi",
+ "pub_date": "2026-12-18",
+ "reading_time": "7 min",
+ "tags": [
+  "devtools",
+  "other"
+ ],
+ "tldr_he": "מתכנת מערכות שהוא עיוור לחלוטין מסביר איך הוא קורא ומדמיין קוד: NVDA במהירות של כ-910 מילים בדקה, סוגריים מסולסלים שנקראים בקול, והזחה שמועברת בגובה הצליל. בראש שלו הקוד נמצא בברייל, בשילוב של כמה קודי ברייל.",
+ "tldr_en": "A completely blind systems programmer explains how he reads code: NVDA at about 910 words per minute, braces read aloud, and indentation conveyed as pitch. In his head he sees code in braille, mixing several braille codes.",
+ "bullets_he": [
+  "הוא קורא קוד עם NVDA במהירות של כ-910 מילים בדקה, בגובה צליל 55, ומגדיר שסוגריים מסולסלים יוקראו בקול.",
+  "ההזחה מושמעת כטון שגובהו עולה עם כל רמת הזחה, כך שהקינון נשמע בזמן הניווט בין השורות.",
+  "בראש שלו הקוד נמצא בברייל בעל שש נקודות: EBAE לטקסט, Nemeth לאופרטורים ולמספרים, ו-UEB לסוגריים מרובעים ומסולסלים.",
+  "לחיפוש הוא משתמש ב-ripgrep (rg -n) ובקפיצה למספר שורה ב-Notepad2 (Ctrl+G), ולא משתמש ב-autocomplete.",
+  "קריאת הסוגריים חשפה לו שמצביע שנשמר בלשונית ישרוד את שחרור המסמך בסוף open_document; הוא שלח את הקוד בכל זאת."
+ ],
+ "bullets_en": [
+  "He reads code with NVDA at about 910 words per minute and pitch 55, with braces set to be read aloud.",
+  "Indentation plays as a tone whose pitch rises with each indent level, so nesting is audible while he moves between lines.",
+  "In his head code is in six-dot braille, mixing EBAE for text, Nemeth for operators and numbers, and UEB for square and curly brackets.",
+  "For search he uses ripgrep (rg -n) and jumps to a line number in Notepad2 (Ctrl+G); he doesn't use autocomplete.",
+  "Hearing the braces read out showed him that a pointer saved in a tab would outlive the document freed at the end of open_document; he shipped it anyway."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

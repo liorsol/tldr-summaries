@@ -1,0 +1,34 @@
+{
+ "id": "058",
+ "title": "Meet the new Gemini agent, built to stay steps ahead",
+ "source_url": "https://wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241",
+ "site": "blog.google",
+ "pub_date": "",
+ "reading_time": "4 min",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "גוגל חושפת סוכן Gemini אישי מחודש בלשונית Agent באפליקציה: הוא מסכם בוקר, עובד מול Gmail, Calendar ו-Drive, יכול להתקשר לעסקים ולבצע רכישות. השירות חינמי ומתחיל בארה\"ב, קנדה, אוסטרליה ודרום קוריאה.",
+ "tldr_en": "Google unveils a redesigned personal Gemini agent in a new Agent tab: it gives a morning rundown, works across Gmail, Calendar and Drive, can call businesses and check out with Google Pay. It is free, starting in the US, Canada, Australia and South Korea.",
+ "bullets_he": [
+  "תדריך בוקר עם עדיפויות, התנגשויות ביומן ועדכוני דואר ויומן.",
+  "עבודה מול Gmail, Calendar, Drive, Docs, Sheets והרשת: טיוטות תשובה, מעקב מחירים ועסקאות.",
+  "שיחות לעסקים (ארה\"ב, קנדה, אוסטרליה, ניו זילנד) ותשלום ב-Google Pay (ארה\"ב בלבד).",
+  "פעולות חשובות כמו שליחת הודעה או רכישה דורשות אישור בקול או בנגיעה; עבודת רקע ב-VM מבודדות.",
+  "יכולות Gemini Live חדשות ביותר מ-70 שפות, ללא בריטניה ו-EEA בשלב זה."
+ ],
+ "bullets_en": [
+  "Morning rundown of priorities, schedule clashes, and inbox and calendar updates.",
+  "Works across Gmail, Calendar, Drive, Docs, Sheets and the web: drafts replies, tracks prices and deals.",
+  "Calls businesses (US, Canada, Australia, New Zealand) and checks out with Google Pay (US only).",
+  "Sending messages or buying needs voice or one-tap approval; background work runs in isolated VMs.",
+  "New agentic Gemini Live in 70+ languages, excluding the UK and EEA for now."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok (alt source: Google blog)",
+ "alt_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+ "original_url": "https://wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241"
+}

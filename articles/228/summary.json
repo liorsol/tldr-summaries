@@ -1,0 +1,33 @@
+{
+ "id": "228",
+ "title": "Working on Servo and improving the web platform for everyone",
+ "source_url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+ "site": "blogs.igalia.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "5 min",
+ "tags": [
+  "web",
+  "devtools"
+ ],
+ "tldr_he": "Igalia גילתה ש-Servo ביצע layout וגלילה מלאים בכל קריאה ל-focus() על אלמנט שכבר בפוקוס, בזמן שדפדפנים אחרים מדלגים על זה. Servo פעל לפי מפרט ה-HTML, ולכן Igalia תיקנה גם את Servo וגם את המפרט, מה שקיצר זמן של חבילת benchmark אחת ב-54%.",
+ "tldr_en": "Igalia found Servo spent most of its Speedometer time redoing layout and scrolling when a page called focus() on an already-focused element. Servo was following the old HTML spec; they changed Servo and the spec to match other browsers, cutting one suite's time by 54%.",
+ "bullets_he": [
+  "בחבילת TodoMVC-jQuery של Speedometer היו כ-300 קריאות focus() לאלמנט שכבר בפוקוס בכל איטרציה.",
+  "דפדפנים אחרים מדלגים על קריאות כאלה; Servo ביצע גלילה לאלמנט לפי המפרט הישן.",
+  "המפרט עודכן: שלבי ה-focusing מחזירים האם הפוקוס השתנה, והגלילה וההדגשה מתבצעות רק אז. נוספו בדיקות WPT.",
+  "התיקון ב-Servo קיצר את זמן חבילת TodoMVC-jQuery ב-54%, ואת כל Speedometer ב-26% (ציון +3.4%).",
+  "תיקון של שורה אחת ב-WebKit (window.scrollTo ביטל גלילה מתוזמנת של focus) מוזג upstream."
+ ],
+ "bullets_en": [
+  "The TodoMVC-jQuery suite in Speedometer made about 300 focus() calls per iteration on an element that already had focus.",
+  "Other engines skip these calls; Servo scrolled the element into view because the old HTML spec always ran the scroll steps.",
+  "The spec now has the focusing steps return whether focus changed, and scrolling and focus indication run only then. WPT tests were added.",
+  "The Servo fix cut the TodoMVC-jQuery suite's time by 54%, and whole-Speedometer time per iteration by 26% (score +3.4%).",
+  "A one-line WebKit fix (window.scrollTo cancelling a scheduled focus scroll) was merged upstream."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

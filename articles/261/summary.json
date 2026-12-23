@@ -1,0 +1,28 @@
+{
+ "id": "261",
+ "title": "Mistral 5 architecture notes",
+ "source_url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+ "site": "sebastianraschka.com",
+ "pub_date": "",
+ "reading_time": "8 min",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "סבסטיאן רשקה מנתח את הארכיטקטורות של Mistral 5 Flash (422B-A24B) ו-Mistral 5 Nano (95B-A7B). לפי התקציר, הן דומות ל-Nemotron 3.5 Super VL עם כמה שינויים, והכתבה כוללת גם בדיקות ביצועים.",
+ "tldr_en": "Sebastian Raschka analyzes the architectures of Mistral 5 Flash (422B-A24B) and Mistral 5 Nano (95B-A7B). According to the newsletter blurb, they are similar to Nemotron 3.5 Super VL with some tweaks, and the post also includes performance tests.",
+ "bullets_he": [
+  "ניתוח ארכיטקטורה של שני מודלים: Mistral 5 Flash (422B-A24B) ו-Mistral 5 Nano (95B-A7B)",
+  "הארכיטקטורה דומה ל-Nemotron 3.5 Super VL, עם כמה שינויים",
+  "הכתבה כוללת בדיקות ביצועים"
+ ],
+ "bullets_en": [
+  "Architecture analysis of two models: Mistral 5 Flash (422B-A24B) and Mistral 5 Nano (95B-A7B)",
+  "The architecture is similar to Nemotron 3.5 Super VL, with some tweaks",
+  "The post includes performance tests"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: 406 Not Acceptable (ModSecurity bot block on sebastianraschka.com); summary based on newsletter blurb only"
+}

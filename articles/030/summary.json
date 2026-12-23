@@ -1,0 +1,33 @@
+{
+ "id": "030",
+ "title": "Making the internet faster: Shopify's 90-day Storefront Renderer rewrite in Rust",
+ "source_url": "https://shopify.engineering/rust",
+ "site": "shopify.engineering",
+ "pub_date": "2026-12-08",
+ "reading_time": "26 min read",
+ "tags": [
+  "lang",
+  "infra"
+ ],
+ "tldr_he": "שופיפיי כתבה מחדש בתוך 90 ימים את מנוע הרינדור של חנויות הווב שלה מ-Ruby ל-Rust, בעזרת צוות סוכני AI ומערכת בדיקות מבוססת מפרטים, והמעבר הושלם לפני Black Friday.",
+ "tldr_en": "Shopify rewrote its Storefront Renderer from Ruby to Rust in 90 days using a fleet of AI agents and a shared spec-based verification loop, finishing before Black Friday.",
+ "bullets_he": [
+  "המניע: Ruby כבר לא הניב שיפורי ביצועים משמעותיים, וגישור ה-FFI בין Rust ל-Ruby עלה ביקר בכל קריאה לאובייקטי חנות.",
+  "אימות: מפרטי JSON משותפים ב-Given-When-Then, שהורצו מקומית במקום לחכות לפריסה של 40 דקות, וחלק מהמפרטים יובאו אוטומטית מהבדיקות הישנות ב-Ruby.",
+  "תהליך: סוכנים פתחו בקשות משיכה שמסירות סימון של כשל ידוע, ולוח הודעות משותף מנע מהם לערוך את אותם קבצים במקביל.",
+  "שיפוע השקה: הרינדור החדש הפך לברירת המחדל דרך כללי ניתוב ב-Envoy, עם אפשרות חזרה ל-Ruby בכל שלב.",
+  "תוצאה: חצי מעומס CPU וזמן תגובה חציוני חצי, ועד פי 3 מהירות טעינה לחלק מהחנויות הגדולות, כשהרינדור השני מטפל בעשרות מיליארדי בקשות ביום."
+ ],
+ "bullets_en": [
+  "Motivation: Ruby's renderer had stopped improving, and every Rust-to-Ruby call for shop data crossed a costly FFI boundary.",
+  "Verification: shared JSON specs in Given-When-Then form ran locally in seconds instead of waiting on 40-minute deploys, and many were imported from the old Ruby tests.",
+  "Process: agents opened PRs that removed a known_failure mark, and a shared message board stopped them from editing the same paths at once.",
+  "Rollout: traffic moved shop by shop and session by session through Envoy routing rules, with a rollback path to Ruby at every step.",
+  "Result: about half the CPU and half the median response time, and up to 3x faster pages for some large merchants, now serving tens of billions of daily requests."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של הכתבה",
+ "hero_caption_en": "Article header image",
+ "status": "ok"
+}

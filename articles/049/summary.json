@@ -1,0 +1,33 @@
+{
+ "id": "049",
+ "title": "OpenFace — The Permanent Archive for Open-Source AI",
+ "source_url": "https://openface.co",
+ "site": "openface.co",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "data"
+ ],
+ "tldr_he": "זהו אתר המוצר OpenFace, ארכיון קבוע ועמיד לצנזורה למודלי AI פתוחים ולמאגרי נתונים, המופץ דרך רשתות BitTorrent ו-HTTP.",
+ "tldr_en": "OpenFace is a product site for a permanent, censorship-resistant archive of open-source AI models and datasets, distributed over BitTorrent v2 swarms and HTTP WebSeeds.",
+ "bullets_he": [
+  "הארכיון מפיץ מודלים ומאגרי נתונים פתוחים דרך נחילי BitTorrent v2 ודרך HTTP WebSeeds, עם אימות SHA-256.",
+  "נקודת קצה תואמת HF_ENDPOINT מאפשרת להחליף את Hugging Face בלי לשנות קוד, והורדה ישירה למטמון ~/.cache/huggingface.",
+  "האתר לא מאחסן קבצי מודלים בעצמו: הנתונים נשמרים אצל מתנדבים ומראות, והוא מפרסם רק מטא-דאטה.",
+  "הרישיון הוא MIT, השימוש לא מסחרי, ואין פייוואלים או טוקנים. ההתקנה דרך pip install openface-ai.",
+  "בדף מוצגים מדדי בריאות רשת, כמו מספר זורעים עצמאיים ומודלים בסכנת היעלמות, ומתנדבים יכולים לזרוע מקום פנוי בדיסק."
+ ],
+ "bullets_en": [
+  "The archive distributes open models and datasets over BitTorrent v2 swarms and HTTP WebSeeds, with SHA-256 verification.",
+  "A drop-in HF_ENDPOINT-compatible layer lets existing Hugging Face tooling work without code changes, and pulls can seed directly into the HF cache.",
+  "The site stores no model binaries itself; the weights live with volunteer seeders and mirrors, and the site publishes only metadata.",
+  "Licensed MIT, non-commercial use, no paywalls or tokens; installable via pip install openface-ai.",
+  "The page shows network health metrics such as independent seeder counts and endangered archives, and lets volunteers pledge spare disk to them."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "כרטיס השיתוף של OpenFace (og-card)",
+ "hero_caption_en": "OpenFace share card (og-card)",
+ "status": "not an article: product site"
+}

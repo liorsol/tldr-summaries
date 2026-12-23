@@ -1,0 +1,33 @@
+{
+ "id": "310",
+ "title": "Testing for coding agents",
+ "source_url": "https://addyo.substack.com/p/testing-for-coding-agents",
+ "site": "addyo.substack.com",
+ "pub_date": "2026-12-20",
+ "reading_time": "14 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "השיפור הגדול ביותר בביצועי סוכני קוד הוא לתת להם דרך לבדוק את עבודתם, כדי שיוכלו לתקן את עצמם לפני שמעורבים בעניין. ככל שיש יותר בדיקות אוטומטיות שרצות בצורה אמינה, אפשר להפעיל יותר סוכנים במקביל.",
+ "tldr_en": "The biggest lever for coding-agent performance is giving the agent a way to check its own work, so it can self-correct before you get involved. The more reliable automated validation you have, the more agents you can run in parallel.",
+ "bullets_he": [
+  "לפי המאמר, כ-90% מהקוד של צוות Claude Code נכתב ונבדק על ידי Claude, ובלי לולאות אימות אפשר להריץ רק Claude אחד או שניים במקביל.",
+  "בדיקה שהסוכן יכול להריץ לבד צריכה לרוץ בשלב אחד, להחזיר הצלחה או כישלון בבירור, לתת מידע שימושי בכישלון ולהיות דטרמיניסטית ומהירה.",
+  "סוכן שכותב גם את הקוד וגם את הבדיקה יכול לטעות באותו כיוון; לכן מומלץ לתת לו קלטים ופלטים מפורשים ולדרוש בדיקה שנכשלת קודם.",
+  "בדיקות property-based מגדירות מה חייב להישאר נכון תמיד (למשל סכום סל לא שלילי) ו-fast-check או Hypothesis מייצרים את המקרים, כולל צמצום לקלט הפשוט ביותר שנכשל.",
+  "TLA+ יכול לתפוס באגים של סדר אירועים במערכות מבוזרות, למשל חיוב כפול של עבודה שנתפסה מחדש, אבל הוא מתאים בעיקר לתשלומים, נעילות ו-retries."
+ ],
+ "bullets_en": [
+  "According to the article, about 90% of the Claude Code team's code is written and reviewed by Claude; without verification loops you can only realistically run one or two Claudes at a time.",
+  "A check the agent can rely on must run in one step, pass or fail clearly, give useful failure output, and be deterministic and fast.",
+  "An agent writing both code and tests can get both wrong in the same direction; giving explicit inputs and outputs and requiring a test to fail first reduces this.",
+  "Property-based tests state what must always hold (e.g. a cart total is never negative), and fast-check or Hypothesis generate cases and shrink failures to the simplest input.",
+  "TLA+ model checking can find ordering bugs in distributed designs, such as a double billing after a claim expires, but the article says it is usually only worth it for payments, locking, retries or device sync."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

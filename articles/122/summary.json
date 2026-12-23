@@ -1,0 +1,33 @@
+{
+ "id": "122",
+ "title": "Rewriting Paperback in Rust, mostly by hand",
+ "source_url": "https://quin.fyi/posts/paperback-rust.html",
+ "site": "quin.fyi",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "lang",
+  "devtools"
+ ],
+ "tldr_he": "הכותב העביר את קורא הספרים Paperback מ-C++ ל-Rust, בעיקר ידנית, אחרי שנים של באגי זיכרון, והסיר את ה-C++ האחרון בפברואר 2026.",
+ "tldr_en": "The author moved the Paperback ebook reader from C++ to Rust, mostly by hand, after recurring memory bugs, and removed the last C++ in February 2026.",
+ "bullets_he": [
+  "הטריגר: use-after-free, double free ותיקוני קריסה רבים בתוך כמה חודשים של 2025, בעיקר בשל בעלות לא ברורה על זיכרון.",
+  "הליבה (parsers וניווט) הועברה ל-Rust בנובמבר 2025, והממשק נבנה מחדש עם wxDragon במשך שלושה שבועות.",
+  "ה-C++ האחרון הוסר ב-5 בפברואר 2026. אחר כך הגיעו Linux, Android (Compose), iOS (SwiftUI) ו-macOS על אותה ליבת Rust.",
+  "Rust לא פתר הכול: RefCell קרס בזמן ריצה, ושכבת ה-C++ של wxDragon נשארה מקור לבאגי undefined behavior שהכותב תיקן ב-77 PR.",
+  "לקח מרכזי: הכותב ממליץ לקרוא את הכלים (CI, clippy) כדי לוודא שהם אכן נכשלים כשצריך, ולא להניח שהם עושים זאת."
+ ],
+ "bullets_en": [
+  "Trigger: use-after-free, a double free and many crash fixes within months in 2025, mostly from unclear memory ownership.",
+  "The core (parsers and navigation) moved to Rust in November 2025, and the interface was rebuilt on wxDragon over about three weeks.",
+  "The last C++ was removed on February 5, 2026. Linux, Android (Compose), iOS (SwiftUI) and macOS then followed on the same Rust core.",
+  "Rust did not fix everything: a RefCell panicked at runtime, and wxDragon's C++ shim still hid undefined behavior that the author fixed across 77 PRs.",
+  "Takeaway: check that CI actually fails on warnings. The author's Clippy step printed about 800 warnings for months and never failed the build."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

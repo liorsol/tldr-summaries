@@ -1,0 +1,31 @@
+{
+ "id": "120",
+ "title": "Understanding the limits of Python function inspection",
+ "source_url": "https://dhruvahuja.me/posts/python-function-inspection",
+ "site": "dhruvahuja.me",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "lang"
+ ],
+ "tldr_he": "הכותב בנה בודק מדיניות סטטי שמנתח את ה-AST של פונקציית Python, ומסיק שאישור כזה אינו מבטיח בטיחות בגלל מטא-פרוגרמינג, גלובלים ששתנים ופעולות מרומזות.",
+ "tldr_en": "The author built a static policy checker that scans a Python function's AST for restricted calls, and concludes that an approval does not guarantee safety because of dynamic features, mutable globals and implicit attribute access.",
+ "bullets_he": [
+  "הבודק מחלץ קריאות מתוך ast.Call, מפענח אותן דרך __globals__ ועוקב אחר פונקציות שנקראות בתוך הפונקציה הנבדקת.",
+  "קריאות שמוסתרות מאחורי property, מחלקות, שמות גלובליים שמשתנים בזמן ריצה או exec עם מחרוזת נשארות מחוץ לתחום הזיהוי הסטטי.",
+  "תוצאת APPROVED פירושה רק שהבדיקות הסתיימו בלי לזהות קריאה חסומה, ולא שהפונקציה בטוחה להרצה.",
+  "הכותב עצר את הפיתוח ומציע לעבור לבדיקה בזמן ריצה או ל-REPL מצומצם, שדורש השקעה משמעותית."
+ ],
+ "bullets_en": [
+  "The checker extracts calls from ast.Call nodes, resolves them through __globals__, and recurses into the functions they reference.",
+  "Calls hidden behind properties, class constructors, globals rebound at runtime, or exec on a string all escape static detection.",
+  "An APPROVED result only means the checks finished without hitting a blocked or unresolved call, not that the function is safe to run.",
+  "The author stopped the proof of concept and suggests runtime call-site wrapping or a restricted REPL as the heavier alternatives."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת התצוגה המקדימה של המאמר",
+ "hero_caption_en": "Social preview image for the article",
+ "status": "ok"
+}

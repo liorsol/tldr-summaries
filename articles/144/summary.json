@@ -1,0 +1,33 @@
+{
+ "id": "144",
+ "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+ "source_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+ "site": "developer.nvidia.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "NVIDIA הציגה את Nemotron 3.5 Decision, מודל פתוח בגודל 8B שמקבל החלטות מהירות ומדויקות מתוך רשימת אפשרויות מוגדרת לסוכני AI, ומחזיר הסתברות לכל אפשרות.",
+ "tldr_en": "NVIDIA released Nemotron 3.5 Decision, an open 8B model that picks one option from a user-defined list and returns a probability for each, so agents can make routine calls fast and hand uncertain ones to a bigger model or a human.",
+ "bullets_he": [
+  "מודל החלטות מקבל מצב, שאלה ורשימת אפשרויות, ומחזיר הסתברות לכל אפשרות בלי לייצר טקסט.",
+  "שני מצבים: מהיר, שעונה על כמה שאלות על אותו קלט במעבר אחד; מדויק, שקורא כל שאלה יחד עם הקלט.",
+  "זמן חציוני של כ-18 מילישניות להחלטה על RTX PRO 6000, המהיר ביותר במחלקת 5-10 מיליארד פרמטרים בלוח Decision Index.",
+  "שימושים בטוחים: זיהוי הזרקת פרומפטים ובדיקת קריאות כלים לפני הרצה. ב-Thoughtworks המודל תפס יותר הזרקות מ-Nemotron 3.5 Lightning והריץ בדיקות מהר פי כ-30.",
+  "ההסתברויות מאפשרות להעביר החלטות עם ביטחון נמוך למודל גדול יותר או לאדם."
+ ],
+ "bullets_en": [
+  "A decision model takes a state, a question and a set of options, and returns a probability for each option without generating text.",
+  "Two modes: fast answers several questions about one input in a single pass; accurate reads each question together with the input.",
+  "Median latency is about 18 ms per decision on one RTX PRO 6000, the fastest model in the 5B-10B parameter class on the Decision Index.",
+  "Security use cases: prompt-injection detection and checking tool calls before they run. In a Thoughtworks banking benchmark it caught more injections than Nemotron 3.5 Lightning and ran about 30x faster.",
+  "Probabilities let low-confidence calls go to a larger model or a person."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "הדגמה של Nemotron 3.5 Decision",
+ "hero_caption_en": "Nemotron 3.5 Decision demo",
+ "status": "ok"
+}

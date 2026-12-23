@@ -1,0 +1,32 @@
+{
+ "id": "097",
+ "title": "New Design Means Reflect Orbital's Space Mirror Will Fly Closer to Earth",
+ "source_url": "https://pcmag.com/news/new-design-means-reflect-orbitals-space-mirror-will-fly-closer-to-earth",
+ "site": "pcmag.com",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "hardware"
+ ],
+ "tldr_he": "Reflect Orbital מבקשת מ-FCC לשנות את גובה לוויין הניסוי Earendil-1 מ-625 ק״מ ל-450 ק״מ, ולהחליף את המראה הגדולה במראה משולשת קטנה של כ-14.7 מ״ר. האסטרונומים ממשיכים להזהיר מסנוור, זיהום אור ופגיעה בראייה של טייסים ונהגים בלילה.",
+ "tldr_en": "Reflect Orbital asked the FCC to lower its Earendil-1 test satellite from 625 km to 450 km and shrink its reflector to a 7-metre triangle of about 14.7 square metres. The changes follow a new launch arrangement and stakeholder feedback. Astronomers still warn about glare, light pollution and night-vision risks for pilots and drivers.",
+ "bullets_he": [
+  "הלוויין יופעל בגובה 450 ק״מ במקום 625 ק״מ, והיחידה המניעה תוסר כדי שיתפרק בחזרה לאטמוספירה.",
+  "המראה החדשה היא משולש שווה-צלעות של 7 מטר במקום מראה מרובעת של 18 על 18 מטר.",
+  "האסטרונומים טוענים ששינוי הגודל מפחית את עוצמת הסנוור לעין, אך החזר האור עדיין עלול להפריע לנהגים ולטייסים.",
+  "החברה טוענת שהסיכון לעין נמוך בתנאים סבירים, אך לא נותנת מענה לסנוור בלילה.",
+  "ההשקה מתוכננת לרבעון השני, והחברה מבקשת אישור FCC עד 2 באפריל 2027."
+ ],
+ "bullets_en": [
+  "The satellite will operate at 450 km instead of 625 km, and its propulsion unit will be removed so it reenters and burns up.",
+  "The new reflector is a 7-metre equilateral triangle instead of the original 18 by 18 metre square.",
+  "Astronomers say the smaller size cuts eye-level glare, but reflected light can still distract drivers and pilots.",
+  "The company says eye-safety risk is low under reasonable assumptions, but has not addressed night-time glare.",
+  "Launch is planned for Q2, and the company asks the FCC to approve the change by April 2, 2027."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok (browser)"
+}

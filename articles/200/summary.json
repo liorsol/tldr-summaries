@@ -1,0 +1,33 @@
+{
+ "id": "200",
+ "title": "Cloud Lab · Volumetric skies",
+ "source_url": "https://cloud-lab-lovis.vercel.app/",
+ "site": "cloud-lab-lovis.vercel.app",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "web",
+  "other"
+ ],
+ "tldr_he": "Cloud Lab הוא דמו אינטראקטיבי בדפדפן שמציג ענני נפח (volumetric clouds) ב-WebGL 2, עם טיסה חופשית בתוך ענני קאמולוס. המשתמש יכול לשנות רוח, מיקום שמש ו-seed, ולעבור בין שלבי ה-rendering כדי לראות איך האור והצורות מתקבלים.",
+ "tldr_en": "Cloud Lab is an interactive in-browser demo that renders volumetric clouds in WebGL 2, with free flight through a cumulus. Users can change wind, sun position and seed, and step through the rendering passes to see how light and cloud shapes combine.",
+ "bullets_he": [
+  "שמונה משפחות ענני נפח ושבעה סוגי תאורה",
+  "מצבי אינטראקציה: סיבוב מסביב (Orbit), הזזת שמש (Sun) וטיסה מונחית או ידנית (Fly, WASD)",
+  "בדיקה (Inspect) של שלבי ה-rendering עם מעבר בין passes ו-presets באמצעות חיצים",
+  "הקלטה של קליפ של 12 שניות ושמירה של PNG בפורמט הרצוי",
+  "הדמו מלווה במנוע WebGL קוד פתוח זמין להורדה וב-GitHub"
+ ],
+ "bullets_en": [
+  "Eight cloud families and seven lighting setups",
+  "Interaction modes: Orbit, Sun placement and guided or manual Fly (WASD)",
+  "Inspect mode steps through the rendering passes and presets with the arrow keys",
+  "Records a 12-second clip and saves a clean PNG at the current aspect ratio",
+  "The demo is backed by a WebGL engine that is available for download and on GitHub"
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: interactive web demo"
+}

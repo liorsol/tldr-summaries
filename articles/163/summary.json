@@ -1,0 +1,33 @@
+{
+ "id": "163",
+ "title": "Advancing frontier cyber defense with Gemini Titanium",
+ "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+ "site": "blog.google",
+ "pub_date": "2026-12-16",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "security"
+ ],
+ "tldr_he": "גוגל הציגה את Gemini Titanium, מודל חזית לאבטחת סייבר לגילוי פגיעויות, תיקונן והדמיית תקיפות, והוא זמין כרגע רק לשותפים מאושרים דרך שכבת גישה מוגבלת חדשה.",
+ "tldr_en": "Google introduced Gemini Titanium, a frontier cybersecurity model for finding and patching vulnerabilities and red-teaming, available only to vetted partners through a tightly governed new tier.",
+ "bullets_he": [
+  "צוות האבטחה של Chrome: על קוד Chromium, Titanium מצא פי 5 יותר פגיעויות מאומתות ממודלים מתחרים מאותה דרגה, כולל 140 פגיעויות שלא היו ידועות, ותיקוני ה-patch שלו היו איכותיים יותר בלמעלה מ-97% מהמקרים.",
+  "Wiz: במבחני חדירה מורשים, המודל שרשר נתיב נסתר בקובץ JavaScript לעקיפת רשימת פרוקסי ולגישה לענן ללא אימות תוך 15 דקות, לעומת יותר מ-370 שעות סוכן קודמות שלא מצאו ממצא קריטי אחד.",
+  "Mandiant: המודל שחזר 99.05% מתוכנית בתים מדויקים (לעומת פחות מ-1% במודל הקודם) והגיע לכל מסלולי הסלמת ההרשאות ברשת מבחן של 37 פגיעויות בפחות משעתיים.",
+  "Google SecOps: דיוק של 85.2% בבנצ'מרק של התראות אמיתיות של לקוחות ו-79.9% בניתוח שורש סיבה מדומה, מהיר פי 2.3 מהמודל המוביל הקודם.",
+  "חוקרים שבחנו את המודל תוך 48 שעות דיווחו על יותר מ-100 פגיעויות יום-אפס, והממצאים עוברים גילוי אחראי. הגישה דרך Fairwind Beacon מוגבלת מאוד לתשתיות קריטיות ולגורמים מורשים."
+ ],
+ "bullets_en": [
+  "Chrome security team: on Chromium's multi-process C++ code, Titanium found 5x more verified vulnerabilities than competing models in its class, including 140 previously unknown ones, and produced better patches in over 97% of cases.",
+  "Wiz: in authorized pentest environments, the model chained a hidden route in a JavaScript file through a proxy allowlist bypass to unauthenticated cloud access in 15 minutes, where 370+ prior agent-hours found no critical findings.",
+  "Mandiant: the model rebuilt 99.05% of a test program byte-for-byte (versus under 1% with the prior model) and reached all known privilege escalation paths on a 37-vulnerability test network in under two hours.",
+  "Google SecOps: 85.2% accuracy on real customer alert benchmarks and 79.9% on simulated root-cause analysis, running 2.3x faster than the prior top-scoring model.",
+  "Early testers reported more than 100 zero-days in 48 hours; findings are going through responsible disclosure. Access runs through the new Fairwind Beacon tier, limited to vetted critical infrastructure operators and authorized red-team providers."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

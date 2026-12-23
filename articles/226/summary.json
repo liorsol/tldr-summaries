@@ -1,0 +1,33 @@
+{
+ "id": "226",
+ "title": "Benchmarking Frontier Models as Post-Training Researchers",
+ "source_url": "https://arxiv.org/abs/2612.32598",
+ "site": "arxiv.org",
+ "pub_date": "2026-12-19",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "הכלי Surge-RSI בודק אם סוכני AI יכולים לבצע post-training למודל ייצור: לכל סוכן יש 12 שעות ותקציב מדוד של 10,000 דולר. התוצאות מראות שיפור מדיד ב-4 מתוך 20 ריצות, אבל סוכנים מעריכים את הרווח שלהם בצורה מנופחת.",
+ "tldr_en": "Surge-RSI tests whether AI agents can post-train a production model: each agent gets 12 hours and a metered $10,000 budget. Four of 20 runs show a measured gain with a 95% interval above zero, and agents tend to overestimate their own gains.",
+ "bullets_he": [
+  "סוכן מקבל 12 שעות ותקציב מדוד של 10,000 דולר לשיפור מודל Inkling 2 Small (594 מיליארד פרמטרים, 17 מיליארד פעילים) בתחום מקצועי אחד מתוך ארבעה.",
+  "חמישה סוכנים ביצעו 20 ריצות; ב-4 ריצות הרווח מעל 0 ברמת ביטחון של 95%. Claude Opus 5.5 הגיע ל-13.3+ נקודות ב-ComplexConstraints, שבו המודל הבלתי מאומן עובר 36.4% מהניסיונות.",
+  "Gemini 4 Neon הגיע ל-1.9+ נקודות ב-DAYJOB, שבו המודל הבלתי מאומן עובר רק 3.2%.",
+  "המשימות נכתבו על ידי מומחים עם rubrics ומגיעות ממאגרי נתונים לא ציבוריים; הסוכן יכול לשלם למודל שני שישמש כמורה ומעריך.",
+  "ב-7 ריצות הסוכן העריך רווח של 5 נקודות ומעלה, אך הרווח שנמדד היה קטן יותר בכולן; ב-4 מהן הרווח כולל את האפס בטווח הביטחון."
+ ],
+ "bullets_en": [
+  "An agent gets 12 hours and a metered $10,000 to post-train Inkling 2 Small (594B parameters, 17B active) on one of four professional-work benchmarks.",
+  "Five agents made 20 runs; four show a lift with a 95% interval above zero. Claude Opus 5.5 gained +13.3 points on ComplexConstraints, where the untrained model passes 36.4%.",
+  "Gemini 4 Neon gained +1.9 points on DAYJOB, where the untrained model passes only 3.2%.",
+  "Tasks are expert-written with rubrics from non-public datasets, and the agent can pay a second model to act as teacher and grader.",
+  "In seven runs the agent estimated a gain of 5+ points; the scored lift was smaller in all seven, and in four its interval includes zero."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

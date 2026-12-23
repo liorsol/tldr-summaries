@@ -1,0 +1,33 @@
+{
+ "id": "028",
+ "title": "The Superpowers plugin is probably making your AI coding agent worse",
+ "source_url": "https://randalolson.com/2026/12/12/superpowers-plugin-coding-agent",
+ "site": "randalolson.com",
+ "pub_date": "2026-12-12",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "תוסף Superpowers, שאמור לשפר סוכני קוד, האט אותם והוריד את שיעור הפתרון של המודל החזק ביותר בניסוי על 42 משימות קוד אמיתיות.",
+ "tldr_en": "In a test of 42 real coding issues, the Superpowers plugin slowed the coding agent down and lowered the solve rate of the strongest models.",
+ "bullets_he": [
+  "הכותב בדק את התוסף על 42 משימות: 30 מסט Longtail-SWE הקשה ו-12 מ-SWE-bench-Live בפייתון, TypeScript ו-Go.",
+  "עם המודלים Sol ו-Terra פתרון המשימות ירד עם התוסף, ורק Luna פתרה יותר.",
+  "החציון של עלות הטוקנים למשימה במודל Sol עלה מ-0.75 דולר ל-2.19 דולר, וכך עלה גם בשלושת המודלים.",
+  "הסבר אפשרי: ההוראות אומרות לסוכן איך לעבוד, והמודלים החזקים כבר יודעים להחליט לבד, כך שנשאר פחות מקום לפתרונות טובים יותר.",
+  "המסקנה של הכותב: אחרי כל שדרוג מודל כדאי לבדוק מחדש את קובצי ההוראות והסקילים (AGENTS.md ואחרים)."
+ ],
+ "bullets_en": [
+  "The author tested the plugin on 42 tasks: 30 hard Longtail-SWE issues and 12 Python, TypeScript and Go issues from SWE-bench-Live.",
+  "With Sol and Terra the plugin lowered the solve count, while Luna solved more with it.",
+  "The median token cost per task for Sol rose from $0.75 to $2.19, and costs went up for all three models.",
+  "A possible cause: the instructions tell the agent how to work, and strong models can already decide that, which leaves less room for better solutions.",
+  "The takeaway: after every model upgrade, re-test your instruction files and skills (AGENTS.md and others)."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת התצוגה המקדימה של הפוסט המקורי",
+ "hero_caption_en": "Preview image from the original post",
+ "status": "ok"
+}

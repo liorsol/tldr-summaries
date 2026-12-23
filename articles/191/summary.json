@@ -1,0 +1,33 @@
+{
+ "id": "191",
+ "title": "Google Prepares Gemini Helium and Antigravity Agents Menu",
+ "source_url": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/",
+ "site": "testingcatalog.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "2 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "גוגל כנראה מכינה מודל חדש בשם Helium, שהפניה אליו (gemini-helium-medium) נראתה בבילד Insiders של Antigravity, והוא עשוי להיות Flash-Lite. בנוסף, תפריט הסוכנים ב-Antigravity קיבל קטגוריה חדשה בשם Agents, אבל השחרור עדיין לא ברור.",
+ "tldr_en": "Google appears to be preparing a new Helium model, with a gemini-helium-medium reference spotted in an Antigravity Insiders build, possibly a Flash-Lite model. Antigravity's agent menu also gained a new Agents category, but the release timing is still unclear.",
+ "bullets_he": [
+  "ההפניה ל-gemini-helium-medium נראתה בבילד Insiders של Antigravity, ונראה שרמת החשיבה ברירת המחדל שלו היא Medium",
+  "לא נראו הכנות רגילות בפלטפורמת הענן, ולכן הכותב אינו מצפה לשחרור השבוע",
+  "ב-Gemini API נוסף רמת thinking בשם MAX, מה שמרמז על מודל נוסף בדרך",
+  "תפריט הבחירה של הסוכנים כולל כעת קטגוריה Agents עם Main agent ו-Firebase Rules Auditor",
+  "בבילדים קודמים נראו גם סוכני code review ו-PixelBots, שהוסרו מבילדים מאוחרים יותר"
+ ],
+ "bullets_en": [
+  "A gemini-helium-medium reference was spotted in an Antigravity Insiders build, and Medium is assumed to be the default reasoning effort",
+  "No usual cloud platform operations were seen, so the author doesn't expect a release this week",
+  "The public Gemini API definitions added a MAX thinking level, suggesting another model is coming",
+  "Antigravity's agent selector has a new Agents category with Main agent and Firebase Rules Auditor",
+  "Earlier builds showed a code review agent and PixelBots, which were later removed"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

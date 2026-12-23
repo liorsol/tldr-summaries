@@ -1,0 +1,35 @@
+{
+ "id": "281",
+ "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+ "source_url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft-3ae",
+ "site": "newsletter.pragmaticengineer.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "7 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "גרגורי אורוס טוען שמעבדות המודלים הסגורים ו-Microsoft תומכות בחוק TRACE, שידרוש אימות זהות להורדה והעלאה של מודלים בפלטפורמות אמריקאיות, בעקבות עלייתם של מודלים פתוחים שמחליפים בהדרגה את Claude ו-GPT בעבודה יומיומית. הכותב רואה בחוק ניסיון לחסום את המתחרים הסינים ולקבע את מעמדם של המודלים הסגורים.",
+ "tldr_en": "Gergely Orosz argues that closed-model labs and Microsoft back TRACE, a bill that would require identity checks for model downloads and uploads on US platforms, as open models take a growing share of AI spend. He reads the bill as an attempt to lock out Chinese open models and entrench closed-model incumbents.",
+ "bullets_he": [
+  "לפי Vercel, הוצאה על מודלים פתוחים מהווה כעת 31% מסך ההוצאה על AI בפלטפורמה שלה, לעומת 3% בלבד במאי.",
+  "חוק TRACE שפורסם ב-9 בדצמבר מחייב פלטפורמות כמו Hugging Face ו-GitHub לאמת את זהות מעלי המודלים ומורידיהם, עם קנסות של עד 50,000 דולר.",
+  "החוק מכוון במפורש למודלים של 'יריבים זרים' כמו סין, איראן וצפון קוריאה, ועשוי לחול גם על מודלים מעל גודל או יכולת מסוימים.",
+  "סאטיה נאדלה קרא ב-8 בדצמבר לחייב ספקי ענן להכיר את הלקוחות שניגשים למודלי AI, ותוך יום פורסם חוק שכולל דרישה כזו.",
+  "Uber ו-Pinterest דיווחו על ירידה משמעותית בעלויות לטוקן לאחר מעבר חלקי למודלים פתוחים, בהם 90% ב-Pinterest.",
+  "Tim Sweeney מ-Epic Games מתנגד לחוק ומכנה אותו 'לכידה רגולטורית' שחוסמת חופש מתמטי ורעיוני."
+ ],
+ "bullets_en": [
+  "According to Vercel, open model spend is now 31% of its platform total, up from 3% as recently as May.",
+  "The TRACE bill, published 9 December, would require hosting platforms like Hugging Face and GitHub to verify the identities of users who upload or download AI models, with fines of up to $50,000.",
+  "The bill explicitly targets 'foreign adversary models' from China, Iran and North Korea, and may also cover models above a certain size or capability.",
+  "Satya Nadella called on 8 December for cloud providers to know the customers accessing AI models; a bill containing this was published one day later.",
+  "Uber and Pinterest reported large per-token cost reductions after partially moving to open models; Pinterest cited 90%.",
+  "Epic Games CEO Tim Sweeney opposes TRACE, calling it regulatory capture that blocks open access to AI tools and ideas."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

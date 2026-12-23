@@ -1,0 +1,33 @@
+{
+ "id": "113",
+ "title": "Senpi Scaled to 11,000 AI Trading Agents on Railway in Two Weeks",
+ "source_url": "https://blog.railway.com/p/senpi-railway",
+ "site": "blog.railway.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "4 min read",
+ "tags": [
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "Senpi הפעילה כ-11,000 סוכני מסחר AI אישיים על Railway בתוך שבועיים, כשכל סוכן הוא פרויקט נפרד שמנוהל דרך ה-API של Railway.",
+ "tldr_en": "Senpi ran about 11,000 personal AI trading agents on Railway within two weeks of launch, managing each agent's full lifecycle through Railway's API.",
+ "bullets_he": [
+  "Senpi בונה סוכני מסחר AI לסוחרים מקצועיים ב-Hyperliquid; כל סוכן הוא פרויקט Railway עם שירות אחד ונפח מתמיד.",
+  "הבחירה ב-Railway נבעה מכך שה-API כיסה כבר את רוב מחזור החיים: webhooks, rollback, סביבות וחיוב לפי שימוש.",
+  "מאגר מוכן מראש של 300 סוכנים מאפשר למשתמש חדש לקבל סוכן משלו בשניות, בלי לחכות לבנייה.",
+  "עדכוני הצי נשלחים בקבוצות של 30 סוכנים, וכל קבוצה חייבת להיות תקינה לפני שהבאה מתחילה.",
+  "שינה אחרי שעתיים של שקט מצמצמת עלות זיכרון, בעוד שהסוכנים שמנהלים פוזיציות ממשיכים לפעול."
+ ],
+ "bullets_en": [
+  "Senpi builds AI trading agents for pro traders on Hyperliquid; each agent is its own Railway project with one service and a persistent volume.",
+  "Railway won on API coverage of the lifecycle: webhooks, rollbacks, environments and usage-based billing were already there.",
+  "A warm pool of 300 pre-built agents lets a new user get a dedicated agent in seconds instead of waiting for a build.",
+  "Fleet updates roll out in gated batches of 30 agents, and each batch must be healthy before the next one starts.",
+  "Sleeping after two hours of quiet cuts memory costs, while agents that hold positions keep running stop-losses and checks."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

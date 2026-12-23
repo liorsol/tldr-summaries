@@ -1,0 +1,33 @@
+{
+ "id": "230",
+ "title": "How Should We line-clamp Not-lines?",
+ "source_url": "https://meyerweb.com/eric/thoughts/2026/12/21/how-should-we-line-clamp-not-lines/",
+ "site": "meyerweb.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "6 min",
+ "tags": [
+  "web",
+  "devtools"
+ ],
+ "tldr_he": "אריק מאייר שואל איך צריך line-clamp להתנהג כשבתוך הכרטיס יש אלמנטים שאינם שורות טקסט, כמו קו אופקי, תמונת בלוק או תאי טבלה. השאלה המרכזית היא האם לספור רק line boxes או גם בלוקים, ואיפה צריך להציב את שלוש הנקודות אם בלוקים נספרים.",
+ "tldr_en": "Eric Meyer asks how the unprefixed line-clamp should treat content that isn't a line of text, such as a horizontal rule, a block image, or table cells. The open question is whether only line boxes should count toward the clamp point, and where the ellipsis should go if block boxes do count.",
+ "bullets_he": [
+  "ה-line-clamp המקודם עם prefix הופך לתכונה סטנדרטית, אבל ההתנהגות שונה ויש דרך להפעיל את ההתנהגות הישנה",
+  "הכוונה היא שהחיתוך ייעצר אחרי שורת הטקסט השלישית, גם כשהטקסט מחולק לכמה פסקאות",
+  "קו אופקי, תמונת block וטבלאות עם תאי טקסט מעלים את השאלה אם הם נספרים לחיתוך",
+  "כיום שלוש הנקודות מופיעות רק אחרי שורות טקסט, ולא ברור איפה הן צריכות להופיע אחרי block box",
+  "המגיבים נוטים לספור רק line boxes כברירת מחדל, עם אפשרות מפורשת כמו include-blocks לכרטיסים שצריכים קצב קבוע"
+ ],
+ "bullets_en": [
+  "The prefixed -webkit-line-clamp is becoming the standard line-clamp, with different behavior, though the legacy behavior can still be invoked",
+  "The intent is to clamp right after the third line box, even when the text is split across several paragraphs",
+  "A horizontal rule, a block image, or a table with text cells raises the question of whether it counts toward the clamp",
+  "Today the ellipsis appears only after text line boxes, and it's unclear where it should go after a block box",
+  "Commenters lean toward counting only line boxes by default, with an explicit option such as include-blocks for cards that need a fixed rhythm"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "איור מתוך המאמר: שורות טקסט ו-block boxes בכרטיס ללא חיתוך",
+ "hero_caption_en": "Figure from the article: line boxes and block boxes in an unclamped card",
+ "status": "ok"
+}

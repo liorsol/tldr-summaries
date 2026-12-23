@@ -1,0 +1,31 @@
+{
+ "id": "123",
+ "title": "GitHub - amElnagdy/delegate-skills: Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
+ "source_url": "https://github.com/amElnagdy/delegate-skills",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "הריפו מספק סט skills שמאפשר לסוכן תכנות אחד להאציל משימות קידוד למימושי CLI אחרים, כשהסוכן המתזמר שומר על הסקירה וביצוע ה-commit.",
+ "tldr_en": "The repo provides skills that let an orchestrating coding agent delegate tasks to other installed coding-agent CLIs, while the orchestrator keeps review and the commit.",
+ "bullets_he": [
+  "מגדירים \"fleet\" של נתיבים (lanes), כמו feature, tests ו-ui, ומשייכים כל נתיב למימוש CLI מסוים",
+  "תומך בכמה CLI, כולל Codex, Claude Code, Cursor, OpenCode ו-Aider, כל אחד עם skill משלו",
+  "ברירת המחדל היא מצב כתיבה, ואפשר לבחור מצב קריאה בלבד (read-only) או המשך שיחה קודמת",
+  "ההתקנה דורשת אישור מפורש, וקונפיגורציה של פרויקט נחסמת עד לאישור מחדש אם שונתה"
+ ],
+ "bullets_en": [
+  "You define a fleet of lanes, such as feature, tests and ui, and bind each lane to one implementer CLI",
+  "Supports several CLIs, including Codex, Claude Code, Cursor, OpenCode and Aider, each with its own skill",
+  "Write access is the default, with read-only runs and session resume available per implementer",
+  "Setup needs explicit approval, and project lanes fail closed until re-approved after any edit"
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תצוגת OpenGraph של הריפו amElnagdy/delegate-skills",
+ "hero_caption_en": "OpenGraph preview of the amElnagdy/delegate-skills repo",
+ "status": "not an article: GitHub repository"
+}

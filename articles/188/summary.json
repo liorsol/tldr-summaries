@@ -1,0 +1,33 @@
+{
+ "id": "188",
+ "title": "Introducing Stable Audio Signature Models: make an audio model yours",
+ "source_url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+ "site": "stability.ai",
+ "pub_date": "2026-12-17",
+ "reading_time": "7 min",
+ "tags": [
+  "ai",
+  "other"
+ ],
+ "tldr_he": "Stability AI השיקה Signature Models — מודלים שאפשר לאמן על סגנון מוזיקלי או אפקטים קוליים משלכם, בהתבסס על Stable Audio 3. אפשר לאמן אותם ב-StableAudio.com או דרך API, ולשלב עד 14 מודלים בייצור אחד.",
+ "tldr_en": "Stability AI launched Signature Models, which let you train Stable Audio 3 on your own music or sound effects, using them as a reference style. Models can be trained on StableAudio.com or via API, and up to 14 can be blended in a single generation.",
+ "bullets_he": [
+  "אימון מודל אישי דורש לפחות 5–10 קבצי אודיו עם סגנון עקבי; ב-API אפשר לאמן על אלפי רצועות",
+  "במהלך האימון נשמרים כמה checkpoints, והאחרון אינו בהכרח הטוב ביותר — בוחרים לפי האזנה",
+  "החברה טוענת שהאודיו שמעלים לא ישמש לאימון המודלים שלה, אלא אם יינתן אישור מפורש",
+  "ניתן לשלב עד 14 Signature Models בהנחיה אחת, עם מד עוצמה לכל מודל, ולשמור שילובים כ-Blends",
+  "השם נבחר במקום LoRA כדי להקל על המשתמשים הלא-מומחים; הטכניקה עצמה היא התאמת מודל יעילה (LoRA)"
+ ],
+ "bullets_en": [
+  "Training a personal model needs at least 5–10 audio files with one consistent sound; through the API, commercial customers can train on thousands of tracks",
+  "Training saves several checkpoints, and the last one is not necessarily the best; choose by listening",
+  "The company says uploaded audio won't be used to train its models unless you give express permission",
+  "Up to 14 Signature Models can be blended in one prompt, with a strength bar per model; favourite combinations can be saved as Blends",
+  "The name replaces 'LoRA' to make it approachable for non-experts; the underlying technique is efficient LoRA adaptation"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

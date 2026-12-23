@@ -1,0 +1,34 @@
+{
+ "id": "190",
+ "title": "Hermes Mobile Lets You Control Your Hermes Agent From Your Phone, Whether It Runs on Your PC, Laptop, or in Hermes Cloud",
+ "source_url": "https://hermesagent.com/mobile",
+ "site": "hermesagent.com",
+ "pub_date": "",
+ "reading_time": "2 min",
+ "tags": [
+  "devtools",
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "Hermes Mobile היא אפליקציה רשמית ל-iOS ול-Android של Nous Research, שמאפשרת לשוחח עם סוכן ה-Hermes הקוד-פתוח מהטלפון כדי לחקור, לכתוב, לקודד ולהפעיל אוטומציות. הסוכן יכול לרוץ על ה-PC או על המחשב הנייד של המשתמש, או בענן של Hermes.",
+ "tldr_en": "Hermes Mobile is Nous Research's official iOS and Android app for chatting with the open-source Hermes agent from a phone to research, write, code and automate. The agent can run on your PC or laptop, or in Hermes Cloud.",
+ "bullets_he": [
+  "צ'אט עם סוכן Hermes הקוד-פתוח: מחקר, כתיבה, קוד ואוטומציה מהטלפון",
+  "Routines: מגדירים משימות מתוזמנות פשוט על ידי בקשה בשפה טבעית",
+  "Connections: חיבור לכלים כמו אימייל, צ'אט, תשלומים וניטור",
+  "Providers: מעבר חופשי בין מודלים של Nous Portal, ChatGPT, Anthropic ו-Google",
+  "Machines: ניהול מכונות שונות (Hermes Cloud, PC, מחשב נייד) מאפליקציה אחת"
+ ],
+ "bullets_en": [
+  "Chat with the open-source Hermes agent to research, write, code and automate from your phone",
+  "Routines: set up scheduled tasks just by telling Hermes what you need and when",
+  "Connections: hook into tools such as email, chat, payments and monitoring",
+  "Providers: switch freely between Nous Portal, ChatGPT, Anthropic and Google models",
+  "Machines: Hermes Cloud, your PC and your laptop, all managed in one app"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: product site"
+}

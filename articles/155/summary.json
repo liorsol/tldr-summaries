@@ -1,0 +1,31 @@
+{
+ "id": "155",
+ "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+ "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+ "site": "blog.google",
+ "pub_date": "2026-12-16",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "גוגל השיקה שני מודלים חדשים לשיחות קול ווידאו בזמן אמת: Gemini Live Duplex 1 שמסוגל לראות, לשמוע ולדבר בו-זמנית, ו-Gemini Live 1 לסוכני קול בקנה מידה גלובלי.",
+ "tldr_en": "Google launched two real-time audio-video conversation models: Gemini Live Duplex 1, a full-duplex model that can see, listen and talk at once, and Gemini Live 1, an upgraded production model for voice agents.",
+ "bullets_he": [
+  "Gemini Live Duplex 1 הוא המודל הראשון של גוגל עם full-duplex, והוא ממוטב בעיקר לאנגלית.",
+  "במדד Artificial Analysis Speech-to-Speech הוא מדורג במקום הראשון, ו-Gemini Live 1 במקום השלישי.",
+  "Gemini Live 1 מיועד לסוכני קול בייצור: יותר מ-70 שפות, יותר מ-2000 קולות, ושיעור השלמת משימות של 88.0% ב-Tau-Bench 3.0 Voice לעומת 79.2% במודל הקודם.",
+  "קאשינג מרומז של טוקנים נתמך בשני המודלים עם הנחה של 95% על טוקני קלט שנשמרו במטמון, מה שמוזיל שיחות ארוכות מרובות תורות."
+ ],
+ "bullets_en": [
+  "Gemini Live Duplex 1 is Google's first full-duplex model and is primarily optimized for English.",
+  "On the Artificial Analysis Speech-to-Speech Index it ranks #1 overall, and Gemini Live 1 ranks #3.",
+  "Gemini Live 1 targets production voice agents: 70+ languages, 2000+ voices, and an 88.0% Tau-Bench 3.0 Voice task completion rate, up from 79.2%.",
+  "Implicit context caching is supported on both models with a 95% discount on cached input tokens, which lowers the cost of long multi-turn sessions."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

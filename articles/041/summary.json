@@ -1,0 +1,32 @@
+{
+ "id": "041",
+ "title": "What startTransition can and can't do for INP",
+ "source_url": "https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp",
+ "site": "calendar.perfplanet.com",
+ "pub_date": "2026-12-13",
+ "reading_time": "",
+ "tags": [
+  "web"
+ ],
+ "tldr_he": "startTransition מוריד מאוד את INP כשצוואר הבקבוק הוא חישוב של React, אבל כמעט לא עוזר כשהבעיה היא כמות אלמנטים ב-DOM, layout או paint.",
+ "tldr_en": "startTransition sharply cuts INP when React rendering is the bottleneck, but barely helps when the cost is DOM size, layout, paint or cleanup.",
+ "bullets_he": [
+  "ברשימת React כבדת CPU, עטיפת העדכון ב-startTransition הורידה את INP מ-784 ms ל-24 ms.",
+  "ברשימה כבדת DOM (כ-54,000 אלמנטים) השיפור היה קטן בהרבה: 520 ms ל-408 ms.",
+  "transition יכול לחלק את עבודת ה-render לחתיכות ולזרוק אותן כשממשיכים להקליד, אבל לא את ה-commit, ה-layout, ה-paint או הניקוי אחרי unmount גדול.",
+  "ה-Profiler הראה 55 ms בלבד לעומת 1,649 ms, אבל זה לא אומר שהעבודה זולה יותר: renders נקטעו ונזרקו באמצע.",
+  "useDeferredValue נתן תוצאות זהות כמעט עד הפרש של כמה ms, ולכן הכותב מתמקד ב-transitions."
+ ],
+ "bullets_en": [
+  "In a CPU-heavy React list, wrapping the update in startTransition cut INP from 784 ms to 24 ms.",
+  "In a DOM-heavy list (about 54,000 elements) the gain was much smaller: 520 ms to 408 ms.",
+  "A transition lets React split render work into slices and discard them while typing continues, but it cannot shrink the commit, layout, paint or cleanup after a big unmount.",
+  "The Profiler reported only 55 ms of list rendering versus 1,649 ms, but that is because interrupted renders were thrown away, not because the work got cheaper.",
+  "useDeferredValue came within a few milliseconds of startTransition, so the author focuses on transitions."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "חציון INP מ-20 הרצות: הרשימה כבדת ה-CPU ירדה מ-784 ms ל-24 ms עם startTransition",
+ "hero_caption_en": "INP medians from 20 runs: the CPU-heavy list drops from 784 ms to 24 ms with startTransition",
+ "status": "ok"
+}

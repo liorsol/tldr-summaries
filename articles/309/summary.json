@@ -1,0 +1,36 @@
+{
+ "id": "309",
+ "title": "Smart engineers are going to be needed",
+ "source_url": "https://www.alexhyett.com/newsletter/smart-engineers-are-going-to-be-needed",
+ "site": "alexhyett.com",
+ "pub_date": "2026-12-20",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "ai",
+  "web"
+ ],
+ "tldr_he": "גל פריצות אחרון מראה שסוכני AI מאפשרים למצוא ולנצל חולשות ישנות הרבה יותר מהר, ולכן הכותב סבור שחברות יצטרכו צוותים גדולים ומומחי אבטחה. הוא לא מאמין שמפתחים יוכלו לעקוב אחרי כל העדכונים לבד, ומציע לשקול אתרים סטטיים, תוכנה אופליין או שירותים self-hosted.",
+ "tldr_en": "A recent wave of breaches shows AI agents can find and exploit long-existing vulnerabilities far faster, so the author expects companies to need bigger teams and security experts. He doubts developers can keep up with every update alone, and suggests considering static sites, offline software or self-hosted services.",
+ "bullets_he": [
+  "בחודשים האחרונים דווחו פריצות רבות, למשל ל-Hargreaves Lansdown, AJ Bell ו-New Look. לדעת הכותב, רבות מהחולשות כבר היו קיימות, אבל כעת מספיק לכוון כמה סוכני AI לאתר ולנסות לחדור.",
+  "אפליקציית React פשוטה עשויה לכלול מאות תלויות. עדכון חבילות עלול ליצור קונפליקטים בין גרסאות או שינויים שוברים שמחייבים שינוי חלקים גדולים בקוד.",
+  "הכותב טוען שאדם אחד לא יכול לכסות frontend, backend, ניהול בסיסי נתונים, תשתית ואבטחה בו-זמנית, ולכן צפויים צוותי פיתוח גדולים יותר.",
+  "אתרים סטטיים קשים יותר לפריצה, כי בלי גישה לשרת ובלי מסד נתונים יש מעט מה לתקוף ומעט מידע לגנוב. אתרים דינמיים עם מסד נתונים, כמו רבים מאתרי WordPress, חשופים יותר.",
+  "הכותב מציע חלופות: תוכנה offline, שירותים self-hosted או טכנולוגיית peer-to-peer. לתקשורת בין אנשים הוא מציע קהילות קטנות של אנשים מהימנים.",
+  "הוא מתנגד ליישום של איסור הרשתות החברתיות לילדים מתחת לגיל 16 בבריטניה (מאי 2027), כי הוא דורש אימות זהות באמצעות סריקת תעודה, ולדבריו זה מגדיל את הסיכון לדליפת מידע אישי."
+ ],
+ "bullets_en": [
+  "Many breaches hit recently, including Hargreaves Lansdown, AJ Bell and New Look. The author argues most of these flaws existed for a while, but AI agents can now be pointed at a site to keep trying to get in.",
+  "A simple React app can pull in hundreds of dependencies. Updating packages can cause version conflicts or breaking changes that force large parts of the codebase to change.",
+  "The author argues one person cannot cover frontend, backend, databases, infrastructure and security at once, so companies will need bigger development teams.",
+  "Static sites are harder to hack: without server access or a database there is little to attack and little data to steal. Dynamic sites with a database backend, such as many WordPress sites, are more exposed.",
+  "He suggests alternatives: offline-first software, self-hosted services or peer-to-peer technology. For communication he proposes small communities of trusted people.",
+  "He opposes the UK's planned under-16 social media ban (May 2027) as implemented, since it requires ID scans for age verification, which he says increases the risk of personal data leaks."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "196",
+ "title": "Whiteboard (website)",
+ "source_url": "https://whiteboard.build/",
+ "site": "whiteboard.build",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "web",
+  "ai"
+ ],
+ "tldr_he": "Whiteboard הוא כלי לבדיקת קוד שהופך pull request להדמיית ארכיטקטורה אינטראקטיבית. המשתמש לוחץ על דיאגרמה כדי לצלול עד ה-diff, ולעקוב אחרי החלטות עיצוב עד לפרומפט או לעדויות של הסוכן.",
+ "tldr_en": "Whiteboard is a code review tool that turns a pull request into an interactive architecture diagram. Clicking a diagram zooms down to the underlying diff, and design decisions can be traced back to the prompt or agent traces that produced them.",
+ "bullets_he": [
+  "הכלי מסנכרן תגובות עם GitHub באמצעות GitHub App",
+  "מציג diffs סמנטיים מבוססי AST, עם קיפול של קוד שלא השתנה, בנוי ב-Rust",
+  "תומך ב-CLI בשם wb ובמצב MCP, שדרכם סוכן דוחף traces ועדויות יחד עם הקוד",
+  "חינמי לפרויקטי open source ולארגונים של עד 5 אנשים; הגרסה Team חינמית עד 31 בינואר ואז $20 למשתמש בחודש",
+  "הקוד טרם פתוח: הפתיחה מתוכננת לאחר הקשחת אבטחה, ו-self-hosting נמצא בשלב alpha"
+ ],
+ "bullets_en": [
+  "The tool syncs comments with GitHub through a GitHub App",
+  "Shows semantic AST-based diffs that fold away unchanged code, written in Rust",
+  "Supports a wb CLI and MCP, through which an agent pushes traces and evidence alongside the code",
+  "Free for open source and for organizations with fewer than 5 people; the Team plan is free until January 31, then $20 per user per month",
+  "Source is not yet open: it will open after security hardening, and self-hosting is in alpha"
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: product site"
+}

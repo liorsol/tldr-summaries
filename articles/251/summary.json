@@ -1,0 +1,33 @@
+{
+ "id": "251",
+ "title": "Specialist Models in the Age of Generalists",
+ "source_url": "https://www.tanayj.com/p/specialist-models-in-the-age-of-generalists",
+ "site": "tanayj.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "8 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "המאמר טוען שככל ש-LLM-ים משתפרים ביצירת וידאו, שליטה ברובוטים ומשימות ארוכות, מודלים מתמחים (כמו מודלי החלטה כמו Jev) עדיין ימצאו מקום במקרים שבהם נדרשת מהירות בזמן אמת, עלות נמוכה יותר, או פלט שמודל כללי לא מגיע אליו. לדבריו, המודלים המתמחים יצטרכו לעתיד להיבנות לכך שמודל LLM יקרא להם ככלי, ולא רק לאנשים.",
+ "tldr_en": "The article argues that as LLMs get better at video, robot control and long-horizon work, specialist models such as the decision model Jev still keep a place where real-time speed, lower cost, or output a generalist can't match is required. The author expects specialists to be built for LLMs calling them as tools, not only for humans.",
+ "bullets_he": [
+  "Jev של TypeSafe, שהושק בספטמבר, הוא מודל החלטות שמחזיר הסתברויות לשאלות מובנות, ונותן ביצועים דומים ל-LLM במהירות גבוהה פי 10 ומעלה ובעלות נמוכה בהרבה.",
+  "מודלי החלטות הפכו לקטגוריה בפני עצמה, וגם OpenAI השיקה מודל החלטות משלה.",
+  "שלוש סיבות להשתמש במודל מתמחה: מהירות בזמן אמת (למשל בקרת רובוטים ב-100-200Hz או זיהוי תורות בסוכן קולי), עלות ו-ROI בייצור, ומשימות שבהן LLM לא מספיק טוב או צריך מודל תמונה למשל לתמונות פוטוריאליסטיות.",
+  "במקום שמודלים מתמחים ייקראו רק על ידי אנשים, הם יותר ויותר ייקראו על ידי מודל LLM כחלק מ-harness אגנטי, ולכן כדאי לתכנן אותם לקלטים מפורטים ולעריכות חלקיות.",
+  "דוגמה: Figure מאמנת את שני המודלים שלה כמערכת אחת מקצה לקצה, כך שהם יודעים לתקשר ולבקש עזרה זה מזה."
+ ],
+ "bullets_en": [
+  "Jev from TypeSafe, launched in September, is a decision model that returns probabilities for structured questions, matching LLM performance at 10x+ speed and far lower cost.",
+  "Decision models have become a category of their own, and OpenAI has also launched its own decision model.",
+  "Three reasons to use a specialist: real-time speed (e.g. robot control loops at 100-200Hz, or turn detection in a voice agent), cost/ROI in production, and tasks where LLMs fall short, such as photorealistic images that need an image model.",
+  "Specialists will increasingly be called by an LLM inside an agentic harness rather than by humans, so they should be built for detailed inputs and partial edits.",
+  "Example: Figure trains its two robot models as one end-to-end system so they can communicate and ask each other for help."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

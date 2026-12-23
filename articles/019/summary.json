@@ -1,0 +1,33 @@
+{
+ "id": "019",
+ "title": "Configuration Drift Is an Incident Class, Not a Nuisance",
+ "source_url": "https://cloudnativenow.com/contributed-content/configuration-drift-is-an-incident-class-not-a-nuisance",
+ "site": "cloudnativenow.com",
+ "pub_date": "2026-12-10",
+ "reading_time": "",
+ "tags": [
+  "infra",
+  "devtools"
+ ],
+ "tldr_he": "סטיית תצורה (drift) צריכה להיות מטופלת כאירוע: כל ממצא צריך להפוך לבקשת שינוי עם בעלים וסקירה, ולא להישאר כהתראה שמצטברת.",
+ "tldr_en": "Configuration drift should be treated as an incident class: every finding should become a reviewed merge request with an owner, not an alert that piles up.",
+ "bullets_he": [
+  "במקרה של Lucid Motors, מרכז Argo CD אחד ניהל 34 קלאסטרים ב-22 חשבונות AWS ו-OCI, ונרשמו בממוצע 24.3 טיקטים של drift בחודש לפני השינוי.",
+  "התראות בלבד נכשלות: אין להן בעלים, אין שלב סקירה ואין סגירה, ולכן הן הופכות לרעש רקע.",
+  "ב-Kubernetes כל התצורה נגזרת מקובץ ערכים של כ-20 מפתחות, והבקר מחזיר את המצב החי לגיט. אחרי 90 יום ה-drift ירד ל-0.9 תקלות בחודש.",
+  "ב-Terraform סוכן שולח את התוכנית ואת קבצי המודול למודל שפה, שמציע תיקון ופותח merge request. Atlantis מתכנן אותו, ובן אדם מאשר. לסוכן יש הרשאות קריאה בלבד.",
+  "תיקון אוטומטי מתאים לעומסי עבודה, אבל לא לחשבונות או ל-control plane. הגבול הזה צריך להיות כתוב."
+ ],
+ "bullets_en": [
+  "At Lucid Motors, one Argo CD hub managed 34 clusters across 22 AWS accounts and an OCI tenancy; drift tickets averaged 24.3 a month before the change.",
+  "Alerts alone fail: they have no owner, no review step and no closure, so they become background noise.",
+  "On Kubernetes, all configuration is derived from a values file of about 20 keys and the controller reconciles live state back to Git. Over 90 days after cutover, drift fell to 0.9 incidents a month.",
+  "For Terraform, an agent sends each drifted project's plan and module source to a language model, which drafts a fix and opens a merge request. Atlantis plans it, a person approves it, and the agent has read-only credentials.",
+  "Automatic correction suits workloads but not accounts or control planes, and that boundary should be written down."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "איור של התאמה מחדש של תשתית (drift reconciliation)",
+ "hero_caption_en": "Illustration of infrastructure drift reconciliation",
+ "status": "ok"
+}

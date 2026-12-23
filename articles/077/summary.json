@@ -1,0 +1,33 @@
+{
+ "id": "077",
+ "title": "GitHub - comet-ml/opik: Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
+ "source_url": "https://github.com/comet-ml/opik",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Opik הוא פלטפורמת קוד פתוח לניטור, הערכה וטרייסינג של אפליקציות LLM וסוכני AI, המופצת תחת רישיון Apache-2.0 וניתנת להתקנה עצמית.",
+ "tldr_en": "Opik is an Apache-2.0 open-source platform for tracing, evaluating and monitoring LLM applications and AI agents, free to self-host.",
+ "bullets_he": [
+  "כיסוי מחזור החיים המלא של אפליקציית LLM: מטרייסינג בפיתוח ועד ניטור בייצור",
+  "טרייסינג לעומק של קריאות LLM וקריאות כלים בסוכנים, כולל עצי trace מלאים לתהליכים רב-שלביים",
+  "הערכה אוטומטית עם מערכי נתונים, ניסויים ומדדי LLM-as-a-judge לזיהוי הזיות, תוכן פוגעני והערכת RAG",
+  "ניהול ואופטימיזציה של פרומפטים וסוכנים, כולל מגרש משחקים לפרומפטים ו-SDK לאופטימיזציה",
+  "המאגר כולל כ-23.7 אלף כוכבים ב-GitHub, והתקנה עצמית של הפלטפורמה המלאה חינמית"
+ ],
+ "bullets_en": [
+  "Covers the full LLM app lifecycle, from tracing during development to production monitoring",
+  "Deep tracing of LLM and tool calls for agents, with full trace trees for multi-step workflows",
+  "Automated evaluation with datasets, experiments and LLM-as-a-judge metrics for hallucinations, moderation and RAG",
+  "Prompt and agent optimization, including a Prompt Playground and an optimizer SDK",
+  "The repo has about 23.7k GitHub stars, and the full platform is free to self-host"
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של מאגר GitHub של Opik",
+ "hero_caption_en": "Opik GitHub repository social preview",
+ "status": "not an article: GitHub repository"
+}

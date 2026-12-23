@@ -1,0 +1,33 @@
+{
+ "id": "056",
+ "title": "RFD 801 Technical Review at Oxide",
+ "source_url": "https://rfd.shared.oxide.computer/rfd/0801",
+ "site": "rfd.shared.oxide.computer",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "Oxide מגדירה בתקן הפנימי שלה את הביקורת על עבודה כחלק מאחריות, עבודת צוות ודיוק, ומדגישה במיוחד שהפחתת מורכבות וביקורת עצמית קפדנית חשובות יותר בעידן עוזרי ה-LLM.",
+ "tldr_en": "Oxide's internal RFD 801 sets out why and how the company reviews its work, stressing that self-review and reducing complexity matter most, especially when LLMs help write code.",
+ "bullets_he": [
+  "ביקורת עצמית היא הכלי החשוב ביותר: המהנדס האחראי צריך לבדוק את עבודתו לפני שמבקש ביקורת מאחרים.",
+  "הערכים שמניעים ביקורת הם אחריות כלפי לקוחות, עבודת צוות, דיוק, אמפתיה וסקרנות.",
+  "מורכבות היא האויב המרכזי. יש להבחין בין מורכבות הכרחית למיותרת ולצמצם את האחרונה, במיוחד כש-LLM מעורב.",
+  "ביקורת אסינכרונית היא הנפוצה ביותר, אך גם ביקורת מסונכרנת (walkthrough) נשארת שימושית כשהסיכון גבוה, כמו בסקירות סכמטיות.",
+  "אנטי-פטרנים: להעתיק הערות של LLM כהערות של עצמכם, לכתוב הערות קוד עם LLM, או להשתמש ב-LLM לתשובות לביקורות."
+ ],
+ "bullets_en": [
+  "Self-review is the single most important review: the responsible engineer reviews their own work thoroughly before asking others.",
+  "The values behind review are responsibility to customers, teamwork, rigor, empathy and versatility/curiosity.",
+  "Complexity is the main enemy. Separate essential from accidental complexity and cut the accidental part, especially when an LLM is involved.",
+  "Asynchronous review is the most common mode, but synchronous walkthrough review still pays off when stakes are high, as with schematic reviews.",
+  "Anti-patterns: pasting LLM review comments as your own, using an LLM to write code comments, and using an LLM to write review replies."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

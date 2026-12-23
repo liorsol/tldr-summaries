@@ -1,0 +1,33 @@
+{
+ "id": "142",
+ "title": "All Models Are Hardware Co-Design",
+ "source_url": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design",
+ "site": "ianbarber.blog",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "hardware"
+ ],
+ "tldr_he": "הטענה כי מודלים מחלישים את יתרון החומרה לא לוקחת בחשבון שחוקרים שמאמנים על חומרה מסוימת נהנים ממנה לאורך זמן, ולכן הבחירה בחומרה ממשיכה לעצב את הארכיטקטורות והמחקר.",
+ "tldr_en": "The claim that frontier models erode hardware moats misses that researchers who train on a given chip compound its advantage, so hardware choice keeps shaping model architecture and research.",
+ "bullets_he": [
+  "מחקר מודלים מושפע מהמהירות שבה ניתן להריץ ניסויים: ריצת אימון ארוכה מפחיתה את מספר הניסויים האפשריים",
+  "דוגמה: אימון ב-NVFP4 של מודל 8B התפצל אחרי כ-300 מיליארד טוקנים, כלומר ניסויים קצרים עלולים להטעות",
+  "ארכיטקטורות כמו HSTU הפכו קלות יותר לניוד כאשר מודלים עוצבו מראש לחומרה מסוימת, כמו MI350X",
+  "בחירות כמו MLA מול קשב ליניארי נשענות על חוזק החומרה במטריצות או בחישובים וקטוריים",
+  "גם כשהמחקר זמין לכל חומרה, מעבדות ממשיכות לבחור ב-Nvidia"
+ ],
+ "bullets_en": [
+  "Model research is limited by how fast experiments run, since a longer training run means fewer experiments",
+  "Example: NVFP4 training of an 8B hybrid model diverged around 300B tokens, so short runs can give misleading answers",
+  "HSTU became easier to port once future variants were co-designed for hardware such as the MI350X",
+  "Architecture choices such as MLA versus linear attention depend on whether a chip is stronger at matrix or vector compute",
+  "Even when hardware is available, labs keep choosing Nvidia"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

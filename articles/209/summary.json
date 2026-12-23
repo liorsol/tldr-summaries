@@ -1,0 +1,34 @@
+{
+ "id": "209",
+ "title": "Security Incident: Update on Redis development systems and software releases",
+ "source_url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+ "site": "redis.io",
+ "pub_date": "2026-12-16",
+ "reading_time": "7 min",
+ "tags": [
+  "security",
+  "infra",
+  "devtools"
+ ],
+ "tldr_he": "Redis מדווחת שתוקף השתמש בטוקנים של GitHub שנפרצו כדי להריץ workflows זדוניים ולשלוף 8.4 MB של נתוני גיבוי מ-26 מסדי נתונים ברמת הכניסה. לפי עדכון מ-17 בדצמבר, הבדיקה של גרסאות התוכנה לא מצאה שינוי, החלפה או פרסום לא מורשים של Redis, והחשיפה מוגבלת לרמת הכניסה בלבד.",
+ "tldr_en": "Redis says an attacker used compromised GitHub tokens to run malicious workflows and retrieved 8.4 MB of backup data from 26 entry-level customer databases. A December 17 update reports that its review of software releases found no unauthorized changes, replacements or publications, and that the exposure is limited to the entry-level tier.",
+ "bullets_he": [
+  "התוקף נכנס לשירות לניהול תוצאות בדיקות ב-13 בדצמבר, ומשם השתמש במפתח גישה שנפרץ כדי לקרוא credentials שמורים.",
+  "ב-14 בדצמבר הורצו workflows לא מורשים ב-GitHub Actions בריפוזיטוריז פנימיים וציבוריים, וה-credentials נחשפו בלוגים של ה-jobs ובחלק מהמקרים בקבצים.",
+  "Redis השביתה GitHub Actions ב-9 ריפוזיטוריז ציבוריים, ועד 15 בדצמבר אושר שהיא כבויה ב-208 ריפוזיטוריז במלאי האירוע.",
+  "נשלפו 8.4 MB של גיבויים מ-26 מסדי נתונים ברמת הכניסה שנרכשו דרך שירותי צד שלישי; Redis יצרה קשר עם הבעלים של כל המסדים.",
+  "Redis החליפה את מפתחות החתימה של APT ו-RPM ושלושה מפתחות GitHub App לשחרורים, והחתימות יוצרו מעתה ב-AWS KMS. שחרורים חדשים מושהים עד לשחזור ה-pipelines."
+ ],
+ "bullets_en": [
+  "The attacker entered a test-results management service on December 13 and then used a compromised access key to read stored credentials.",
+  "On December 14 unauthorized workflows ran GitHub Actions in internal and public repositories; credentials were exposed in job logs and, in some repos, in files.",
+  "Redis disabled GitHub Actions in nine public repositories, and by December 15 confirmed it was disabled across 208 repositories in its incident inventory.",
+  "8.4 MB of backups were retrieved from 26 entry-level databases bought through third-party services; Redis has contacted the owners of all affected databases.",
+  "Redis replaced the APT and RPM signing keys and three GitHub App release keys, and now generates signatures in AWS KMS. New releases are paused until the build and release pipelines are restored."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

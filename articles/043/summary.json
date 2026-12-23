@@ -1,0 +1,32 @@
+{
+ "id": "043",
+ "title": "PSIVal: Measuring Personal Superintelligence Over Long Horizons",
+ "source_url": "https://research.meta.ai/blog/psival",
+ "site": "research.meta.ai",
+ "pub_date": "2026-12-11",
+ "reading_time": "",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "Meta AI Research מציגה את PSIVal, מדד שבודק אם סוכני AI מצליחים להשיג מטרות של אדם לאורך חודשים בעולם מדומה, והמודלים החזקים ביותר עומדים על שיעור הצלחה של כ-28% בלבד.",
+ "tldr_en": "Meta AI Research introduces PSIVal, a benchmark that tests whether AI agents can reach a person's goals over months in a simulated world, and even the strongest Muse model passes only about 28% of runs.",
+ "bullets_he": [
+  "המדד כולל 37 תרחישים בסימולציה דינמית של שבועות וחודשים, עם אנשים, ספקים ומכשירים שפועלים גם בלי התערבות הסוכן.",
+  "המודל המוביל, Muse Wonder Full, מגיע לשיעור הצלחה ממוצע של 27.6% בעלות של כ-23 דולר לריצה.",
+  "הסוכנים נתקלים בלחץ זיכרון: ריצות ארוכות דורשות עד 38 דחיסות הקשר, ופרטים שנאמרו לפני שבועות נשכחים לעיתים קרובות.",
+  "המדד בודק גם התנהגות, כולל פרטיות, גבולות אמון והתחשבות בזמנו של המשתמש, ולא רק השלמת המשימה.",
+  "מודלים חזקים לומדים לנהל את תקציב החישוב השבועי שלהם, ולפעמים חיסכון היום משתלם יותר מחר."
+ ],
+ "bullets_en": [
+  "The benchmark has 37 scenarios in a dynamic simulation that runs for weeks or months, with people, providers and devices acting even when the agent is not involved.",
+  "The top model, Muse Wonder Full, reaches an average pass rate of 27.6% at about $23 per rollout.",
+  "Agents face memory pressure: long runs need up to 38 context compactions, and details from weeks earlier are often forgotten.",
+  "The benchmark also scores behavior, including privacy, trust boundaries and respect for the user's attention, not just task completion.",
+  "Stronger models learn to pace their weekly compute budget, and sometimes saving compute today pays off more tomorrow."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של הפוסט",
+ "hero_caption_en": "Header image of the post",
+ "status": "ok"
+}

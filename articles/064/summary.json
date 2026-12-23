@@ -1,0 +1,33 @@
+{
+ "id": "064",
+ "title": "Tokens as Commodities",
+ "source_url": "https://kevinkelly.substack.com/p/tokens-as-commodities",
+ "site": "kevinkelly.substack.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "קווין קלי טוען שהבינה המלאכותית הופכת לסחורה כמו חשמל, אבל טוקנים עדיין לא סחורה אמיתית כי הם שונים זה מזה במחיר, מהירות, אבטחה, הקשר ועוד.",
+ "tldr_en": "Kevin Kelly argues AI is becoming a utility like electricity, but tokens are not yet a true commodity because they differ widely in price, latency, security, and other traits.",
+ "bullets_he": [
+  "הכותב חזה לפני כ-20 שנה ש-AI יהפוך לשירות מסוג חשמל שקונים לפי הצורך, וכיום מנהלים אותו כבר כך: טוקנים נספרים, ולפרויקטים יש תקציבי טוקנים.",
+  "סחורה אמיתית דורשת יחידה אחידה וניתנת למסחור, ולטוקנים יש כמה מאפיינים שמפרידים ביניהם: מחיר (פער של פי 100 בין מודל פתוח למודל סגור), השהיה, אבטחה, מהירות וזמינות.",
+  "גם מאפיינים כמו עומק הנמקה, הקשר, עדכניות, שיפוט מדינה, אחריות משפטית ו'ירוק' (מקור האנרגיה) משפיעים על ערך הטוקן.",
+  "שוק ה-futures עדיין לא קיים לטוקנים, אבל יש שוק מתפתח לשעות GPU: מחירי H100, B200 ו-B300 נבדלים זה מזה בצורה משמעותית.",
+  "לצרכן הפרטי הטוקן ימשיך כנראה להיות היחידה, אלא אם סוכנים יפעלו ברציפות ואז ייקנו זמן מחשוב כמו חשמל."
+ ],
+ "bullets_en": [
+  "Kelly predicted about 20 years ago that AI would become a utility; today companies already track token usage and set token budgets.",
+  "A true commodity needs a fungible, well-specified unit, and tokens differ on price (up to 100x between open and closed models), latency, security, speed, and reliability.",
+  "Other differences include reasoning depth, context length, model freshness, jurisdiction, built-in values, reproducibility, permanence, liability, and energy source.",
+  "No token futures exist yet, though CME and ICE have announced GPU-hour futures, and GPU-hour prices vary sharply by chip (H100 $3.09, B200 $9.76, B300 $10.81 in an index from late November 2026).",
+  "For retail users the token will likely remain the unit bought, unless always-on agents make time on the chip the thing being purchased."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכתבה המקורית של קווין קלי",
+ "hero_caption_en": "Kevin Kelly's original article image",
+ "status": "ok"
+}

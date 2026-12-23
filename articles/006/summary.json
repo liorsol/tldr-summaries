@@ -1,0 +1,33 @@
+{
+ "id": "006",
+ "title": "AI cyberattacks will be good for software engineers",
+ "source_url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers",
+ "site": "seangoedecke.com",
+ "pub_date": "2026-12-13",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "business"
+ ],
+ "tldr_he": "המחבר טוען שהתקפות סייבר מבוססות AI יחשפו מערכות ישנות ושבירות, ולכן חברות יצטרכו צוותי הנדסה חזקים לשחזור אחרי אסון, מה שיגדיל את הביקוש למהנדסי תוכנה.",
+ "tldr_en": "The author argues that AI-driven cyberattacks will expose fragile legacy systems, forcing companies to hire strong engineering teams for disaster recovery and boosting demand for software engineers.",
+ "bullets_he": [
+  "עלות התקיפה צונחת: מי שמוכן להשקיע אלף דולר יכול להפעיל נחיל סוכני AI שמחפשים ומנצלים פרצות.",
+  "חברות עם צוותי הנדסה קטנים ומערכות ישנות שנבנו על ידי קבלנים הן הפגיעות ביותר, ולעיתים אינן מסוגלות לשחזר שירותים.",
+  "הספרייה הבריטית עדיין לא החזירה שירותי ליבה יותר משלוש שנים אחרי מתקפת הכופרה מאוקטובר 2023, למרות גיבויים מאובטחים.",
+  "לדעת הכותב, הבעיה אינה עצם הפגיעות אלא הקושי בשחזור אחרי אסון, שדורש היכרות עמוקה עם המערכת.",
+  "המסקנה: כל חברה גדולה תצטרך צבא קבוע של מהנדסים, מה שעשוי להגדיל את הביקוש למהנדסי תוכנה בעשור הבא."
+ ],
+ "bullets_en": [
+  "Attack costs are collapsing: anyone with about a thousand dollars can run a swarm of AI agents that hunt and exploit vulnerabilities.",
+  "Companies with small, contractor-dependent engineering teams and legacy systems are the most exposed, and often cannot rebuild services.",
+  "The British Library still had core services offline more than three years after its October 2023 ransomware attack, despite secure backups.",
+  "The author's point is that the problem is not that systems are vulnerable but that disaster recovery needs deep, hands-on familiarity with the system.",
+  "Conclusion: every large company will need a standing team of engineers for recovery, which could raise demand for software engineers in the next decade."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "מדפי סופרמרקט ריקים, בעקבות פריצות לרשת Woolworths באוסטרליה, כפי שמתואר בכתבה.",
+ "hero_caption_en": "Empty supermarket shelves after the hacks on Australian retailer Woolworths, as described in the article.",
+ "status": "ok"
+}

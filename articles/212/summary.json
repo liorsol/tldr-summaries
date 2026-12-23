@@ -1,0 +1,34 @@
+{
+ "id": "212",
+ "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+ "source_url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+ "site": "pgbouncer.org",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "infra",
+  "data"
+ ],
+ "tldr_he": "PgBouncer 1.26.2 מתקן 10 פרצות אבטחה, ביניהן כניסה למסד נתונים בשם משתמש אחר ללא סיסמה, והרצת SQL בשם משתמש אחר בגלל חיבורים משותפים במצב transaction ו-statement pooling. מומלץ לעדכן לגרסה זו, במיוחד אם נעשה שימוש ב-auth_query או ב-HBA.",
+ "tldr_en": "PgBouncer 1.26.2 fixes 10 CVEs, including a login bypass through auth_query and SQL execution as another user via connection reuse in transaction and statement pooling. Upgrading is recommended, especially if auth_query or HBA rules are in use.",
+ "bullets_he": [
+  "גרסה 1.26.2 שוחררה ב-15 בדצמבר 2026 ומתקנת 10 פרצות אבטחה (CVE-2026-145678 עד CVE-2026-145687).",
+  "CVE-2026-145678: כש-auth_query מחזיר NULL, הסיסמה נשמרה כ-md5, ותוקף יכול היה להתחבר בשם תפקיד עם סיסמה שפגה או ללא סיסמה בעזרת הסיסמה md5. הבאג קיים בגרסאות 1.6.0 עד 1.26.1.",
+  "CVE-2026-145682: ב-auth_query, לקוח יכול היה לסיים התחברות ולהריץ שאילתות עם ההרשאות של auth_user. מושפעות שיטות plain, trust, cert ו-peer.",
+  "CVE-2026-145683: במצבי transaction ו-statement pooling, חלק מחבילה (למשל CopyData גדול) נשלח לחיבור שרת שמשויך למשתמש אחר, כך שאפשר להריץ SQL בשם משתמש אחר ובמסד נתונים אחר. מצב session לא מושפע.",
+  "תיקונים נוספים: התחברות SCRAM עם סיסמה ריקה, קריאה מזיכרון משוחרר וקריסה ב-StartupMessage ארוך (גרסאות 1.23.0 עד 1.26.1), ותקלת קריסה בעת KILL או הסרת מסד נתונים מההגדרות בזמן שלקוח מתחבר."
+ ],
+ "bullets_en": [
+  "Version 1.26.2 was released on 15 Dec 2026 and fixes 10 CVEs (CVE-2026-145678 through CVE-2026-145687).",
+  "CVE-2026-145678: when auth_query returned NULL, PgBouncer stored the string md5 as the password, so an attacker could log in as a role with an expired or missing password using md5. Affects versions 1.6.0 through 1.26.1.",
+  "CVE-2026-145682: with auth_query, a client could finish logging in and run queries with auth_user's privileges. Affects plain, trust, cert and peer authentication.",
+  "CVE-2026-145683: in transaction and statement pooling, part of a packet (for example a large CopyData message) could be sent to a server connection used by another user, allowing SQL as a different user in a different database. Session pooling is not affected.",
+  "Other fixes: SCRAM login with an empty password, a use-after-free and possible crash on an over-long StartupMessage (versions 1.23.0 through 1.26.1), and a crash when a database is killed or removed by reload while a client is logging in. Also builds with OpenSSL 4.0."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: changelog"
+}

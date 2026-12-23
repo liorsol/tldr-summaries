@@ -1,0 +1,34 @@
+{
+ "id": "240",
+ "title": "Pi Roam (website)",
+ "source_url": "https://pi.dev/roam",
+ "site": "pi.dev",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "web",
+  "other"
+ ],
+ "tldr_he": "Pi Roam הוא מוצר alpha בקוד פתוח מבית Earendil שמביא את הגמישות של Pi CLI לאפליקציית דסקטופ ולדפדפן, כך שאפשר לבנות בו coding agents או אפליקציות agentic משותפות עם אנשים אחרים. ההרשאות נקבעות לפי תפקיד, מ-Viewer ועד Admin, והשרת יכול לרוץ על מחשב קבוע ולהיגש מכל מכשיר.",
+ "tldr_en": "Pi Roam is an open-source alpha from Earendil that brings the Pi CLI's flexibility to a desktop app and the browser, so people can build coding agents or shared agentic apps together. Permissions are set per role, from Viewer to Admin, and the server can run on an always-on machine and be reached from any device.",
+ "bullets_he": [
+  "הפרויקט בשלב alpha וקוד פתוח, וכתוב במפורש שצפויים בו שינויים",
+  "אפשר לבנות לא רק coding agents אלא גם אפליקציות כמו לוח שנה משותף או משחק לילדים",
+  "תפקידים מ-Viewer עד Admin קובעים מה כל משתתף רשאי לעשות",
+  "ניתן להריץ כאפליקציית דסקטופ או כשרת קבוע, ולגשת אליו מדפדפן או מהטלפון",
+  "החיבור מבחוץ נעשה עם tunneling עצמי או דרך Roaming on Radius, שירות בתשלום של Earendil"
+ ],
+ "bullets_en": [
+  "The project is an open-source alpha, and the site explicitly warns that changes are expected",
+  "You can build more than coding agents, for example a shared calendar or a game for your kids",
+  "Roles from Viewer to Admin determine what each participant is allowed to do",
+  "It runs as a desktop app or as a server on an always-on machine, reachable from a browser or phone",
+  "External access uses your own tunnel or Roaming on Radius, an optional paid Earendil service"
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: product site"
+}

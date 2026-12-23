@@ -1,0 +1,33 @@
+{
+ "id": "087",
+ "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+ "source_url": "https://sakana.ai/sakana-code-release",
+ "site": "sakana.ai",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Sakana AI השיקה את Sakana Code, סוכן קידוד בקוד פתוח ברישיון Apache 2.0, יחד עם Fugu Max v2, מודל תזמור חדש שהחברה טוענת שמשפר את היחס בין ביצועים לעלות.",
+ "tldr_en": "Sakana AI released Sakana Code, an Apache 2.0 open-source coding agent, together with Fugu Max v2, an orchestration model the company says improves the cost-performance trade-off.",
+ "bullets_he": [
+  "מנוע הליבה וה-CLI זמינים ב-GitHub ברישיון Apache 2.0; לולאת הבקרה, סט הכלים, ה-middleware וממשק המשתמש ניתנים להחלפה כתוספים.",
+  "הכלי זמין כאפליקציית דסקטופ ל-macOS וכ-CLI ל-macOS ול-Linux, ומוגדר עם Fugu Max v2 כמודל ברירת המחדל.",
+  "Fugu Max v2 מתומחר ב-$1.0 לכל מיליון טוקני קלט, $4.5 לפלט ו-$0.1 לטוקנים שנשמרו במטמון, וניתן לגשת אליו גם ישירות דרך ה-API.",
+  "השיפורים כוללים אימון רב-שלבי, צינור אימון מחודש ותמיכה באימון בדיוק נמוך בקנה מידה גדול, ונתוני אימון משימות מהשימוש בעולם האמיתי.",
+  "כששגיאה או הפסקת שירות אצל ספק מתרחשת באמצע תשובה, הבקשה מנותבת מחדש לספק אחר. ההשוואות לנצ'מרקים מוצגות לפי עלות למשימה, אך לא אימתתי את המספרים בעצמי."
+ ],
+ "bullets_en": [
+  "The core engine and CLI are on GitHub under Apache 2.0; the control loop, toolset, middleware and UI can all be swapped out as plugins.",
+  "The tool ships as a macOS desktop app and as a CLI for macOS and Linux, with Fugu Max v2 set as the default model.",
+  "Fugu Max v2 is priced at $1.0 per 1M input tokens, $4.5 per 1M output and $0.1 per 1M cached, and is also available directly through the API.",
+  "Improvements include multi-stage training, a rebuilt pipeline that supports stable lower-precision training at scale, and training on real-world agentic task data.",
+  "If a provider fails mid-response, requests are re-routed to another provider. Benchmarks are plotted as quality versus cost per task; I did not verify the numbers myself."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת התצוגה המקדימה של Sakana AI",
+ "hero_caption_en": "Sakana AI social preview image",
+ "status": "ok"
+}

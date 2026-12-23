@@ -1,0 +1,33 @@
+{
+ "id": "207",
+ "title": "Customize GitHub Copilot in the cloud with dotfiles",
+ "source_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+ "site": "blog.github.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "1 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "GitHub Copilot בענן יכול כעת לטעון מיומנויות אישיות, סוכנים מותאמים והוראות מותאמות מתוך מאגר ה-dotfiles שלכם, כך שההגדרות עוקבות אחריכם בין פרויקטים ובין סשנים שמתחילים מ-github.com או מ-GitHub Mobile. הפיצ'ר זמין כעת ב-github.com וב-GitHub Enterprise Cloud, ויגיע ל-GitHub Enterprise Server 3.25.",
+ "tldr_en": "GitHub Copilot in the cloud can now load personal skills, custom agents, and custom instructions from your dotfiles repository, so your setup follows you across projects and sessions started on github.com or GitHub Mobile. It is available now on github.com and GitHub Enterprise Cloud, and will come to GitHub Enterprise Server 3.25.",
+ "bullets_he": [
+  "עד עכשיו, התצורה מתיקיית ~/.copilot הייתה זמינה רק מקומית; מיומנויות וסוכנים שהוגדרו במאגר היו זמינים רק לאותו מאגר",
+  "תיקיית .copilot במאגר ה-dotfiles נקראת בענן, ומבנה התיקיות זהה לזה של .copilot המקומית",
+  "מיומנויות וסוכנים אישיים מופיעים בלשונית Installed בעמוד Customize; סוכנים מותאמים מופיעים גם בבורר הסוכנים בעת פתיחת סשן ענן מ-github.com",
+  "להפעלה: בוחרים מאגר dotfiles בהגדרות Copilot in the cloud ומפעילים את האפשרות Sync your customizations to the cloud",
+  "הפיצ'ר זמין ב-github.com וב-GitHub Enterprise Cloud, וייתמך ב-GitHub Enterprise Server 3.25"
+ ],
+ "bullets_en": [
+  "Until now, customizations in the ~/.copilot directory were only available locally, and repo-defined skills and agents only applied to that repository",
+  "Copilot in the cloud reads a .copilot directory from your dotfiles repo, using the same folder structure as the local .copilot directory",
+  "Personal skills and custom agents appear in the Installed tab of the Customize page; custom agents also appear in the agent picker when starting a cloud session from github.com",
+  "To enable: pick your dotfiles repo under Copilot in the cloud settings and turn on Sync your customizations to the cloud",
+  "Available on github.com and GitHub Enterprise Cloud now, with GitHub Enterprise Server 3.25 support to follow"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

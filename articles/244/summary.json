@@ -1,0 +1,33 @@
+{
+ "id": "244",
+ "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+ "source_url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+ "site": "engadget.com",
+ "pub_date": "2026-12-22",
+ "reading_time": "3 min",
+ "tags": [
+  "hardware",
+  "science"
+ ],
+ "tldr_he": "הבוסטר של טיסת Starship מספר 16 נתפס באוויר על ידי זרועות \"המקלות\" של מגדל השיגור, לאחר שהופרד מהשלב העליון. ניסיון ההתאוששות של Starship עצמה עוד ממתין.",
+ "tldr_en": "The Super Heavy booster from Starship's 16th test flight was caught mid-air by the launch tower's chopstick arms after separating from the upper stage. The Starship recovery attempt is still to come.",
+ "bullets_he": [
+  "זו הפעם השנייה ש-SpaceX מנסה כידון כפול (double catch): בטיסה 15 נתפס Starship לראשונה, אבל הבוסטר לא התאושש בגלל שריפת boostback קצרה מהרגיל",
+  "לפני טיסה 16 החברה הודיעה על תיקונים והגדלת כמות הפרופלנט השמורה לשריפת ה-boostback",
+  "Starship פרס 24 לוויינים מסוג Starlink V3, שמוסיפים 1 טרה-ביט של קיבולת לרשת",
+  "לאחר הפריסה, Starship יישאר במסלול סביב כדור הארץ כ-21 שעות לפני שריפת הירידה",
+  "הניסיון לתפוס את Starship יתבצע רק אם הכול תקין ומגדל השיגור יכול לתפוס בבטחה; אחרת הטיסה תסתיים בנחיתה באוקיינוס השקט"
+ ],
+ "bullets_en": [
+  "This is the second attempt at a double catch: on Flight 15, Starship was caught for the first time, but the booster was not recovered because its boostback burn ended early",
+  "Before Flight 16, SpaceX said it would implement fixes and hold more propellant in reserve for the boostback burn",
+  "Starship deployed 24 Starlink V3 satellites that add 1 terabit of capacity to the constellation",
+  "After deployment, Starship will stay in orbit for about 21 hours before its deorbit burn",
+  "Starship will only attempt a catch if everything is in order and the tower can catch it safely; otherwise the mission ends with a splashdown in the Pacific"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

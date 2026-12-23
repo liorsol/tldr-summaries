@@ -1,0 +1,34 @@
+{
+ "id": "210",
+ "title": "Ortelius Moves to the OpenSSF",
+ "source_url": "https://cd.foundation/announcement/2026/12/15/ortelius-moves-to-the-openssf/",
+ "site": "cd.foundation",
+ "pub_date": "2026-12-15",
+ "reading_time": "2 min",
+ "tags": [
+  "security",
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "Ortelius, פרויקט בתוך קרן ה-CD Foundation, עובר ל-OpenSSF כפרויקט Sandbox, לאחר שוועדת ה-TAC של OpenSSF אישרה אותו ב-7 בדצמבר. הפרויקט התפתח לדיגיטל טווין של שרשרת האספקה של התוכנה שנפרסה, ומטרתו לעזור לזהות פגיעויות שנחשפו לאחר הפריסה.",
+ "tldr_en": "Ortelius, an incubating project of the CD Foundation, is moving to the OpenSSF as a Sandbox project after the OpenSSF TAC accepted it on December 7. It evolved into an open-source digital twin of the deployed software supply chain, aimed at finding vulnerabilities that surface after deployment.",
+ "bullets_he": [
+  "הפרויקט אושר כ-Sandbox ב-OpenSSF על ידי ה-TAC החל מ-7 בדצמבר",
+  "Ortelius שומר מאגר מרכזי של SBOM ומטא-דאטה של פריסות",
+  "ניטור מתמיד של פגיעויות חדשות באמצעות OSV.dev",
+  "שילוב OpenSSF Scorecard לשיפור הנראות של שיטות אבטחה בקוד פתוח",
+  "הפרויקט זכה במקום השני בהאקתון ALLDAYAI 2026 בתחום תיקון פגיעויות בעזרת AI"
+ ],
+ "bullets_en": [
+  "The OpenSSF TAC accepted the project as a Sandbox project as of December 7",
+  "Ortelius runs a central evidence store for SBOMs and deployment metadata",
+  "It continuously monitors newly disclosed vulnerabilities using OSV.dev",
+  "It integrates OpenSSF Scorecard to improve visibility into open-source security practices",
+  "It placed second at the 2026 ALLDAYAI Hackathon for AI-assisted vulnerability remediation"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

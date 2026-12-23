@@ -1,0 +1,33 @@
+{
+ "id": "242",
+ "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at Flat API Prices, Debuts Claude 3D Builds and New Multi-Agent Constitution",
+ "source_url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+ "site": "venturebeat.com",
+ "pub_date": "",
+ "reading_time": "20 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Anthropic השיקה את Opus 5.6 ו-Sonnet 5.6 במחירי API זהים לקודמיהם, עם שיפורים בקידוד agentic ובבנצ'מרקים משפטיים, רפואיים ורובוטיקה. במקביל הושקו Claude 3D Builds בגרסת בטא, הוכפלו מגבלות השימוש לחגים, וחוקת Claude גרסה 2 כוללת כללים לעבודה מרובת סוכנים.",
+ "tldr_en": "Anthropic launched Opus 5.6 and Sonnet 5.6 at the same API prices as their predecessors, with gains on agentic coding and on legal, healthcare and robotics benchmarks. It also debuted Claude 3D Builds in beta, doubled holiday usage limits, and published constitution v2, which includes rules for multi-agent work.",
+ "bullets_he": [
+  "Opus 5.6 ו-Sonnet 5.6 משיקים במחירי API שטוחים, כלומר ללא עלייה לעומת הדורות הקודמים.",
+  "שיפורים בבנצ'מרקים של קידוד agentic, משפטי, בריאות ורובוטיקה.",
+  "Claude 3D Builds משיק בגרסת בטא.",
+  "מגבלות השימוש בתקופת החגים הוכפלו.",
+  "חוקת Claude גרסה 2 כוללת הנחיות חדשות לעבודה מרובת סוכנים (multi-agent swarm)."
+ ],
+ "bullets_en": [
+  "Opus 5.6 and Sonnet 5.6 launch at flat API prices, meaning no increase over the previous generation.",
+  "Better results on agentic coding, legal, healthcare and robotics benchmarks.",
+  "Claude 3D Builds launches in beta.",
+  "Holiday usage limits were doubled.",
+  "Constitution v2 adds new guidance for multi-agent swarm work."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: bot challenge (Vercel Security Checkpoint); summary written from newsletter blurb only"
+}

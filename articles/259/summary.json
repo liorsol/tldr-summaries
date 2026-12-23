@@ -1,0 +1,34 @@
+{
+ "id": "259",
+ "title": "The Bitter Lesson is still upon us",
+ "source_url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+ "site": "plicara.ai",
+ "pub_date": "2026-12-19",
+ "reading_time": "42 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "business"
+ ],
+ "tldr_he": "המאמר טוען שעקומות ה-loss של OpenAI ו-Anthropic עדיין יורדות ומאיצות, ושכלי העבודה שנבנים סביב מודלים (harnesses, זיכרון, prompts) מתיישנים מהר יותר מאי פעם: מערכות פשוטות וכלליות מנצחות בגבול היכולת, וההנדסה הספציפית נשארת רלוונטית בעיקר מאחוריו. הכותב רואה בכך סיבה לא להשקיע בכבדות במערכות מיוחדות בגבול היכולת, כי עוד לא ידוע לאן זה הולך.",
+ "tldr_en": "The essay argues that OpenAI and Anthropic pretraining loss curves are still falling and accelerating, and that scaffolding built around models (harnesses, memory, prompts) goes stale faster than ever: simple, general setups win at the capability frontier, while specialized engineering keeps its value mainly behind it. The author concludes that heavy investment in specialized systems at the frontier is close to pointless until the technology stabilizes.",
+ "bullets_he": [
+  "OpenAI ו-Anthropic פרסמו בתוך שבועיים את עקומות ה-pretraining loss שלהן, כולל מודלים פנימיים שלא שוחררו; בשני המקרים העקומה ממשיכה לרדת ומאיצה ב-2026.",
+  "GPT-6 Astra שינה 0.016% מהמשקולות של מודל Qwen3.5-0.8B בלי אימון, וציון MATH-500 עלה מ-7.9% ל-48.1%.",
+  "במבחן Bench the Weights, לפני ספטמבר 2026 אף מודל לא פתר יותר מ-1 מתוך 42 בעיות תיקון רשת נוירונים; GPT-6.2 Astra הגיע ל-73% ב-17 בנובמבר.",
+  "Freehand (Microsoft Research ואוניברסיטאות): system prompt של כ-200 מילים וכלי Bash יחיד ניצחו את ה-harness הרשמי של כל מודל ב-11 מתוך 11 הגדרות, בממוצע ב-5.1 נקודות ובעלות נמוכה ב-45%.",
+  "ב-OpenRouter בשבוע שעד 10 בדצמבר, המודל הכי פופולרי היה DeepSeek V4.1 Flash עם 69.8 טריליון טוקנים; Claude Opus 5.5 במקום הרביעי עם 11.2 טריליון."
+ ],
+ "bullets_en": [
+  "OpenAI and Anthropic published their pretraining loss curves within two weeks, including unreleased internal models; in both cases the curve keeps falling and accelerated in 2026.",
+  "GPT-6 Astra changed 0.016% of the weights of Qwen3.5-0.8B with no training run, and MATH-500 accuracy rose from 7.9% to 48.1%.",
+  "In the Bench the Weights test, no model before September 2026 solved more than 1 of 42 neural-network repair problems; GPT-6.2 Astra reached 73% on 17 November.",
+  "Freehand (Microsoft Research and universities): a ~200-word system prompt with a single Bash tool beat the first-party harness of every model in all 11 settings, by 5.1 points on average at 45% lower cost.",
+  "On OpenRouter, in the week to 10 December the most-used model was DeepSeek V4.1 Flash at 69.8T tokens; Claude Opus 5.5 was fourth at 11.2T."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

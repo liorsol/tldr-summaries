@@ -1,0 +1,31 @@
+{
+ "id": "109",
+ "title": "“Supply will always trail demand”: 11 leaders on AI's pressure on cloud infrastructure",
+ "source_url": "https://thenewstack.io/ai-straining-cloud-infrastructure",
+ "site": "thenewstack.io",
+ "pub_date": "2026-12-12",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "אספנו את תגובותיהם של 11 מובילי תשתיות על הלחץ שעומסי AI מציבים על ענני הציבור. הלחצים המרכזיים הם מחסור קבוע ב-GPU, עומס על ה-CI וה-observability מקוד ונתונים שנוצרים ב-AI, ודרישה של ארגונים לשמור נתונים וסוכנים בתוך הרשת הפנימית. רוב המרואיינים סבורים שההיצע ימשיך לפגר אחרי הביקוש.",
+ "tldr_en": "The New Stack collected views from 11 infrastructure leaders on how AI workloads strain cloud infrastructure. The main pressures are scarce GPU capacity, CI and observability overload from AI-generated code and telemetry, data sovereignty demands, and sprawling agent identities. Most interviewees expect supply to keep trailing demand.",
+ "bullets_he": [
+  "הביקוש ל-GPU עולה על ההיצע, והשאלה המרכזית היא איך מנצלים את הקיבולת הקיימת",
+  "כמות הקוד שנוצרת ב-AI מציפה קודם את GitHub ואחריו את ה-CI, וכך נוצר צוואר בקבוק חדש בצנרת",
+  "ארגונים רוצים להחזיר נתונים ומסדי נתונים לתוך הרשת הפנימית כדי שלא ייכנסו לאימון מודלים חיצוניים",
+  "זהויות של סוכני AI מפוזרות בעשרות ואף מאות כלים, ואין עדיין הגדרה יציבה של מחסנית הסוכנים"
+ ],
+ "bullets_en": [
+  "GPU demand outpaces supply, so the focus shifts to using existing accelerated capacity well",
+  "AI-generated code floods GitHub first and then CI, creating a new bottleneck in the delivery pipeline",
+  "Companies want their data and databases back inside their own network, kept out of external model training",
+  "Agent identities are scattered across hundreds of tools, and the agent stack has no settled definition yet"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok (browser)"
+}

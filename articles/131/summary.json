@@ -1,0 +1,33 @@
+{
+ "id": "131",
+ "title": "Coding Agents in 2026: the year in review",
+ "source_url": "https://amplifying.ai/research/coding-agents-2026",
+ "site": "amplifying.ai",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "שנת 2026 הפכה את כלי הקוד מבוססי הסוכנים לחלק מרכזי בפיתוח תוכנה, כשההוצאה הארגונית עליהם הגיעה ל-34 מיליארד דולר בספטמבר.",
+ "tldr_en": "Coding agents went mainstream in 2026, with enterprise spend on AI coding tools reaching an estimated $34B annualized by September.",
+ "bullets_he": [
+  "ההוצאה השנתית הארגונית על כלי קוד מבוססי AI הגיעה ל-34 מיליארד דולר בספטמבר, לעומת 4.4 מיליארד שנה קודם, לפי הערכת Menlo Ventures.",
+  "שיעור ה-pull requests ב-GitHub שנפתחו על ידי סוכן עלה מ-17% במרץ ליותר מ-40% בספטמבר.",
+  "ההוצאה על AI לכל מפתח זינקה פי 21 תוך שלושה רבעונים, ל-1,314 דולר לרבעון, לפי דגימה של DX.",
+  "ההערכה כי כ-11 עדכוני גרסה בשבוע הופיעו בהערות השחרור של Claude Code, Codex ו-Cursor / Grok Build.",
+  "ההורדות החודשיות של ערכות ה-MCP SDK ב-npm וב-PyPI הגיעו ל-722 מיליון בנובמבר, פי 7.9 מסך נובמבר 2025."
+ ],
+ "bullets_en": [
+  "Annualized enterprise spend on AI coding tools reached $34B in September, up from $4.4B a year earlier, per a Menlo Ventures estimate.",
+  "The share of GitHub pull requests started by an agent rose from 17% in March to over 40% in September.",
+  "AI spend per developer grew 21x in three quarters, to $1,314 a quarter, in a DX sample of more than 500 companies.",
+  "Release notes for Claude Code, Codex and Cursor / Grok Build logged about 11 entries a week through early December.",
+  "November downloads of the TypeScript and Python MCP SDKs hit 722 million, 7.9x the November 2025 total."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "כרטיס השיתוף של הדוח Coding Agents in 2026",
+ "hero_caption_en": "Social card for the Coding Agents in 2026 report",
+ "status": "ok"
+}

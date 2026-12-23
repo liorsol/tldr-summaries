@@ -1,0 +1,34 @@
+{
+ "id": "180",
+ "title": "What Happens After an Agent Pull Request Merges",
+ "source_url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+ "site": "siddhantkhare.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "17 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "science"
+ ],
+ "tldr_he": "ב-200 ריפוזיטורי ציבוריים פעילים, 13.7% מה-pull requests שנפתחו על ידי סוכני AI הוחזרו או תוקנו בשורות שלהם תוך 28 ימים, לעומת 7.0% מה-pull requests של בני אדם. רוב הפער נובע מגודל השינויים: סוכנים פתחו שינויים גדולים פי שניים בערך, וביקורת אנושית לא הפחיתה את שיעור המיזוגים הפגומים, בעוד ש-CI שעבר נמצא קשור לפחות מעט תיקונים.",
+ "tldr_en": "Across 200 popular active public repositories, 13.7% of agent pull requests were reverted or had their own lines fixed within 28 days, versus 7.0% of human ones. Most of the gap comes from size: agent pull requests were large about twice as often, human review did not reduce bad merges, and a passing CI run was linked to slightly fewer fixes.",
+ "bullets_he": [
+  "בתוך אותו ריפוזיטורי הפער עמד על 3.5 נקודות אחוז, אבל בתוך אותו גודל שינוי הוא צומצם ל-1.1 נקודות והמרווח הסטטיסטי כולל אפס.",
+  "29% מה-pull requests של הסוכנים שינו יותר מ-500 שורות, לעומת 15% אצל בני אדם; מתוך המיזוגים הפגומים של הסוכנים, 58% היו גדולים.",
+  "החזרות (revert) היו נדירות בשתי הקבוצות (0.2%); במקום זאת השינויים תוקנו קדימה, בחציון תוך 34 שעות אצל הסוכנים, ולרוב על ידי אותו מחבר או הסוכן שלו (64%).",
+  "רק 34% מה-pull requests של הסוכנים קיבלו ביקורת אנושית לפני המיזוג, וביקורת כזו לא שינתה את הסיכוי שהשינוי ישבש; המחברים רואים באישור לא בהכרח תפיסת בעיות.",
+  "ל-CI שעבר היה הקשר היחיד שנמצא לשיעור תיקונים נמוך יותר: בערך 2 מיזוגים פגומים פחות ל-100 pull requests בשתי הקבוצות; GitHub מוחקת תוצאות בדיקות אחרי 90 יום, ולכן מומלץ לשמור אותן."
+ ],
+ "bullets_en": [
+  "Within the same repository the gap was 3.5 percentage points; at the same size band it shrank to 1.1 points, with an interval that includes zero.",
+  "29% of agent pull requests changed more than 500 lines, versus 15% of human ones; 58% of agent bad merges were large.",
+  "Reverts were rare in both groups (0.2%). Agent changes were mostly fixed forward: median 34 hours to the first fix, usually by the same author or their agent (64%).",
+  "Only 34% of agent pull requests got a human review before merge, and a review did not change the odds of a bad merge. The author notes that approving a pull request is not the same as catching what is wrong with it.",
+  "Passing CI was the one signal linked to fewer fixes: about 2 fewer bad merges per 100 pull requests in both groups. GitHub deletes check results after 90 days, so keep them if you need them later."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "017",
+ "title": "Introducing Dogbase: A high-performance analytical database for agents",
+ "source_url": "https://datadoghq.com/blog/introducing-dogbase",
+ "site": "datadoghq.com",
+ "pub_date": "2026-12-10",
+ "reading_time": "",
+ "tags": [
+  "data",
+  "ai"
+ ],
+ "tldr_he": "Datadog השיקה את Dogbase, מסד נתונים מנוהל לאנליטיקה בזמן אמת שנבנה לעומסי עבודה של סוכני AI, בגרסת private preview.",
+ "tldr_en": "Datadog launched Dogbase, a managed real-time analytics database built for the query and ingestion loads of AI agents, currently in private preview.",
+ "bullets_he": [
+  "ביצועים בקנה מידה של מכונה: הטמעה רציפה, קונקרנטיות גבוהה וגישה מהירה גם לנתונים חיים וגם להיסטוריה.",
+  "עלות: שמירת נתונים מלאים לאורך זמן והרצת שאילתות כבדות על מספר מכונות בעזרת Distributed DataFusion.",
+  "גמישות SQL: יצירת טבלאות וסכמות משלכם וחיבור של traces, אירועים ונתונים עסקיים.",
+  "נגישות לסוכנים: שרת MCP מובנה והנחיות לכתיבת שאילתות יעילות, כדי לצמצם נתונים שנכנסים להקשר של המודל.",
+  "תאימות: תואם לפרוטוקול ClickHouse ול-OTel, ומאפשר לחבר התנהגות תוכנה לתוצאות עסקיות."
+ ],
+ "bullets_en": [
+  "Machine-scale performance: continuous ingestion, high concurrency, and low-latency access to both live and historical data.",
+  "Cost: keeps data at full fidelity for longer, and uses Distributed DataFusion so heavy queries span several machines while small ones stay local.",
+  "SQL flexibility: custom tables and schemas, joining agent traces, events and business data.",
+  "Agent access: built-in MCP server and query guidance, so agents run joins and aggregations in the database instead of pulling raw data into context.",
+  "Compatibility: SQL, ClickHouse wire protocol and OTel support, plus a way to tie software behavior to business outcomes. Available in private preview to select customers."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של הכתבה",
+ "hero_caption_en": "Article hero image",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "174",
+ "title": "Google Search Now Forcing Login After 30 Results",
+ "source_url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+ "site": "seroundtable.com",
+ "pub_date": "2026-12-16",
+ "reading_time": "3 min",
+ "tags": [
+  "web",
+  "data"
+ ],
+ "tldr_he": "מאז 16 בדצמבר 2026 גוגל מציגה דף כניסה לחתימה למשתמשים לא מחוברים שפותחים תוצאות מעמוד 4 ומעלה, והעמודים 1-3 נשארים פתוחים. כלי SEO שעוקבים אחרי דירוגים מעבר למקום ה-30 נפגעו, וחלקם ממלאים את מקומות 31-100 בנתונים ישנים מהשליפה האחרונה של כל 10 העמודים.",
+ "tldr_en": "Since December 16, 2026, Google shows a sign-in wall to signed-out users who open results page 4 or later, while pages 1-3 still load. SEO tools that track rankings beyond position 30 are affected, and some are filling positions 31-100 with older data from their last full fetch.",
+ "bullets_he": [
+  "החסימה חלה רק על חיפוש לא מחובר ממספר 4 ומעלה (מעבר ל-30 תוצאות); המובייל לא מושפע.",
+  "כלי מעקב מיקומים ממשיכים לבדוק את 30 המקומות הראשונים כרגיל, ומילות מפתח מתחת למקום 30 שומרות את הדירוג האחרון שלהן ולא מופיעות כ'לא מדורג'.",
+  "השירות (Organic Research) הושבת זמנית ועלה מחדש עם 15 מאגרי מידע בלבד (ארה\"ב, בריטניה, קנדה, אוסטרליה ועוד), וגם Domain Analytics מושהה; הנתונים הנראים כעת הם מעדכון 15 בדצמבר.",
+  "גם SerpApi מדווחת על כשלים לא עקביים בבקשות שמבקשות מעבר למקום 30 מאז השינוי.",
+  "הספק ממלא מקומות 31-100 משליפת 10 העמודים האחרונה, כך שהנתונים מתיישנים מדי יום; עדיין אין לו פתרון והוא בודק דרכים לבדוק דירוגים מעבר למקום 30."
+ ],
+ "bullets_en": [
+  "The block applies only to signed-out searches from page 4 onward (beyond 30 results); mobile search is not affected.",
+  "Rank trackers still check the top 30 as usual, and keywords ranked below 30 keep their last rank instead of showing 'not ranked'.",
+  "The vendor paused Organic Research, which is back with only 15 databases (US, UK, Canada, Australia and others), and Domain Analytics is paused; the data shown is from the December 15 update.",
+  "SerpApi reports intermittent failures on Light Search API requests past position 30 since the change.",
+  "The vendor fills positions 31-100 from its last full 10-page fetch, so that data ages daily; it has no fix yet and is testing ways to check rankings past position 30."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

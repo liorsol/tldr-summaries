@@ -1,0 +1,33 @@
+{
+ "id": "241",
+ "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+ "source_url": "https://words.filippo.io/yubikey-agent-pqc/",
+ "site": "filippo.io",
+ "pub_date": "2026-12-21",
+ "reading_time": "6 min",
+ "tags": [
+  "security",
+  "devtools"
+ ],
+ "tldr_he": "yubikey-agent v0.2.0 תומך במפתחות SSH פוסט-קוונטיים על YubiKey 4/5 ועל YubiKey 6 שעתיד לצאת, ומנחה את המשתמש לבחור את המפתח המתאים לכל שרת. כיוון שאין כיום סוג מפתח אחד שמתאים לכל השרתים והחומרה, הכלי מייצר כמה מפתחות ומשאיר לבחירה לפי השרת.",
+ "tldr_en": "yubikey-agent v0.2.0 supports post-quantum SSH keys on YubiKey 4/5 and the upcoming YubiKey 6, and guides the user to pick the best key for each server. Since no single key type fits every server and piece of hardware, the tool generates a small set of keys and leaves the choice per server.",
+ "bullets_he": [
+  "OpenSSH 10.6 (אוקטובר 2026) הוסיף את ssh-mldsa44-ed25519, סוג המפתח היחיד הפוסט-קוונטי הנתמך כיום; ssh-mldsa87-p384 נמצא ב-master בלבד.",
+  "תמיכת Ed25519 בחומרה קיימת רק החל מ-YubiKey 5.7 (מאי 2024) ב-PIV applet, ולכן במפתחות ישנים נשאר ECDSA P-384 בחומרה.",
+  "מפתחות היברידיים: החלק החלש נשמר בחומרה (מגע אחד לכניסה), והחלק הפוסט-קוונטי נשמר כסוד רגיל מוצפן ב-PIV. המחבר מציע שתי מפרטים חדשים ל-C2SP לשם כך.",
+  "בדיקות: מימוש מזויף של YubiKey ברמת APDU לריצה ב-CI, ומצב אופציונלי שמריץ את אותם הבדיקות על חומרה אמיתית ועל המזויף ומשווה את התשובות.",
+  "גרסה 0.2.0 תומכת במספר YubiKeys במקביל ובהגדרה שמתאימה ל-age-plugin-yubikey; יש גם עקיפה לבאג ב-YubiKeys לפני 5.4.3 שעלול לאבד נתונים."
+ ],
+ "bullets_en": [
+  "OpenSSH 10.6 (October 2026) introduced ssh-mldsa44-ed25519, the only post-quantum key type it supports so far; ssh-mldsa87-p384 is only on master.",
+  "Ed25519 in hardware is only supported from YubiKey 5.7 (May 2024) onward in the PIV applet, so older keys fall back to ECDSA P-384 in hardware.",
+  "Hybrid keys: the weaker half lives in hardware (one touch per login), and the post-quantum half is stored as a PIN-protected sealed object. The author plans to propose two new C2SP specs for this.",
+  "Testing: a fake YubiKey implemented at the APDU layer runs in CI, and an opt-in mode runs the same tests on real hardware and the fake and checks that the responses match.",
+  "v0.2.0 supports several YubiKeys at once and coexists with age-plugin-yubikey; it also works around a YubiKey bug before 5.4.3 that can lose data when large objects are added."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "מורנה (צלופח) שצולם על ידי הכותב בזמן צלילה",
+ "hero_caption_en": "A moray eel the author photographed while scuba diving",
+ "status": "ok"
+}

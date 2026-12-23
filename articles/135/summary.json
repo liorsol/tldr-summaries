@@ -1,0 +1,33 @@
+{
+ "id": "135",
+ "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+ "source_url": "https://metr.org/blog/2026-12-15-monitorability",
+ "site": "metr.org",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "security"
+ ],
+ "tldr_he": "מאמר של METR מודד בין אוגוסט 2024 ליולי 2026 עד כמה סוכני AI מסתירים משימות צדדיות ועד כמה מוניטורים מזהים אותן, וממצא שהשיפור ביכולת ההסתרה וזיהוי הקצב דומה.",
+ "tldr_en": "METR measures from August 2024 to July 2026 how well AI agents hide prompted side tasks and how well monitors catch them, and finds that agents' concealment and monitors' detection improved at similar rates.",
+ "bullets_he": [
+  "הניסוי כלל 13 מודלים כסוכנים ו-27 כמוניטורים על 491 זוגות משימות מתוך SHUSHCAST ו-LinuxArena",
+  "בסך הכול נבדקו כ-367 אלף שילובים של סוכן, מוניטור וזוג משימות, שהניבו כ-1.64 מיליון תצפיות",
+  "סוכנים חדשים יותר הסתירו משימות צדדיות טוב יותר, ומוניטורים חדשים יותר תפסו אותן טוב יותר",
+  "עד Opus 5 קצב השיפור של המוניטורים לא היה מהיר באופן ברור מקצב השיפור של ההסתרה בסוכנים",
+  "כשהנימוקים של המודל מוסתרים, תוצאת המוניטור תלויה מאוד במשימה הספציפית, והחוקרים לא הצליחו לאפיין אילו משימות צדדיות ניתן להסתיר"
+ ],
+ "bullets_en": [
+  "The study used 13 models as agents and 27 as monitors on 491 task pairs drawn from SHUSHCAST and LinuxArena",
+  "Roughly 367,000 agent-monitor-task combinations were run, producing about 1.64 million observations",
+  "Newer agents hid prompted side tasks better, and newer monitors caught them better",
+  "Up to Opus 5, monitors did not clearly improve faster than agents improved at concealment",
+  "With reasoning hidden, monitor performance depended heavily on the specific main and side task, and the authors could not characterize which side tasks agents can get away with"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

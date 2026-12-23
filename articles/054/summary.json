@@ -1,0 +1,32 @@
+{
+ "id": "054",
+ "title": "LLM Citations: The API Guarantees the Pointer, Not the Claim",
+ "source_url": "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim",
+ "site": "danholloran.me",
+ "pub_date": "2026-12-12",
+ "reading_time": "4 min read",
+ "tags": [
+  "ai"
+ ],
+ "tldr_he": "ציטוטים מובנים של API מונעים מהמודל להמציא מקורות, אבל ציטוט אמיתי עדיין יכול לא לתמוך בטענה שלידו, ולכן צריך לבדוק אותו בנפרד.",
+ "tldr_en": "Native citation APIs stop models from inventing sources, but a real quote can still fail to support the claim next to it, so citations need a separate check.",
+ "bullets_he": [
+  "ה-API של Anthropic מחזיר ציטוטים שמצביעים על קטעים אמיתיים במסמך, כך שאין ציטוטים מומצאים או מזהי מסמכים שלא קיימים.",
+  "ציטוט תקין לא מוכיח שהטענה נכונה: דוגמה למדיניות החזרים שבה המודל מערבב בין תקופה של 30 ל-60 יום.",
+  "טקסט בתשובה שאינו מצוטט עלול להכיל עובדות בלי מקור, והמערכת לא מסמנת אותו אוטומטית.",
+  "שילוב של citations עם JSON schema מחזיר שגיאה 400, ואי אפשר לערבב מסמכים עם ציטוטים ומסמכים בלעדיהם באותה בקשה.",
+  "המלצה: למדוד את כמות הטקסט הלא מצוטט לאורך זמן, ולהוסיף בדיקת תמיכה בעזרת מודל קטן כשטעות עולה כסף או משפיעה על בריאות."
+ ],
+ "bullets_en": [
+  "The Anthropic API returns citations that point to real passages in the document, so invented quotes and phantom document IDs are no longer a problem.",
+  "A valid citation does not prove the claim. The example refund policy shows the model mixing a 30-day rule with a 60-day rule while citing a real sentence.",
+  "Uncited prose between cited claims can contain facts with no source, and the API does not flag it.",
+  "Combining citations with a JSON schema returns a 400, and a single request cannot mix documents with and without citations.",
+  "Recommendation: track the share of uncited text over time, and add a small-model support check where a wrong answer costs money or affects health."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של הפוסט בבלוג של Dan Holloran",
+ "hero_caption_en": "Header image of the post on Dan Holloran's blog",
+ "status": "ok"
+}

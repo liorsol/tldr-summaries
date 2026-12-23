@@ -1,0 +1,33 @@
+{
+ "id": "082",
+ "title": "Simulating iOS and Android",
+ "source_url": "https://peachsim.com/why",
+ "site": "peachsim.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "web"
+ ],
+ "tldr_he": "Peach הוא סימולטור iOS ו-Android שנבנה מאפס, מקמפל אפליקציות ללא שינוי מהקוד המקורי ומציג אותן עם מנוע C++ שרץ גם בדפדפן דרך WebAssembly ו-WebGPU.",
+ "tldr_en": "Peach is a clean-room iOS and Android simulator that compiles unmodified apps from source and renders them with its own C++ engine, which also runs in browsers via WebAssembly and WebGPU.",
+ "bullets_he": [
+  "הפלטפורמה מחליפה את המערכת בשכבת הפריימוורקים: מממשים מחדש יותר מ-130 פריימוורקים של Apple, ולא מריצים אמולטור של מערכת הפעלה.",
+  "נכון לדצמבר 2026 רצו 130 אפליקציות צד שלישי ללא שינוי, ו-305 מסכים תואמים ל-iOS 27 בטווח של 1% בפיקסלים.",
+  "בין יולי לאוקטובר 2026 ירדה צריכת ה-CPU בסרק מ-520 ms ל-39 ms בכל שתי שניות, במחיר של זיכרון שגדל מ-694 MB ל-1,067 MB.",
+  "החסרונות הבולטים: אפליקציות מבוססות Android Views עדיין לא רצות, ומפות משתמשות ב-OpenFreeMap במקום Apple Maps.",
+  "הכותבים מציינים שסוכני קוד כתבו חלק גדול מ-Peach, והאתגר המרכזי היה תיאום בין הסוכנים ולא הקוד עצמו."
+ ],
+ "bullets_en": [
+  "The platform replaces the OS at the framework layer: it reimplements more than 130 Apple frameworks rather than running a full OS emulator.",
+  "As of December 2026, 130 third-party apps run unchanged, and 305 screens match iOS 27 within 1% of pixels.",
+  "Between July and October 2026, idle CPU fell from 520 ms to 39 ms per 2-second tick, at the cost of memory rising from 694 MB to 1,067 MB.",
+  "Notable gaps: apps built on Android Views do not run yet, and map views use OpenFreeMap tiles instead of Apple Maps.",
+  "The authors say coding agents wrote most of Peach, and the hardest problem was coordinating agents rather than writing the code."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "Peach, סימולטור iOS ו-Android נקי מקור",
+ "hero_caption_en": "Peach, a clean-room iOS and Android simulator",
+ "status": "ok"
+}

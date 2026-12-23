@@ -1,0 +1,33 @@
+{
+ "id": "021",
+ "title": "Introducing Supabase CLI v3 with agentic debugging",
+ "source_url": "https://supabase.com/blog/supabase-cli-v3-agentic-debugging",
+ "site": "supabase.com",
+ "pub_date": "2026-12-10",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "גרסה 3 של ה-CLI של Supabase נבנתה כך שסוכני קוד יוכלו לאתר תקלות בפרויקט: הסוכן קורא לוגים ושאילתות בקריאה בלבד, והפקודות רצות מקומית כברירת מחדל.",
+ "tldr_en": "Supabase CLI v3 is built so coding agents can find problems in your project: the agent reads logs and runs read-only queries, and commands run locally by default.",
+ "bullets_he": [
+  "ברירת המחדל היא הסטאק המקומי; פעולה על פרויקט מרוחק דורשת --remote, ופעולות שמשנות מצב מציגות אישור שברירת המחדל בו היא לא.",
+  "סוכן קוד לא יכול לאשר שינוי בעצמו: הפקודה נעצרת עם הוראה לשאול את המשתמש. ב-CI צריך להוסיף --yes לכל פקודה שמשנה מצב מרוחק.",
+  "supabase logs ו-db query --read-only נותנות לסוכן לקרוא לוגים ונתונים בלי שלב אישור, ואפשר לסנן לפי שירות, רמה וזמן.",
+  "כל בקשה מקבלת sb-request-id שמופיע בלוגים של ה-API, Auth, Storage ו-Edge Functions, כך שאפשר לשלוף בשאילתה אחת את כל השורות של בקשה שנכשלה.",
+  "גרסה 3.0.0 שוחררה ב-2 בנובמבר 2026 ויש בה שינויים שוברים, כולל pg-delta כמנוע ה-diff ברירת המחדל; לפני שדרוג כדאי לקרוא את מדריך המעבר."
+ ],
+ "bullets_en": [
+  "Commands target the local stack by default; acting on a linked project needs --remote, and changes show a confirmation prompt whose default answer is No.",
+  "A coding agent cannot approve a change itself: the command stops and tells it to ask the user. In CI, add --yes to every command that changes a remote target.",
+  "supabase logs and db query --read-only let the agent read logs and data without a confirmation step, with filters by service, level and time.",
+  "Each request gets an sb-request-id that API Gateway, Auth, Storage and Edge Functions log, so one SQL query pulls every log line for a failed request.",
+  "CLI 3.0.0 shipped on November 2, 2026 with breaking changes, including pg-delta as the default diff engine; read the migration guide before upgrading."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של ההכרזה על Supabase CLI v3",
+ "hero_caption_en": "Header image for the Supabase CLI v3 announcement",
+ "status": "ok"
+}

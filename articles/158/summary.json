@@ -1,0 +1,33 @@
+{
+ "id": "158",
+ "title": "Detailed View of iOS Storage, including System Data",
+ "source_url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+ "site": "sebastian.io",
+ "pub_date": "2026-12-15",
+ "reading_time": "",
+ "tags": [
+  "hardware",
+  "devtools"
+ ],
+ "tldr_he": "מתברר שהחלק הלא שקוף של System Data באייפון הוא לרוב מטמון של אפליקציה תקועה, וניתן לפענח אותו בעזרת לוג אבחון של אפל.",
+ "tldr_en": "The opaque System Data on an iPhone can be broken down file by file with Apple's diagnostics log, which exposed a 34GB Google Photos cache that iOS would not delete.",
+ "bullets_he": [
+  "ה-System Data באייפון של הכותב גדל מ-10GB לכ-50GB בערך כל ארבעה חודשים, והדרך היחידה שמצא לנקות אותו הייתה איפוס מלא ושחזור.",
+  "פרופיל האבחון 'Disk Space Diagnostics (FSMetadata)' של אפל מאפשר לייצא תמונת מצב של מערכת הקבצים בלי חשבון מפתחים בתשלום.",
+  "הלוג נמשך למחשב עם pymobiledevice3, ומתוכו אפשר לראות איזה נתיב תופס את המקום.",
+  "הנתיב הגדול היה cache של Google Photos: 435 עותקים שלא נמחקו, כ-34GB בסך הכול.",
+  "לפי הכותב, הקבצים מסומנים כ-immutable או append-only, והקרנל מסרב למחוק אותם. הבאג הוכנס ב-iOS 18.4 ותוקן חלקית ב-26.1 ובאופן מלא ב-27."
+ ],
+ "bullets_en": [
+  "The author's iPhone System Data grew from about 10GB to about 50GB every four months, and the only fix he found was a factory reset and restore.",
+  "Apple's 'Disk Space Diagnostics (FSMetadata)' profile exports a filesystem snapshot with no paid developer account needed.",
+  "The log is pulled to a Mac with pymobiledevice3, which shows the byte size of every path.",
+  "The biggest path was Google Photos' discarded cache: 435 copies, about 34GB in total.",
+  "The files carry the immutable or append-only flag, so the kernel refuses to delete them. The bug appeared in iOS 18.4, was partly fixed in 26.1 and fully fixed in 27, per the author's analysis."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "השוואה בין מסך האחסון הרגיל של iOS לתצוגה מפורטת של System Data",
+ "hero_caption_en": "iOS's standard storage screen compared with a detailed view of System Data",
+ "status": "ok"
+}

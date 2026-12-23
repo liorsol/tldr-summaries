@@ -1,0 +1,33 @@
+{
+ "id": "293",
+ "title": "Announcing External Shards in Neki",
+ "source_url": "https://planetscale.com/blog/announcing-external-shards-in-neki",
+ "site": "planetscale.com",
+ "pub_date": "2026-12-18",
+ "reading_time": "4 min",
+ "tags": [
+  "infra",
+  "data"
+ ],
+ "tldr_he": "Neki, ה-Postgres המפוצל (sharded) של PlanetScale, מאפשרת כעת לצרף מסד Postgres קיים כ-shard חיצוני, כך שאפשר להעביר אפליקציות אליו אחת-אחת בלי זמן השבתה ולבצע cutover בפקודת SQL אחת. ניתן לחזור אחורה ל-Postgres המקורי דרך reverse replication אם צריך.",
+ "tldr_en": "Neki, PlanetScale's sharded Postgres, can now adopt an existing Postgres database as an external shard, so applications can move to it one at a time without downtime and cut over with a single SQL call. Reverse replication lets you flip traffic back to the original database if needed.",
+ "bullets_he": [
+  "נתמכים מקורות כמו Amazon RDS, Aurora, Google Cloud SQL, AlloyDB, Supabase ו-PlanetScale Postgres",
+  "בחיבור הראשוני Neki לא מעתיקה שורות; קודם מעדכנים את topology כך שה-router ישלח שאילתות לטבלה ל-shard החיצוני",
+  "העתקת הנתונים מתבצעת עם workflow של MoveTables וסטרימינג של WAL; ערכי sequences מתקדמים אוטומטית בכל מעבר",
+  "הכתיבות של הצ'קאאוט נכתבות דרך ה-shard החיצוני, והשילוח קורא אותן עם connection string הקיים שלו",
+  "ה-cutover מתבצע עם workflow_switch_traffic; עם reverse replication מופעל אפשר לחזור ל-Postgres המקורי ללא אובדן כתיבות"
+ ],
+ "bullets_en": [
+  "Supported sources include Amazon RDS, Aurora, Google Cloud SQL, AlloyDB, Supabase and PlanetScale Postgres",
+  "On connect, Neki copies no rows; first you update the topology so the router sends queries for public.orders to the external shard",
+  "Data is copied with a MoveTables workflow and streamed via WAL; sequences are advanced automatically at every switch",
+  "The checkout API writes through the external shard while the shipping worker reads with its existing connection string",
+  "Cutover is one call to workflow_switch_traffic; with reverse replication enabled, workflow_reverse_traffic flips back to the source without losing writes"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

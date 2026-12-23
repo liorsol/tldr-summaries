@@ -1,0 +1,33 @@
+{
+ "id": "090",
+ "title": "Make your own phone widgets with Claude",
+ "source_url": "https://claude.com/resources/articles/make-widgets",
+ "site": "claude.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "4 min read",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Claude מאפשר ליצור ווידג'טים אישיים למסך הבית של האייפון, האייפד ואנדרואיד, בגרסת בטא לתוכניות Pro, Max ו-Ultra.",
+ "tldr_en": "Claude can now build personal Home Screen widgets for iPhone, iPad, and Android from a plain-language prompt, in beta for Pro, Max, and Ultra plans.",
+ "bullets_he": [
+  "יוצרים ווידג'ט מתוך בקשה בשפה טבעית, למשל תזכורת לפגישה הבאה או ספירה לאחור לשחרור.",
+  "ווידג'טים יכולים להשתמש באפליקציה מחוברת אחת או באתרים מאושרים, ו-Claude מבקש הרשאה לפני כן.",
+  "הם מתעדכנים גם כשהאפליקציה סגורה, בדרך כלל כל 15 עד 60 דקות, אך מושהים אחרי שבעה ימים ללא פתיחה.",
+  "השימוש בווידג'טים נספר במכסת התוכנית, כולל הבקשות שהם שולחים ל-Claude.",
+  "זו גרסת בטא: אי אפשר לשתף ווידג'טים עדיין, ורוב מחברי הבריאות והפיננסים אינם נתמכים."
+ ],
+ "bullets_en": [
+  "You build a widget from a natural-language prompt, such as meeting prep or a launch countdown.",
+  "A widget can use one connected app or approved websites, and Claude asks permission first.",
+  "Widgets refresh while the app is closed, usually every 15 to 60 minutes, and pause after seven days without opening the app.",
+  "Creating widgets and their requests to Claude count toward the plan's usage limits.",
+  "It is a beta: widgets cannot be shared yet, and most health and finance connectors are unsupported."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "ווידג'טים שנבנו עם Claude למסך הבית",
+ "hero_caption_en": "Widgets made with Claude for the Home Screen",
+ "status": "ok"
+}

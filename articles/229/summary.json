@@ -1,0 +1,34 @@
+{
+ "id": "229",
+ "title": "Beating hardware-accelerated encryption with plain old WebAssembly",
+ "source_url": "https://00f.net/2026/12/21/beating-hardware-accelerated-encryption-with-plain-old-webassembly/",
+ "site": "00f.net",
+ "pub_date": "2026-12-21",
+ "reading_time": "9 min",
+ "tags": [
+  "web",
+  "security",
+  "lang"
+ ],
+ "tldr_he": "הכותב מראה ש-WebAssembly עם הצופן HiAE (מבוסס סיבובי AES בתוכנה טהורה) מצפין מהר יותר מ-AES-256-GCM המואץ בחומרה בסביבות Deno ו-Fastly. הניצחון נובע בחלקו מכך ש-WebCrypto מקצה buffer חדש בכל קריאה, וששכבת ה-WebAssembly מאפשרת שימוש חוזר בזיכרון ובהצפנה במקום.",
+ "tldr_en": "The author shows that WebAssembly running the HiAE cipher (built from AES rounds in pure software) encrypts faster than hardware-accelerated AES-256-GCM on Deno and Fastly. Part of the win comes from WebCrypto allocating a new buffer on every call, while WebAssembly lets you reuse memory and encrypt in place.",
+ "bullets_he": [
+  "HiAE מבצע שני סיבובי AES בלבד לעדכון מצב, לעומת 14 סיבובים ב-AES-256 לכל 16 בייט, ואינו דורש כפל בשדה גדול לאימות כמו GCM.",
+  "על Deno (Bunny CDN), HiAE בתוכנה טהורה מהיר פי 1.8 עד 2.9 מ-AES-256-GCM מאיץ החומרה של RustCrypto.",
+  "על Cloudflare (BoringSSL) HiAE מהיר בכ-1.2 פעמים, וההקצאה של ה-buffer ש-crypto.subtle.encrypt מחזיר כמעט לוקחת כמו פעולת ההצפנה עצמה.",
+  "על Fastly, שאין בו ממשק AES-GCM מקורי, HiAE מהיר פי כ-9 מ-AES-256-GCM (crate של aes-gcm) באותה סביבת WebAssembly.",
+  "הקובץ hiae.wasm הוא 48 KB בלי imports, נבנה מ-libhiae בשפת C עם Zig, ובזכות relaxed SIMD הוא מהיר בכ-40% ב-Wasmtime."
+ ],
+ "bullets_en": [
+  "HiAE runs only 2 AES rounds per state update, versus 14 AES rounds per 16 bytes in AES-256, and it doesn't need GCM's multiplication in a large field for authentication.",
+  "On Deno (Bunny CDN), pure-software HiAE is 1.8 to 2.9 times faster than the hardware-accelerated AES-256-GCM from RustCrypto.",
+  "On Cloudflare (BoringSSL), HiAE is about 1.2 times faster; allocating the buffer that crypto.subtle.encrypt returns takes almost as long as the encryption itself.",
+  "On Fastly, which has no native AES-GCM interface, HiAE is about 9 times faster than AES-256-GCM from the aes-gcm Rust crate, both running as WebAssembly.",
+  "The hiae.wasm build is 48 KB with no imports, compiled from plain-C libhiae with Zig; relaxed SIMD makes it about 40% faster in Wasmtime."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

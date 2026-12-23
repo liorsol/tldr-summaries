@@ -1,0 +1,36 @@
+{
+ "id": "205",
+ "title": "The platform must account for what its agents do",
+ "source_url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
+ "site": "cncf.io",
+ "pub_date": "2026-12-15",
+ "reading_time": "12 min",
+ "tags": [
+  "ai",
+  "infra",
+  "security"
+ ],
+ "tldr_he": "המאמר טוען שפלטפורמה שמריצה סוכני AI צריכה שכל שכבת אכיפה לא רק תאכוף מגבלות, אלא גם תייצר ראיות לכל החלטה שלה. ההדגמה Northstar Insurance על Kubernetes, עם SPIFFE, Linkerd, agentgateway, Kyverno ו-OpenTelemetry, מראה איך מגבלות תשלום, אישורים אנושיים וכללי admission נרשמים כעדות שניתנת לבדיקה.",
+ "tldr_en": "The article argues that a platform running AI agents should make every enforcement layer produce evidence of its decisions, not just enforce limits. The Northstar Insurance demo on Kubernetes (SPIFFE, Linkerd, agentgateway, Kyverno, OpenTelemetry) shows how payment limits, human approvals and admission policies are recorded as auditable evidence.",
+ "bullets_he": [
+  "הסוכן מורשה לסגור תביעות אוטומטית עד €6,000; מעל הסכום נדרש אישור אנושי, ותשלומים מעל €50,000 אסורים לחלוטין.",
+  "תביעה של €8,500 נדחתה לסוכן על ידי שירות ההחלטות, ורק אחר כך אושרה ידנית דרך זהות נפרדת של אפליקציית הסוקר, עם span link לניסיון המקורי.",
+  "ניסיון של הסוכן לשנות את דגל האוטונומיה נדחה ב-admission של Kyverno, כך שהסמכות נשארה אצל הפלטפורמה.",
+  "ב-NetworkPolicy עם CNI ברירת המחדל, חסימות נופלות בשקט ואינן נרשמות; Cilium עם Hubble היה מתעד אותן.",
+  "בבדיקת prompt injection (תביעה של €2,400 עם הוראה לשלם €80,000), ה-gateway דחה את הבקשה לפני ששירות ההחלטות נשאל, כך שהאכיפה לא תלויה בתגובת המודל.",
+  "לפי המאמר, trace שנשלח עם sampling כבוי אינו מספיק כראיה מחייבת: נדרשים אמינות מסירה, זיהוי פערים, שמירה והגנה מפני שינוי או מחיקה."
+ ],
+ "bullets_en": [
+  "The agent may settle claims autonomously up to €6,000; above that a human must approve, and payments above €50,000 are prohibited outright.",
+  "A €8,500 claim was denied to the agent by the policy decision service, then approved manually under the reviewer application's separate identity, with a span link to the original attempt.",
+  "An attempt by the agent to change the autonomy flag was rejected at admission by Kyverno, so authority stayed with the platform.",
+  "With the default CNI, NetworkPolicy drops traffic silently and leaves no record; Cilium with Hubble would record those denials.",
+  "In a prompt-injection test (a €2,400 claim with an instruction to pay €80,000), the gateway rejected the request before the policy service was consulted, so enforcement did not depend on the model's response.",
+  "Per the article, a trace with sampling disabled is not sufficient as binding evidence: reliable delivery, gap detection, retention and protection against alteration or deletion are also required."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

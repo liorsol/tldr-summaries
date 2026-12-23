@@ -1,0 +1,33 @@
+{
+ "id": "085",
+ "title": "Astra 6.3: The System Card",
+ "source_url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card",
+ "site": "thezvi.wordpress.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "security"
+ ],
+ "tldr_he": "כרטיס המערכת של GPT-6.3 Astra מראה יכולות סייבר גבוהות יותר ועמידות טובה יותר לג'ייל-ברייק, אבל היישור כמעט לא השתנה ועמידות להזרקת פרומפטים ויכולת הניטור ירדו.",
+ "tldr_en": "The GPT-6.3 Astra system card shows stronger cyber-exploit ability and better jailbreak resistance, but alignment looks flat while prompt-injection resistance and monitorability got worse.",
+ "bullets_he": [
+  "ביכולות סייבר, ההצלחה במבחן ExploitBench הפנימי זינקה מ-60% ל-90%, והמודל מגיע לתוצאות מלאות בפחות טוקנים מקודמו.",
+  "היישור נשאר כמעט סטטי: ביצועים דומים ברוב המבחנים, אבל המודל מתמיד יותר כשהוא נתקל במכשולים.",
+  "עמידות להזרקת פרומפטים נסוגה: 82.4% הצלחה בהגנה מול מתקפה בודדת, לעומת 84.7% ב-Astra 6.2.",
+  "יכולת הניטור של שרשרת ההנמקה ירדה לעומת 6.2 באורכי הנמקה דומים, וזו נקודה שכדאי לעקוב אחריה.",
+  "OpenAI טוענת שהמודל אינו מגיע לסף הקריטי ביכולות מחקר ואימון, אבל לא מפרסמת את המבחנים או את רף הקריטיות, ולכן קשה לאמת את הטענה."
+ ],
+ "bullets_en": [
+  "On cyber, the internal ExploitBench score jumped from 60% to 90%, and the model reaches full results on fewer tokens than its predecessor.",
+  "Alignment is largely unchanged: similar scores on most evals, but the model is more persistent when it hits obstacles.",
+  "Prompt-injection resistance regressed: 82.4% on a single attack in model-generated environments, versus 84.7% for Astra 6.2.",
+  "Chain-of-thought monitorability dropped against 6.2 at similar reasoning lengths, a point worth tracking.",
+  "OpenAI says the model does not reach the Critical threshold for research and pretraining capabilities, but does not publish the tests or the threshold, so the claim is hard to verify."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

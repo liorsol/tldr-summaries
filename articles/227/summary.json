@@ -1,0 +1,32 @@
+{
+ "id": "227",
+ "title": "Chinese AI Developers Tailor Models to Domestic Chips as US Curbs Tighten",
+ "source_url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+ "site": "scmp.com",
+ "pub_date": "",
+ "reading_time": "1 min",
+ "tags": [
+  "ai",
+  "hardware",
+  "business"
+ ],
+ "tldr_he": "מפתחי AI סיניים מכווננים את המודלים שלהם סביב המגבלות של שבבים מקומיים. הכיוון הזה מתחזק ככל שבקרות הייצוא האמריקאיות על שבבים מתהדקות.",
+ "tldr_en": "Chinese AI developers are tuning their models around the limits of domestic chips. The shift is accelerating as US export controls on chips tighten.",
+ "bullets_he": [
+  "מפתחים סיניים מתאימים מודלים למגבלות החומרה של שבבים מקומיים",
+  "הדבר קורה על רקע הידוק בקרות הייצוא האמריקאיות על שבבים",
+  "הכתבה קצרה (כדקה קריאה לפי הניוזלטר)",
+  "הסיכום מבוסס על תקציר הניוזלטר בלבד: העמוד של SCMP חסם את הגישה האוטומטית"
+ ],
+ "bullets_en": [
+  "Chinese developers are adapting models to the hardware limits of domestic chips",
+  "This is happening as US export curbs on chips tighten",
+  "The piece is short (about a 1-minute read per the newsletter)",
+  "This summary is based on the newsletter blurb only: the SCMP page blocked automated access"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: bot challenge (Cloudflare 'Just a moment' page)"
+}

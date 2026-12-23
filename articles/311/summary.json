@@ -1,0 +1,34 @@
+{
+ "id": "311",
+ "title": "How to influence your coworker's agents",
+ "source_url": "https://www.sitongpeng.com/writing/how-to-influence-your-coworkers-agents",
+ "site": "sitongpeng.com",
+ "pub_date": "2026-12-20",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "הדרך הניתנת להרחבה לכוון את הסוכנים של עמיתים בצוות היא לא AGENTS.md אלא שילוב של קוד מסודר ובדיקות סטטיות ב-CI. המחברת הורידה מ-24,000 type assertions בטסטים ל-0 בעזרת lint rule עם baseline, שמפנה את הסוכנים לספריות mocks מוקלדות במקום לדפוס הישן.",
+ "tldr_en": "The scalable way to steer teammates' agents is not AGENTS.md rules but a combination of a well-patterned codebase and static analysis gates in CI. The author drove 24,000 type assertions in tests down to zero with a lint rule backed by a baseline, pointing agents to typed mock libraries instead of the old pattern.",
+ "bullets_he": [
+  "כללים ב-AGENTS.md הם או micromanagement לא יעיל או context bloat, ולכן לא מתאימים לצוות עם הרבה סוכנים.",
+  "הדרך הניתנת להרחבה: דפוסים טובים בקוד (דוגמאות טובות בלבד) וגם lint rules ב-CI שרצים מהר וזול.",
+  "המחברת מנתה 24,000 type assertions בטסטים של TypeScript, שגדלו בכ-3,000 בחודש.",
+  "השלבים: בניית ספריית mocks מוקלדת, הקפאת הפרות קיימות ב-baseline לפי קובץ, כוונת הכלל לעבר הפתרון הנכון, וניקוי ההפרות.",
+  "אחרי הניקוי הסוכנים מעתיקים רק דוגמאות טובות, וה-lint rule נשאר בעיקר לתפוס חריגים."
+ ],
+ "bullets_en": [
+  "Rules in AGENTS.md are either ineffective micromanagement or context bloat, so they don't scale across a team with many agents.",
+  "The scalable approach: good patterns in the codebase (only good examples) plus lint rules in CI that are fast and cheap to run.",
+  "The author counted 24,000 type assertions in TypeScript tests, growing by about 3,000 a month.",
+  "Four phases: build typed mock libraries, freeze existing violations in a per-file baseline, point the lint message at the right fix, then sweep the violations clean.",
+  "After the sweep agents copy only good examples, and the lint rule mostly stays to catch rogue cases."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

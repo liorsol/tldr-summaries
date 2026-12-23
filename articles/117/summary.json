@@ -1,0 +1,33 @@
+{
+ "id": "117",
+ "title": "ZeroDay.Cloud 2026: $810,000 Awarded Across 12 Zero-Days | Wiz Blog",
+ "source_url": "https://wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+ "site": "wiz.io",
+ "pub_date": "2026-12-14",
+ "reading_time": "",
+ "tags": [
+  "security",
+  "infra"
+ ],
+ "tldr_he": "תחרות ZeroDay.Cloud 2026 של Wiz Research בבלאק האט אירופה חשפה 12 פרצות אפס-יום מאושרות בתוכנות קוד פתוח של תשתיות ענן ו-AI, ושילמה 810,000 דולר.",
+ "tldr_en": "Wiz Research's ZeroDay.Cloud 2026 at Black Hat Europe confirmed 12 zero-days in open-source cloud and AI infrastructure and paid out $810,000.",
+ "bullets_he": [
+  "הפרס הכולל הועלה מ-4.5 מיליון דולר ל-6.5 מיליון דולר, והמטרות כללו רכיבי קוד פתוח מרכזיים בענן ובבינה מלאכותית",
+  "שני ימי התחרות כללו 24 סשנים חיים מול עשר מטרות, בהן Containerd, Docker, gVisor, Envoy, ה-kernel של לינוקס, LiteLLM ו-PostgreSQL",
+  "gVisor הניבה שתי בריחות מקונטיינר עם גישה לאימג' שרירותי, בפרס של 200,000 דולר לכל אחת, ו-PostgreSQL נתנה הרצת קוד מרחוק לפני אימות שזכתה ב-100,000 דולר",
+  "מתחרה אחד, Idan Avishai, זכה בתואר האלוף עם 300,000 דולר על ניצול gVisor ו-PostgreSQL",
+  "לפי הסיכום של Wiz, בתחרות צדדית של CTF נמצאו 37 פגיעויות ב-12 פרויקטים בפחות מ-30 שעות, מתוכן 17 אפס-יום, מה שמעיד על מהירות גוברת של מחקר פגיעויות בעזרת AI"
+ ],
+ "bullets_en": [
+  "The total bounty pool rose from $4.5M to $6.5M, and the targets included core open-source cloud and AI components",
+  "Two days, 24 live hacking sessions, and ten targets including Containerd, Docker, gVisor, Envoy, the Linux kernel, LiteLLM and PostgreSQL",
+  "Two gVisor container escapes with arbitrary images earned $200,000 each, and a pre-auth RCE in PostgreSQL earned $100,000",
+  "Idan Avishai won the title and $300,000 after exploiting gVisor and PostgreSQL",
+  "A side CTF produced 37 vulnerabilities across 12 open-source projects in under 30 hours, 17 of them zero-days per Wiz's post-event review, which Wiz frames as a sign of how fast AI is changing vulnerability research"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השער של פוסט התוצאות של Wiz",
+ "hero_caption_en": "Cover image of the Wiz results post",
+ "status": "ok"
+}

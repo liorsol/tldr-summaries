@@ -1,0 +1,34 @@
+{
+ "id": "312",
+ "title": "It's already too late",
+ "source_url": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html",
+ "site": "geohot.github.io",
+ "pub_date": "2026-12-20",
+ "reading_time": "3 min",
+ "tags": [
+  "ai",
+  "business",
+  "other"
+ ],
+ "tldr_he": "הכותב טוען שכבר מאוחר מדי לעצור את התפשטות ה-AI והידע: קניין רוחני ומורכבות בנייה כבר אינם חפיר כלכלי, ועלות כל מה שדיגיטלי שואפת לאפס. הוא מבקר את ההגבלות של Anthropic על מודלים ומציין שמודלים פתוחים כבר עוקפים את Mythos שנמנע משחרורו.",
+ "tldr_en": "The author argues it is already too late to stop the spread of AI and knowledge: intellectual property and build complexity are no longer economic moats, and the cost of anything digital is heading toward zero. He criticizes Anthropic's restrictions on its models and notes that open-source models already surpass Mythos, which was withheld from release.",
+ "bullets_he": [
+  "הכותב טוען שההגבלות של Anthropic על מודלים ופרסום ידע הן בעיקר אסטרטגיה, וש-Mythos שנמנע משחרורו כבר נמצא מאחורי מודלים פתוחים.",
+  "לדבריו, AI יאפשר להעסיק 'מהנדסי תוכנה כמוהו' בעלות נמוכה פי 100 וללא גיוס, וכך גם באמנות, מוזיקה ווידאו.",
+  "הוא הזין לתוך ChatGPT דוח מס שרואה החשבון שלו הכין, ומצא בו 5 טעויות חמורות, לראשונה שלא אישר אותו בלי לקרוא.",
+  "לטענתו, עסקים 'קלי נכסים וכבדי IP' נמצאים בסכנה, כולל Anthropic עצמה, ותוכנת tinygrad צריכה להיבחן מחדש, בעוד ייצור פיזי כמו comma פחות פגיע.",
+  "הוא צופה דפלציה וירידה בערך הקניין, ושואל אם לחזור לארה\"ב או להישאר בסין, שם לדבריו הכלכלה האמיתית חזקה יותר."
+ ],
+ "bullets_en": [
+  "The author claims Anthropic's restrictions on models and knowledge are mostly strategy, and that open-source models already surpass Mythos, which was withheld from release.",
+  "He says AI lets anyone hire software engineers 'as good as me' at 100x lower cost with no recruiting, and the same applies to art, music and video.",
+  "He fed a tax return his accountant prepared into ChatGPT and found 5 serious mistakes; it was the first year he had not approved it without reading.",
+  "He argues asset-light, IP-heavy businesses are in trouble, Anthropic included, and that tinygrad's software side must be reconsidered, while physical manufacturing (like comma) is less exposed.",
+  "He expects deflation and loss of IP value, and asks whether to return to the US or stay in China, where he says the real economy is stronger."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

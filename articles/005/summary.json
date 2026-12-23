@@ -1,0 +1,33 @@
+{
+ "id": "005",
+ "title": "Kaiyi Zhang's (and GPT's) advance on elliptic curve discrete log",
+ "source_url": "https://scottaaronson.blog",
+ "site": "scottaaronson.blog",
+ "pub_date": "2026-12-16",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "security"
+ ],
+ "tldr_he": "פוסט הבלוג של סקוט אהרונסון (הבלוג הוא עמוד ראשי עם כמה פוסטים; הפוסט העליון הוא הרלוונטי) מתאר כיצד חוקר צעיר השתמש ב-GPT כדי למצוא אלגוריתם חדש ומהיר משמעותית מ-Pollard's rho לחישוב לוגריתם דיסקרטי על עקומים אליפטיים, עם השלכות קריפטוגרפיות.",
+ "tldr_en": "Scott Aaronson's blog homepage (the top post is the relevant one) describes how a researcher used GPT to find an elliptic-curve discrete log algorithm that is asymptotically far faster than Pollard's rho, with cryptographic implications.",
+ "bullets_he": [
+  "קאיי ג'אנג, פוסטדוקטורנט בתיאוריית מחשבים בצ'ינגהואה, השתמש במודל GPT 6.3 Astra כדי לחפש אלגוריתמים קלאסיים חדשים ללוגריתם דיסקרטי.",
+  "האלגוריתם החדש רץ בזמן exp((√12+o(1))√(ln q · ln ln q)), לעומת כ-√q של Pollard's rho, שהיה עד כה האלגוריתם הטוב הידוע.",
+  "לפי ג'אנג, קבועי הגודל הופכים את האלגוריתם ללא תחרותי כרגע מול מפתחות של 256 ביט כמו בביטקוין: כ-2^151 פעולות לעומת כ-2^128.",
+  "OpenAI חסמה את החשבון שלו במסגרת מדיניות חדשה נגד שימוש ב-AI חזיתי למחקר קריפטואנליזה, אך התוצאות כבר פורסמו עם הוכחות ב-Lean.",
+  "המלצה לעבור כבר עכשיו למפתחות ארוכים יותר (RSA-3072 או P-384) ובטווח הארוך לאלגוריתמים פוסט-קוונטיים."
+ ],
+ "bullets_en": [
+  "Kaiyi Zhang, a postdoc in theoretical CS at Tsinghua, used GPT 6.3 Astra to search for better classical algorithms for discrete logarithms.",
+  "The new algorithm runs in exp((√12+o(1))√(ln q · ln ln q)) time, versus roughly √q for Pollard's rho, the best publicly known method until recently.",
+  "Zhang says the constant factors make it uncompetitive for 256-bit curves such as Bitcoin's: about 2^151 operations versus about 2^128 for Pollard's rho.",
+  "OpenAI banned his account under a new policy against frontier AI for cryptanalysis, but he published the results, with Lean proofs.",
+  "Recommendation: move now to longer keys (RSA-3072 or P-384) and, long term, to post-quantum algorithms."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת הכותרת של הבלוג Shtetl-Optimized",
+ "hero_caption_en": "Shtetl-Optimized blog header image",
+ "status": "not an article: blog homepage (summary covers the latest post, Dec 16 2026)"
+}

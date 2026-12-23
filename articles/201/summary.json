@@ -1,0 +1,34 @@
+{
+ "id": "201",
+ "title": "Go 1.28 Release Notes (Draft)",
+ "source_url": "https://go.dev/doc/go1.28",
+ "site": "go.dev",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "lang",
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "Go 1.28 (טיוטת release notes; השחרור הצפוי בפברואר 2027) מבטיחה בנייה מהירה בכ-20% בזכות מקביליות טובה יותר וטיפול מופחת בגנריקס. הגרסה מוסיפה גם השמטת טיפוס ב-composite literals שנלמד מההקשר, ומגבילה המרת מספרים שלמים למחרוזות.",
+ "tldr_en": "Go 1.28 (draft release notes; release expected February 2027) promises builds about 20% faster thanks to better parallelism and less work compiling generics. It also lets composite literals omit their type when Go can infer it, and restricts integer-to-string conversions.",
+ "bullets_he": [
+  "הבנייה צפויה להיות מהירה בכ-20% בזכות early export, מקביליות טובה יותר ופחות עבודה בקומפילציה של generics.",
+  "קבצי object קטנים בכ-20% בממוצע, וה-build cache מתנקה בצורה חכמה יותר. זה שימושי במיוחד כשמריצים הרבה agents במקביל או בסביבות sandbox קטנות.",
+  "בשפה: אפשר להשמיט את הטיפוס של composite literal כשהוא נלמד מההקשר, למשל var origin Point = {}. המרה של מספר שלם למחרוזת מותרת רק עבור byte, rune או קבוע rune.",
+  "GOEXPERIMENT=vetfiles מאפשר לספקי חבילות לשלוח analyzers סטטיים משלהם שרצים אוטומטית עם go test. GOEXPERIMENT=cgobindings מאפשר להשתמש ב-cgo ללא C toolchain בזמן הבנייה.",
+  "אבטחה: בדיקת sum.golang.org דורשת כעת חתימת ML-DSA-44 בנוסף ל-Ed25519, ונוספה בדיקת ביטול תעודות TLS אוטומטית."
+ ],
+ "bullets_en": [
+  "Builds are expected to be about 20% faster thanks to early export, better parallelism and less work compiling generics.",
+  "Object files are about 20% smaller on average, and build cache trimming is smarter. This helps most when running many agents in parallel or in small sandboxes.",
+  "Language: composite literals can omit their type when it is inferred from context, e.g. var origin Point = {}. Converting an integer to a string is only valid for byte, rune, or untyped rune constants.",
+  "GOEXPERIMENT=vetfiles lets package authors ship their own static analyzers that run automatically under go test. GOEXPERIMENT=cgobindings allows cgo without a C toolchain at build time.",
+  "Security: sum.golang.org verification now requires an ML-DSA-44 signature alongside Ed25519, and TLS certificate revocation checks are added automatically."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: draft release notes (documentation page)"
+}

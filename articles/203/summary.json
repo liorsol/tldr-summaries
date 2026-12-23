@@ -1,0 +1,36 @@
+{
+ "id": "203",
+ "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+ "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+ "site": "aws.amazon.com",
+ "pub_date": "2026-12-17",
+ "reading_time": "2 min",
+ "tags": [
+  "security",
+  "infra",
+  "ai"
+ ],
+ "tldr_he": "AWS WAF עדכן את רשימת ה-IP Reputation המנוהלת כך שתחסום בקשות מתשתיות המשויכות ל-Agentic Offensive Frameworks, כלי תקיפה מבוססי AI שמאתרים פרצות באפליקציות ו-APIs. העדכון פעיל אוטומטית ללקוחות שכבר משתמשים בקבוצת הכללים, ללא צורך בפעולה נוספת.",
+ "tldr_en": "AWS WAF updated its managed IP reputation rule group to block requests from infrastructure tied to Agentic Offensive Frameworks, AI-driven attack tools that scan web apps and APIs for vulnerabilities. The update applies automatically to customers already using the rule group, with no action needed.",
+ "bullets_he": [
+  "הרשימה כוללת מסגרות כמו HexStrike, Strix, PentAGI ו-CyberStrike, בין היתר",
+  "הרשימה מבוססת על Amazon threat intelligence, כולל MadPot",
+  "AWS מעדכנת את כתובות ה-IP לפי שינויים בפעילות האיומים",
+  "AWS ממליצה לשלב את הכלל עם Anonymous IP list, rate-based rules ו-Bot Control, כי הכלים מחליפים כתובות מקור לאחר חסימה",
+  "העדכון משלים את ההגנה של AWS Network Firewall, שהוסיף אינדיקטורים לאותן מסגרות בדצמבר, ומאפשר חסימה ברמת הרשת והאפליקציה",
+  "השירות ללא עלות נוספת מעבר לתמחור הרגיל של AWS WAF"
+ ],
+ "bullets_en": [
+  "The list includes frameworks such as HexStrike, Strix, PentAGI and CyberStrike, among others",
+  "The list is built from Amazon threat intelligence, including MadPot",
+  "AWS updates the IP addresses as threat activity changes",
+  "AWS recommends combining the rule with the Anonymous IP list, rate-based rules and Bot Control, because these tools switch source addresses once blocked",
+  "The update complements AWS Network Firewall, which added indicators for the same frameworks in December, allowing blocking at both the network and application layers",
+  "No additional charge beyond standard AWS WAF pricing"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

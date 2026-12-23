@@ -1,0 +1,33 @@
+{
+ "id": "038",
+ "title": "AI is writing the equivalent of the public internet every 15 days",
+ "source_url": "https://sid.ai/research/llm-output-vs-human-text",
+ "site": "sid.ai",
+ "pub_date": "2026-11-14",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "data"
+ ],
+ "tldr_he": "מחקר של SID מעריך שב-2026 מודלי שפה מייצרים פלט בהיקף של כל הטקסט הציבורי באינטרנט כל 15 ימים, וכי פלטם כבר עולה פי 1.7 על כל הטקסט הדיגיטלי שבני אדם כתבו.",
+ "tldr_en": "SID Research estimates that in 2026 LLMs output an indexed public web's worth of tokens every 15 days, and about 1.7x all digital text humans have written.",
+ "bullets_he": [
+  "האומדן: כ-200 עד 230 קוודריליון טוקנים שמעובדים ב-2026, מהם כ-6.5% פלט, כלומר כ-15 קוודריליון טוקנים של פלט.",
+  "המלאי המצטבר של טקסט דיגיטלי אנושי מוערך בכ-8.7 קוודריליון טוקנים, ורק כ-0.6 קוודריליון מהם באינטרנט הציבורי שניתן לאינדקס.",
+  "פלט המודלים בלבד ב-2026 כבר עבר את כל הטקסט הציבורי ברשת עד תחילת פברואר, ואת כל הטקסט הפרטי עד סוף הקיץ.",
+  "הנתון הסיני (כ-500 טריליון טוקנים ביום) מהווה כשני שלישים מהנפח הגלובלי לפי המחברים, אך לא ניתן לאימות עצמאי.",
+  "לפי המחברים, רוב פלט המודלים לא נוחת בקורפוסים האנושיים, ולכן ייתכן שהוא מאט את הצמיחה של האינטרנט הציבורי."
+ ],
+ "bullets_en": [
+  "Estimate: about 200 to 230 quadrillion tokens processed in 2026, roughly 6.5% of them output, or about 15 quadrillion output tokens.",
+  "The accumulated human digital text stock is about 8.7 quadrillion tokens, of which only about 0.6 quadrillion sits on the indexed public web.",
+  "2026 model output alone passed the indexed public web by early February and all private human digital text by late summer.",
+  "The reported Chinese volume (about 500 trillion tokens per day) is roughly two-thirds of the global total by the authors' count, but they note it is near impossible to verify.",
+  "The authors argue most LLM output does not land in human-written corpora, so it may be offsetting the public web's growth rate."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "תמונת השיתוף של SID AI למאמר",
+ "hero_caption_en": "SID AI share image for the paper",
+ "status": "ok"
+}

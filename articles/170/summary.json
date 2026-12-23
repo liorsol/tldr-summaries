@@ -1,0 +1,31 @@
+{
+ "id": "170",
+ "title": "Is the AI Takeover Just Six Months Away?",
+ "source_url": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/",
+ "site": "theatlantic.com",
+ "pub_date": "",
+ "reading_time": "12 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "הכתבה טוענת שחלק מהתחזיות הקטסטרופליות לגבי AI כבר מתחילות להתממש, כשמודלים מצטיינים בקוד ובהאקינג וחברות משתמשות ב-coding bots כדי להאיץ פיתוח של מודלים עוד יותר חזקים. לפי הכתבה, השינוי כבר פוגע בשוק התעסוקה של מהנדסי תוכנה מתחילים, וזה עשוי להיות המבשר לשאר הכלכלה. התחזית לשנים הקרובות היא \"apocalyptic\" במובן החריף.",
+ "tldr_en": "The article argues that early signs of the catastrophic AI predictions are already appearing, as models excel at coding and hacking and companies use coding bots to accelerate building even more capable models. It says the shift is already upending the entry-level software engineer job market, which may foreshadow the rest of the economy. The next few years are predicted to be downright apocalyptic.",
+ "bullets_he": [
+  "מודלים של AI כבר מצטיינים בכתיבת קוד ובהאקינג, לפי הכתבה",
+  "חברות משתמשות ב-coding bots כדי להאיץ את פיתוח המודלים הבאים",
+  "השינוי פוגע בתעסוקה של מהנדסי תוכנה ברמת כניסה, וההשלכה הרחבה עשויה להגיע לכלכלה כולה",
+  "התחזית לשנים הקרובות נמסרת בטון קיצוני, ולכן כדאי לקרוא את המקור לפני שמסתמכים עליה"
+ ],
+ "bullets_en": [
+  "According to the article, AI models already excel at coding and hacking",
+  "Companies are using coding bots to speed up development of even more capable models",
+  "The shift is hitting entry-level software engineering jobs, which may be a precursor for the wider economy",
+  "The forecast for the next few years is stated in extreme terms, so read the original before relying on it"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: 403 blocked (The Atlantic bot block page); summary written from the newsletter blurb only"
+}

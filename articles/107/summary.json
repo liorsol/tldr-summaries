@@ -1,0 +1,33 @@
+{
+ "id": "107",
+ "title": "Programmable Flow Protection is now generally available",
+ "source_url": "https://blog.cloudflare.com/programmable-flow-protection-ga",
+ "site": "blog.cloudflare.com",
+ "pub_date": "2026-12-14",
+ "reading_time": "12 min read",
+ "tags": [
+  "security",
+  "infra"
+ ],
+ "tldr_he": "Programmable Flow Protection של Cloudflare זמין כעת לכלל לקוחות Magic Transit, ומאפשר לכתוב תוכניות C שמסננות תעבורת UDP מותאמת אישית, בדיקה לפני העלאה.",
+ "tldr_en": "Programmable Flow Protection is now generally available for Magic Transit customers, letting them filter custom UDP traffic with C programs that are verified before deployment.",
+ "bullets_he": [
+  "כל תוכנית C מחליטה לכל חבילה אם לעבור או להיפסק, ורצה בקצה הרשת של Cloudflare.",
+  "כל תוכנית עוברת בדיקה ב-pfp-verifier, שמוכיח גישה בטוחה לזיכרון, סיום לולאות ותוצאה ידועה לכל מסלול.",
+  "הכלי והכותרות פתוחים תחת Apache 2.0, וניתן להריץ את אותה בדיקה מקומית לפני ההעלאה.",
+  "תוכנית שאינה יכולה לרוץ מאפשרת לחבילה לעבור (fail open), כך שלא נחסמת תעבורה לגיטימית.",
+  "התוספות החדשות כוללות לוח בקרה, Parameter Maps, BLAKE2b, חמש דוגמאות ו-skill לסוכני קוד. הגבלה: עד 10,000 הוראות eBPF לתוכנית."
+ ],
+ "bullets_en": [
+  "Each C program decides packet by packet whether UDP traffic passes or drops, and runs at the Cloudflare edge.",
+  "Every upload is checked by pfp-verifier, which must prove safe memory access, loop termination and a known verdict on every path.",
+  "The verifier and C headers are Apache 2.0 and on crates.io, so the same check can run locally before upload.",
+  "A program that can't run fails open, so the packet passes and legitimate traffic is not blocked.",
+  "New since the beta: dashboard in Network Analytics, parameter maps, BLAKE2b, five example programs and an agent skill. Limit: 10,000 eBPF instructions per program."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

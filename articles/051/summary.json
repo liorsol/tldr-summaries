@@ -1,0 +1,33 @@
+{
+ "id": "051",
+ "title": "Beyond tokens per second: Qwen4-35B-A3B on a GB10",
+ "source_url": "https://runtimenotes.com/blog/beyond-tokens-per-second-qwen4-35b-a3b-on-a-gb10",
+ "site": "runtimenotes.com",
+ "pub_date": "2026-12-12",
+ "reading_time": "12 min read",
+ "tags": [
+  "ai",
+  "hardware"
+ ],
+ "tldr_he": "המחבר בדק את מודל Qwen4-35B-A3B על שרת GB10 מקומי בעבודות סוכן אמיתיות, ומצא שהוא מהיר יותר מ-Qwen3.8-27B בעבודות יומיומיות, אך שמירת ההיסטוריה של נימוקי המודל קריטית לביצועיו.",
+ "tldr_en": "The author ran Qwen4-35B-A3B as a local agent on a GB10 box and found it finishes everyday tasks faster than Qwen3.8-27B, but only keeps reasoning reliably when the client resends past reasoning.",
+ "bullets_he": [
+  "משימת תכנות בתוך הקשר של 128K טוקנים עברה את כל 12 הבדיקות, וגם ארבע הרצות מקבילות עברו בהצלחה.",
+  "בעבודות יומיומיות Qwen4 היה מהיר עד פי 3.8 מ-Qwen3.8-27B בברירת המחדל, עם שתי תשובות נכונות פחות מתוך 60.",
+  "כשהלקוח לא שולח חזרה את הנימוקים מההיסטוריה, 62 עד 84% מהתורות חזרו בלי נימוקים כלל.",
+  "המחבר לא ממטב לקצב טוקנים מקסימלי, אלא לזמן עד לתוצאה נכונה ושמישה, ומציין שה-prefill הוא מקור ההמתנה העיקרי בהקשרים ארוכים.",
+  "מסקנה מעשית: לשמור את הנימוקים בהיסטוריה, להשאיר מספיק מקום לתשובה ולהשתמש ב-high effort לעבודת סוכנים."
+ ],
+ "bullets_en": [
+  "A coding task inside a 128K-token prompt passed all 12 tests, and four concurrent copies also passed.",
+  "On everyday tasks Qwen4 was up to 3.8x faster than Qwen3.8-27B at default effort, with 2 fewer passed attempts out of 60.",
+  "When the client omitted past reasoning, 62 to 84% of turns came back with no reasoning at all.",
+  "The author optimises for time to a correct, usable result rather than peak tokens per second, and notes that prefill is the main wait on long prompts.",
+  "Practical takeaways: keep reasoning in the history, leave room for the whole output, and use high effort for agent work."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

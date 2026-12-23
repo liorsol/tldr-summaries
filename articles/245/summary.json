@@ -1,0 +1,34 @@
+{
+ "id": "245",
+ "title": "Drug Discovery Startups Aim to Show How AI Can Save Lives. Expectations & Valuations Are Sky-High",
+ "source_url": "https://www.newcomer.co/p/drug-discovery-startups-aim-to-show",
+ "site": "newcomer.co",
+ "pub_date": "2026-12-21",
+ "reading_time": "7 min",
+ "tags": [
+  "ai",
+  "science",
+  "business"
+ ],
+ "tldr_he": "סטארטאפים לגילוי תרופות בהובלת Isomorphic Labs, ששוויה 50 מיליארד דולר, מבטיחים לקצר בשנים את פיתוח התרופות בעזרת AI. אבל היעילות של המודלים עדיין לא הוכחה: אין עדיין ניסויים קליניים שהוכרזו, והמבקרים סבורים שהמכשול האמיתי הוא הבדיקה בעולם הפיזי, לא שיפור התוצאות החישוביות.",
+ "tldr_en": "AI drug discovery startups led by Isomorphic Labs, now valued at $50 billion, promise to cut years from drug development. Their efficacy is still unproven: no clinical trials have been announced, and skeptics say real-world testing, not computational results, is the real bottleneck.",
+ "bullets_he": [
+  "Isomorphic Labs גייסה סבב Series C של 5 מיליארד דולר בשווי מדווח של 50 מיליארד דולר, בהובלת Greenoaks ו-Sequoia, ועדיין לא הכריזה על ניסוי קליני.",
+  "השקעות VC בביוטק ובגילוי תרופות הגיעו השנה ל-40 מיליארד דולר, השני הגבוה ביותר בחמש השנים האחרונות, אך לא עברו את שיא 2021.",
+  "Chai Discovery גייסה 400 מיליון דולר בשווי 3.8 מיליארד דולר, וכבר רשמה שבע שותפויות עם Roche, Pfizer ו-Eli Lilly.",
+  "באחת העסקאות של Isomorphic עם Eli Lilly, המעבדה עשויה לקבל עד 1.7 מיליארד דולר בתשלומי ביצועים ותמלוגים על מכירות של תרופות קטנות מולקולה.",
+  "מאמר ב-Nature קבע שההשפעה הקלינית הרלוונטית של AI עד כה מוגבלת, ומייסד Peptone טען שמודל שמנבא את כל תכונות התרופה עדיין לא נבנה."
+ ],
+ "bullets_en": [
+  "Isomorphic Labs raised a $5B Series C at a reported $50B valuation, led by Greenoaks and Sequoia, and has not yet announced any clinical trials.",
+  "VC funding into biotech and drug discovery reached $40B this year, the second-highest total in five years, though it did not pass the 2021 peak.",
+  "Chai Discovery raised $400M at a $3.8B valuation and has signed seven partnerships, including with Roche, Pfizer and Eli Lilly.",
+  "In one Isomorphic deal with Eli Lilly, the lab could earn up to $1.7B in performance payments and royalties on small-molecule drug sales.",
+  "A Nature paper concluded that AI's clinically relevant impact is so far limited, and the founder of Peptone argued no model can yet predict all the properties a viable drug needs."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

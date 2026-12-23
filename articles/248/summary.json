@@ -1,0 +1,34 @@
+{
+ "id": "248",
+ "title": "We are entering the software singularity",
+ "source_url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+ "site": "borischerny.com",
+ "pub_date": "2026-12-21",
+ "reading_time": "11 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "lang"
+ ],
+ "tldr_he": "בלוג של Boris Cherny, מהנדס ב-Anthropic שמוביל את Claude Code, טוען שתהליך כתיבת התוכנה הגיע לנקודה שבה בניית תוכנה מהירה יותר מתכנון מה לבנות. לטענתו, הצוואר הבקבוק עבר מכתיבת קוד להגדרה מדויקת של הבעיה ותכנון המערכת.",
+ "tldr_en": "Boris Cherny, an Anthropic engineer who leads Claude Code, argues that software has entered a \"singularity\" where it is faster to build than to plan what to build. He says the bottleneck has shifted from writing code to clearly defining the problem and the system design.",
+ "bullets_he": [
+  "Claude Code השיק בפברואר 2025, כש-Claude כתב אחוזים בודדים מהקוד שנכנס ל-Anthropic. כעבור 15 חודשים זה היה יותר מ-80%, והיום כמעט 100%.",
+  "לפי הכותב, אורך משימה שמודל מסוגל לסיים לבד עלה מ-50 דקות במרץ 2025 לכ-30-40 שעות היום.",
+  "ב-Google, חלקו של קוד חדש שנכתב ב-AI שילש את עצמו לכ-75% בתוך כשנה וחצי.",
+  "בתוך Anthropic, תפוקתו של מהנדס מוצר אחד נחשבת כתפוקה של 10 עד 100 מהנדסים לפני כמה שנים.",
+  "מפת הדרכים של צוות Claude Code התקצרה מ-6 חודשים לחודש אחד, והצוות ויתר על תכנון ארוך טווח."
+ ],
+ "bullets_en": [
+  "Claude Code launched in February 2025, when Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later it wrote over 80%, and today nearly 100%.",
+  "By the author's measure, the length of task a model can finish alone grew from about 50 minutes in March 2025 to roughly 30-40 hours now.",
+  "At Google, the share of new code written by AI tripled to about three-quarters in about a year and a half.",
+  "At Anthropic, one product engineer's output is said to equal what 10-100 engineers produced a couple of years ago.",
+  "Claude Code's roadmaps shrank from six months to one month, and the team gave up long-term roadmapping in favor of iterating."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

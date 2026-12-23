@@ -1,0 +1,34 @@
+{
+ "id": "214",
+ "title": "OpenAI Voyager",
+ "source_url": "https://openai.com/index/voyager/",
+ "site": "openai.com",
+ "pub_date": "",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "hardware",
+  "business"
+ ],
+ "tldr_he": "OpenAI השיקה את Voyager, תוכנית שנותנת לחברות ולחוקרים גישה מוקדמת ליכולות הבאות של המודלים שלה, ויוצרת איתם יכולות חדשות במשותף. המודל הראשון בתוכנית הוא GPT-Ada, שלפי OpenAI כבר מראה תוצאות בתכנון שבבים, כתיבת קרנלים ל-GPU ותוכנה מורכבת.",
+ "tldr_en": "OpenAI launched Voyager, a program giving companies and researchers early access to its next capability leaps while co-developing new ones with partners. The first model in it is GPT-Ada, which OpenAI says already delivers results in chip design, GPU kernel optimization and complex software.",
+ "bullets_he": [
+  "ליבת RISC-V בעלת 64 ביט שתוכננה מאפס על ידי GPT-Ada: 90% מהתכנונים בעלי ערך עברו את כל הקריטריונים ברמת מאמץ הנמקה מקסימלי, ובממוצע הביצועים המוערכים שלהם היו פי 5.0 מליבת הייחוס.",
+  "בתכנון שבבים במדד SemiAnalysis קיבל GPT-Ada ציון של 37.1 במצב persistent, יותר מפי שניים מהציון של Claude Fable 5.2 (15.6).",
+  "צוות סוכנים שעבד עם GPT-Ada הגדיל את התפוקה של GPT-6.3 Astra ב-Codex ביותר מ-30% בזמן השהייה דומה.",
+  "בבדיקת אופטימיזציית קרנלים ל-GPU עבור Kimi K3.1-Pro, OpenAI מעריכה שהתוכנה יכולה להוריד עלות חומרה של 100 מיליון דולר לכ-28 מיליון דולר לאותו עומס, תלוי ביעד מהירות היצור.",
+  "שותפים מציינים שימוש ב-GPT-Ada ביצירת עולמות תלת-ממדיים הניתנים לעריכה מלאה, ובתכנון PCB למעגלים מהירים ומעורבי אותות."
+ ],
+ "bullets_en": [
+  "A 64-bit out-of-order RISC-V core designed from scratch by GPT-Ada: 90% of designs at maximum reasoning effort met all three criteria, averaging an estimated 5.0x the throughput of the reference core.",
+  "On the SemiAnalysis chip design benchmark, GPT-Ada scored 37.1 in persistent mode, more than twice Claude Fable 5.2's 15.6.",
+  "A team of agents using GPT-Ada raised GPT-6.3 Astra throughput in Codex by more than 30% at comparable latency.",
+  "For Kimi K3.1-Pro GPU kernels, OpenAI's benchmarks suggest GPT-Ada's software could cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on target generation speed.",
+  "Partners report GPT-Ada use for fully editable 3D worlds and for PCB layout of high-speed, mixed-signal boards with tight power constraints."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

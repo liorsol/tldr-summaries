@@ -1,0 +1,33 @@
+{
+ "id": "256",
+ "title": "Introducing Gemini Helium",
+ "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+ "site": "blog.google",
+ "pub_date": "2026-12-18",
+ "reading_time": "7 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "גוגל השיקה את Gemini Helium, מודל מהיר וזול לעומסים גבוהים, קוד ומשימות רב-שלביות. המודל מתמחה גם כ-subagent מקבילי שרץ לצד מודל גדול יותר שמתכנן את העבודה הקשה.",
+ "tldr_en": "Google launched Gemini Helium, a fast, low-cost model for high-volume workloads, coding and multi-step tasks. It also works as a parallel subagent that runs alongside a larger model, which plans the harder work.",
+ "bullets_he": [
+  "מחיר: 1.50 דולר למיליון טוקנים של קלט ו-7.50 דולר למיליון טוקנים של פלט, עם חלון הקשר של מיליון טוקנים.",
+  "בהגדרת החשיבה ברירת המחדל הוא מגיע לאותו ציון אינטליגנציה מקסימלי כמו Gemini Hydrogen, עם יותר מ-40% פחות טוקני פלט.",
+  "בבדיקות קוד חיות פנימיות העלות יורדת ב-20% עד 30% ברמת חשיבה בינונית, וסבבי קוד מסתיימים עד פי 2 מהר יותר ברמת xhigh.",
+  "בציון Artificial Analysis Intelligence Index v5.1 הוא קיבל 55 ברמת xhigh, לעומת 50 של Hydrogen. ב-AutomationBench v1.5 של Zapier הוא קיבל 52.0%.",
+  "לעומת Hydrogen, הוא מבצע פחות מחצית מהפעולות שלא התבקשו, כמעט חצי מהטענות המומצאות, ומבצע 54% פחות קריאות חוזרות לקבצים. מפתחים מבטלים או מחזירים את העריכות שלו ב-40% פחות מקרים."
+ ],
+ "bullets_en": [
+  "Pricing: $1.50 per million input tokens and $7.50 per million output tokens, with a 1M-token context window.",
+  "At its default thinking setting it matches Hydrogen's top intelligence score while using over 40% fewer output tokens.",
+  "In internal live coding tests, estimated costs drop 20-30% at medium thinking, and coding turns finish up to 2x faster at xhigh.",
+  "It scores 55 on Artificial Analysis Intelligence Index v5.1 at xhigh (Hydrogen: 50) and 52.0% on Zapier's AutomationBench v1.5.",
+  "Compared with Hydrogen, it cuts unrequested actions by more than half and fabricated claims nearly in half, reads files 54% less often, and developers cancel or revert its edits 40% less."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

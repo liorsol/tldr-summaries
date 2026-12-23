@@ -1,0 +1,33 @@
+{
+ "id": "088",
+ "title": "The Shrinking Half-Life of an Inference Advantage",
+ "source_url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+ "site": "edwingao.com",
+ "pub_date": "2026-12-12",
+ "reading_time": "9 min read",
+ "tags": [
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "ככל שסוכני AI הופכים את אופטימיזציית ההסקה לזולה יותר, כל שיפור כללי מועתק מהר, והיתרון לטווח ארוך עובר לתעבורת הייצור ולמטרות הייחודיות של כל חברה.",
+ "tldr_en": "As AI agents make inference optimization cheap, general speedups get copied quickly, so lasting advantage shifts to each company's production traffic and objectives.",
+ "bullets_he": [
+  "סוכן אחד כפל כמעט את מהירות ה-decode ב-batch-size-1 תוך יום, בעלות של כמה מאות דולרים ב-API, והשווה לנתיב של SGLang שנכתב ידנית במשך 54 ימים.",
+  "לפי החישוב של הכותב, יתרון של חודשיים על vLLM שווה כ-600,000$ בחיסכון, ואילו העתקה תוך שבועיים מורידה אותו ל-140,000$ בלבד.",
+  "אופטימיזציות כלליות מתקשרות מהר; אופטימיזציות התלויות בתעבורה, בחומרה וביעדי ההשהיה של חברה שומרות על ערכן זמן רב יותר.",
+  "השאלה הקשה עוברת למה למקסם: מטרה כמו מהירות decode לכל משתמש עלולה להאריך זמני המתנה ולפגוע בחוויה.",
+  "בעומסי סוכנים רוב העבודה היא מטמון KV, ולכן ההשפעה על העלות עוברת לאחסון, לרשתות ולמערכות מבוזרות."
+ ],
+ "bullets_en": [
+  "One agent nearly doubled batch-size-1 decode speed in a day for a few hundred dollars in API calls, matching SGLang's path that took 54 days of hand-tuning.",
+  "By the author's math, a two-month head start on a 10% saving on $100k/day is worth about $600,000, but if an agent lets others copy it in two weeks, it is worth only $140,000.",
+  "General optimizations get copied fast; those tied to a company's traffic, hardware and latency targets keep their value longer.",
+  "The hard question becomes what to maximize: a target like per-user decode speed can hurt the experience by lengthening queues.",
+  "Agent workloads are dominated by KV cache reuse, so the cost lever moves toward storage, networking and distributed systems."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

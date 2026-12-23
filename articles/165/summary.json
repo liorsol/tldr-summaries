@@ -1,0 +1,32 @@
+{
+ "id": "165",
+ "title": "NYC Council passes law that changes how Amazon delivers packages",
+ "source_url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80",
+ "site": "wsj.com",
+ "pub_date": "",
+ "reading_time": "5 min",
+ "tags": [
+  "business"
+ ],
+ "tldr_he": "מועצת העירייה של ניו יורק אישרה חוק שמחייב חברות המתקשרות עם אמזון לעמוד בדרישות חדשות לבטיחות ולעצמאות, במטרה לשפר את בטיחות הרחובות ולהוסיף הגנות לעובדים. אמזון טוענת שהחוק יעלה את המחירים לקונים, יפגע בבטיחות הרחובות ובעסקים קטנים ויסכן את היכולת שלה לספק מוצרים בזול ובמהירות.",
+ "tldr_en": "The New York City Council approved a bill requiring companies contracted by Amazon to meet new safety and independence requirements, aimed at improving street safety and adding worker protections. Amazon argues it will raise prices for shoppers, make streets less safe, and put small businesses and jobs at risk.",
+ "bullets_he": [
+  "מועצת העירייה של ניו יורק אישרה חוק שחל על חברות שמתקשרות עם אמזון",
+  "החוק נועד לשפר את בטיחות הרחובות ולהוסיף הגנות לעובדים",
+  "אמזון טוענת שהחוק יעלה את המחירים לקונים ויפגע בבטיחות הרחובות",
+  "לטענת החברה, החוק עלול לסכן עסקים קטנים ומקומות עבודה",
+  "אמזון מזהירה שהחוק עלול לפגוע ביכולתה לספק מוצרים בזול ובמהירות למיליוני תושבי ניו יורק"
+ ],
+ "bullets_en": [
+  "The New York City Council approved a law that applies to companies contracted with Amazon",
+  "The law is intended to improve street safety and add worker protections",
+  "Amazon claims the law will raise prices for shoppers and make streets less safe",
+  "According to the company, the law could put small businesses and jobs at risk",
+  "Amazon warns the law could jeopardize its ability to deliver products cheaply and quickly to millions of New Yorkers"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: WSJ returned HTTP 401 with a CAPTCHA/bot challenge; summary written from the newsletter blurb only"
+}
