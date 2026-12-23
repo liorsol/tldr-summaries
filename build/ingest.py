@@ -108,6 +108,10 @@ def main(cmd):
                 continue
             s['id'] = i['id']
             save(path, s)
+            keep = {'summary.json', s.get('hero_file'), s.get('logo_file')}
+            for f in os.listdir(folder):  # agents leave downloaded pages and spare images behind
+                if f not in keep and os.path.isfile(os.path.join(folder, f)):
+                    os.remove(os.path.join(folder, f))
             db['items'].append({k: v for k, v in i.items() if k != 'blurb'})  # the repo is public: no newsletter text
         # a newsletter counts as done only when all its articles are in, so tomorrow retries the rest
         open_subjects = {m['subject'] for i in load(os.path.join(RUN, 'new_items.json')) if i['id'] in missing for m in i['emails']}
