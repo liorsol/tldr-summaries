@@ -1,0 +1,34 @@
+{
+ "id": "379",
+ "title": "On AI reverse engineering",
+ "source_url": "https://blog.mozilla.ai/on-ai-reverse-engineering/",
+ "site": "blog.mozilla.ai",
+ "pub_date": "2026-12-23",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "security",
+  "devtools"
+ ],
+ "tldr_he": "דאבידה אינארד בוחן האם שחזור הנדסי (reverse engineering) בעזרת AI יכול ללמד אותנו להבין תוכנה ולא רק להעתיק אותה. הוא ניסה זאת עם מודלים מקומיים וכלי קוד פתוח, ומצא שאפשר לעשות זאת גם ללא מודלים ענקיים, ושהערך האמיתי של קוד פתוח נמצא בשיתוף הפעולה סביבו.",
+ "tldr_en": "Davide Eynard explores whether AI-assisted reverse engineering can help us learn how software works rather than just copy it. Running open-weight models locally with open-source tools, he found it works on his tasks, and argues the real value of open source is the collaboration around it.",
+ "bullets_he": [
+  "ניסוי ראשון: שחזור ממשק Web API, ניתוח binary של Windows (crackme של Cruehead) ותיקון באג במשחק ב-Web שהפסיק לעבוד בדפדפני iOS",
+  "הכול רץ על חומרה מקומית: MacBook Pro M3 Max או Mac Studio M4 Max עם 64GB RAM",
+  "מודל Qwen3.8 Flash Next בגודל 180B דורש כמעט את כל 64GB הזיכרון, אך מודלים קטנים יותר כמו Inkling 2 Mini או Qwen4-35B-A3B צפויים להספיק למשימות רבות",
+  "מודל קטן (9B פרמטרים) הצליח לענות על שאלות דרך Web API לאחר שתועד, ומודל קטן יותר יצר הדרכה אינטראקטיבית",
+  "הכותב מציע לשמור על artifacts פתוחים (הערות, traces, זיכרונות, skills) ולהשתמש במודלים שונים למשימות שונות"
+ ],
+ "bullets_en": [
+  "First experiments: reversing a Web API, analysing a Windows binary (Cruehead's crackme 1.0), and fixing a bug in a web game that stopped working on iOS browsers",
+  "Everything ran on local hardware: an M3 Max MacBook Pro or an M4 Max Mac Studio with 64 GB RAM",
+  "The 180B Qwen3.8 Flash Next nearly fills the 64 GB of RAM, but smaller models such as Inkling 2 Mini or Qwen4-35B-A3B are expected to handle many of these tasks on cheaper hardware",
+  "A 9B-parameter model could answer questions by calling the documented Web API, and a smaller model generated an interactive tutorial",
+  "The author suggests keeping artifacts (notes, traces, memories, skills) portable and using different models for different tasks"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

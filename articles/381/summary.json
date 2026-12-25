@@ -1,0 +1,34 @@
+{
+  "id": "381",
+  "title": "fframes (GitHub repo)",
+  "source_url": "https://github.com/dmtrKovalenko/fframes",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "devtools",
+    "web",
+    "other"
+  ],
+  "tldr_he": "fframes הוא פריימוורק בשפת Rust לרינדור וידאו מתוך קוד, שבו כל פריים הוא עץ SVG שמוחזר מפונקציה. המטרה היא איטרציה מהירה עבור סוכני AI ותצוגה מקדימה בזמן אמת, עם מהירות רינדור שהמחברים טוענים שהיא גבוהה פי 30 מ-Remotion.",
+  "tldr_en": "fframes is a Rust framework for rendering video from code, where each frame is an SVG tree returned by a function. It aims for fast iteration by AI agents and real-time preview, with rendering speed the authors claim is over 30x faster than Remotion.",
+  "bullets_he": [
+    "כל פריים מוגדר ב-svgr! macro כעץ SVG שמוחזר מ-render_frame, עם אנימציות לפי timeline.",
+    "הדוגמה הבסיסית מציגה ריבוע שנע לאורך 30 שניות ב-30 FPS ברזולוציה 1920x1080.",
+    "תצוגה מקדימה מקומית: cargo run --release -- preview, עם עצירה וקפיצה פריים-פריים.",
+    "ההתקנה המומלצת היא כ-skill לסוכן AI: npx skills add https://fframes.studio.",
+    "הפרויקט כולל דוגמאות כמו fframes-intro בן 128 שניות שמסונכרן לביט של הפסקול."
+  ],
+  "bullets_en": [
+    "Each frame is an SVG tree built with the svgr! macro and returned from render_frame, with animations driven by a timeline.",
+    "The hello-world example moves a square over 30 seconds at 30 FPS, at 1920x1080.",
+    "Native preview: cargo run --release -- preview, with click-to-pause and single-frame stepping.",
+    "Recommended setup is as a skill for an AI agent: npx skills add https://fframes.studio.",
+    "The repo includes examples such as fframes-intro, a 128-second launch video synced to the soundtrack beat."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: GitHub repo"
+}

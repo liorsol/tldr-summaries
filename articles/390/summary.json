@@ -1,0 +1,33 @@
+{
+  "id": "390",
+  "title": "Google GNM (GitHub repo)",
+  "source_url": "https://github.com/google/GNM",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "ai",
+    "devtools"
+  ],
+  "tldr_he": "GNM היא מערכת קוד פתוח של מודלים פרמטריים תלת-ממדיים של גוף האדם, שמתחילה במודל הראש GNM Head. הריפו כולל גם GNM Head Prediction, שממיר תמונות RGB או וידאו מונוקולרי למשבצות תלת-ממד של ראש.",
+  "tldr_en": "GNM is an open-source ecosystem of parametric 3D human models, starting with the GNM Head model. The repo also includes GNM Head Prediction, which converts RGB images or monocular video into 3D head meshes.",
+  "bullets_he": [
+    "רישיון Apache 2.0, המתיר שימוש מסחרי ולא מסחרי",
+    "GNM Head: מודל סטטיסטי של ראש ופנים עם עור, עיניים, שיניים ולשון הניתנים לשליטה; דוח טכני פורסם ביולי 2026 (arXiv 2607.23687)",
+    "GNM Body בגרסת Preview (ראש, גוף וידיים) פורסם ב-21 בדצמבר 2026",
+    "GNM Head Prediction מתאים מסגרות 3D ראש מתמונות או מווידאו, עם אופטימיזציה להתאמה",
+    "תמיכה בצד מספרי ב-NumPy, JAX, PyTorch ו-TensorFlow; הריפו כתוב ב-Python ומכיל כ-9,500 כוכבים בגיטהאב"
+  ],
+  "bullets_en": [
+    "Apache 2.0 license, permitting both non-commercial and commercial use",
+    "GNM Head: statistical head and face model with controllable skin, eyeballs, teeth and tongue; technical report released July 2026 (arXiv 2607.23687)",
+    "GNM Body preview (head, body and hands) released 2026-12-21",
+    "GNM Head Prediction fits 3D head meshes from photos or monocular video, using optimization-based fitting",
+    "Backends for NumPy, JAX, PyTorch and TensorFlow; Python codebase with about 9,500 GitHub stars"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: GitHub repo"
+}

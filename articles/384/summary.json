@@ -1,0 +1,33 @@
+{
+  "id": "384",
+  "title": "Sound System Card",
+  "source_url": "https://deploymentsafety.openai.com/sound",
+  "site": "deploymentsafety.openai.com",
+  "pub_date": "2026-12-23",
+  "reading_time": "3 min",
+  "tags": [
+    "ai",
+    "security"
+  ],
+  "tldr_he": "OpenAI מוסיפה ל-ChatGPT ול-Codex יצירת סאונד באיכות גבוהה בתוכניות בתשלום, החל מ-Go ומעלה: אפקטים קוליים, אווירה, מוזיקה instrumental ודיבור, מתוך תיאור טקסטואלי. המודל אינו עורך הקלטות קיימות, וכל קטע נושא סימון מים של AI.",
+  "tldr_en": "OpenAI is adding high-fidelity sound generation to ChatGPT and Codex on paid plans, starting with Go and above. The model creates sound effects, ambience, instrumental music and speech from text, but does not edit existing audio, and every clip carries an AI watermark.",
+  "bullets_he": [
+    "המודל מיועד ליצירת קול מטקסט בלבד: אפקטים, אווירה, מוזיקה instrumental ודיבור; אין תמיכה בעריכת הקלטות קיימות.",
+    "הנתונים כוללים מוזיקה שניגשים אליה דרך שותפויות עם צדדים שלישיים, חומרים שמדריכים אנושיים מספקים או יוצרים, ונתונים ציבוריים שאינם מוזיקה; עברו סינון נרחב להפחתת מידע אישי.",
+    "מערך הבטיחות כולל שני מסווגים: סינון קלט לפני היצירה (תמליל והנחיות קול/אפקטים) וסינון פלט לפני המסירה, כולל טון קול ואפקטים.",
+    "בהערכה פנימית שנבנתה מבקשות סינתטיות, שיעור החסימה הנמוך ביותר היה ב-self-harm (96.3%) וב-sexual content (96.6%); החמצות נבעו בעיקר משפה מרמזת מינית שאינה מפורשת.",
+    "כל קטע נושא סימון מים SynthID של Google DeepMind; הסימון קשה יותר לזיהוי בקטעים קצרים מאוד או כשהאודיו מעורב בצלילים אחרים, ואפשר לבדוק אותו בכלי האימות הציבורי של OpenAI."
+  ],
+  "bullets_en": [
+    "The model generates audio from text only: sound effects, ambience, instrumental music and speech; it does not support editing existing recordings.",
+    "Training data includes music accessed through partnerships with third parties, human-provided or generated material, and other non-music public internet data; filtering aims to reduce personal information.",
+    "The safety stack has two classifiers: input screening before generation (transcript and voice/sound directions) and output screening before delivery, including vocal tone and sound effects.",
+    "On an internal evaluation set built from synthetic requests, the lowest combined block rates were self-harm (96.3%) and sexual content (96.6%); the misses were mostly lower-acuity, sexually suggestive but non-explicit delivery.",
+    "Each clip carries a SynthID watermark from Google DeepMind; it is harder to detect in very short clips or when mixed with other sounds, and can be checked with OpenAI's public verification tool."
+  ],
+  "logo_file": "logo.svg",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}

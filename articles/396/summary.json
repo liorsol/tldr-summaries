@@ -1,0 +1,34 @@
+{
+ "id": "396",
+ "title": "SpaceXSI testing Linear Bots support for Grok Bot",
+ "source_url": "https://www.testingcatalog.com/spacexsi-testing-linear-bots-support-for-grok-bot/",
+ "site": "testingcatalog.com",
+ "pub_date": "2026-12-23",
+ "reading_time": "3 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "business"
+ ],
+ "tldr_he": "SpaceXSI מפתחת אינטגרציה של Linear עבור Grok Bot, שבה לכל Bot שפורסם לצוות יש זהות אפליקציה משלו ב-Linear. כך אפשר להקצות לו issues או לתייג אותו בתגובות, כמו עמית לצוות.",
+ "tldr_en": "SpaceXSI is building a Linear integration for Grok Bot in which each published Bot gets its own Linear app identity. Teammates can then assign it issues or mention it in comments, like a team member.",
+ "bullets_he": [
+  "הפיצ'ר עדיין לא יצא לאור; הוא זוהה בהגדרות Grok Bot ליד Slack ו-Microsoft Teams, ונמצא בבנייה-מוקדמת בבילדים של macOS.",
+  "רק מנהל ארגון יכול לאשר או לחדש את חיבור סביבת העבודה של Linear, והארגון יכול גם לכבות לגמרי את התמיכה ב-Linear.",
+  "Bot חייב להיות מפורסם לצוות לפני החיבור; לאחר החיבור השם, האווטאר והמזהה @ מסונכרנים להגדרות ה-Bot, עם כפתור סנכרון ידני.",
+  "ניתוק מארכב את אפליקציית ה-Linear של ה-Bot ומפסיק את תגובותיו להקצאות ולאזכורים באותו workspace.",
+  "טרם מאושרים היקפי ההרשאות ב-Linear, סוג השינויים שה-Bot יוכל לבצע ב-issues, ומועד השקה ציבורי."
+ ],
+ "bullets_en": [
+  "The feature is not released; it was spotted in Grok Bot settings next to Slack and Microsoft Teams, and in latest macOS builds.",
+  "Only an organization administrator can authorize or reconnect the team's Linear workspace, and an organization can disable Linear support entirely.",
+  "A Bot must be published to the team before connecting; afterwards its name, avatar and @handle sync with the Bot settings, with a manual Sync action.",
+  "Disconnecting archives the Bot's Linear app and stops it from responding to new issue assignments or mentions in that workspace.",
+  "Exact Linear permission scopes, the changes a Bot can make to issues, and a public rollout date remain unconfirmed."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

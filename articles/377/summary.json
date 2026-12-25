@@ -1,0 +1,34 @@
+{
+ "id": "377",
+ "title": "AI Labs Are Fighting Commoditization (With Politics)",
+ "source_url": "https://weightythoughts.com/p/ai-labs-are-fighting-commoditization",
+ "site": "weightythoughts.com",
+ "pub_date": "2026-12-23",
+ "reading_time": "15 min",
+ "tags": [
+  "ai",
+  "business",
+  "security"
+ ],
+ "tldr_he": "James Wang טוען שמעבדות ה-AI הגדולות (Anthropic ו-OpenAI) מנסות להימנע מקומודיטיזציה באמצעות פוליטיקה: לובינג, הוצאות פוליטיות ודחיפה להגבלות כמו חוק TRACE שמכוון למודלים בעלי משקלים פתוחים. לדבריו, מודלים פתוחים כבר קרובים מאוד לחזית, ולכן האסטרטגיה הזו לא תצליח, אבל היא תפגע בחברה בכללותה.",
+ "tldr_en": "James Wang argues that the frontier AI labs (Anthropic and OpenAI) are fighting commoditization through politics: lobbying, political spending, and pushing restrictions such as the TRACE Act, which targets open-weight models. He argues open-weight models are already close to the frontier, so the strategy should fail, but it would leave society worse off.",
+ "bullets_he": [
+  "Anthropic הוציאה ב-9 החודשים הראשונים של 2026 כ-19.2 מיליארד דולר על R&D, לעומת 4.8 מיליארד דולר על עלות ההכנסות (לפי ה-S-1), מה שמעיד על עלויות אימון גבוהות.",
+  "הנתח של מודלים בעלי משקלים פתוחים בטוקנים ב-OpenRouter זינק מ-31% ל-78% בתוך כשנה, אם כי מודלים סגורים עדיין מחזיקים בכשלושה רבעים מההכנסות בדולרים.",
+  "לפי הכותב, מודלים פתוחים נמצאים בפיגור של כ-6 חודשים אחרי המודלים הסגורים המובילים.",
+  "Nathan Lambert מעריך שמניעת זיקוק (distillation) של Claude לחלוטין הייתה מרחיבה את הפער רק בחודש-חודשיים.",
+  "לפי Politico, אסטרטגים בשלושה מירוצי בית נבחרים מובילים אמרו למועמדים להימנע מדיבור על רגולציית AI, מחשש ל'גל' של הוצאות נגדם."
+ ],
+ "bullets_en": [
+  "Anthropic spent $19.2B on R&D in the first nine months of 2026, versus $4.8B on cost of revenue (per its S-1), a sign of how heavy training costs are.",
+  "Open-weight models' share of tokens on OpenRouter rose from 31% to 78% in about a year, though closed models still take nearly three-quarters of the dollars.",
+  "The author says open-weight models trail the best closed models by about six months.",
+  "Nathan Lambert estimates that fully preventing distillation of Claude would widen the gap by only 1-2 months.",
+  "Per Politico, strategists in three top-tier House races told candidates to avoid talking about AI regulation, fearing a 'tidal wave' of spending against them."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

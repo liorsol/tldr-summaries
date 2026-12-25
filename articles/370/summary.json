@@ -1,0 +1,29 @@
+{
+  "id": "370",
+  "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+  "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "site": "techcrunch.com",
+  "pub_date": "",
+  "reading_time": "2 min",
+  "tags": [
+    "ai",
+    "business"
+  ],
+  "tldr_he": "סם אולטמן מציע להקים סוכנות פדרלית חדשה שתפקח על מעבדות ה-AI המתקדמות ביותר ותאכוף עליהן מגבלות יכולת ודרישות בטיחות. לדבריו, בטיחות AI 'דורשת את תשומת לבה של הממשל הפדרלי'.",
+  "tldr_en": "Sam Altman proposes a new federal agency to oversee the most capable AI labs, enforcing common capability limits and safety case requirements. He says AI safety 'requires the attention of the federal government'.",
+  "bullets_he": [
+    "אולטמן מציע להקים סוכנות פדרלית חדשה לפיקוח על מעבדות ה-AI המתקדמות ביותר.",
+    "לפי ההצעה, הסוכנות תאכוף מגבלות יכולת משותפות.",
+    "הסוכנות תדרוש גם 'safety case' - הוכחה מסודרת לבטיחות המערכות."
+  ],
+  "bullets_en": [
+    "Altman proposes a new federal agency to oversee the most capable AI labs.",
+    "Under the proposal, the agency would enforce common capability limits.",
+    "It would also require safety cases, i.e. structured evidence that systems are safe."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "fetch failed: 403 Cloudflare bot challenge"
+}

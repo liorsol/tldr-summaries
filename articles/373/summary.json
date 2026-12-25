@@ -1,0 +1,34 @@
+{
+ "id": "373",
+ "title": "The future of frontend will be malleable software",
+ "source_url": "https://alexop.dev/posts/the-future-of-frontends/",
+ "site": "alexop.dev",
+ "pub_date": "2026-12-23",
+ "reading_time": "11 min",
+ "tags": [
+  "web",
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "הכותב מציע שתוכנה ניתנת לעיצוב מחדש (malleable software) תאפשר לעובדים ולמשתמשים להוסיף שינויים שהמפתחים לא תכננו, דרך עריכה מתוך האפליקציה עצמה. הוא מדגים את הרעיון עם Shop Studio, כלי שבו Claude Code משנה כרטיס מוצר לפי בקשה, וכל שינוי עובר צינור בדיקות אוטומטי לפני שהוא נשלח כ-PR.",
+ "tldr_en": "The author argues that malleable software will let teams and customers add changes developers never planned, by editing the app from inside it. He demos this with Shop Studio, where Claude Code changes a product card from a prompt, and every change must pass an automated check pipeline before it becomes a draft PR.",
+ "bullets_he": [
+  "בדוגמה, מחיר של 330 מ\"ל סודה במחיר €1.89 מחושב ל-€5.73 לליטר, ובירה של 500 מ\"ל ב-€2.49 מחושבת ל-€4.98 לליטר.",
+  "הבדיקות של Shop Studio כוללות בדיקת TypeScript, בדיקת design tokens, ו-Playwright שמריץ את החנות ב-1440 ו-390 פיקסלים ובודק גלילה אופקית ושמות נגישים לכפתורים.",
+  "ל-Claude יש ניסיון תיקון אחד בלבד אם בדיקה נכשלת; אם הבדיקות נכשלות שוב, לא ניתן לשלוח את השינוי.",
+  "הבדיקות לא תפסו מחיר שגוי של יין שעל מבצע (€18.65 במקום €14.65 לליטר), ולכן הכותב ממליץ להוסיף בדיקת יחידה למקרה הזה.",
+  "Shop Studio משתמש ב-Vue internal __file כדי למצוא את שם הקובץ של הקומפוננטה, ולכן עלול להפסיק לעבוד אם Vue ישנה את זה."
+ ],
+ "bullets_en": [
+  "In the demo, a 330 ml orange soda at €1.89 works out to €5.73 per litre, and a 500 ml beer at €2.49 works out to €4.98 per litre.",
+  "Shop Studio's checks include the TypeScript checker, design-token and component-reuse checks, and Playwright runs the shop at 1440 and 390 pixels, checking for horizontal overflow and missing accessible names.",
+  "Claude gets one attempt to fix a failing check; if checks still fail after that, the change cannot be sent.",
+  "The checks missed a wrong sale-price calculation for a wine bottle (€18.65 per litre instead of €14.65), so the author suggests turning that case into a unit test.",
+  "Shop Studio relies on Vue's internal __file property to find component filenames, which could break if Vue stops exposing it."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

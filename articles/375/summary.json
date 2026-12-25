@@ -1,0 +1,33 @@
+{
+ "id": "375",
+ "title": "Capabilities, replacement, and power",
+ "source_url": "https://eigenthoughts.substack.com/p/capabilities-replacement-and-power",
+ "site": "eigenthoughts.substack.com",
+ "pub_date": "2026-12-22",
+ "reading_time": "28 min",
+ "tags": [
+  "ai",
+  "other"
+ ],
+ "tldr_he": "הכלכלן בן גולוב טוען שהסכנה בהחלפת עבודה קוגניטיבית בבינה מלאכותית איננה אובדן יכולת אלא אובדן כוח: מי שנשאר מעורב בעיצוב המטרות והניתוח שומר על קול בהחלטות על החברה. לכן הוא מציע לראות בהשתתפות אנושית ערך בפני עצמו, ולא רק בעיית יעילות.",
+ "tldr_en": "Economist Ben Golub argues that the real risk of AI replacing cognitive work is not lost capability but lost power: whoever stays embedded in setting goals and doing the analysis keeps a say in how society is governed. He proposes treating human participation as a valued output in its own right, not as an efficiency problem.",
+ "bullets_he": [
+  "לפי הכתבה, בשנה האחרונה נפתרו או התקדמו משמעותית כמה מבעיות המילניום: OpenAI הודיעה על פתרון לגרסה של משוואת Navier-Stokes בספטמבר, ולפי הטקסט עמית ב-Anthropic עבד עם Claude על הוכחה ממוחשבת של השערת רימן.",
+  "בין 20 בנובמבר ל-19 בדצמבר נפתרו לפי הכתבה שתי בעיות נוספות, מתוך שבע בעיות המילניום שמאז 2000 נפתרה רק אחת מהן עד אז.",
+  "רפורמת הענישה הפדרלית בארה\"ב משנת 1984 כבלה שופטים לרשת של 258 תאים. שיקול הדעת עבר לתובעים שקבעו את הקלטים, ומחאת השופטים הפומבית שחקה את לגיטימציית המערכת.",
+  "מיירסון מכנה \"moral-hazard rents\" את התגמולים וההגנות שמנהיגים נותנים לסוכנים כדי לשמור על מחויבותם. לפי הכותב, AI מאפשר למנהיגים לוותר על התשלום הזה, ואנליסטים אנושיים שומרים על בקרה כי הם מזהים תוצאות זרות או לא מקובלות.",
+  "הכותב משווה למצב שבו הום וסמית' נדרשו לקבוע עקרונות לשאלות עתידיות כמו מדיניות בנק מרכזי או עריכת גנים. הפער הזה, לדבריו, קיים גם מול מדע החברה הבא, ואולי כבר בשנות ה-2030."
+ ],
+ "bullets_en": [
+  "According to the essay, 2026 saw major progress on the Millennium Prize Problems: OpenAI announced a Navier-Stokes solution in September, and an Anthropic researcher worked with Claude on a computer-verified proof of the Riemann Hypothesis.",
+  "Between November 20 and December 19, two more Millennium Problems fell, per the essay. Only one of the seven had been solved in the 25 years after the 2000 bounty.",
+  "The 1984 US federal sentencing reform bound judges to a 258-box grid. Discretion shifted to prosecutors who coded the inputs, and judges' public refusals eroded the system's legitimacy.",
+  "Myerson calls the rewards and protections leaders give agents to keep them engaged 'moral-hazard rents'. The author argues AI removes the need to pay them, while human analysts provide a check by detecting alien or unacceptable results.",
+  "The author compares this to Hume and Smith writing principles for questions like central banking or gene editing, which they could not anticipate. He argues the same gap applies to the next social science, possibly within the 2030s."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

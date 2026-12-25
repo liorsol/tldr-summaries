@@ -1,0 +1,33 @@
+{
+ "id": "382",
+ "title": "My skills were getting in the way",
+ "source_url": "https://akdarrah.com/posts/my-skills-were-getting-in-the-way",
+ "site": "akdarrah.com",
+ "pub_date": "2026-12-23",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "הכותב גילה שסקיל ליצירת סרטונים שבנה לפני חודשיים, עם כ-3,400 מילות הוראות, הגביל את Claude לאלמנטים SVG בלבד ולכן הסרטונים נראו כמו קריקטורות. כשכיבה את הסקיל ובקש מטרה ברורה (קהל יעד ומה לא לעשות) במקום הוראות איך, הסרטון שנוצר היה טוב בהרבה.",
+ "tldr_en": "The author found that a 3,400-word video skill he wrote in October forced Claude into inline SVG only, which made every video look like a cartoon. Turning the skill off and stating the goal (audience and what to avoid) instead of the method produced the best-looking video he has made.",
+ "bullets_he": [
+  "הסקיל מאוקטובר כלל הוראה טכנית, \"Images: inline SVG only\", שנועדה למנוע שבירת רינדור, אבל למעשה גם קבעה סגנון ויזואלי של צורות שטוחות עם קווי מתאר.",
+  "הסרטון החדש נוצר בדצמבר בלי הסקיל, עם Blender, ורינדר של 6,048 פריימים שהסתיים בלילה אחד.",
+  "הבקשה החדשה התמקדה במי הקהל (גבר בן 30) ומה לא לרצות (מראה ילדותי), ולא בהוראות איך לעשות זאת.",
+  "הכותב מציין שהמודל והכללים השתנו יחד, כך שאי אפשר לדעת כמה מהשיפור נובע מכל אחד מהם; סרטון אחר עם אותו מודל, בלי סקיל, לא הצליח כמו הראשון.",
+  "הכותב ממליץ לשמור כללים שמוסרים מידע שהמודל לא יכול לדעת (לקוח, דפלוימנט, החלטות קודמות) וכללים של \"לא לעשות בלי לשאול\", ולבדוק את שאר הכללים בכל מודל חדש: לכבות, להשוות, ולהסיר אם אין הבדל."
+ ],
+ "bullets_en": [
+  "The October skill included the technical rule \"Images: inline SVG only\", meant to keep renders from breaking, but it also set a flat, outlined cartoon look.",
+  "The December video was made without the skill, in Blender, with a 6,048-frame render that finished overnight.",
+  "The new prompt named the audience (a 30-year-old man) and what to avoid (anything childish), not how to build it.",
+  "The author notes the model and the rules changed at the same time, so the gain can't be split between them; another video with the same model and no skill did not turn out as well.",
+  "He keeps rules that supply what the model cannot know (audience, deploy process, past decisions) and rules that block risky actions; for the rest he suggests turning a rule off on each new model, comparing results, and dropping it if there is no difference."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

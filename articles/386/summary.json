@@ -1,0 +1,34 @@
+{
+ "id": "386",
+ "title": "Will Nvidia's Rubin accelerate the AI compute buildout?",
+ "source_url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
+ "site": "epoch.ai",
+ "pub_date": "2026-12-23",
+ "reading_time": "21 min",
+ "tags": [
+  "ai",
+  "hardware",
+  "business"
+ ],
+ "tldr_he": "לפי הערכת Epoch, אנבידיה מכרה בערך 200 אלף GPU מסוג Rubin ברבעון שהסתיים באוקטובר 2026, שהם כ-1.8 מיליון H100e, והביצועים התיאורטיים של הדור החדש ממשיכים את מגמת הדורות הקודמים. היתרון של Rubin גדול יותר בחישוב גולמי מאשר בזיכרון ובביצועים בפועל, ולכן אם הוא לא יעמוד במפרט, קצב גידול המשלוחים עשוי להיות קרוב ל-2× ולא ל-3×.",
+ "tldr_en": "Epoch estimates Nvidia sold about 200,000 Rubin GPUs in the quarter ending October 2026, roughly 1.8 million H100-equivalents. Rubin's on-paper gains continue historic trends, but its advantage is larger in raw compute than in memory and real benchmarks, so if it underperforms its specs, shipment growth could be closer to 2x than 3x.",
+ "bullets_he": [
+  "אנבידיה מכרה לפי ההערכה כ-210 אלף Rubin ברבעון (טווח של 170 עד 240 אלף), שזה כ-1.8 מיליון H100e בחישוב FP8",
+  "ההערכה: אנבידיה משלוחה כ-5.7 מיליון H100e ברבעון האחרון, עלייה של כ-40% מהרבעון הקודם",
+  "בחישוב FP8 תיאורטי, Rubin שווה ל-3.5 GB300 או ל-8.8 H100, אבל היתרון מול GB300 יורד ל-2.3× ב-FP4 ול-1.6× ב-16 ביט",
+  "לזיכרון יש את אותם 288GB HBM כמו ב-GB300 ורוחב פס של פי 2.4 ממנו, לכן היתרון בזיכרון צנוע מהיתרון בחישוב",
+  "בבנצ'מרק MLPerf של DeepSeek-V3 ב-FP8 Rubin הגיע ל-2× מ-GB300 לכל GPU, ובעומסים אחרים הפער ירד עד ל-1.4×"
+ ],
+ "bullets_en": [
+  "Epoch estimates Nvidia sold about 210,000 Rubin GPUs last quarter (range 170,000 to 240,000), roughly 1.8 million H100e in FP8 compute",
+  "Epoch estimates Nvidia shipped about 5.7 million H100e last quarter, up nearly 40% from the previous quarter",
+  "On on-paper FP8 specs, one Rubin equals 3.5 GB300s or 8.8 H100s, but the edge over GB300 falls to 2.3x at FP4 and 1.6x at 16-bit",
+  "Rubin has the same 288 GB of HBM as GB300 and 2.4x its memory bandwidth, so its memory advantage is more modest than its compute advantage",
+  "On Nvidia's MLPerf DeepSeek-V3 FP8 pre-training runs, Rubin beat GB300 by 2x per GPU, while other workloads showed gaps as low as 1.4x"
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

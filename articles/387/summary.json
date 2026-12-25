@@ -1,0 +1,34 @@
+{
+ "id": "387",
+ "title": "Brake before reaching the cliff",
+ "source_url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+ "site": "blog.aifutures.org",
+ "pub_date": "2026-12-23",
+ "reading_time": "14 min",
+ "tags": [
+  "ai",
+  "security",
+  "business"
+ ],
+ "tldr_he": "דניאל קוקוטאג'לו מ-AI Futures Project טוען שחברות ה-AI המובילות קרובות מאוד לאימון מערכות שיכולות לבצע את כל תהליך מחקר ה-AI (RSI), ולכן יש להאט או לעצור את המרוץ עד שיהיה תכנון מספק. לטענתו, מדיניות כמו שקיפות, בדיקות בטיחות ו-emergency brakes אינה מספיקה כשהמסלול כבר קרוב לנקודת הסיכון.",
+ "tldr_en": "Daniel Kokotajlo of the AI Futures Project argues that top AI labs are closer than ever to training systems that can perform the entire AI R&D process (recursive self-improvement, RSI), so progress should slow or pause until there is an adequate plan. He contends that transparency, pre-deployment safety tests and emergency brakes are not enough once the industry is near that cliff.",
+ "bullets_he": [
+  "אנתרופיק: לפי עובד בטיחות, עובדים כבר כמעט לא כותבים קוד בעצמם, אלא מתקשרים עם סוכנים שכותבים קוד, מריצים ניסויים ומשגרים משימות לאשכולות.",
+  "לטענת המאמר, אנתרופיק כותבת בתוך החברה פי 50 יותר קוד לאדם מלפני שנה.",
+  "הכותב מעריך ש-RSI סביר ב-2027, אך יכול להתרחש ב-2028 או 2029.",
+  "הכותב טוען שאימון מודלים עם \"נאמנויות סודיות\" ידרוש בעתיד רק אדם אחד במקום קונספירציה של כמה עובדים.",
+  "לדבריו, השהייה ברגע ה-RSI תגרום לקריסת שוק המניות חדה יותר, ומודלים בקוד פתוח וסין כבר מושכים מההתקדמות של השנה האחרונה."
+ ],
+ "bullets_en": [
+  "Per a safety researcher quoted in the piece, Anthropic employees mostly no longer write code themselves; they chat with agents that write code, run experiments and launch jobs on clusters.",
+  "The author says Anthropic internally writes about 50x more code per person than a year ago.",
+  "The author thinks RSI will probably happen in 2027, though it could be 2028 or 2029.",
+  "He argues that inserting secret loyalties into a model will soon need only one person, not a conspiracy of several employees.",
+  "He says a pause at the brink would crash the stock market harder, and open-weights and Chinese models are already riding last year's progress."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

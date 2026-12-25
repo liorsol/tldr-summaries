@@ -1,0 +1,33 @@
+{
+  "id": "369",
+  "title": "Tesla delivers its first Cybercab to a private customer",
+  "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+  "site": "techcrunch.com",
+  "pub_date": "2026-12-23",
+  "reading_time": "2 min",
+  "tags": [
+    "business",
+    "ai"
+  ],
+  "tldr_he": "טסלה מסרה את ה-Cybercab הראשון ללקוח פרטי, מייסד מועדון הבעלים של טסלה באוסטין שבטקסס. הרכב הדו-מושבי, ללא הגה ודוושות, נמכר ב-29,990 דולר ועוד 299 דולר לחודש, ומוגבל לאזורי שירות הרובוטקסי המאושרים.",
+  "tldr_en": "Tesla delivered its first Cybercab to a private customer, the founder of the Tesla Owners Club of Austin. The two-seater robotaxi, which has no steering wheel or pedals, sells for $29,990 plus $299 a month and is limited to approved robotaxi areas.",
+  "bullets_he": [
+    "המחיר: 29,990 דולר ומנוי של 299 דולר בחודש",
+    "הרכב מוגבל לאזורים המאושרים לשירות הרובוטקסי: אוסטין, דאלאס ומיאמי",
+    "הרכב משתמש בתוכנת Full Self-Driving ובמערכת ראייה מבוססת מצלמות בלבד",
+    "ה-NHTSA חוקרת האם ה-Cybercab עומד בתקני הבטיחות הפדרליים, שדורשים בקרות ידניות ומראות",
+    "המכירה לפרטיים מגיעה חודשיים אחרי שטסלה הודיעה בשיחת הרווחים שתתחיל למכור עד סוף השנה"
+  ],
+  "bullets_en": [
+    "Price: $29,990 plus a $299 monthly subscription",
+    "Use is restricted to robotaxi-approved areas: Austin, Dallas and Miami",
+    "The vehicle runs Tesla's Full Self-Driving software on a vision-only camera system",
+    "NHTSA is investigating whether the Cybercab meets federal safety standards, which require manual controls and mirrors",
+    "The first private buyer received the car two months after Tesla said on its earnings call it would start sales by year-end"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "380",
+ "title": "How we moved from AWS to Hetzner in three weeks",
+ "source_url": "https://eaternity.org/blog/aws-to-hetzner-in-three-weeks/",
+ "site": "eaternity.org",
+ "pub_date": "2026-12-23",
+ "reading_time": "14 min",
+ "tags": [
+  "infra",
+  "business"
+ ],
+ "tldr_he": "צוות Eaternity העביר את פלטפורמת החישוב שלו מ-AWS לשרים מושכרים ב-Hetzner בתוך שלושה שבועות, והחשבון החודשי צפוי לרדת מכ-15,427 דולר לכ-2,540 דולר. בתמורה הצוות אחראי כעת בעצמו על בסיס הנתונים, על הדיסקים ועל תיקוני האבטחה, והמעבר כלל זמן השבתה של כ-11 דקות בלבד.",
+ "tldr_en": "Eaternity moved its calculation platform from AWS to rented Hetzner servers in three weeks, with the monthly bill expected to drop from about $15,427 to about $2,540. In return the team now runs the database, disks and security patches itself, and the cutover caused about 11 minutes of downtime.",
+ "bullets_he": [
+  "החשבון החודשי ב-AWS באוקטובר היה 15,427 דולר; הערכה ל-Hetzner היא כ-2,540 דולר בחודש, כלומר חיסכון של 84% (הנתון של Hetzner הוא הערכה בלבד).",
+  "מתוך 2,800 GB של נפח בסיס נתונים שדווח כמנוצל, נתונים בפועל היו כ-308 GB; רוב השאר היה גרסאות ישנות של נתונים שנשארו על הדיסק.",
+  "79% מכוח המחשוב ב-AWS היה קיבולת פנויה שנמכרת בזול ואפשר לקחת בחזרה; שדרוג ל-Python חדש שמשתמש בכמה ליבות בו-זמנית חסך כ-4,000 דולר בחודש עוד לפני המעבר.",
+  "הצוות הריץ מחדש 534,043 בקשות אמיתיות ללא שגיאה אחת; הזמן שלקחו היה 48% מזמן ה-AWS בצהריים ו-71% בלילה.",
+  "ההשבתה בזמן ההחלפה הייתה כ-11 דקות. הצוות מקבל כ-0.1% השבתה בחודש (כ-45 דקות) כמחיר, ובמבחן כשל השרת השני של בסיס הנתונים החליף את הראשי תוך 27 שניות."
+ ],
+ "bullets_en": [
+  "The October AWS production bill was $15,427; the Hetzner estimate is about $2,540 a month, or 84% less (the Hetzner side is an estimate only).",
+  "Of the 2,800 GB of database storage reported as used, the real data was about 308 GB; most of the rest was old row versions left behind.",
+  "79% of AWS compute was spare capacity; moving a job to a newer Python that uses several cores at once had already saved about $4,000 a month before the move.",
+  "The team replayed 534,043 real requests with no errors; they took 48% of AWS's time in the afternoon and 71% overnight.",
+  "The cutover caused about 11 minutes of downtime; the team accepts about 0.1% downtime (roughly 45 minutes a month), and in a test the second database server took over in 27 seconds."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

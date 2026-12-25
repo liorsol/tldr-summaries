@@ -1,0 +1,33 @@
+{
+ "id": "392",
+ "title": "This Is The RSI Graph",
+ "source_url": "https://counterfactual.blog/p/this-is-the-rsi-graph",
+ "site": "counterfactual.blog",
+ "pub_date": "2026-12-24",
+ "reading_time": "12 min",
+ "tags": [
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "הפוסט מפענח גרף של Anthropic שמראה את מכפילי ה-compute של שלב ה-pre-training (עבור קוד, ביחס ליולי 2024), ומסיק שההתקדמות האלגוריתמית מואצת בקצב סופר-אקספוננציאלי. הכותבת טוענת שמגבלות compute לבד כנראה לא יספיקו כדי לעצור takeoff מהיר, כי מכפילים שנערמים על עצמם ממשיכים להגדיל את ה-compute האפקטיבי בקצב מואץ.",
+ "tldr_en": "The post decodes an Anthropic graph of pre-training compute multipliers (for code, relative to July 2024) and concludes algorithmic progress is superexponential. The author argues compute caps alone likely won't prevent a fast takeoff, since stacking multipliers keep raising effective compute at an accelerating rate.",
+ "bullets_he": [
+  "הגרף מציג מכפילי compute ב-log scale; בהנחת log base 2, זמן הכפלה ירד מכ-18 חודשים (יולי 2024 עד אפריל 2025) לכ-5-6 חודשים (עד מרץ 2026), ולכ-2.5 חודשים בקטע האחרון.",
+  "לפי נתוני Social Capital שמצוטטים בפוסט, חלקו של pre-training בכלל ה-compute של המעבדות ירד מ-67% בתחילת 2024 ל-7%, בעוד post-training ו-RL עלו ל-55%.",
+  "הכותבת מציינת שהבסיס הלוגריתמי של הגרף לא ידוע לה; היא מניחה base 2, ובדיקה של מחבר אחר הגיעה ל-base 10, שמשמעותה כ-40,000x.",
+  "לפי METR, שראתה נתונים נוספים שהוסתרו בחלקם, לא נמצאו צווארי בקבוק משמעותיים להתקדמות היכולות ב-12 החודשים הבאים, ו-METR מזהירה מסיכון להאצה נוספת.",
+  "הפוסט מציין ש-SB 27 בקליפורניה כולל compute caps ו-internal deployment lags, אבל הכותבת סבורה שזה לא מספיק בגלל אופי המכפילים המצטברים."
+ ],
+ "bullets_en": [
+  "The graph is on a log scale; assuming log base 2, the doubling time fell from about 18 months (July 2024 to April 2025) to 5-6 months (to March 2026), and about 2.5 months in the last segment.",
+  "Per Social Capital data quoted in the post, pre-training's share of combined lab compute fell from 67% in early 2024 to 7%, while post-training and RL rose to 55%.",
+  "The author says the graph's log base is unlabeled; she assumes base 2, while a deep dive by another writer estimated base 10, implying about 40,000x.",
+  "METR, which saw more data (mostly redacted), reported no evidence of significant bottlenecks to capabilities progress in the next 12 months, and warned of a risk of even faster acceleration.",
+  "The post praises California's SB 27 (compute caps and internal deployment lags) but argues caps alone won't stop fast takeoff, because stacking multipliers raise effective compute even under a fixed cap."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

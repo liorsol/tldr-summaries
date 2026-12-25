@@ -1,0 +1,34 @@
+{
+ "id": "398",
+ "title": "Tools for building a golden library for all of mathematics",
+ "source_url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+ "site": "anthropic.com",
+ "pub_date": "2026-12-23",
+ "reading_time": "38 min",
+ "tags": [
+  "ai",
+  "science",
+  "devtools"
+ ],
+ "tldr_he": "המתמטיקאי דייויד ג'ורדן, מתופולוגיית הקוונטים, תיאר בשיתוף מהנדסי Anthropic כיצד פורמליזם של תחומו ב-Lean, והפיק ערכת כלים לבנייה, בדיקה וביקורת של מתמטיקה פורמלית בקנה מידה גדול. המאגר שנוצר כולל 421 משפטי שיא ומשפטים תומכים רבים, ומטרתו ספרייה 'זהב' משותפת של הגדרות, משפטים והוכחות.",
+ "tldr_en": "Quantum topologist David Jordan worked with Anthropic engineers to formalize his field in Lean, producing a toolkit for building, testing and auditing formal mathematics at scale. The resulting library holds 421 pinnacle results and their supporting theorems, with the goal of a shared 'golden library' of definitions, theorems and proofs.",
+ "bullets_he": [
+  "ספריית Lean שנוצרה כוללת 421 'משפטי שיא' (385 משפטים מרכזיים ו-36 השערות מוכרות), 1,819 משפטים מוכחים תומכים ו-58 השערות נוספות.",
+  "מאחורי אלה עומדות 24,957 הגדרות שמקודדות ב-356,248 קבצי Lean, בסך הכול כ-77 מיליון שורות Lean.",
+  "ערכת הכלים כוללת ארבעה כלים פשוטים: קטלוג שמחלץ מטקסט המקור גם מבחנים, סופר שכותב את ההגדרות, שופט שמאשר התאמה למקור, ומבקר שמחפש כשלים.",
+  "בבדיקות אקראיות של שש ספריות AI חיצוניות נמצאו כ-1% מ-13,605 משפטים והגדרות עם שגיאה קריטית או מהותית; בביקורת אדברסרית של 11 ספריות נמצאו 3,916 מקרים חשודים (2,037 קריטיים ו-1,879 מהותיים), טרם אושרו ידנית.",
+  "הכותב טוען שהסיכון המרכזי אינו בהוכחות עצמן, שמאומתות על ידי הליבה של Lean, אלא בהגדרות שעלולות להיות שגויות או ריקות, כך שהמשפט אינו מוכיח מה שהתכוונו."
+ ],
+ "bullets_en": [
+  "The Lean library contains 421 'pinnacles' (385 landmark theorems and statements of 36 high-profile conjectures), 1,819 supporting proven theorems and 58 related conjectures.",
+  "These rest on 24,957 definitions encoded in 356,248 Lean files, about 77 million lines of Lean in total.",
+  "The toolkit has four simple parts: a cataloger that extracts source passages and kernel-backed tests, an author that writes definitions and proofs, a referee that checks statements against the source, and an auditor that hunts for failed tests and known Lean pitfalls.",
+  "Spot checks of six external AI-generated libraries found about 1% of 13,605 sampled theorems and definitions with a critical or major error; adversarial audits of 11 libraries flagged 3,916 suspected cases (2,037 critical, 1,879 major), not yet confirmed by humans.",
+  "The author argues the main risk is not the proofs, which the Lean kernel checks, but definitions and statements that are wrong or vacuous, so a theorem proves something other than what was intended."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

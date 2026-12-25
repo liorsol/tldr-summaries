@@ -1,0 +1,31 @@
+{
+ "id": "383",
+ "title": "Animating worlds",
+ "source_url": "https://openai.com/index/animating-worlds/",
+ "site": "openai.com",
+ "pub_date": "",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "OpenAI מציגה תצוגה מקדימה של GPT‑Ada, מודל שכותב קוד ומפעיל כלי תלת־ממד מקצועיים כדי ליצור דמויות, סביבות ותנועות מצלמה לסרטי אנימציה. האמנים יכולים לערוך כל רכיב בנפרד ולחזור להחלטות יצירתיות לאורך ההפקה.",
+ "tldr_en": "OpenAI previews GPT‑Ada, a model that writes code and drives professional 3D tools to build characters, environments and camera moves for animated films. Artists can edit each element separately and revisit creative decisions throughout production.",
+ "bullets_he": [
+  "הגישה למודל ניתנת דרך תוכנית Voyager לחברות ולארגוני מחקר נבחרים, בגישה מוקדמת.",
+  "בדוגמת הצעיף, GPT‑Ada תיזמן את הכוחות הפועלים על הבד, וסימולציית פיזיקה חישבה את תגובת הבד לאורך המסע, כולל הרגע שבו הוא נתפס בקרניים של העז – הכול בסימולציה רציפה אחת.",
+  "בסצנת המים התחתונים החישוב כלל 9 מיליון תאי רשת כדי לחשב את תנועת הבועות בשביל המעלית, ונתיבי האור שבשני משטחי חלון זכוכית.",
+  "אותו עולם תלת־ממדי הומר למשחק הניתן לשחק, כך שהשחקנים יכולים לחקור את הסביבות ולקיים אינטראקציה עם הדמויות מעבר לסיפור המקורי."
+ ],
+ "bullets_en": [
+  "Access runs through OpenAI Voyager, giving select companies and research organizations early access.",
+  "In the scarf example, GPT‑Ada choreographed the forces on the cloth, and one physics simulation computed how the fabric moved, including the moment it catches on the goat’s horns.",
+  "In the underwater scene, the simulation covered 9 million grid cells to model bubbles in the lift’s wake, and traced light bending and reflecting at both surfaces of a glass window.",
+  "The same 3D world was turned into a playable game, letting players explore the environments and interact with characters beyond the film’s story."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

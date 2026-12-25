@@ -1,0 +1,35 @@
+{
+ "id": "376",
+ "title": "Field notes on Amazon's writing culture, six-month update",
+ "source_url": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/",
+ "site": "robotgirlgang.com",
+ "pub_date": "2026-12-23",
+ "reading_time": "13 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "הכותבת, שעוקבת אחר תרבות ה-white paper באמזון, מדווחת שמאז יולי 2026 המסמכים התארכו והתרופפו: יותר טקסט וכמויות של מספרים בלי ניתוח מאחוריהם, ובעלי ההחלטות מקבלים כמות תוכן כפולה בזמן קצר. לדבריה, שימוש ב-AI לא הניב את דחיפת הייצור המובטחת, ומעגל של הצפת מידע ומעורבות שטחית יוצר \"חוב החלטות\".",
+ "tldr_en": "The author, who follows Amazon's white paper culture, reports that since July 2026 documents have grown longer and looser: more prose and numbers with less analysis behind them, while decision-makers receive roughly twice the content in less time. She argues AI adoption has not delivered the promised production boom, and that an information-saturated cycle of shallow engagement creates \"decision debt\".",
+ "bullets_he": [
+  "צפיפות המסמכים: בשנת 2016 עמוד white paper ממוצע הכיל 300–400 מילים; בשנת 2026 נמדדו יותר מ-600 מילים לעמוד, כלומר 1.5–2 פעמים יותר תוכן באותו מקום.",
+  "מספרים בלי המשך: הכותבת רואה יותר מספרים בטקסט, אך פחות ניתוח שמסביר אותם, מה שגורם לקורא להרגיש מעודכן בלי לעבוד על הסיפור מאחוריהם.",
+  "עומס על מקבלי ההחלטות: הם צריכים לעבד כמעט פי שניים תוכן על נושא שבו אולי אין להם הקשר עדכני, ולהחליט בזמן קצר.",
+  "ארבעה סוגי מעורבות: עמוקה, שטחית, נוכחות פסיבית, ו\"מעורבות מזויפת\" חדשה, שבה מסכמי LLM מייצרים שאלות שנשאלות בפגישה בלי קריאה אמיתית.",
+  "מעגל שלילי: הצפה במידע מורידה את איכות המעורבות, שמורידה את איכות המסמכים, שמורידה שוב את המעורבות; הכותבת מתארת זאת כ\"cargo culture\", שבה הצורה נשמרת והתועלת נעלמת.",
+  "הכותבת טוענת שאדם שמעביר את שיקול הדעת שלו ל-AI (מה שהיא מכנה System 3, בהסתמך על Shaw ו-Nave) עלול לקבל הערכות בטוחות אך שטחיות, במיוחד לגבי רעיונות חדשים באמת."
+ ],
+ "bullets_en": [
+  "Document density: a typical 2016 white paper page averaged 300–400 words; in 2026 the author measured 600+ words per page, i.e. 1.5–2x more content in the same space.",
+  "Numbers without follow-through: more figures appear in the prose but less analysis explains them, so readers feel informed without working through the underlying story.",
+  "Load on decision-makers: they must absorb nearly twice as much content on topics where they may lack recent context, and decide on short notice.",
+  "Four engagement modes: deep, shallow, presenteeism, and a new \"false engagement\" where LLM summaries generate questions asked in meetings without the document actually being read.",
+  "Negative flywheel: information saturation lowers engagement, which lowers document quality, which lowers engagement further; the author calls the result cargo culture, where the form is kept and the function is lost.",
+  "The author argues that outsourcing judgment to AI (what she calls System 3, citing Shaw and Nave) yields confident but shallow evaluations, especially of truly novel ideas."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

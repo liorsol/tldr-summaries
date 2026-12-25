@@ -1,0 +1,36 @@
+{
+ "id": "397",
+ "title": "Making sense of Anthropic's crypto dump",
+ "source_url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+ "site": "symbolic.software",
+ "pub_date": "2026-12-23",
+ "reading_time": "17 min",
+ "tags": [
+  "security",
+  "science",
+  "ai"
+ ],
+ "tldr_he": "חברת Symbolic Software עברה על 222 הערות קריפטוגרפיה ומתמטיקה ש-Claude כתב ו-Anthropic פרסמה, וטוענת שרבות מהן מציגות הוכחות Lean כאילו הן מגבות תוצאות שההוכחות אינן מגבות בפועל. המאמר מפרט עשרה מקרים חריפים, ובהם הוכחות שלא מכסות את הקוד שנשלח ומודלים של מעבדים שלא תואמים לחומרה האמיתית.",
+ "tldr_en": "Symbolic Software went through 222 cryptography and math notes Claude wrote and Anthropic published, and argues that many present Lean proofs as backing results the proofs do not actually establish. The article details ten worst cases, including proofs that skip the shipped code and constant-time proofs on idealized CPUs that leak on real hardware.",
+ "bullets_he": [
+  "הערה 000007: ההוכחה הקוונטית ל-ML-DSA עולה עד 2^165 כפלי שדה, יותר מפריצת MLWE ב-ML-DSA-44; אף משפט ב-Lean לא חוסם את זמן הריצה.",
+  "הערה 000005: ה-OPRF הקוונטי ב-Rust מאבד תוקף אחרי כ-80,700 כניסות לסיסמה, לפי הטבלה של ההוכחה עצמה.",
+  "הערה 000003: קוד constant-time שאומת ב-Lean דולף על Apple M2 (GoFetch, 25-26% לעומת 0.2-0.9%) ועל AMD Zen 5; ההוכחה מבוססת על מודל CPU אידיאלי.",
+  "הערה 000014: 88 תקנים הועברו ל-Lean; אחרי תיקון 1,711 תנאים נותרו לפי הערכה 80 עד 170 דרישות חסרות, והסקירה פספסה 41 מתוך 84 תנאים שנמחקו בכוונה.",
+  "הערה 000090: תוצאת '57% לעומת 7%' נשענת על שופטים מבוססי AI שזיהו את התוכנות; ה-Lean בודק רק חשבון של 37/65 ו-4/60.",
+  "הערה 000018: 'הצפנה בעלת מפתח ציבורי מפונקציית Goldreich' אינה מריצה את הפונקציה כלל, וגודל המפתח שלה חורג הרבה מ-2^266 האטומים שביקום הנצפה."
+ ],
+ "bullets_en": [
+  "Note 000007: the quantum reduction for ML-DSA costs up to 2^165 field multiplications, more than breaking MLWE at ML-DSA-44, and no Lean theorem bounds total running time.",
+  "Note 000005: the Rust post-quantum OPRF's quantum password bound goes vacuous after about 80,700 logins (2^16.3 sessions) under the paper's own table.",
+  "Note 000003: Lean-proved constant-time code leaks on Apple M2 (GoFetch, 25-26% vs 0.2-0.9% control) and on AMD Zen 5; the proof uses an idealized CPU model.",
+  "Note 000014: after fixing 1,711 conditions across 88 standards, the authors estimate 80 to 170 missing requirements remain; their review missed 41 of 84 deliberately deleted conditions (49%).",
+  "Note 000090: the '57% vs 7%' broken-scheme result relies on AI judges who recognized the schemes; the 1,664-line Lean proof only checks the 37/65 and 4/60 arithmetic.",
+  "Note 000018: 'public-key encryption from Goldreich's function' never runs that function; its keys would exceed 2^(2^(2^(2^42000))) bits, far beyond the roughly 2^266 atoms in the observable universe."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

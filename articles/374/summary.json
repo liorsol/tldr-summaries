@@ -1,0 +1,33 @@
+{
+ "id": "374",
+ "title": "My favorite software in 2026",
+ "source_url": "https://luke.hsiao.dev/blog/favorite-software-2026/",
+ "site": "luke.hsiao.dev",
+ "pub_date": "2026-12-23",
+ "reading_time": "6 min",
+ "tags": [
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "לוק הסיאו מפרסם את רשימת הכלים השנתית שלו, והפעם בנושא כלים בעידן הסוכנים (agents). הפוסט הוא בעיקר הפרש מ-2025, וכולל כלים חדשים כמו arbitre, herdr ו-Jujutsu, ומסמן את zellij כמי שיצא מהארגז.",
+ "tldr_en": "Luke Hsiao publishes his annual tool list, this year themed on agent-era tooling. The post is mostly a diff from 2025, adding new tools such as arbitre, herdr and Jujutsu, and drops zellij from his toolbox.",
+ "bullets_he": [
+  "arbitre: כלי Rust מאת מחבר mise לבדיקות lint, תיקון אוטומטי והרצה מקומית של workflows של GitHub Actions; מחליף את actionlint ו-zizmor.",
+  "herdr: terminal multiplexer 'agent-native' שמציג את מצב הסוכנים שרצים, ומתאם אותם בין מכונות מקומיות ומרוחקות. הכותב עבר אליו מ-zellij.",
+  "Jujutsu (jj): מערכת בקרת גרסאות תואמת git, שהכותב משתמש בה מאז 2025; לא תומכת ב-git submodules.",
+  "mattpocock/skills: אוסף skills לסוכני AI (grill-me, tdd, code-review ועוד), שהכותב שומר עותק חלקי שלו ב-dotfiles.",
+  "mergiraf: merge driver מודע לתחביר (Tree-sitter) ל-git ול-jj, שפותר מיזוגים שבהם merge מבוסס שורות נכשל."
+ ],
+ "bullets_en": [
+  "arbitre: a Rust tool from the mise author for linting, auto-fixing and running GitHub Actions workflows locally; replaces actionlint and zizmor.",
+  "herdr: an agent-native terminal multiplexer that shows the state of running agents and coordinates them across local and remote machines. The author moved to it from zellij.",
+  "Jujutsu (jj): a git-compatible version-control system used since 2025; it lacks git submodule support.",
+  "mattpocock/skills: a collection of agent skills (grill-me, tdd, code-review and more); the author keeps a subset forked in dotfiles.",
+  "mergiraf: a Tree-sitter syntax-aware merge driver for git and jj that resolves 3-way merges that line-based drivers get wrong."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

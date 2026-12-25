@@ -1,0 +1,33 @@
+{
+  "id": "389",
+  "title": "OpenAI's code review agent",
+  "source_url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+  "site": "developers.openai.com",
+  "pub_date": "",
+  "reading_time": "3 min",
+  "tags": [
+    "ai",
+    "devtools"
+  ],
+  "tldr_he": "OpenAI פרסמה סוכן בדיקת קוד מוכן מראש ב-Agents API, שמבוסס על פרומפטים, skills והגדרות שהחברה משתמשת בהם בכלים הפנימיים שלה לבדיקת Pull Requests. הסוכן בא עם מודל, הוראות בדיקה וכלי GitHub לקריאה בלבד, ומשמש כתבנית לצוותים.",
+  "tldr_en": "OpenAI released a prebuilt code review agent in its Agents API, built on the prompts, skills and configurations it uses internally to review pull requests. It ships with a model, review instructions and read-only GitHub tools, and is meant to be used as a template for team reviews.",
+  "bullets_he": [
+    "הסוכן משווה את ה-head commit ל-merge base, ומריץ את אותו קלט דרך שתי הגרסאות כדי לראות מה עלול להישבר",
+    "לכל רגרסיה פוטנציאלית הוא מחפש caller שיכול להפעיל אותה, ובדיקה או guard שאולי שוללים אותה",
+    "הממצאים מדורגים לפי השפעה ומצטטים את הקוד הרלוונטי",
+    "אין sandbox; הוא דורש OPENAI_API_KEY וטוקן GitHub לקריאה בלבד עם הרשאות Contents ו-Pull requests",
+    "אפשר לדרוס הגדרות לסשן יחיד, למשל subagent אחד שבודק callers ואחר שבודק tests"
+  ],
+  "bullets_en": [
+    "The agent compares the head commit with the merge base and runs the same input through both versions to see what could break",
+    "For each potential regression it looks for a caller that could trigger it, and for a test or guard that might rule it out",
+    "Findings are ranked by impact and cite the relevant code",
+    "No sandbox; it needs OPENAI_API_KEY and a read-only GitHub token with Contents and Pull requests read access",
+    "Settings can be overridden per session, e.g. one subagent checks callers while another checks tests"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}

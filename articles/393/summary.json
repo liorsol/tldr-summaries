@@ -1,0 +1,29 @@
+{
+  "id": "393",
+  "title": "New AI breakthroughs cut encryption's survival clock",
+  "source_url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+  "site": "axios.com",
+  "pub_date": "",
+  "reading_time": "3 min",
+  "tags": [
+    "security",
+    "ai"
+  ],
+  "tldr_he": "על פי הדיווחים, אנשי אבטחה בארגונים מתכוננים לכך שפחות משישה חודשים יספיקו להחלפת ההצפנה הנוכחית. חוקר השתמש ב-GPT-6.3 Astra כדי למצוא קו התקפה חדש, אך השיטות הקיימות עדיין מהירות יותר.",
+  "tldr_en": "Security leaders are reportedly preparing for less than six months to replace today's encryption. A researcher used GPT-6.3 Astra to find a new attack line, though existing methods remain faster.",
+  "bullets_he": [
+    "על פי הדיווחים, אנשי אבטחה מתכוננים לפחות מ-6 חודשים להחלפת ההצפנה הנוכחית.",
+    "חוקר השתמש ב-GPT-6.3 Astra כדי לאתר קו התקפה חדש על ההצפנה.",
+    "השיטות הקיימות לפריצת ההצפנה עדיין מהירות יותר משיטת ה-AI החדשה."
+  ],
+  "bullets_en": [
+    "Security leaders are reportedly preparing for less than six months to replace today's encryption.",
+    "A researcher used GPT-6.3 Astra to find a new attack line against encryption.",
+    "Existing methods remain faster than the new AI-found approach."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "fetch failed: 403 bot challenge (Cloudflare 'Just a moment' page); summary from newsletter blurb only"
+}

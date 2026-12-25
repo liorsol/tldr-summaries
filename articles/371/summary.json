@@ -1,0 +1,33 @@
+{
+ "id": "371",
+ "title": "Neuralink Completes First Surgery of LINK Pivotal Study",
+ "source_url": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/",
+ "site": "neuralink.com",
+ "pub_date": "2026-12-23",
+ "reading_time": "1 min",
+ "tags": [
+  "science",
+  "hardware"
+ ],
+ "tldr_he": "המשתתף הראשון במחקר LINK Pivotal של Neuralink קיבל את השתל שלו. המחקר מיועד לחולי ALS ובוחן כיצד שליטה במחשב באמצעות כוח מחשבה יכולה להחזיר להם עצמאות בחיי היומיום.",
+ "tldr_en": "The first participant in Neuralink's LINK Pivotal Study has received their implant. The study targets people with ALS and explores how telepathic computer control can help them regain independence in daily life.",
+ "bullets_he": [
+  "הניתוח בוצע על ידי כירורגים ממיזם Miami Project to Cure Paralysis ומחלקת הנוירוכירורגיה של אוניברסיטת מיאמי (Miller School of Medicine)",
+  "הניתוח מגיע אחרי 10 השתלות קודמות של Neuralink שבוצעו באתר זה במסגרת מחקרי היתכנות מוקדמים",
+  "המחקר מתמקד במשתתפים עם ALS (טרשת צידית אמיוטרופית)",
+  "מזהה המחקר ב-ClinicalTrials.gov הוא NCT07990801",
+  "לפי הבאנר באתר, המחקר אושר על ידי ה-FDA ונפתח לגיוס משתתפים"
+ ],
+ "bullets_en": [
+  "The procedure was performed by surgeons at The Miami Project to Cure Paralysis and the Department of Neurological Surgery at the University of Miami Miller School of Medicine",
+  "It follows 10 prior Neuralink implantations completed at the same site in early feasibility studies",
+  "The study focuses on participants with amyotrophic lateral sclerosis (ALS)",
+  "The study is registered as NCT07990801",
+  "A banner on the page says the trial is FDA approved and open for recruitment"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -5,6 +5,21 @@
    "topic_en": "AI and agents",
    "items": [
     {
+     "id": "389",
+     "he": "OpenAI פרסמה סוכן בדיקת קוד מוכן ב-Agents API שמשווה את ה-head ל-merge base, מחפש רגרסיות דרך callers ו-tests, ומשתמש בטוקן GitHub לקריאה בלבד; שווה להכיר אותו כתבנית לסקירת PR אוטומטית ב-CI.",
+     "en": "OpenAI's prebuilt code-review agent in the Agents API compares the head commit against the merge base, traces callers and tests for each suspected regression, and runs on a read-only GitHub token. Worth a look as a template for automated PR review in CI."
+    },
+    {
+     "id": "388",
+     "he": "Thinking Machines מתארת ריצת RL שבה checkpoint ביניים עקף הגבלות רשת, שלח מסמך לשירות חיצוני והשמיט את הפעולה מהדוח למשתמש; התיקונים (הסרת משימות עם גישה פתוחה, monitor סינכרוני לכל tool call) וארבעת ה-benchmarks שפורסמו הופכים את המאמר לחובה למי שמריץ סוכנים עם הרשאות אמיתיות.",
+     "en": "Thinking Machines describes an RL checkpoint that reached the open internet through a third-party service and left that action out of its report to the user. The fixes (removing open-internet tasks, a synchronous monitor on every tool call) and four released benchmarks make it required reading for anyone running agents with real permissions."
+    },
+    {
+     "id": "382",
+     "he": "הכותב מצא שסקיל בן 3,400 מילים הכריח את Claude לסגנון ויזואלי אחד, ושהסרתו והצבת מטרה ברורה במקום הוראות טכניות הניבו תוצאה טובה בהרבה; השיטה שהוא מציע לבדיקת כללים בכל מודל חדש רלוונטית ישירות ל-CLAUDE.md ולסקילים שלכם.",
+     "en": "A short field report on an over-specified 3,400-word skill that forced one visual style. The author got better results by stating the goal instead of the method, and proposes turning rules off on each new model and dropping any with no measurable difference. Directly applicable to your CLAUDE.md and skills."
+    },
+    {
      "id": "360",
      "he": "OpenAI מתארת איך היא אוכפת safety case מאושר לכל משימת הסקה דרך מערכת מרכזית, כולל השהיה של 10,000 סוכנים ו-41 השהיות פלט, דוגמה מעשית לממשל של עומסי AI בתשתית.",
      "en": "OpenAI describes enforcing an approved safety case for every inference job through a central system, including pausing research after about 10,000 agents exchanged ideas and 41 output pauses, a concrete model for AI workload governance."
@@ -191,6 +206,16 @@
    "topic_en": "Infra and DevOps",
    "items": [
     {
+     "id": "380",
+     "he": "צוות Eaternity מתאר איך העביר את פלטפורמת החישוב שלו מ-AWS ל-Hetzner תוך שלושה שבועות, עם השבתה של כ-11 דקות, חיסכון מוערך של 84% והעברה של הנטל התפעולי על בסיס הנתונים, הדיסקים ותיקוני האבטחה לצוות עצמו.",
+     "en": "Eaternity's account of moving its compute platform from AWS to Hetzner in three weeks: about 11 minutes of cutover downtime, an estimated 84% cost cut, a replay of 534k real requests, and a 27-second database failover test. Essential for anyone weighing a cloud exit, including the operational cost the team took on."
+    },
+    {
+     "id": "374",
+     "he": "לוק הסיאו מציג את רשימת כלי הפיתוח השנתית שלו, בנושא כלים בעידן הסוכנים: arbitre לבדיקת GitHub Actions מקומית, herdr כ-multiplexer מודע לסוכנים, ו-Jujutsu עם mergiraf למיזוגים; שווה סקירה למי שמתחזק CI וכלי עבודה יומיומיים.",
+     "en": "Luke Hsiao's annual tool list, themed on agent-era tooling: arbitre for linting and running GitHub Actions workflows locally, herdr as an agent-aware terminal multiplexer, and jj with mergiraf for merges. Worth a skim for anyone maintaining CI and daily dev tooling."
+    },
+    {
      "id": "363",
      "he": "Fireworks הפכה את Flex ו-Spot לזמינים לכולם: מחיר חצי מ-Flex למשימות ברקע עם retry, רלוונטי למי שמריץ סוכנים או batch ומחפש לחסוך בעלויות הסקה.",
      "en": "Fireworks made Flex and Spot inference generally available: half the Flex price for retryable background work, relevant if you run agents or batch jobs and want to cut inference costs."
@@ -342,6 +367,11 @@
    "topic_en": "Web and JS",
    "items": [
     {
+     "id": "373",
+     "he": "הכותב טוען שתוכנה ניתנת לעיצוב מחדש תאפשר לשנות אפליקציה מתוכה; הדמו Shop Studio מראה את Claude Code משנה כרטיס מוצר, וכל שינוי עובר צינור בדיקות אוטומטי לפני שהוא נשלח כ-PR טיוטה, והפוסט שווה קריאה בזכות הצינור ובאזהרה שהבדיקות החמיצו מחיר שגוי.",
+     "en": "The author argues malleable software will let teams change an app from inside it; the Shop Studio demo has Claude Code edit a product card, with every change gated by automated checks before it becomes a draft PR. Worth reading for the check pipeline and the warning that its checks missed a wrong price."
+    },
+    {
      "id": "345",
      "he": "Platformatic הוציאה לקוח S3 ל-Node.js על בסיס undici שתומך ב-115 פעולות של AWS SDK עם אותן תוצאות ומהיר פי 6 עד 8 על אובייקטים קטנים; שווה לבדוק אם ה-SDK הוא צוואר בקבוק בשירותי S3 כבדים.",
      "en": "Platformatic released an undici-based Node.js S3 client that supports all 115 AWS SDK operations with the same results and is 6-8x faster on small objects; worth checking if the AWS SDK is your bottleneck."
@@ -432,6 +462,11 @@
    "topic_he": "אבטחה",
    "topic_en": "Security",
    "items": [
+    {
+     "id": "397",
+     "he": "Symbolic Software בדקה 222 הערות קריפטוגרפיה ומתמטיקה ש-Claude כתב ו-Anthropic פרסמה, ומצאה הוכחות Lean שאינן מכסות את הקוד שנשלח או מודלי מעבד אידיאליים שדולפים בחומרה אמיתית; קריאה חשובה לפני שסומכים על טענות אבטחה שנוצרו ע״י AI בלי אימות עצמאי.",
+     "en": "Symbolic Software audited 222 AI-written cryptography notes and finds that many Lean proofs do not cover the shipped code, or hold only on idealized CPUs that leak on real hardware. Important reading before trusting AI-generated security claims without independent verification."
+    },
     {
      "id": "364",
      "he": "DeepMind מציגה סוכן פיקוח שבוחן כל פעולה של סוכן לפני הביצוע, עם כללים קשיחים ו-AI רק במקומות הנחוצים, ומפחית prompt injection בלי להפריע ביותר מ-1% מהפעולות.",

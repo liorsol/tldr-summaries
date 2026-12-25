@@ -1,0 +1,35 @@
+{
+ "id": "395",
+ "title": "Transforming raw NMR spectra into precise molecular structures",
+ "source_url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+ "site": "research.google",
+ "pub_date": "2026-12-23",
+ "reading_time": "6 min",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "צוות Google Research פיתח מערכת AI שממירה נתוני NMR גולמיים למבני מולקולות מדויקים, כולל צורתן התלת-ממדית. המערכת משלבת בדיקות כימיה מבוססות כללים, למידת מכונה תלת-ממדית וצוות סוכני AI שמריצים, מבקרים ומשפרים מועמדים בלולאה.",
+ "tldr_en": "Google Research built an AI system that turns raw NMR spectra into precise molecular structures, including their 3D shape. It combines rule-based chemistry checks, 3D machine learning, and a team of AI agents that test, critique, and refine candidates in a loop.",
+ "bullets_he": [
+  "במבחן של 20 בעיות ניסיוניות, צוות הסוכנים מצא את המבנה המדויק כמועמד הראשון ב-95% מהמקרים (19/20), וב-100% מהמקרים בתוך שלושת המועמדים המובילים.",
+  "הביצועים כמעט הכפילו את קו הבסיס של סוכן יחיד (Gemini 4 Argon), וניצחו מודלים חזיתיים אחרים במבחן.",
+  "הציון הממוצע של דמיון מולקולרי (Morgan Tanimoto) למועמד הראשון הוא 0.98; הטעות היחידה בדירוג הראשון קיבלה 0.66.",
+  "המערכת לא מחפשת במסדי נתונים חיצוניים: היא מדמה ספקטרום NMR לכל מועמד ומדרגת את ההתאמה למדידות בפועל, בעזרת מודלים עצביים פתוחים כמו NMRNet.",
+  "סוכני 'מבקרים' מסמנים אי-התאמות ושולחים את המועמד חזרה לתיקון; בדיקות סופיות מתחשבות בסימטריה, בחפיפת אותות ובתנאי המעבדה.",
+  "השיטה מתועדת בדוח טכני שניתן לשחזר ב-Google Antigravity (מצב Teamwork), וסימולטור ה-NMR רץ על מחשב נייד רגיל."
+ ],
+ "bullets_en": [
+  "On a 20-problem experimental benchmark, the agent team ranked the exact structure first in 95% of cases (19/20), and within its top 3 candidates in 100% of cases.",
+  "The result nearly doubled the single-agent baseline (Gemini 4 Argon) and outperformed other frontier models in the comparison.",
+  "The mean top-1 Morgan Tanimoto similarity is 0.98; the single top-1 miss scored 0.66.",
+  "The system does not query external databases: it simulates the NMR spectrum of each candidate and scores its match to the measured data, using open neural models such as NMRNet.",
+  "Adversarial 'critic' agents flag mismatches and send candidates back for repair; final judges account for symmetry, signal overlap and lab conditions.",
+  "The method is documented in a technical report that can be reproduced in Google Antigravity (Teamwork mode), and the NMR simulator runs on a standard laptop."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "372",
+ "title": "The strange death of intellectual life",
+ "source_url": "https://www.aporiamagazine.com/p/the-strange-death-of-intellectual",
+ "site": "aporiamagazine.com",
+ "pub_date": "2026-12-06",
+ "reading_time": "15 min",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "הכותב Noah Carl טוען ש-AI ישמיד בהדרגה את החיים האינטלקטואליים האנושיים, ובעיקר את התכנות והמתמטיקה, שם התהליך כבר מתרחש. הוא מבקר אינטלקטואלים בולטים שמברכים על התהליך ומתארים אותו כ\"הרס\" שאין לו תחליף.",
+ "tldr_en": "Noah Carl argues AI will deplete and eventually destroy human intellectual life, and that this is already underway in coding and mathematics. He criticises prominent intellectuals who welcome the process.",
+ "bullets_he": [
+  "שאלות ב-Stack Overflow נמצאות בירידה חדה מאז ChatGPT, לפי הכותב.",
+  "אחרי פרסום 722 מאמרי מתמטיקה של OpenAI ב-6 באוקטובר, המדליסט פילדס Hugo Duminil-Copin אמר שתחום המחקר שלו \"הושמד\" והוא בכה.",
+  "בסקר של 268 מתמטיקאים בתחילת דרכם, 77% אמרו שהם \"לא מרוצים\" אם AI יפתור בעיה שעליה עבדו, לעומת 10% שהיו \"מרוצים\"; 70% אמרו שהסיכוי שימשיכו באקדמיה ירד.",
+  "השערת רימן הוכחה בעזרת Claude; Terence Tao אמר ב-15 באוקטובר ש\"נדרש משהו מעבר ל-AI הנוכחי\", והבעיה נפתרה 36 ימים לאחר מכן.",
+  "43 פרסים ספרותיים גדולים הוענקו לסופרים שהשתמשו ב-AI או שנחשדים בכך."
+ ],
+ "bullets_en": [
+  "According to the author, Stack Overflow question volume has been in terminal decline since ChatGPT.",
+  "After OpenAI's release of 722 maths papers on 6 October, Fields Medallist Hugo Duminil-Copin said he cried and that his field had been effectively \"annihilated\".",
+  "In a survey of 268 early-career mathematicians, 77% said they would feel \"unhappy\" if AI solved a problem they had worked on, versus 10% \"happy\"; 70% said their chances of staying in academic maths had decreased.",
+  "The Riemann hypothesis was proved with Claude's help; Terence Tao said on 15 October that \"something beyond current AI is needed\", and the problem was solved 36 days later.",
+  "43 major literary prizes have gone to authors who used AI or are strongly suspected of doing so."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

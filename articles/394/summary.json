@@ -1,0 +1,33 @@
+{
+ "id": "394",
+ "title": "The Year Mathematics Changed Forever",
+ "source_url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+ "site": "quantamagazine.org",
+ "pub_date": "2026-12-23",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "Quanta מפרסמת סרטון מיוחד על פריצות הדרך במתמטיקה של 2026, שהופק תוך כדי זרם בלתי פוסק של הוכחות שנוצרו בעזרת AI. במהלך ההפקה התראיינו 30 מתמטיקאים, והתגובות נעו בין התרגשות, תדהמה וחרדה.",
+ "tldr_en": "Quanta's annual math video had to be reworked to keep pace with a steady stream of AI-generated proofs. The producer interviewed 30 mathematicians and found reactions ranging from excitement to bewilderment and anxiety.",
+ "bullets_he": [
+  "ב-2025 הוכיחו Hong Wang ו-Joshua Zahl את השערת Kakeya בשלושה ממדים; הוכחה זו תרמה לזכייתה של Wang במדליית Fields ב-2026",
+  "OpenAI פרסמה 722 מאמרים מתמטיים שנוצרו על ידי מודל AI, ובהם הוכחה להשערת Kakeya בארבעה ממדים",
+  "ב-20 בנובמבר הכריז המתמטיקאי Levent Alpöge כי הוא וה-Claude של Anthropic הוכיחו את השערת רימן",
+  "לפי הכתבה, OpenAI הכריזה על פתרון למשוואות Navier-Stokes, ולאחר מכן על פתרון להשערת Birch and Swinnerton-Dyer, שהיא אחת מבעיות המילניום",
+  "הכתבה מציינת שהבעיות של Erdős נופלות אחת אחרי השנייה בידי AI, כולל השערת מרחק היחידה בת 80 השנים"
+ ],
+ "bullets_en": [
+  "In 2025, Hong Wang and Joshua Zahl proved the Kakeya conjecture in three dimensions; the proof helped Wang win a 2026 Fields Medal",
+  "OpenAI released 722 math papers produced by an AI model, including a proof of the Kakeya conjecture in four dimensions",
+  "On November 20, mathematician Levent Alpöge announced that he and Anthropic's Claude had proved the Riemann hypothesis",
+  "According to the article, OpenAI announced a Navier-Stokes solution, then a Birch and Swinnerton-Dyer solution, both Millennium Prize Problems",
+  "The article notes that a succession of Erdős problems, including an 80-year-old unit distance conjecture, have fallen to AI"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

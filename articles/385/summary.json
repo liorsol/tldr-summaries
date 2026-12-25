@@ -1,0 +1,34 @@
+{
+ "id": "385",
+ "title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
+ "source_url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+ "site": "cohere.com",
+ "pub_date": "2026-12-23",
+ "reading_time": "3 min",
+ "tags": [
+  "ai",
+  "business",
+  "security"
+ ],
+ "tldr_he": "Cohere ו-Aleph Alpha השלימו את מיזוגן לאחר אישורים רגולטוריים, ויצרו חברה אחת תחת המותג Cohere. המטרה היא אלטרנטיבה עצמאית של AI ריבוני לארגונים וממשלות, שניתנת לפריסה ולניהול לפי תנאי הלקוח.",
+ "tldr_en": "Cohere and Aleph Alpha have completed their business combination after regulatory approvals, forming one company under the Cohere brand. The goal is an independent sovereign AI alternative for enterprises and governments, deployed and governed on the customer's terms.",
+ "bullets_he": [
+  "המיזוג מאחד את הפלטפורמה ליישומים ארגוניים וחלופות פריסה מאובטחות של Cohere עם מחקר Aleph Alpha וניסיונה מול גופים ציבוריים ותעשיות מפוקחות באירופה.",
+  "הפריסות הריבוניות יתרחבו לענן, VPC, שרתים מקומיים וסביבות air-gapped.",
+  "הצוות המשותף ימשיך להשקיע בקנדה ובגרמניה כמרכזים אסטרטגיים למחקר, מוצר ושירות ללקוחות.",
+  "Ilhan Scheer מונה ל-COO ו-Samuel Weinbach ל-Chief Research Officer.",
+  "החברה תעמיק את שיתוף הפעולה עם Schwarz Digits ו-STACKIT לקידום תשתיות AI ריבוניות באירופה."
+ ],
+ "bullets_en": [
+  "The combination pairs Cohere's enterprise platform and secure deployment options with Aleph Alpha's research and its experience serving European public-sector and regulated customers.",
+  "Sovereign deployment options will expand across cloud, VPC, on-premises and air-gapped environments.",
+  "The combined team will keep investing in Canada and Germany as strategic centers for research, product and customer engagement.",
+  "Ilhan Scheer joins as Chief Operating Officer and Samuel Weinbach as Chief Research Officer.",
+  "The company will deepen collaboration with Schwarz Digits and STACKIT to advance sovereign AI infrastructure across Europe."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "378",
+  "title": "Words are Power, Words are Code",
+  "source_url": "https://docs.google.com/document/d/1cF24Rja1ZaV03KUS27XVI4jzGfe7lCC5ObUg7FZ5gek/edit?tab=t.h8ahs57343en",
+  "site": "docs.google.com",
+  "pub_date": "",
+  "reading_time": "5 min",
+  "tags": [
+    "business",
+    "ai"
+  ],
+  "tldr_he": "קראם, כותב שיווק, טוען שב-2026 לשיווק יש שני קהלים: בני אדם, שעדיין שולטים בכסף ובטעם, ו-LLM-ים שמפעילים את היררכיית המידע. הוא ממליץ להפסיק להציף תוכן דל ולכתוב רעיונות חדשים ומקוריים, ולבחור מטרה אחת לכל הכרזה: גיוס, מכירה או בניית דמות מובילה.",
+  "tldr_en": "Kram, a marketing writer, argues that in 2026 marketing has two audiences: humans, who still control money and taste, and LLMs, which now power the information hierarchy. He advises against flooding channels with slop and toward fresh, novel ideas, and says every announcement should pick one goal: hire, sell, or kingmake.",
+  "bullets_he": [
+    "שני קהלים: בני אדם שולטים בכסף ובטעם, ו-LLM-ים מסכמים מידע לבני אדם. לכן לקהל ה-LLM-ים כמות התוכן חשובה, ולבני אדם דווקא פחות.",
+    "Atoms גייסה 1.7 מיליארד דולר בסבב בהובלת a16z, וכל הערוצים שלה הפנו לגיוס בלבד.",
+    "Base Power גייסה מיליארד דולר והשיקה במקביל את Base Core, סוללה שהחברה בעצמה מתקינה אצל לקוחות.",
+    "Instinct הודיעה על סבב Series B של 250 מיליון דולר; הפוסט הראשון של המייסד הגיע לכ-2 מיליון צפיות, והחשבון שלו קפץ ל-30 אלף עוקבים בלילה אחד.",
+    "לפי הכותב, היקף תשומת הלב הכוללת קבוע, ולכן יותר ויראליות פירושו פיצול תשומת לב גדול יותר. הוא מציע לפרק את הוויראליות מתשומת הלב.",
+    "השקעה ב-Hardware: הקרן האמריקאית של a16z ל-Dynamism כמעט הוכפלה, מ-600 מיליון דולר ב-2024 ל-1.176 מיליארד דולר ב-2026."
+  ],
+  "bullets_en": [
+    "Two audiences: humans still control money and taste, while LLMs summarize information for humans. Scale matters for LLMs; quality matters for humans.",
+    "Atoms raised $1.7B in a round led by a16z and funneled all its channels toward hiring: 'apply now'.",
+    "Base Power raised $1B and used the same moment to launch Base Core, a battery it owns and installs for homeowners.",
+    "Instinct announced a $250M Series B; founder Noah Shinn's first post got about 2M views and took his account to 30K followers overnight.",
+    "Per the author, total attention is fixed, so more virality means attention is spread thinner; he argues virality and attention should be decoupled.",
+    "a16z nearly doubled its American Dynamism fund, from $600M in 2024 to $1.176B in 2026."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}
