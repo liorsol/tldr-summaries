@@ -154,6 +154,8 @@ def tag_badges(tags):
                    f'{EMOJI[t]} <span class="he">{he}</span><span class="en">{en}</span></span>')
     return ''.join(out)
 
+pick_star = '<span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span>'
+
 def card_html(c):
     tags_attr = ' '.join(c['tags'])
     letter = esc(urlparse(c['source_url']).netloc.removeprefix('www.')[:1].upper())
@@ -182,7 +184,7 @@ def card_html(c):
   <div class="top">{img_logo}<div>
     <h2><a href="{esc(c['source_url'])}" target="_blank" rel="noopener">{esc(c['title'])}</a></h2>
     <div class="meta">{esc(c['site'])}{rt} {badge_for(c['status'])}</div>
-    <div class="tags">{tag_badges(c['tags'])}</div>
+    <div class="tags">{pick_star if c['id'] in picks else ''}{tag_badges(c['tags'])}</div>
     <div class="dates">{''.join(dates)}</div>
   </div></div>
   <div class="body">
@@ -201,6 +203,9 @@ for k, (en, he, color) in TAGS.items():
     if n:
         filter_btns.append(f'<button class="tb chip" data-t="{k}" style="--c:{color}" aria-pressed="false" '
                            f'data-he="{he} ({n})" data-en="{en} ({n})">{EMOJI[k]}</button>')
+
+filter_btns.append(f'<button class="tb chip picks" id="picksBtn" aria-pressed="false" style="--c:#fde68a" '
+                   f'data-he="המלצות ({len(picks)})" data-en="Picks ({len(picks)})">⭐</button>')
 
 dup_urls = {}
 for c in cards:
@@ -277,6 +282,7 @@ h2 a:hover { text-decoration:underline; }
 .badge.fail { background:#fecaca; }
 .tags { margin:6px 0; display:flex; flex-wrap:wrap; gap:6px; }
 .tag { font-size:12px; color:#111827; border-radius:999px; padding:1px 9px; }
+.pickstar { font-size:14px; line-height:1; align-self:center; }
 .dates { font-size:12px; color:var(--muted); display:flex; gap:12px; flex-wrap:wrap; }
 .media { height:clamp(150px,32vw,300px); margin-top:12px; border-radius:10px; overflow:hidden; background:var(--line); }
 .media img { width:100%; height:100%; object-fit:cover; display:block; }
@@ -308,7 +314,6 @@ body:not(.en) .en { display:none; }
   <div class="group chips" id="filters">__FILTERS__</div>
   <div class="group ctrl">
     <button class="tb" id="unreadBtn" aria-pressed="false" data-he="רק לא נקראו" data-en="Unread only">📬</button>
-    <button class="tb" id="picksBtn" aria-pressed="false" data-he="רק המלצות (__PICKS__)" data-en="Picks only (__PICKS__)">🎯</button>
     <button class="tb" id="collapseBtn" aria-pressed="false" data-he="כיווץ כרטיסים" data-en="Collapse cards">↕️</button>
     <button class="tb" id="sortBtn" data-he="מיון: חדש קודם" data-en="Sort: newest first">🔽</button>
     <select class="tb sel" id="sizeSel" data-he="פריטים בעמוד" data-en="Per page"><option>10</option><option selected>20</option><option>50</option><option>100</option></select>
@@ -614,7 +619,6 @@ if (hashCard && hashCard.classList.contains('card')) { reveal(hashCard); hashCar
 '''
 
 page = (TEMPLATE.replace('__FILTERS__', ''.join(filter_btns))
-                .replace('__PICKS__', str(len(picks)))
                 .replace('__RECS__', recs_html())
                 .replace('__CARDS__', ''.join(card_html(c) for c in cards)))
 open(OUT, 'w').write(page)

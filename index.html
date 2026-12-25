@@ -68,6 +68,7 @@ h2 a:hover { text-decoration:underline; }
 .badge.fail { background:#fecaca; }
 .tags { margin:6px 0; display:flex; flex-wrap:wrap; gap:6px; }
 .tag { font-size:12px; color:#111827; border-radius:999px; padding:1px 9px; }
+.pickstar { font-size:14px; line-height:1; align-self:center; }
 .dates { font-size:12px; color:var(--muted); display:flex; gap:12px; flex-wrap:wrap; }
 .media { height:clamp(150px,32vw,300px); margin-top:12px; border-radius:10px; overflow:hidden; background:var(--line); }
 .media img { width:100%; height:100%; object-fit:cover; display:block; }
@@ -96,10 +97,9 @@ body:not(.en) .en { display:none; }
 <body>
 <div class="bar" id="bar">
   <span class="brand">📰 TLDR</span>
-  <div class="group chips" id="filters"><button class="tb chip all" aria-pressed="true" data-he="הכול (398)" data-en="All (398)">🗂️</button><button class="tb chip" data-t="ai" style="--c:#dbeafe" aria-pressed="false" data-he="בינה מלאכותית (268)" data-en="AI (268)">🤖</button><button class="tb chip" data-t="devtools" style="--c:#e9d5ff" aria-pressed="false" data-he="כלי פיתוח (155)" data-en="DevTools (155)">🛠️</button><button class="tb chip" data-t="web" style="--c:#d1fae5" aria-pressed="false" data-he="ווב (50)" data-en="Web (50)">🌐</button><button class="tb chip" data-t="infra" style="--c:#fef3c7" aria-pressed="false" data-he="תשתיות (90)" data-en="Infra (90)">☁️</button><button class="tb chip" data-t="security" style="--c:#fecaca" aria-pressed="false" data-he="אבטחה (84)" data-en="Security (84)">🔒</button><button class="tb chip" data-t="data" style="--c:#cffafe" aria-pressed="false" data-he="נתונים (25)" data-en="Data (25)">🗄️</button><button class="tb chip" data-t="lang" style="--c:#fbcfe8" aria-pressed="false" data-he="שפות (38)" data-en="Languages (38)">🔤</button><button class="tb chip" data-t="hardware" style="--c:#e5e7eb" aria-pressed="false" data-he="חומרה (33)" data-en="Hardware (33)">🔌</button><button class="tb chip" data-t="science" style="--c:#bbf7d0" aria-pressed="false" data-he="מדע (39)" data-en="Science (39)">🔬</button><button class="tb chip" data-t="business" style="--c:#fed7aa" aria-pressed="false" data-he="עסקים (76)" data-en="Business (76)">💼</button><button class="tb chip" data-t="other" style="--c:#f3f4f6" aria-pressed="false" data-he="אחר (17)" data-en="Other (17)">📦</button></div>
+  <div class="group chips" id="filters"><button class="tb chip all" aria-pressed="true" data-he="הכול (398)" data-en="All (398)">🗂️</button><button class="tb chip" data-t="ai" style="--c:#dbeafe" aria-pressed="false" data-he="בינה מלאכותית (268)" data-en="AI (268)">🤖</button><button class="tb chip" data-t="devtools" style="--c:#e9d5ff" aria-pressed="false" data-he="כלי פיתוח (155)" data-en="DevTools (155)">🛠️</button><button class="tb chip" data-t="web" style="--c:#d1fae5" aria-pressed="false" data-he="ווב (50)" data-en="Web (50)">🌐</button><button class="tb chip" data-t="infra" style="--c:#fef3c7" aria-pressed="false" data-he="תשתיות (90)" data-en="Infra (90)">☁️</button><button class="tb chip" data-t="security" style="--c:#fecaca" aria-pressed="false" data-he="אבטחה (84)" data-en="Security (84)">🔒</button><button class="tb chip" data-t="data" style="--c:#cffafe" aria-pressed="false" data-he="נתונים (25)" data-en="Data (25)">🗄️</button><button class="tb chip" data-t="lang" style="--c:#fbcfe8" aria-pressed="false" data-he="שפות (38)" data-en="Languages (38)">🔤</button><button class="tb chip" data-t="hardware" style="--c:#e5e7eb" aria-pressed="false" data-he="חומרה (33)" data-en="Hardware (33)">🔌</button><button class="tb chip" data-t="science" style="--c:#bbf7d0" aria-pressed="false" data-he="מדע (39)" data-en="Science (39)">🔬</button><button class="tb chip" data-t="business" style="--c:#fed7aa" aria-pressed="false" data-he="עסקים (76)" data-en="Business (76)">💼</button><button class="tb chip" data-t="other" style="--c:#f3f4f6" aria-pressed="false" data-he="אחר (17)" data-en="Other (17)">📦</button><button class="tb chip picks" id="picksBtn" aria-pressed="false" style="--c:#fde68a" data-he="המלצות (122)" data-en="Picks (122)">⭐</button></div>
   <div class="group ctrl">
     <button class="tb" id="unreadBtn" aria-pressed="false" data-he="רק לא נקראו" data-en="Unread only">📬</button>
-    <button class="tb" id="picksBtn" aria-pressed="false" data-he="רק המלצות (122)" data-en="Picks only (122)">🎯</button>
     <button class="tb" id="collapseBtn" aria-pressed="false" data-he="כיווץ כרטיסים" data-en="Collapse cards">↕️</button>
     <button class="tb" id="sortBtn" data-he="מיון: חדש קודם" data-en="Sort: newest first">🔽</button>
     <select class="tb sel" id="sizeSel" data-he="פריטים בעמוד" data-en="Per page"><option>10</option><option selected>20</option><option>50</option><option>100</option></select>
@@ -272,7 +272,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/010/logo.webp" data-letter="G" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://genaipod.substack.com/p/migration-factory" target="_blank" rel="noopener">How long does a Rust rewrite take with AI?</a></h2>
     <div class="meta">genaipod.substack.com </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -304,7 +304,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/012/logo.svg" data-letter="S" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://safe-c-project.github.io" target="_blank" rel="noopener">Safe C and Safe C++: memory safety checked at compile time</a></h2>
     <div class="meta">safe-c-project.github.io </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
     <div class="dates"><span class="he">תאריך פרסום: לא ידוע</span><span class="en">Published: unknown</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -336,7 +336,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/014/logo.webp" data-letter="L" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://lethain.com/everything-that-hasnt-changed" target="_blank" rel="noopener">Everything that hasn&#x27;t changed</a></h2>
     <div class="meta">lethain.com </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-12</span><span class="en">Published: 2026-12-12</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -352,7 +352,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/015/logo.webp" data-letter="S" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://spacelift.io/blog/lessons-from-the-hashicorp-ci-incident" target="_blank" rel="noopener">Your IaC Pipeline Is Part of Your Perimeter: Lessons From the HashiCorp CI Incident</a></h2>
     <div class="meta">spacelift.io · 9 min read </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-11</span><span class="en">Published: 2026-12-11</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -368,7 +368,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/016/logo.webp" data-letter="G" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://grafana.com/blog/introducing-grafana-o11y-1-flash" target="_blank" rel="noopener">Introducing Grafana O11y-1 Flash: an open weight model for OSS observability</a></h2>
     <div class="meta">grafana.com · 14 min read </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-10</span><span class="en">Published: 2026-12-10</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -400,7 +400,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/018/logo.webp" data-letter="H" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://harness.io/blog/ai-vulnerability-remediation-bottleneck" target="_blank" rel="noopener">A Remediation Playbook: Two clocks are running and we&#x27;re watching the wrong one</a></h2>
     <div class="meta">harness.io · 12 min read </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-11</span><span class="en">Published: 2026-12-11</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -416,7 +416,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/019/logo.webp" data-letter="C" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://cloudnativenow.com/contributed-content/configuration-drift-is-an-incident-class-not-a-nuisance" target="_blank" rel="noopener">Configuration Drift Is an Incident Class, Not a Nuisance</a></h2>
     <div class="meta">cloudnativenow.com </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-10</span><span class="en">Published: 2026-12-10</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -464,7 +464,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/022/logo.webp" data-letter="I" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://infoq.com/news/2026/12/linkedin-kubernetes-bare-metal" target="_blank" rel="noopener">LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers</a></h2>
     <div class="meta">infoq.com · 2 min read </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-10</span><span class="en">Published: 2026-12-10</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -480,7 +480,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/023/logo.webp" data-letter="E" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta" target="_blank" rel="noopener">Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</a></h2>
     <div class="meta">engineering.fb.com </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-10</span><span class="en">Published: 2026-12-10</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -560,7 +560,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/028/logo.webp" data-letter="R" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://randalolson.com/2026/12/12/superpowers-plugin-coding-agent" target="_blank" rel="noopener">The Superpowers plugin is probably making your AI coding agent worse</a></h2>
     <div class="meta">randalolson.com </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-12</span><span class="en">Published: 2026-12-12</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -592,7 +592,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/030/logo.webp" data-letter="S" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://shopify.engineering/rust" target="_blank" rel="noopener">Making the internet faster: Shopify&#x27;s 90-day Storefront Renderer rewrite in Rust</a></h2>
     <div class="meta">shopify.engineering · 26 min read </div>
-    <div class="tags"><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-08</span><span class="en">Published: 2026-12-08</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -608,7 +608,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/031/logo.webp" data-letter="M" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://miro.com/articles/engineering/how-miro-got-rid-of-angular-in-thirty-working-days" target="_blank" rel="noopener">How Miro got rid of a 12-year-old Angular.js legacy in 30 working days</a></h2>
     <div class="meta">miro.com </div>
-    <div class="tags"><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">תאריך פרסום: לא ידוע</span><span class="en">Published: unknown</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -624,7 +624,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/032/logo.webp" data-letter="P" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is" target="_blank" rel="noopener">Teaching distributed SQLite to agree on what time it is</a></h2>
     <div class="meta">philipotoole.com </div>
-    <div class="tags"><span class="tag" style="background:#cffafe">🗄️ <span class="he">נתונים</span><span class="en">Data</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#cffafe">🗄️ <span class="he">נתונים</span><span class="en">Data</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-07</span><span class="en">Published: 2026-12-07</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -736,7 +736,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/039/logo.webp" data-letter="H" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://htmhell.dev/adventcalendar/2026/12" target="_blank" rel="noopener">Displaying structured data: HTML table vs. CSS grid</a></h2>
     <div class="meta">htmhell.dev </div>
-    <div class="tags"><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-12</span><span class="en">Published: 2026-12-12</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -768,7 +768,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/041/logo.webp" data-letter="C" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp" target="_blank" rel="noopener">What startTransition can and can&#x27;t do for INP</a></h2>
     <div class="meta">calendar.perfplanet.com </div>
-    <div class="tags"><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-13</span><span class="en">Published: 2026-12-13</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -912,7 +912,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><b class="logo">I</b><div>
     <h2><a href="https://ispcol.potaroo.net/2026-12/bdn.html" target="_blank" rel="noopener">Big Dumb Networks</a></h2>
     <div class="meta">ispcol.potaroo.net </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">תאריך פרסום: לא ידוע</span><span class="en">Published: unknown</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -928,7 +928,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/051/logo.webp" data-letter="R" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://runtimenotes.com/blog/beyond-tokens-per-second-qwen4-35b-a3b-on-a-gb10" target="_blank" rel="noopener">Beyond tokens per second: Qwen4-35B-A3B on a GB10</a></h2>
     <div class="meta">runtimenotes.com · 12 min read </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e5e7eb">🔌 <span class="he">חומרה</span><span class="en">Hardware</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e5e7eb">🔌 <span class="he">חומרה</span><span class="en">Hardware</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-12</span><span class="en">Published: 2026-12-12</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -976,7 +976,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/054/logo.webp" data-letter="D" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim" target="_blank" rel="noopener">LLM Citations: The API Guarantees the Pointer, Not the Claim</a></h2>
     <div class="meta">danholloran.me · 4 min read </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-12</span><span class="en">Published: 2026-12-12</span><span class="he">מייל: 2026-12-14</span><span class="en">Email: 2026-12-14</span></div>
   </div></div>
   <div class="body">
@@ -1136,7 +1136,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/064/logo.webp" data-letter="K" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://kevinkelly.substack.com/p/tokens-as-commodities" target="_blank" rel="noopener">Tokens as Commodities</a></h2>
     <div class="meta">kevinkelly.substack.com </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1168,7 +1168,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/066/logo.webp" data-letter="L" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set" target="_blank" rel="noopener">Your Postmortems Are Your Best Eval Set</a></h2>
     <div class="meta">lukasmarquardt.com </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1184,7 +1184,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/067/logo.webp" data-letter="T" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai" target="_blank" rel="noopener">Why Is It So Hard to Build a Company in the Era of AI?</a></h2>
     <div class="meta">tomtunguz.com </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1200,7 +1200,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/068/logo.webp" data-letter="J" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://jonathannen.com/principles-of-loop-engineering" target="_blank" rel="noopener">Principles of Loop Engineering</a></h2>
     <div class="meta">jonathannen.com </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1216,7 +1216,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/069/logo.webp" data-letter="G" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://go.dev/blog/llm-era" target="_blank" rel="noopener">Go Contributions in the LLM Era</a></h2>
     <div class="meta">go.dev </div>
-    <div class="tags"><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1232,7 +1232,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/070/logo.webp" data-letter="O" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://octri.dev/blog/how-a-response-preview-buffered-an-entire-download" target="_blank" rel="noopener">How a tiny HTTP response preview ended up buffering a 64 MB download</a></h2>
     <div class="meta">octri.dev · 11 min read </div>
-    <div class="tags"><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-03</span><span class="en">Published: 2026-12-03</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1248,7 +1248,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/071/logo.webp" data-letter="W" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://webkit.org/blog/18661/webkit-features-for-safari-27-3" target="_blank" rel="noopener">WebKit Features for Safari 27.3</a></h2>
     <div class="meta">webkit.org </div>
-    <div class="tags"><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1264,7 +1264,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/072/logo.svg" data-letter="T" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://tabishapps.com/blog/http-cache-control-test" target="_blank" rel="noopener">HTTP cache control tested: only 1 of 8 setups was both fast and fresh after a deploy</a></h2>
     <div class="meta">tabishapps.com · 7 min read </div>
-    <div class="tags"><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-13</span><span class="en">Published: 2026-12-13</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1280,7 +1280,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/073/logo.svg" data-letter="B" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://binaryheap.com/posts/react-native-expo-share-code-web-mobile" target="_blank" rel="noopener">React Native in 2026: Why Sharing Code with Web Still Wins</a></h2>
     <div class="meta">binaryheap.com </div>
-    <div class="tags"><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1360,7 +1360,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><b class="logo">B</b><div>
     <h2><a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance" target="_blank" rel="noopener">GitLab Pushes a Prompt Injection to Every Instance</a></h2>
     <div class="meta">blog.dera.page </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-10</span><span class="en">Published: 2026-12-10</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1424,7 +1424,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/082/logo.webp" data-letter="P" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://peachsim.com/why" target="_blank" rel="noopener">Simulating iOS and Android</a></h2>
     <div class="meta">peachsim.com </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1456,7 +1456,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/084/logo.svg" data-letter="P" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://perplexity.ai/hub/blog/collaboration-beats-routing" target="_blank" rel="noopener">Collaboration beats routing</a></h2>
     <div class="meta">perplexity.ai </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1472,7 +1472,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/085/logo.webp" data-letter="T" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card" target="_blank" rel="noopener">Astra 6.3: The System Card</a></h2>
     <div class="meta">thezvi.wordpress.com </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1536,7 +1536,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/089/logo.webp" data-letter="C" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://claude.com/resources/articles/auto-model-router" target="_blank" rel="noopener">Introducing a model router for Claude Enterprise</a></h2>
     <div class="meta">claude.com · 5 min read </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-15</span><span class="en">Email: 2026-12-15</span></div>
   </div></div>
   <div class="body">
@@ -1600,7 +1600,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/093/logo.webp" data-letter="B" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview" target="_blank" rel="noopener">Pull request artifacts are now in public preview</a></h2>
     <div class="meta">blog.github.com · 3 min read </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -1680,7 +1680,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/098/logo.webp" data-letter="P" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://paradigm.xyz/writing/nanocode" target="_blank" rel="noopener">Introducing Nanocode 1.0: Frontier harness for durable agents</a></h2>
     <div class="meta">paradigm.xyz </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -1760,7 +1760,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/103/logo.webp" data-letter="B" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform" target="_blank" rel="noopener">Inside Microsoft&#x27;s AI Agent Platform</a></h2>
     <div class="meta">blog.bytebytego.com </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -1776,7 +1776,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/104/logo.webp" data-letter="B" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview" target="_blank" rel="noopener">GitHub Noodles is in technical preview</a></h2>
     <div class="meta">blog.github.com · 2 min read </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -1808,7 +1808,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/106/logo.svg" data-letter="P" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://petros-papatheodorou.dev/writing/nak/who-crippled-the-modern-web" target="_blank" rel="noopener">Who Crippled the Modern Web? A Whodunit Down the Stack</a></h2>
     <div class="meta">petros-papatheodorou.dev · 19 min read </div>
-    <div class="tags"><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -1840,7 +1840,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/108/logo.webp" data-letter="I" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://infoq.com/news/2026/12/microsoft-outage-resilience" target="_blank" rel="noopener">Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response</a></h2>
     <div class="meta">infoq.com · 3 min read </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -1904,7 +1904,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/112/logo.webp" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://aws.amazon.com/blogs/networking-and-content-delivery/how-amazon-cloudfront-helped-deliver-grand-theft-auto-vi-to-players" target="_blank" rel="noopener">How Amazon CloudFront helped deliver Grand Theft Auto VI to players</a></h2>
     <div class="meta">aws.amazon.com </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-11-23</span><span class="en">Published: 2026-11-23</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -1952,7 +1952,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/115/logo.webp" data-letter="B" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://buoyant.io/newsroom/buoyant-announces-kinference-an-open-source-inference-serving-platform-for-kubernetes" target="_blank" rel="noopener">Buoyant Announces Kinference: An Open Source Inference Serving Platform for Kubernetes</a></h2>
     <div class="meta">buoyant.io </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">תאריך פרסום: לא ידוע</span><span class="en">Published: unknown</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -1984,7 +1984,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/117/logo.webp" data-letter="W" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://wiz.io/blog/zeroday-cloud-2026-hacking-competition-results" target="_blank" rel="noopener">ZeroDay.Cloud 2026: $810,000 Awarded Across 12 Zero-Days | Wiz Blog</a></h2>
     <div class="meta">wiz.io </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -2000,7 +2000,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><b class="logo">J</b><div>
     <h2><a href="https://jo3-l.dev/posts/chonky-sdk" target="_blank" rel="noopener">The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB</a></h2>
     <div class="meta">jo3-l.dev </div>
-    <div class="tags"><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -2032,7 +2032,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/120/logo.webp" data-letter="D" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://dhruvahuja.me/posts/python-function-inspection" target="_blank" rel="noopener">Understanding the limits of Python function inspection</a></h2>
     <div class="meta">dhruvahuja.me </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-14</span><span class="en">Published: 2026-12-14</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -2048,7 +2048,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/121/logo.webp" data-letter="I" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings" target="_blank" rel="noopener">Why Devs Shouldn&#x27;t Concatenate Translated Strings</a></h2>
     <div class="meta">ivylocalization.com </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-11</span><span class="en">Published: 2026-12-11</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -2064,7 +2064,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><b class="logo">Q</b><div>
     <h2><a href="https://quin.fyi/posts/paperback-rust.html" target="_blank" rel="noopener">Rewriting Paperback in Rust, mostly by hand</a></h2>
     <div class="meta">quin.fyi </div>
-    <div class="tags"><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -2128,7 +2128,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/126/logo.webp" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://anthropic.com/institute/scaling-agents" target="_blank" rel="noopener">Evidence from scaling agents at Anthropic</a></h2>
     <div class="meta">anthropic.com </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -2160,7 +2160,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/128/logo.webp" data-letter="T" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it" target="_blank" rel="noopener">AI Was Cheap Until We Couldn&#x27;t Work Without It</a></h2>
     <div class="meta">thepricer.org · 11 min read </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -2208,7 +2208,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/131/logo.webp" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://amplifying.ai/research/coding-agents-2026" target="_blank" rel="noopener">Coding Agents in 2026: the year in review</a></h2>
     <div class="meta">amplifying.ai </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -2272,7 +2272,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/135/logo.webp" data-letter="M" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://metr.org/blog/2026-12-15-monitorability" target="_blank" rel="noopener">Measuring AI Abilities to Conceal and Detect Off Task Actions</a></h2>
     <div class="meta">metr.org </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -2352,7 +2352,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/140/logo.webp" data-letter="H" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://huggingface.co/blog/diffusersjs" target="_blank" rel="noopener">Introducing Diffusers.js: local image, video and music generation in your browser</a></h2>
     <div class="meta">huggingface.co </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -2400,7 +2400,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/143/logo.webp" data-letter="O" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://openai.com/index/dynamic-weird-machine-programming" target="_blank" rel="noopener">Dynamic Weird Machine Programming</a></h2>
     <div class="meta">openai.com </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-10</span><span class="en">Published: 2026-12-10</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -2432,7 +2432,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/145/logo.webp" data-letter="C" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://claude.com/changelog/mcp-event-subscriptions-in-claude-code" target="_blank" rel="noopener">MCP events are now in beta in Claude Code</a></h2>
     <div class="meta">claude.com </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-16</span><span class="en">Email: 2026-12-16</span></div>
   </div></div>
   <div class="body">
@@ -2496,7 +2496,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/149/logo.webp" data-letter="S" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://snyk.io/blog/building-snyk-software-factory-ai-agents" target="_blank" rel="noopener">What Building Our Software Factory Taught Us</a></h2>
     <div class="meta">snyk.io · 10 min read </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-16</span><span class="en">Published: 2026-12-16</span><span class="he">מייל: 2026-12-17</span><span class="en">Email: 2026-12-17</span></div>
   </div></div>
   <div class="body">
@@ -2512,7 +2512,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/150/logo.webp" data-letter="P" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://planetscale.com/blog/go-vs-rust" target="_blank" rel="noopener">Go vs Rust: What happens under the hood</a></h2>
     <div class="meta">planetscale.com </div>
-    <div class="tags"><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-16</span><span class="en">Published: 2026-12-16</span><span class="he">מייל: 2026-12-17</span><span class="en">Email: 2026-12-17</span></div>
   </div></div>
   <div class="body">
@@ -2528,7 +2528,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/151/logo.webp" data-letter="B" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://blog.master.dev/overshooting-linear" target="_blank" rel="noopener">Overshooting 1.0 in linear() for Fun and Profit</a></h2>
     <div class="meta">blog.master.dev </div>
-    <div class="tags"><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-16</span><span class="en">Published: 2026-12-16</span><span class="he">מייל: 2026-12-17</span><span class="en">Email: 2026-12-17</span></div>
   </div></div>
   <div class="body">
@@ -2672,7 +2672,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/160/logo.webp" data-letter="C" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://claude.com/changelog/rust-sdk-for-claude-api" target="_blank" rel="noopener">Rust SDK for the Claude API is now available</a></h2>
     <div class="meta">claude.com </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-16</span><span class="en">Published: 2026-12-16</span><span class="he">מייל: 2026-12-17</span><span class="en">Email: 2026-12-17</span></div>
   </div></div>
   <div class="body">
@@ -2688,7 +2688,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/161/logo.webp" data-letter="P" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://pydantic.dev/articles/frontend-observability-launch" target="_blank" rel="noopener">Frontend Observability and RUM | Pydantic Logfire</a></h2>
     <div class="meta">pydantic.dev </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-16</span><span class="en">Published: 2026-12-16</span><span class="he">מייל: 2026-12-17</span><span class="en">Email: 2026-12-17</span></div>
   </div></div>
   <div class="body">
@@ -2704,7 +2704,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/162/logo.webp" data-letter="T" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://tanstack.com/blog/announcing-tanstack-hotkeys-v1" target="_blank" rel="noopener">Announcing TanStack Hotkeys 1.0</a></h2>
     <div class="meta">tanstack.com </div>
-    <div class="tags"><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-16</span><span class="en">Published: 2026-12-16</span><span class="he">מייל: 2026-12-17</span><span class="en">Email: 2026-12-17</span></div>
   </div></div>
   <div class="body">
@@ -2800,7 +2800,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/168/logo.webp" data-letter="P" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://www.paradigm.xyz/writing/liquid-software" target="_blank" rel="noopener">The Dawn of Liquid Software</a></h2>
     <div class="meta">paradigm.xyz · 6 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-17</span><span class="en">Published: 2026-12-17</span><span class="he">מייל: 2026-12-18</span><span class="en">Email: 2026-12-18</span></div>
   </div></div>
   <div class="body">
@@ -2816,7 +2816,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/169/logo.webp" data-letter="J" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job/" target="_blank" rel="noopener">My New Job Is Figuring Out My New Job</a></h2>
     <div class="meta">josephsmarr.com · 19 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-17</span><span class="en">Published: 2026-12-17</span><span class="he">מייל: 2026-12-18</span><span class="en">Email: 2026-12-18</span></div>
   </div></div>
   <div class="body">
@@ -2992,7 +2992,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/180/logo.webp" data-letter="S" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges" target="_blank" rel="noopener">What Happens After an Agent Pull Request Merges</a></h2>
     <div class="meta">siddhantkhare.com · 17 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#bbf7d0">🔬 <span class="he">מדע</span><span class="en">Science</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#bbf7d0">🔬 <span class="he">מדע</span><span class="en">Science</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-17</span><span class="en">Published: 2026-12-17</span><span class="he">מייל: 2026-12-18</span><span class="en">Email: 2026-12-18</span></div>
   </div></div>
   <div class="body">
@@ -3008,7 +3008,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/181/logo.webp" data-letter="D" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://devin.ai/blog/neon-vs-opus" target="_blank" rel="noopener">Neon vs Opus: we measured what benchmarks can&#x27;t tell you</a></h2>
     <div class="meta">devin.ai · 10 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-17</span><span class="en">Published: 2026-12-17</span><span class="he">מייל: 2026-12-18</span><span class="en">Email: 2026-12-18</span></div>
   </div></div>
   <div class="body">
@@ -3072,7 +3072,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/185/logo.webp" data-letter="H" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://huggingface.co/blog/smolswarm" target="_blank" rel="noopener">SmolSwarm: Learning to Collaborate Through Self-Distillation</a></h2>
     <div class="meta">huggingface.co · 12 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#bbf7d0">🔬 <span class="he">מדע</span><span class="en">Science</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#bbf7d0">🔬 <span class="he">מדע</span><span class="en">Science</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-17</span><span class="en">Published: 2026-12-17</span><span class="he">מייל: 2026-12-18</span><span class="en">Email: 2026-12-18</span></div>
   </div></div>
   <div class="body">
@@ -3232,7 +3232,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/195/logo.webp" data-letter="D" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/" target="_blank" rel="noopener">Announcing TypeScript 7.1</a></h2>
     <div class="meta">devblogs.microsoft.com · 17 min </div>
-    <div class="tags"><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-17</span><span class="en">Published: 2026-12-17</span><span class="he">מייל: 2026-12-18</span><span class="en">Email: 2026-12-18</span></div>
   </div></div>
   <div class="body">
@@ -3360,7 +3360,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/203/logo.webp" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/" target="_blank" rel="noopener">AWS WAF now detects Agentic Offensive Framework infrastructure</a></h2>
     <div class="meta">aws.amazon.com · 2 min </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-17</span><span class="en">Published: 2026-12-17</span><span class="he">מייל: 2026-12-18</span><span class="en">Email: 2026-12-18</span></div>
   </div></div>
   <div class="body">
@@ -3376,7 +3376,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/204/logo.webp" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://aws.amazon.com/blogs/mt/governing-your-ai-workloads-on-aws-at-scale-operating-model-account-foundation-and-agent-access/" target="_blank" rel="noopener">Governing your AI workloads on AWS at scale: operating model, account foundation, and agent access</a></h2>
     <div class="meta">aws.amazon.com · 10 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-18</span><span class="en">Email: 2026-12-18</span></div>
   </div></div>
   <div class="body">
@@ -3392,7 +3392,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/205/logo.webp" data-letter="C" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/" target="_blank" rel="noopener">The platform must account for what its agents do</a></h2>
     <div class="meta">cncf.io · 12 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-18</span><span class="en">Email: 2026-12-18</span></div>
   </div></div>
   <div class="body">
@@ -3456,7 +3456,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/209/logo.webp" data-letter="R" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://redis.io/blog/security-incident-redis-development-systems-122026/" target="_blank" rel="noopener">Security Incident: Update on Redis development systems and software releases</a></h2>
     <div class="meta">redis.io · 7 min </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-16</span><span class="en">Published: 2026-12-16</span><span class="he">מייל: 2026-12-18</span><span class="en">Email: 2026-12-18</span></div>
   </div></div>
   <div class="body">
@@ -3488,7 +3488,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><b class="logo">K</b><div>
     <h2><a href="https://kubernetes.io/blog/2026/12/15/sorona-statement/" target="_blank" rel="noopener">Joint statement on Sorona.xyz and vulnerability disclosures</a></h2>
     <div class="meta">kubernetes.io · 2 min </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-18</span><span class="en">Email: 2026-12-18</span></div>
   </div></div>
   <div class="body">
@@ -3504,7 +3504,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/212/logo.webp" data-letter="P" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x" target="_blank" rel="noopener">PgBouncer 1.26.2 fixes 10 CVEs, including login with the password &#x27;MD5&#x27;</a></h2>
     <div class="meta">pgbouncer.org <span class="badge warn">לא מאמר / not an article</span></div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#cffafe">🗄️ <span class="he">נתונים</span><span class="en">Data</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#cffafe">🗄️ <span class="he">נתונים</span><span class="en">Data</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-18</span><span class="en">Email: 2026-12-18</span></div>
   </div></div>
   <div class="body">
@@ -3520,7 +3520,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/213/logo.webp" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a></h2>
     <div class="meta">anthropic.com · 18 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-21</span><span class="en">Published: 2026-12-21</span><span class="he">מייל: 2026-12-22</span><span class="en">Email: 2026-12-22</span></div>
   </div></div>
   <div class="body">
@@ -3584,7 +3584,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/217/logo.webp" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank" rel="noopener">Updating Claude&#x27;s Constitution</a></h2>
     <div class="meta">anthropic.com · 11 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-21</span><span class="en">Published: 2026-12-21</span><span class="he">מייל: 2026-12-22</span><span class="en">Email: 2026-12-22</span></div>
   </div></div>
   <div class="body">
@@ -3840,7 +3840,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/233/logo.webp" data-letter="E" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://efficientagent.substack.com/p/benchmarks-are-a-good-filter-and" target="_blank" rel="noopener">Benchmarks are a good filter and a bad decision</a></h2>
     <div class="meta">efficientagent.substack.com · 10 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#cffafe">🗄️ <span class="he">נתונים</span><span class="en">Data</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#cffafe">🗄️ <span class="he">נתונים</span><span class="en">Data</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-21</span><span class="en">Published: 2026-12-21</span><span class="he">מייל: 2026-12-22</span><span class="en">Email: 2026-12-22</span></div>
   </div></div>
   <div class="body">
@@ -3856,7 +3856,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/234/logo.webp" data-letter="B" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://bun.com/blog/bun-v1.5" target="_blank" rel="noopener">Bun 1.5</a></h2>
     <div class="meta">bun.com · 89 min </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-18</span><span class="en">Published: 2026-12-18</span><span class="he">מייל: 2026-12-22</span><span class="en">Email: 2026-12-22</span></div>
   </div></div>
   <div class="body">
@@ -3872,7 +3872,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/235/logo.webp" data-letter="R" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener">LeaderboardCoup: 9,100 malicious skills on skills.sh deliver a Windows infostealer</a></h2>
     <div class="meta">research.jfrog.com · 15 min </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-21</span><span class="en">Published: 2026-12-21</span><span class="he">מייל: 2026-12-22</span><span class="en">Email: 2026-12-22</span></div>
   </div></div>
   <div class="body">
@@ -4080,7 +4080,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><b class="logo">B</b><div>
     <h2><a href="https://borischerny.com/ai/2026/12/21/software-singularity.html" target="_blank" rel="noopener">We are entering the software singularity</a></h2>
     <div class="meta">borischerny.com · 11 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-21</span><span class="en">Published: 2026-12-21</span><span class="he">מייל: 2026-12-22</span><span class="en">Email: 2026-12-22</span></div>
   </div></div>
   <div class="body">
@@ -4352,7 +4352,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/265/logo.webp" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Expanding our safeguards on AI research</a></h2>
     <div class="meta">anthropic.com · 11 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-18</span><span class="en">Published: 2026-12-18</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4416,7 +4416,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/269/logo.webp" data-letter="C" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://claude.com/changelog/proxy-for-self-hosted-claude-code" target="_blank" rel="noopener">The self-hosted Agent Proxy for Claude Code is now available in beta</a></h2>
     <div class="meta">claude.com · 1 min </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-18</span><span class="en">Published: 2026-12-18</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4480,7 +4480,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/273/logo.webp" data-letter="B" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug" target="_blank" rel="noopener">A 17-year-old macOS bug</a></h2>
     <div class="meta">blog.yossarian.net · 14 min </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-20</span><span class="en">Published: 2026-12-20</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4496,7 +4496,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/274/logo.webp" data-letter="C" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://colinhacks.com/essays/typescript-content-mappers" target="_blank" rel="noopener">TypeScript&#x27;s new Content Mapper API is a big deal</a></h2>
     <div class="meta">colinhacks.com · 9 min </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-20</span><span class="en">Published: 2026-12-20</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4512,7 +4512,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/275/logo.webp" data-letter="D" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://dev.to/mame/which-programming-language-is-best-for-claude-code-508a" target="_blank" rel="noopener">Which Programming Language Is Best for Claude Code?</a></h2>
     <div class="meta">dev.to · 7 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-03-05</span><span class="en">Published: 2026-03-05</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4544,7 +4544,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><b class="logo">L</b><div>
     <h2><a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html" target="_blank" rel="noopener">Don&#x27;t Pay Claude API Rates</a></h2>
     <div class="meta">lukasschwab.me · 5 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4592,7 +4592,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/280/logo.svg" data-letter="S" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://sshu.sh/" target="_blank" rel="noopener">SSHush: a policy-aware SSH agent for macOS</a></h2>
     <div class="meta">sshu.sh </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">תאריך פרסום: לא ידוע</span><span class="en">Published: unknown</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4624,7 +4624,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/282/logo.webp" data-letter="F" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://fin.ai/blog/building-the-react-future-inside-the-ember-app" target="_blank" rel="noopener">Building the React future we want inside our Ember app</a></h2>
     <div class="meta">fin.ai · 10 min </div>
-    <div class="tags"><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-08</span><span class="en">Published: 2026-12-08</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4688,7 +4688,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/286/logo.webp" data-letter="P" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://paul.koeck.dev/writeups/gemini-chat-titles" target="_blank" rel="noopener">How I Got a Live Feed of Everyone&#x27;s Gemini Chat Titles</a></h2>
     <div class="meta">paul.koeck.dev · 5 min </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-19</span><span class="en">Published: 2026-12-19</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4704,7 +4704,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/287/logo.webp" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/" target="_blank" rel="noopener">GitLab.com now supports post-quantum SSH keys</a></h2>
     <div class="meta">about.gitlab.com · 4 min </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-18</span><span class="en">Published: 2026-12-18</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4720,7 +4720,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><b class="logo">K</b><div>
     <h2><a href="https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/" target="_blank" rel="noopener">Kubernetes v1.38: The Lotus of the Heart</a></h2>
     <div class="meta">kubernetes.io · 20 min </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-16</span><span class="en">Published: 2026-12-16</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4736,7 +4736,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/289/logo.webp" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/" target="_blank" rel="noopener">AWS CloudFormation Now Supports Stack Aliases to Rename Stacks Without Recreating Them</a></h2>
     <div class="meta">aws.amazon.com · 7 min </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-17</span><span class="en">Published: 2026-12-17</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4768,7 +4768,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/291/logo.webp" data-letter="D" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong" target="_blank" rel="noopener">Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong</a></h2>
     <div class="meta">discord.com · 9 min </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-17</span><span class="en">Published: 2026-12-17</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4800,7 +4800,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/293/logo.webp" data-letter="P" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://planetscale.com/blog/announcing-external-shards-in-neki" target="_blank" rel="noopener">Announcing External Shards in Neki</a></h2>
     <div class="meta">planetscale.com · 4 min </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#cffafe">🗄️ <span class="he">נתונים</span><span class="en">Data</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#cffafe">🗄️ <span class="he">נתונים</span><span class="en">Data</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-18</span><span class="en">Published: 2026-12-18</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4816,7 +4816,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/294/logo.webp" data-letter="S" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://spacelift.io/blog/running-spacelift-with-your-own-backend" target="_blank" rel="noopener">Own Your State, Stay Resilient: Running Spacelift With Your Own Backend</a></h2>
     <div class="meta">spacelift.io · 6 min </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4832,7 +4832,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/295/logo.webp" data-letter="I" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://incident.io/blog/evals-for-agentic-data-systems" target="_blank" rel="noopener">Trust Verdicts, Not Vibes: Evals for Agentic Data Systems</a></h2>
     <div class="meta">incident.io · 17 min </div>
-    <div class="tags"><span class="tag" style="background:#cffafe">🗄️ <span class="he">נתונים</span><span class="en">Data</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#cffafe">🗄️ <span class="he">נתונים</span><span class="en">Data</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-15</span><span class="en">Published: 2026-12-15</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -4848,7 +4848,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/296/logo.webp" data-letter="I" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/" target="_blank" rel="noopener">Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces</a></h2>
     <div class="meta">infoq.com · 4 min </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-16</span><span class="en">Published: 2026-12-16</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -5072,7 +5072,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/310/logo.webp" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://addyo.substack.com/p/testing-for-coding-agents" target="_blank" rel="noopener">Testing for coding agents</a></h2>
     <div class="meta">addyo.substack.com · 14 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-20</span><span class="en">Published: 2026-12-20</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -5088,7 +5088,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/311/logo.webp" data-letter="S" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://www.sitongpeng.com/writing/how-to-influence-your-coworkers-agents" target="_blank" rel="noopener">How to influence your coworker&#x27;s agents</a></h2>
     <div class="meta">sitongpeng.com · 4 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-20</span><span class="en">Published: 2026-12-20</span><span class="he">מייל: 2026-12-21</span><span class="en">Email: 2026-12-21</span></div>
   </div></div>
   <div class="body">
@@ -5296,7 +5296,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/324/logo.webp" data-letter="J" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://jonathannen.com/typed-languages-for-ai-coding/" target="_blank" rel="noopener">Why I Prefer Typed Languages for AI Coding</a></h2>
     <div class="meta">jonathannen.com · 3 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-22</span><span class="en">Published: 2026-12-22</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5328,7 +5328,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><b class="logo">R</b><div>
     <h2><a href="https://read.mir0n.pro/decomposition/" target="_blank" rel="noopener">Decomposition is not microservices</a></h2>
     <div class="meta">read.mir0n.pro · 17 min </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span></div>
     <div class="dates"><span class="he">תאריך פרסום: לא ידוע</span><span class="en">Published: unknown</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5360,7 +5360,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/328/logo.webp" data-letter="I" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://www.infoq.com/news/2026/12/cloudflare-spending-limits/" target="_blank" rel="noopener">Cloudflare Introduces Spending Limits for Workers and Durable Objects</a></h2>
     <div class="meta">infoq.com · 3 min </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-19</span><span class="en">Published: 2026-12-19</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5376,7 +5376,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/329/logo.webp" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://about.gitlab.com/blog/whats-new-in-git-2-98-0/" target="_blank" rel="noopener">What&#x27;s new in Git 2.98.0?</a></h2>
     <div class="meta">about.gitlab.com · 13 min </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-21</span><span class="en">Published: 2026-12-21</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5392,7 +5392,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/330/logo.webp" data-letter="S" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://surfingcomplexity.blog/2026/12/19/spotify-incident-sep-29-2026/" target="_blank" rel="noopener">Spotify Incident – Sep 29, 2026</a></h2>
     <div class="meta">surfingcomplexity.blog · 12 min </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-19</span><span class="en">Published: 2026-12-19</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5408,7 +5408,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/331/logo.webp" data-letter="H" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://www.harness.io/blog/your-ci-build-can-reach-the-entire-internet-it-shouldnt" target="_blank" rel="noopener">CI Egress Control: Domain and Path Security</a></h2>
     <div class="meta">harness.io · 11 min </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-19</span><span class="en">Published: 2026-12-19</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5424,7 +5424,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/332/logo.webp" data-letter="C" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/" target="_blank" rel="noopener">Fluid-Sinapis: Intelligent cloud native cache management</a></h2>
     <div class="meta">cncf.io · 8 min </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-21</span><span class="en">Published: 2026-12-21</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5472,7 +5472,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/335/logo.svg" data-letter="B" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://blog.cloudflare.com/dos-protection-stun-turn/" target="_blank" rel="noopener">How we built UDP flood protection for Cloudflare Realtime</a></h2>
     <div class="meta">blog.cloudflare.com · 13 min </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-22</span><span class="en">Published: 2026-12-22</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5488,7 +5488,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/336/logo.webp" data-letter="E" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/" target="_blank" rel="noopener">Accelerating Meta&#x27;s Migration to Post-Quantum Cryptography</a></h2>
     <div class="meta">engineering.fb.com · 7 min </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-21</span><span class="en">Published: 2026-12-21</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5520,7 +5520,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/338/logo.webp" data-letter="T" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840" target="_blank" rel="noopener">Go vs. Rust: PlanetScale programmer helps you pick your poison</a></h2>
     <div class="meta">theregister.com · 4 min </div>
-    <div class="tags"><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-20</span><span class="en">Published: 2026-12-20</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5536,7 +5536,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/339/logo.webp" data-letter="L" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://lovable.dev/blog/every-preview-runs-on-oj" target="_blank" rel="noopener">Every Lovable preview now runs on OJ</a></h2>
     <div class="meta">lovable.dev · 9 min </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-22</span><span class="en">Published: 2026-12-22</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5584,7 +5584,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/342/logo.svg" data-letter="D" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://davidgu.dev/prodbench/" target="_blank" rel="noopener">I Audited 36 Apps Across 6 AI Coding Platforms. Which Held Up?</a></h2>
     <div class="meta">davidgu.dev · 17 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
     <div class="dates"><span class="he">תאריך פרסום: לא ידוע</span><span class="en">Published: unknown</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5600,7 +5600,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/343/logo.webp" data-letter="R" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://rakyll.org/factory/" target="_blank" rel="noopener">An agent-run software company</a></h2>
     <div class="meta">rakyll.org · 12 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-22</span><span class="en">Published: 2026-12-22</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5632,7 +5632,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/345/logo.webp" data-letter="B" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://blog.platformatic.dev/platformatic-fast-s3-nodejs-client" target="_blank" rel="noopener">Introducing @platformatic/fast-s3</a></h2>
     <div class="meta">blog.platformatic.dev · 9 min </div>
-    <div class="tags"><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fbcfe8">🔤 <span class="he">שפות</span><span class="en">Languages</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-22</span><span class="en">Published: 2026-12-22</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5696,7 +5696,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/349/logo.svg" data-letter="B" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/" target="_blank" rel="noopener">Lessons from the front lines: Defending against AI-powered cyber attacks</a></h2>
     <div class="meta">blog.cloudflare.com · 12 min </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-22</span><span class="en">Published: 2026-12-22</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5776,7 +5776,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/354/logo.webp" data-letter="M" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" target="_blank" rel="noopener">Independent assessment of Anthropic&#x27;s agent control and monitoring systems</a></h2>
     <div class="meta">metr.org · 240 min </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-22</span><span class="en">Published: 2026-12-22</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5856,7 +5856,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/359/logo.webp" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://www.anthropic.com/research/oss-scanner-dec-2026" target="_blank" rel="noopener">OSS Scanner: early results and updates</a></h2>
     <div class="meta">anthropic.com · 5 min </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-22</span><span class="en">Published: 2026-12-22</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5872,7 +5872,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/360/logo.webp" data-letter="O" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://openai.com/index/openai-safety-cases-update/" target="_blank" rel="noopener">An update on OpenAI&#x27;s approach to safety cases</a></h2>
     <div class="meta">openai.com · 12 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
     <div class="dates"><span class="he">תאריך פרסום: לא ידוע</span><span class="en">Published: unknown</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5920,7 +5920,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/363/logo.webp" data-letter="F" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://fireworks.ai/blog/flex-spot-generally-available" target="_blank" rel="noopener">Fireworks makes Flex and Spot inference generally available</a></h2>
     <div class="meta">fireworks.ai · 4 min </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-22</span><span class="en">Published: 2026-12-22</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -5936,7 +5936,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/364/logo.webp" data-letter="B" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/" target="_blank" rel="noopener">DeepMind puts a security agent in front of agent actions</a></h2>
     <div class="meta">blog.google · 5 min </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-22</span><span class="en">Published: 2026-12-22</span><span class="he">מייל: 2026-12-23</span><span class="en">Email: 2026-12-23</span></div>
   </div></div>
   <div class="body">
@@ -6080,7 +6080,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/373/logo.svg" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://alexop.dev/posts/the-future-of-frontends/" target="_blank" rel="noopener">The future of frontend will be malleable software</a></h2>
     <div class="meta">alexop.dev · 11 min </div>
-    <div class="tags"><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#d1fae5">🌐 <span class="he">ווב</span><span class="en">Web</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-23</span><span class="en">Published: 2026-12-23</span><span class="he">מייל: 2026-12-24</span><span class="en">Email: 2026-12-24</span></div>
   </div></div>
   <div class="body">
@@ -6096,7 +6096,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/374/logo.webp" data-letter="L" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://luke.hsiao.dev/blog/favorite-software-2026/" target="_blank" rel="noopener">My favorite software in 2026</a></h2>
     <div class="meta">luke.hsiao.dev · 6 min </div>
-    <div class="tags"><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-23</span><span class="en">Published: 2026-12-23</span><span class="he">מייל: 2026-12-24</span><span class="en">Email: 2026-12-24</span></div>
   </div></div>
   <div class="body">
@@ -6192,7 +6192,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/380/logo.webp" data-letter="E" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://eaternity.org/blog/aws-to-hetzner-in-three-weeks/" target="_blank" rel="noopener">How we moved from AWS to Hetzner in three weeks</a></h2>
     <div class="meta">eaternity.org · 14 min </div>
-    <div class="tags"><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fef3c7">☁️ <span class="he">תשתיות</span><span class="en">Infra</span></span><span class="tag" style="background:#fed7aa">💼 <span class="he">עסקים</span><span class="en">Business</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-23</span><span class="en">Published: 2026-12-23</span><span class="he">מייל: 2026-12-24</span><span class="en">Email: 2026-12-24</span></div>
   </div></div>
   <div class="body">
@@ -6224,7 +6224,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/382/logo.svg" data-letter="A" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://akdarrah.com/posts/my-skills-were-getting-in-the-way" target="_blank" rel="noopener">My skills were getting in the way</a></h2>
     <div class="meta">akdarrah.com · 4 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-23</span><span class="en">Published: 2026-12-23</span><span class="he">מייל: 2026-12-24</span><span class="en">Email: 2026-12-24</span></div>
   </div></div>
   <div class="body">
@@ -6320,7 +6320,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/388/logo.webp" data-letter="T" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://thinkingmachines.ai/blog/taming-reward-seeking/" target="_blank" rel="noopener">Taming Reward Seeking in Inkling 2 Small and Mini</a></h2>
     <div class="meta">thinkingmachines.ai · 24 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-23</span><span class="en">Published: 2026-12-23</span><span class="he">מייל: 2026-12-24</span><span class="en">Email: 2026-12-24</span></div>
   </div></div>
   <div class="body">
@@ -6336,7 +6336,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/389/logo.webp" data-letter="D" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review" target="_blank" rel="noopener">OpenAI&#x27;s code review agent</a></h2>
     <div class="meta">developers.openai.com · 3 min </div>
-    <div class="tags"><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span><span class="tag" style="background:#e9d5ff">🛠️ <span class="he">כלי פיתוח</span><span class="en">DevTools</span></span></div>
     <div class="dates"><span class="he">תאריך פרסום: לא ידוע</span><span class="en">Published: unknown</span><span class="he">מייל: 2026-12-24</span><span class="en">Email: 2026-12-24</span></div>
   </div></div>
   <div class="body">
@@ -6464,7 +6464,7 @@ body:not(.en) .en { display:none; }
   <div class="top"><img class="logo" src="articles/397/logo.webp" data-letter="S" loading="lazy" decoding="async" alt=""><div>
     <h2><a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/" target="_blank" rel="noopener">Making sense of Anthropic&#x27;s crypto dump</a></h2>
     <div class="meta">symbolic.software · 17 min </div>
-    <div class="tags"><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#bbf7d0">🔬 <span class="he">מדע</span><span class="en">Science</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
+    <div class="tags"><span class="pickstar" title="המלצה / Pick" aria-label="המלצה / Pick">⭐</span><span class="tag" style="background:#fecaca">🔒 <span class="he">אבטחה</span><span class="en">Security</span></span><span class="tag" style="background:#bbf7d0">🔬 <span class="he">מדע</span><span class="en">Science</span></span><span class="tag" style="background:#dbeafe">🤖 <span class="he">בינה מלאכותית</span><span class="en">AI</span></span></div>
     <div class="dates"><span class="he">פורסם: 2026-12-23</span><span class="en">Published: 2026-12-23</span><span class="he">מייל: 2026-12-24</span><span class="en">Email: 2026-12-24</span></div>
   </div></div>
   <div class="body">
