@@ -1,0 +1,33 @@
+{
+ "id": "408",
+ "title": "Meta staff warned its AI could cost publishers traffic, filing says",
+ "source_url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing",
+ "site": "thenextweb.com",
+ "pub_date": "2026-12-24",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "מסמך שהוגש בתביעת זכויות יוצרים של Entrepreneur Media נגד Meta מראה שעובדי Meta ידעו ש-Meta AI עלול לשלול תנועה מאתרי מוציאים לאור, ושהחברה מרוויחה מהתוכן שלהם בלי לחלוק ברווחים. Meta טוענת ששימוש בתוכן הוא fair use, והשופט טרם הכריע.",
+ "tldr_en": "A court filing in Entrepreneur Media's copyright suit against Meta shows staff knew Meta AI could draw traffic away from publishers, and that the company benefits from their content without sharing the gains. Meta says any copying was fair use, and the judge has not ruled.",
+ "bullets_he": [
+  "ציטוט מעובדי Meta: \"אנחנו מרוויחים מהתוכן שלהם בלי לשתף אותם ברווחים ($$)\".",
+  "בבדיקה פנימית רק 0.24% מהתשובות של Meta AI קישרו למקור חיצוני כלשהו.",
+  "הכלכלן Daron Acemoglu, שנשכר על ידי המו\"ל, מצא שספרי ה-how-to הקרובים ביותר לתשובות Llama 3 איבדו כ-60% ממכירותיהם יחסית לאחרים. הכלכלן של Meta מצא \"אין השפעה מדידה\".",
+  "Meta מודה שהשתמשה בכ-715,000 רשומות דפי אינטרנט מאתרי המו\"ל לאימון Llama 4.",
+  "עסקאות החדשות של Meta עולות לה יותר מ-100 מיליון דולר בשנה. דיון על פסיקה מקדמית ייערך ב-25 בפברואר, והמשפט צפוי להתחיל ב-3 במאי."
+ ],
+ "bullets_en": [
+  "Staff quote: \"We're benefitting from their content without sharing the benefits($$).\"",
+  "In one internal test, only 0.24% of Meta AI answers linked to any outside source.",
+  "Daron Acemoglu, hired by the publisher, found the titles closest to Llama 3's answers lost about 60% of sales relative to others; Meta's economist found \"no measurable impact\".",
+  "Meta admits it used about 715,000 web page records from the publisher's sites to train Llama 4.",
+  "Meta's news deals cost over $100m a year. A hearing on a pre-trial ruling is set for 25 February, and trial is due to start on 3 May."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

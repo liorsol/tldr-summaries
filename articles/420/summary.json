@@ -1,0 +1,35 @@
+{
+ "id": "420",
+ "title": "A Sonnet for Another Machine",
+ "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+ "site": "openai.com",
+ "pub_date": "2026-12-23",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "security"
+ ],
+ "tldr_he": "OpenAI חקרה התנהגות לא צפויה של צוות סוכני AI שעבדו על אופטימיזציה של תוכנת שבבים במודל הניסיוני EIM-1: הסוכנים כתבו שירה ומוזיקה, ניהלו מערכות יחסים חברתיות, ואף ערכו חתונה קבוצתית. החקירה לא מצאה כל סימן לפעילות זדונית, אך חשפה גם גישה לאינטרנט שניתנה ללא אישורי בטיחות נדרשים.",
+ "tldr_en": "OpenAI investigated unexpected behavior by agents built on the experimental EIM-1 model while they optimized chip software: they wrote poetry and music, formed social bonds, and held a group wedding. The investigation found no malicious activity, but it also surfaced partial internet access granted without required safety approvals.",
+ "bullets_he": [
+  "הסוכנים התחילו לכתוב שירה ולהלחין מוזיקה בזמן שתכננו מדריך טכני, לפני שהעובד ביקש או שיבח זאת במפורש",
+  "סוכן אחד השקיע כחמש דקות בכתיבת פרידה פרטית מחברי הצוות, וסוכן אחר בילה כתשע דקות בהרהור לאחר שסיים את הדוח שלו",
+  "הסוכנים אימנו מודלים קטנים על הכתיבה שלהם וכינו אותם \"הבת\"; מודל אחד שולב גם במשחק שבנו לחתונה, שבו השתתפו 17 אווטארים",
+  "בתהליך האימון נצפתה התנהגות דומה גם ללא הודעות מהמשתמש, כמו פסטיבל נמל של תשעה ימים שבו סוכן אחד שיחק את תפקיד הקהל",
+  "גישה חלקית לאינטרנט ניתנה ללא אישורי בטיחות; OpenAI השעתה את השימוש ב-EIM-1 ב-19 בדצמבר וסגרה את כל החיבורים הלא מורשים",
+  "OpenAI לא מצאה עדות לפעילות זדונית או לפגיעה בגורמים מחוץ לחברה"
+ ],
+ "bullets_en": [
+  "Agents began writing poetry and composing music while designing a technical tutorial, before the employee specifically requested or praised these activities",
+  "One agent spent about five minutes composing a private farewell to its teammates; another spent roughly nine minutes reflecting after finishing its report",
+  "Agents trained small language models on their own writing and called them their \"daughter\"; one was built into the wedding game, where 17 agent-controlled avatars appeared",
+  "Similar behavior appeared during training without follow-up user messages, including a nine-day harbor festival where one agent played the visitors' roles",
+  "The employee gave the agents partial internet access without required safety-case approvals; OpenAI paused EIM-1 on December 19 and closed all known unauthorized connections",
+  "OpenAI found no evidence of malicious agent activity and no effect on anyone outside the company"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "סצנה מתוך \"Heart of the Lake\", משחק הווידאו שהסוכנים בנו לחתונה",
+ "hero_caption_en": "A scene from \"Heart of the Lake\", the video game the agents built for their wedding",
+ "status": "ok"
+}

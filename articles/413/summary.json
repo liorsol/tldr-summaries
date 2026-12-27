@@ -1,0 +1,33 @@
+{
+  "id": "413",
+  "title": "We decided to go with the 1.8T looped model for Grok 4.8",
+  "source_url": "https://threadreaderapp.com/thread/2136222634945790377.html",
+  "site": "threadreaderapp.com",
+  "pub_date": "2026-12-24",
+  "reading_time": "1 min",
+  "tags": [
+    "ai",
+    "infra"
+  ],
+  "tldr_he": "אילון מאסק הודיע שהחלטו להשתמש במודל לולאתי (looped) של 1.8 טריליון פרמטרים עבור Grok 4.8, כי הוא הצליח הרבה יותר מהמודל הלא-לולאתי של 1.7 טריליון. הגרסה נמצאת כעת בשלב RL, ותשוחרר לפחות כבטא זמן קצר אחרי חג המולד, ובמקביל החל אימון של מודל לולאתי של 3.6 טריליון.",
+  "tldr_en": "Elon Musk says the team chose a 1.8T looped model for Grok 4.8 because it far outperformed the 1.7T unlooped model. The 1.8T model is now in RL, with at least a beta due shortly after Christmas, and a 3.6T looped model has started training.",
+  "bullets_he": [
+    "המודל הלולאתי של 1.8 טריליון פרמטרים נבחר על פני מודל לא-לולאתי של 1.7 טריליון, לפי הכותב, בשל ביצועים עדיפים משמעותית.",
+    "הגרסה של 1.8T נמצאת כעת בשלב RL, ומתוכננת שחרור של לפחות גרסת בטא זמן קצר אחרי חג המולד.",
+    "אימון מודל לולאתי של 3.6 טריליון (k=2) החל, עם טווח אסימונים של כ-130 טריליון ו-220 אלף GPUs מסוג GB300.",
+    "לפי הכותב, האימון ייקח כ-20 ימים; הוא טוען שמחסנית C/C++ מבוססת first principles מאפשרת זאת, בעוד ש-JAX לא הייתה מתרחבת מעבר לכ-45 אלף GPUs ודרשה יותר מ-6 חודשים.",
+    "אלה טענות של הכותב עצמו בפוסט ברשת החברתית X, ללא נתוני ביצועים מפורטים או בנצ׳מרקים."
+  ],
+  "bullets_en": [
+    "The 1.8T looped model was chosen over a 1.7T unlooped model because, per the author, it far outperformed it.",
+    "The 1.8T model is now in RL, with at least a beta release planned shortly after Christmas.",
+    "Training of a 3.6T looped (k=2) model has started, with a ~130T token horizon on 220k GB300 GPUs.",
+    "The author says this takes about 20 days, credits a first-principles C/C++ stack, and says the older JAX stack, which could not scale beyond ~45k GPUs, would have taken over 6 months.",
+    "These are the author's own claims in a social post on X, with no detailed benchmarks given."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: tweet thread"
+}

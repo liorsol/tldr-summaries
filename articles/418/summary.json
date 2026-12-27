@@ -1,0 +1,33 @@
+{
+  "id": "418",
+  "title": "Tencent Hy4.1 flash (GitHub repo)",
+  "source_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "ai",
+    "devtools"
+  ],
+  "tldr_he": "Tencent פרסמה את Hy4.1 flash, מודל open-weight מסוג MoE עם 220B פרמטרים סך הכול ו-12B פעילים לכל טוקן, שמקבל טקסט ותמונות וחלון הקשר של עד מיליון טוקנים. לפי Tencent, המודל משתפר משמעותית מ-Hy4 flash בעבודה משרדית, בפיתוח frontend ובשימוש במחשב.",
+  "tldr_en": "Tencent released Hy4.1 flash, an open-weight MoE model with 220B total parameters and 12B active per token, accepting text and images with a context window of up to 1M tokens. Per Tencent, it significantly improves on Hy4 flash in office work, frontend development and computer use.",
+  "bullets_he": [
+    "220B פרמטרים סך הכול (כולל 64B של Engram), ו-12B פעילים לכל טוקן; backbone של 42 שכבות ו-512 experts מנותבים בכל שכבת MoE, כאשר כל טוקן מפעיל 16 מהם",
+    "היברידיות קשב: sparse attention (IndexPool) ו-sliding-window attention בשילוב 1:3, עם חלון הקשר של 1,048,576 טוקנים",
+    "מודל מובנה לספקולטיבי דקודינג, DFly2.1 (0.85B פרמטרים), שעושה שימוש חוזר ב-KV cache של המודל הראשי",
+    "בבנצ'מארק OSWorld 2.1 לשימוש במחשב, Hy4.1 flash מגיע ל-74.9% הצלחה במשימות, עלייה של 6.8 נקודות לעומת Hy4 flash",
+    "המודל זמין במשקלים פתוחים ב-Hugging Face, ModelScope ו-AtomGit, כולל גרסת INT4 מכומתת; המחיר זהה ל-Hy4 flash"
+  ],
+  "bullets_en": [
+    "220B total parameters (including 64B Engram), 12B active per token; 42-layer backbone with 512 routed experts per MoE layer, 16 activated per token",
+    "Hybrid attention: sparse attention (IndexPool) and sliding-window attention interleaved at 1:3, with a 1,048,576-token context window",
+    "Built-in 5-layer drafter, DFly2.1 (0.85B parameters), reuses the target model's KV cache for long-context speculative decoding",
+    "On OSWorld 2.1 computer use, Hy4.1 flash reaches a 74.9% task success rate, up 6.8 points from Hy4 flash",
+    "Open weights on Hugging Face, ModelScope and AtomGit, including an INT4-quantized variant; priced the same as Hy4 flash"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: GitHub repo"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "423",
+ "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+ "source_url": "https://www.fermionresearch.com/research/neutrino-2/",
+ "site": "fermionresearch.com",
+ "pub_date": "2026-12-23",
+ "reading_time": "13 min",
+ "tags": [
+  "ai",
+  "hardware",
+  "infra"
+ ],
+ "tldr_he": "Fermion Research הוציאה את Neutrino-2, מודל היגיון בן 26.4 מיליארד פרמטרים שדחוס ל-4.8 GB, כלומר פי 11 קטן ממשקלי 16 ביט. לפי החברה הוא שומר על 98.8% מהדיוק הממוצע של הגרסה הרשמית (19.5 GB) על תשעה מבחנים, ורץ על מחשב MacBook Air ללא מאוורר.",
+ "tldr_en": "Fermion Research released Neutrino-2, a 26.4B-parameter reasoning model compressed to 4.8 GB, 11× smaller than its 16-bit weights. By the company's account it keeps 98.8% of the official 19.5 GB release's average accuracy across nine benchmarks and runs on a fanless MacBook Air.",
+ "bullets_he": [
+  "המודל מבוסס על Inkling-2-Mini של Thinking Machines Lab, ושומר על לולאת ההיגיון שלו במקום לאבד דיוק בדחיסה רגילה.",
+  "ממוצע תשעת המבחנים: 86.97% מול 88.01% לגרסה הרשמית; הוא משווה ל-MATH-500 ומנצח ב-HumanEval+, BFCL ו-MGSM.",
+  "על MacBook Air עם M5 ו-16 GB הוא מגיע עד 102.1 טוקנים לשנייה, ועד 17.3 טוקנים לשנייה על מעבדי CPU בלבד; על H100 יחיד: 2,073 טוקנים לשנייה.",
+  "מטמון ה-KV בדחיסה (Fermion-KV) מאפשר הקשר מלא של 131,072 טוקנים ב-6.3 GB של RAM.",
+  "לפי החברה, במבחן משותף הוא ממוצע 87.0% מול 86.4% של Qwen4-35B-A3B (113.6 GB), אבל נופל בבירור ב-GPQA-Diamond (78.8% מול 87.1%)."
+ ],
+ "bullets_en": [
+  "Built on Thinking Machines Lab's Inkling-2-Mini; the company says it keeps the looped reasoning core intact instead of losing accuracy to standard low-bit quantization.",
+  "Nine-benchmark average: 86.97% vs 88.01% for the official release; ties on MATH-500 and beats it on HumanEval+, BFCL and MGSM.",
+  "On a fanless 16 GB M5 MacBook Air: up to 102.1 tok/s, 17.3 tok/s on CPU cores alone; 2,073 tok/s on one H100.",
+  "Fermion-KV cache compression fits the full 131,072-token context in 6.3 GB of RAM.",
+  "Per the company, on the same harness it averages 87.0% vs 86.4% for Qwen4-35B-A3B (113.6 GB), but trails clearly on GPQA-Diamond (78.8% vs 87.1%)."
+ ],
+ "logo_file": "logo.svg",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

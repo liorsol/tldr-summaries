@@ -1,0 +1,34 @@
+{
+ "id": "416",
+ "title": "Sandboxes Are the New Permission Model",
+ "source_url": "https://www.dewanahmed.com/sandboxes-permission-model/",
+ "site": "dewanahmed.com",
+ "pub_date": "2026-12-24",
+ "reading_time": "10 min",
+ "tags": [
+  "security",
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "הכותב טוען שהמודל האמיתי להרשאות של סוכני AI הוא הסנדבוקס: מה שה-runtime מסוגל להגיע אליו הוא מה שבאמת מגביל את הסוכן. כשיש גישה לנתונים פרטיים, קלט לא מהימן וערוץ יציאה, סנדבוקס שהוגדר לא נכון שווה לאין סנדבוקס.",
+ "tldr_en": "The author argues that the sandbox is now the real permission model for AI agents: what the runtime can reach is what actually limits the agent. With private data, untrusted input and an outbound channel, a misconfigured sandbox is no sandbox.",
+ "bullets_he": [
+  "שילוש הסיכון (lethal trifecta): גישה לנתונים פרטיים, חשיפה לתוכן לא מהימן ויכולת תקשורת החוצה - יחד הם הופכים prompt injection לכלי הדלפה.",
+  "ריצה ב-container עם רשת ברירת מחדל ו-home לקריאה בלבד עדיין חשפה מפתחות SSH והצליחה להגיע ל-example.com (HTTP 200).",
+  "עם --network none ו-root לקריאה בלבד כל הבדיקות עברו: מפתחות ה-SSH לא נגישים והגישה לאינטרנט נחסמה.",
+  "בדיקות שליליות היו פגומות בגרסה הראשונה: כל כישלון נחשב להצלחה. תיקון בתגובת ה-PR מקבל רק כישלונות שהם דחייה אמיתית, ושאר המקרים מסומנים כ-inconclusive_denial.",
+  "עקרון האישורים: ה-runtime מחזיק את ה-credential וה-model לא רואה אותו. הצעד הבא שהכותב מציין הוא proxy מחוץ לגבול הסנדבוקס שמוסיף אימות לבקשות מותרות."
+ ],
+ "bullets_en": [
+  "Lethal trifecta: private data access, exposure to untrusted content and an outbound channel together let a prompt injection act as an exfiltration tool.",
+  "A container with default networking and home mounted read-only still exposed SSH keys and reached example.com (HTTP 200).",
+  "With --network none and a read-only root, all checks passed: SSH keys were not reachable and internet egress was blocked.",
+  "Negative checks were flawed at first: any failure counted as a denial. After PR review, only real denials pass; other cases report inconclusive_denial and fail.",
+  "Credential design: the runtime holds the credential and the model never sees it. The next step the author names is a proxy outside the sandbox boundary that attaches auth to allowed requests."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

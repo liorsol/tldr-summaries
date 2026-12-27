@@ -1,0 +1,34 @@
+{
+ "id": "412",
+ "title": "Your job is to automate",
+ "source_url": "https://flaviocopes.com/your-job-is-to-automate/",
+ "site": "flaviocopes.com",
+ "pub_date": "2026-12-24",
+ "reading_time": "6 min",
+ "tags": [
+  "devtools",
+  "ai",
+  "business"
+ ],
+ "tldr_he": "הכלל של פלביו קופס: תפקידנו לאוטומט עבודה ידנית, וכעת גם את העבודה היומיומית שלנו עצמנו. אוטומציה משתלמת כשמבצעים משימה חוזרת 3 פעמים בשבוע, אבל לא לפני שמכירים את הפרטים המוזרים שבתהליך, ותמיד עם שער אנושי לפעולות בלתי הפיכות.",
+ "tldr_en": "Flavio Copes argues that software engineers' job is to automate manual work, now including their own daily chores. Coding agents have made small automations cheap, so build one once a task repeats three times a week, but run it by hand first and keep a human gate on irreversible actions.",
+ "bullets_he": [
+  "משימה של 5 דקות שמבוצעת 80 פעמים הופכת לכמעט 7 שעות של עבודה",
+  "כלי קידוד מבוססי סוכנים הורידו את עלות האוטומציה מאחר-צהריים לכ-10 דקות",
+  "כלל אצבע של המחבר: אם אתה מבצע את אותו רצף מכני 3 פעמים בשבוע, הפוך אותו לפקודה או ל-hook",
+  "לפני האוטומציה, בצע ידנית 3-4 פעמים כדי לגלות פרטים כמו הבדלי אזורי זמן, רווחים בשמות תיקיות והשהיות של שרת",
+  "פעולות שמוציאות כסף, שולחות מיילים ללקוחות או נוגעות במסד נתונים חי בלי rollback צריכות שער אנושי"
+ ],
+ "bullets_en": [
+  "A 5-minute chore done 80 times adds up to almost 7 hours",
+  "Coding agents cut the cost of a small helper script from an afternoon to about 10 minutes",
+  "Author's rule of thumb: if you repeat the same mechanical sequence 3 times in a week, turn it into a command or hook",
+  "Before automating, do the task by hand 3-4 times to uncover quirks like timezone differences, spaces in folder names and server cache delays",
+  "Anything that spends money, emails real customers or touches a live database without rollback needs a human gate"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

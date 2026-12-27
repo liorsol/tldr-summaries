@@ -1,0 +1,32 @@
+{
+ "id": "425",
+ "title": "A Requiem for Cryptography Research",
+ "source_url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
+ "site": "blog.cryptographyengineering.com",
+ "pub_date": "2026-12-24",
+ "reading_time": "10 min",
+ "tags": [
+  "ai",
+  "security",
+  "science"
+ ],
+ "tldr_he": "מתיו גרין, קריפטוגרף, מתאר איך מודלי AI מתקדמים עברו בשלושה חודשים מעזר מועיל למחקר קריפטוגרפי לכשירות מדאיגה, ואולי אף על-אנושית בחלק מסוגי המחקר. הוא צופה שהשנה-שנתיים הקרובות יהיו גלי נזק ממשי מצד בני אדם המשתמשים ב-AI, ושמערכות האבטחה עדיין אינן מוכנות לכך.",
+ "tldr_en": "Matthew Green, a cryptographer, describes how advanced AI models went in three months from useful aid to cryptographic research to alarmingly competent, perhaps superhuman in some kinds of research. He expects the next year or two to bring real damage from humans using AI that current security systems are not ready for.",
+ "bullets_he": [
+  "אחד מוקדי התסכול: מודל OpenAI בשם Astra 6.3 הציע תוך חמש דקות רעיון מעניין יותר מזה שהכותב עבד עליו שנים, לגבי אובייקטים קריפטוגרפיים שעשויים לאפשר חישוב כללי.",
+  "בתוך חודש אחד נחשפו תוצאות לא מפורסמות שמאיימות על קריפטוגרפיית מפתח ציבורי, ותוצאות מפורסמות שמשנות את ההבנה שלנו בתחום, וגם גל תוצאות גדול מ-Anthropic.",
+  "מודלים ציבוריים הפכו מסויגים בשאלות על ניתוח קריפטוגרפי של מערכות פרוסות, מה שמותיר חוקרים ללא כלים שבהם השתמשו.",
+  "הכותב טוען שהבעיות הקשות הבאות הן אנושיות: הסכמה בין בני אדם, תקשורת, והחלפת קריפטוגרפיה שמותקנת על מיליארד טלפונים."
+ ],
+ "bullets_en": [
+  "One data point: OpenAI's Astra 6.3 produced, within five minutes, an idea more interesting than the author's years-old work on two cryptographic objects, possibly enabling general-purpose computation.",
+  "In one month alone: undisclosed results threatening public-key crypto, disclosed results changing the field's understanding, and a large new batch of cryptographic results from Anthropic.",
+  "Public frontier models have become reticent on questions touching cryptanalysis of deployed systems, leaving researchers without tools they once used.",
+  "The author argues the hard remaining problems are human: consensus, communication, and replacing cryptography installed on a billion phones."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

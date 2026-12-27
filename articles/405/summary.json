@@ -1,0 +1,30 @@
+{
+  "id": "405",
+  "title": "Trump to sign legislation restricting chip exports to China despite concerns",
+  "source_url": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&reflink=desktopwebshare_permalink",
+  "site": "wsj.com",
+  "pub_date": "",
+  "reading_time": "4 min",
+  "tags": [
+    "hardware",
+    "business",
+    "security"
+  ],
+  "tldr_he": "הנשיא מתכנן לחתום על חוק שמגביל יצוא שבבי AI מתקדמים למדינות יריבות. הוא הביע הסתייגות, בשל החשש לפגיעה בתעשייה ובמלחמת סחר.",
+  "tldr_en": "The President plans to sign a bill limiting exports of advanced chips to adversaries. He has voiced reservations about harming the industry and sparking a trade war.",
+  "bullets_he": [
+    "הנשיא מתכנן לחתום על חקיקה שמגבילה יצוא שבבים מתקדמים למדינות יריבות",
+    "למרות זאת, הוא הביע הסתייגויות לגבי הפגיעה האפשרית בתעשיית השבבים",
+    "החשש המרכזי הוא מלחמת סחר שעלולה להתפתח בעקבות החוק"
+  ],
+  "bullets_en": [
+    "The President plans to sign a bill limiting exports of advanced chips to adversaries",
+    "He has nonetheless voiced reservations about possible harm to the chip industry",
+    "The central concern is that the law could trigger a trade war"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "fetch failed: bot challenge (captcha) on wsj.com; summary from newsletter blurb only"
+}

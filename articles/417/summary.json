@@ -1,0 +1,36 @@
+{
+ "id": "417",
+ "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+ "source_url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+ "site": "pydantic.dev",
+ "pub_date": "2026-12-24",
+ "reading_time": "30 min",
+ "tags": [
+  "ai",
+  "security",
+  "devtools"
+ ],
+ "tldr_he": "Pydantic טוענים שככל שהמודלים משתפרים, תפקיד ה-harness משתנה: עיקר האחריות שלו הוא לדאוג שה'עולם' שהמודל רואה בהקשר יהיה נכון ומסווג נכון, ולא רק לאפשר יכולות חדשות. לכן הם שחררו ב-Pydantic AI primitives שמחייבים לציין סמכות (operator, user או none) ומקור לכל טקסט, כדי למנוע הזרקות פרומפט והסלמת הרשאות.",
+ "tldr_en": "Pydantic argue that as models improve, the agent harness's job shifts from enabling capabilities to keeping the model's world model correct and correctly attributed. They shipped primitives in Pydantic AI that require every piece of text to declare an authority (operator, user, or none) and a source, to prevent prompt injection and privilege escalation.",
+ "bullets_he": [
+  "הטיעון המרכזי: כל מה שה-harness מזריק להקשר המודל צריך לשאת סמכות (operator / user / none) ומקור מפורש, כי המודל מתייחס לכל טקסט לפי הסמכות שהוא נראה לו שיש לו.",
+  "הכותבים מצאו מסגרות ופרוקסי שמרנדרים הודעות system שנשלחות באמצע שיחה כהודעות user עם תגיות <system> או כ-System: בלי הכרזה בהוראות, או מפילים אותן לחלוטין. לדבריהם, זו הסלמת הרשאות, ואף ספק לא טיפל בזה כפגיעות אבטחה.",
+  "מגבלה מעשית: העברת הוראות חדשות לראש ההקשר במקום להוסיף אותן לשיחה עלולה לשבור את ה-cache prefix ואת הקוהרנטיות הכרונולוגית, ובמודלים חלשים גם להחליש את ציות ההוראות.",
+  "סיכון ב-SaaS: אם משתמשים יכולים להביא skills או MCP servers משלהם, ברירת המחדל מזריקה אותם בסמכות operator, כך שמשתמש יכול לדרוס הוראות של המפעיל.",
+  "Pydantic AI הוסיפה CapabilityPart עם source ו-authority, שדה authority ב-MCP, Skills ו-LocalWorkspace, ודקורטורים @agent.state שמחושבים מחדש בכל צעד ומשתנים נשלחים כ-diffs.",
+  "כיוון עתידי: סימון 'זיהום' של הקשר לפי מקור, כך שסוכן שנחשף לתוכן חיצוני יוכל להגביל קריאות לכלים או לדרוש אישור אנושי, ומעקב provenance בין סוכנים."
+ ],
+ "bullets_en": [
+  "Core argument: everything the harness injects into model context should carry an explicit authority (operator / user / none) and source, because models weigh text by the authority it appears to have.",
+  "The authors found proxies and frameworks that render mid-conversation system messages as user messages with <system> tags or a 'System:' prefix without announcing them in the instructions, or drop them entirely. They call this privilege escalation; no harness or gateway had treated it as a security vulnerability.",
+  "Practical tradeoff: moving new instructions into the leading system prompt instead of the conversation breaks the cache prefix and chronological coherence, and can weaken rule-following in weaker models.",
+  "SaaS risk: if users can load their own skills or MCP servers, the default is to inject them at operator authority, letting a user override the real operator's instructions.",
+  "Pydantic AI added CapabilityPart with source and authority, an authority field on MCP, Skills and LocalWorkspace, and @agent.state decorators re-evaluated each step with changes sent as diffs.",
+  "Future direction: tag context by source so an agent that has seen external data can have tool calls restricted or gated on human approval, plus provenance tracing across agent organizations."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

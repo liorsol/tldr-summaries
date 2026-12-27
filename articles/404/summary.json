@@ -1,0 +1,36 @@
+{
+ "id": "404",
+ "title": "Rust in 2027: Runtime safety as the new normal",
+ "source_url": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/",
+ "site": "smallcultfollowing.com",
+ "pub_date": "2026-12-24",
+ "reading_time": "13 min",
+ "tags": [
+  "lang",
+  "security",
+  "devtools"
+ ],
+ "tldr_he": "הכותב טוען ש-Rust צריכה להפוך 'runtime safety מוכח' לנורמה: הוכחה שכל קוד ה-unsafe תקין, וגם הוכחה שקוד safe לא יפניק (אין overflow, חריגה מאינדקסים או assert שנכשל). המאמר מראה מה אפשרי כבר היום עם Verus ומה נדרש כדי לשלב את זה בשפה.",
+ "tldr_en": "The author argues Rust should make proven runtime safety the norm: proving all unsafe code is sound, and also proving safe code is panic-free (no overflows, out-of-bounds indexing, or failed assertions). The post shows what Verus can already do and what it would take to integrate this into Rust.",
+ "bullets_he": [
+  "Rust מבטיחה memory safety, אבל יש שתי פרצות: הקומפיילר מניח שקוד unsafe תקין (הבדיקה נופלת על מבקרים אנושיים), ופאניקות עדיין מותרות.",
+  "המחבר מזכיר את תקלת Cloudflare שבה worker קרא ל-Result::unwrap על שגיאה; כדי להוכיח שהקריאה לא תפניק צריך להוכיח שתמיד יתקבל Ok.",
+  "Verus בודק כל פונקציה בנפרד (modular checking) לפי חוזים requires/ensures בחתימה; מחיקת שורת ensures גורמת לה לדווח על underflow אפשרי ב-100 - reading.",
+  "כלים נוספים בתחום: Anneal, Creusot, Aeneas, Prusti ו-Kani; בנוסף Rattle של Anthropic, שפה מסוג Rust עם dependent types שאינה תואמת ל-crates.io.",
+  "שתי גישות לשילוב: 'לבחור מנצח' (לארוז prover עם rustc) או 'Bring your own prover'; המחבר עוד לא גיבש עמדה ומתכנן להמשיך בניסויים.",
+  "המטרה לטווח ארוך: ספריות נפוצות כמו std, Tokio ו-regex יוכחו כ-runtime safe ויבדקו ב-CI על גרסאות stable."
+ ],
+ "bullets_en": [
+  "Rust guarantees memory safety, but has two loopholes: the compiler trusts unsafe code to be sound (humans audit it poorly), and panics are still allowed.",
+  "The author cites the Cloudflare outage where a worker called Result::unwrap on an error; proving that call panic-free means proving the worker can only ever get Ok.",
+  "Verus checks one function at a time (modular checking) using requires/ensures contracts in signatures; deleting the ensures line makes it flag a possible underflow in 100 - reading.",
+  "Other tools in the space: Anneal, Creusot, Aeneas, Prusti and Kani; also Anthropic's Rattle, a Rust-like dependently-typed language that is not crates.io-compatible.",
+  "Two integration approaches: 'pick a winner' (bundle a prover with rustc) or 'bring your own prover'; the author has no strong opinion yet and plans more experiments.",
+  "Long-term goal: widely used libraries such as std, Tokio and regex proven runtime safe and checked in CI on stable Rust."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

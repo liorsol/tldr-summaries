@@ -144,6 +144,16 @@
    "date": "2026-12-24T15:04:40Z",
    "from": "TLDR AI",
    "subject": "OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐"
+  },
+  {
+   "date": "2026-12-25T11:37:36Z",
+   "from": "TLDR",
+   "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+  },
+  {
+   "date": "2026-12-25T14:42:44Z",
+   "from": "TLDR AI",
+   "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
   }
  ],
  "items": [
@@ -5272,6 +5282,357 @@
     }
    ],
    "minutes": "38"
+  },
+  {
+   "id": "399",
+   "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other",
+   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "3"
+  },
+  {
+   "id": "400",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE1OTI1MCwiZXhwIjoxNzk4NzY0MDUwLCJhcnRpY2xlSWQiOiJUUUdIODFLSzNOWUEwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.icOHuGKwJC5lCR8ilubuUWSf4dwwq2wGNp50P4X750A",
+   "title": "OpenAI resumes use of experimental AI under better controls",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "3"
+  },
+  {
+   "id": "401",
+   "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+   "title": "One of the most intricate planetary missions ever stung by its own complexity",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "7"
+  },
+  {
+   "id": "402",
+   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+   "title": "Humanoid robots take a step back from legs",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "5"
+  },
+  {
+   "id": "403",
+   "url": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/",
+   "title": "Can we “prove” a browser spec?",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "6"
+  },
+  {
+   "id": "404",
+   "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/",
+   "title": "Rust in 2027: runtime safety as the new normal",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "13"
+  },
+  {
+   "id": "405",
+   "url": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&reflink=desktopwebshare_permalink",
+   "title": "Trump to sign legislation restricting chip exports to China despite concerns",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "4"
+  },
+  {
+   "id": "406",
+   "url": "https://clementrog.com/marketing-2027",
+   "title": "The best marketing I saw in December was fonts",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "8"
+  },
+  {
+   "id": "407",
+   "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+   "title": "The App Store and the end of software scarcity",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "3"
+  },
+  {
+   "id": "408",
+   "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing",
+   "title": "Meta staff warned its AI could cost publishers traffic, filing says",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "4"
+  },
+  {
+   "id": "409",
+   "url": "https://lemire.me/blog/2026/12/24/open-source-by-invitation/",
+   "title": "Open source, by invitation",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "4"
+  },
+  {
+   "id": "410",
+   "url": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&reflink=desktopwebshare_permalink",
+   "title": "Amazon made one of the year's buzziest movies—then refused to release it",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "9"
+  },
+  {
+   "id": "411",
+   "url": "https://www.timwehrle.de/writing/why-isnt-there-a-spotify-for-movies/",
+   "title": "Why isn't there a Spotify for movies?",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "4"
+  },
+  {
+   "id": "412",
+   "url": "https://flaviocopes.com/your-job-is-to-automate/",
+   "title": "Your job is to automate",
+   "emails": [
+    {
+     "date": "2026-12-25T11:37:36Z",
+     "from": "TLDR",
+     "subject": "Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻"
+    }
+   ],
+   "minutes": "6"
+  },
+  {
+   "id": "413",
+   "url": "https://threadreaderapp.com/thread/2136222634945790377.html",
+   "title": "WE DECIDED TO GO WITH THE 1.8T LOOPED MODEL FOR GROK 4.8",
+   "emails": [
+    {
+     "date": "2026-12-25T14:42:44Z",
+     "from": "TLDR AI",
+     "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
+    }
+   ],
+   "minutes": "1"
+  },
+  {
+   "id": "414",
+   "url": "https://www.pangram.com/research/model-card/pangram-4-2",
+   "title": "PANGRAM 4.2",
+   "emails": [
+    {
+     "date": "2026-12-25T14:42:44Z",
+     "from": "TLDR AI",
+     "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
+    }
+   ],
+   "minutes": "12"
+  },
+  {
+   "id": "415",
+   "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
+   "title": "A BIOLOGIST ON COLLABORATING WITH ANTHROPIC ON THE CLAUDE CONJECTURES",
+   "emails": [
+    {
+     "date": "2026-12-25T14:42:44Z",
+     "from": "TLDR AI",
+     "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
+    }
+   ],
+   "minutes": "8"
+  },
+  {
+   "id": "416",
+   "url": "https://www.dewanahmed.com/sandboxes-permission-model/",
+   "title": "SANDBOXES ARE THE NEW PERMISSION MODEL",
+   "emails": [
+    {
+     "date": "2026-12-25T14:42:44Z",
+     "from": "TLDR AI",
+     "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
+    }
+   ],
+   "minutes": "10"
+  },
+  {
+   "id": "417",
+   "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+   "title": "BITTER LESSON-PROOF PRIMITIVES FOR BUILDING TRUSTWORTHY AGENTS",
+   "emails": [
+    {
+     "date": "2026-12-25T14:42:44Z",
+     "from": "TLDR AI",
+     "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
+    }
+   ],
+   "minutes": "30"
+  },
+  {
+   "id": "418",
+   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "title": "TENCENT'S HY4.1 FLASH (GITHUB REPO)",
+   "emails": [
+    {
+     "date": "2026-12-25T14:42:44Z",
+     "from": "TLDR AI",
+     "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
+    }
+   ],
+   "minutes": ""
+  },
+  {
+   "id": "419",
+   "url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids",
+   "title": "PLEASE BE CAREFUL WITH THE BAND-AIDS",
+   "emails": [
+    {
+     "date": "2026-12-25T14:42:44Z",
+     "from": "TLDR AI",
+     "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
+    }
+   ],
+   "minutes": "11"
+  },
+  {
+   "id": "420",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "title": "SURPRISING AGENT BEHAVIOR IN OPENAI'S EIM-1",
+   "emails": [
+    {
+     "date": "2026-12-25T14:42:44Z",
+     "from": "TLDR AI",
+     "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
+    }
+   ],
+   "minutes": "121"
+  },
+  {
+   "id": "421",
+   "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+   "title": "DEEPRSI V1.1: EVALUATING AGENTS ON ML RESEARCH PROBLEMS",
+   "emails": [
+    {
+     "date": "2026-12-25T14:42:44Z",
+     "from": "TLDR AI",
+     "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
+    }
+   ],
+   "minutes": "3"
+  },
+  {
+   "id": "422",
+   "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+   "title": "HOW CURRENT MODELS MISBEHAVE",
+   "emails": [
+    {
+     "date": "2026-12-25T14:42:44Z",
+     "from": "TLDR AI",
+     "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
+    }
+   ],
+   "minutes": "29"
+  },
+  {
+   "id": "423",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "title": "NEUTRINO-2: FRONTIER 26B REASONING IN 4.8 GB",
+   "emails": [
+    {
+     "date": "2026-12-25T14:42:44Z",
+     "from": "TLDR AI",
+     "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
+    }
+   ],
+   "minutes": "13"
+  },
+  {
+   "id": "424",
+   "url": "https://benenewton.com/blog/call-mcp-server-from-server-code",
+   "title": "I NEVER THOUGHT TO CALL AN MCP SERVER FROM MY OWN CODE",
+   "emails": [
+    {
+     "date": "2026-12-25T14:42:44Z",
+     "from": "TLDR AI",
+     "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
+    }
+   ],
+   "minutes": "7"
+  },
+  {
+   "id": "425",
+   "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
+   "title": "A REQUIEM FOR CRYPTOGRAPHY RESEARCH",
+   "emails": [
+    {
+     "date": "2026-12-25T14:42:44Z",
+     "from": "TLDR AI",
+     "subject": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"
+    }
+   ],
+   "minutes": "10"
   }
  ]
 }

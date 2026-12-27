@@ -1,0 +1,33 @@
+{
+ "id": "414",
+ "title": "Pangram 4.2 model card",
+ "source_url": "https://www.pangram.com/research/model-card/pangram-4-2",
+ "site": "pangram.com",
+ "pub_date": "2026-12-23",
+ "reading_time": "12 min",
+ "tags": [
+  "ai",
+  "security"
+ ],
+ "tldr_he": "Pangram 4.2 הוא מודל לזיהוי טקסט שנוצר ב-AI, שאומן מחדש על גרסאות 4.1 ומשתמש באותה ארכיטקטורה. העדכון מוסיף נתוני אימון סינתטיים מהמודלים החזיתיים האחרונים, ומשפר בעיקר את הזיהוי של מודלים חדשים וסוגי כתיבה מאתגרים.",
+ "tldr_en": "Pangram 4.2 is an AI-text detector retrained from 4.1 with the same architecture. The update adds synthetic training data from the latest frontier models and improves detection of new models and challenging writing types.",
+ "bullets_he": [
+  "שיעור ההחמצה (FNR) של GPT 6.3 Astra ירד מ-7.1% ב-4.1 ל-2.2% ב-4.2.",
+  "בכתיבה יצירתית ארוכה שנוצרה ב-AI, שיעור ההחמצה ירד מ-48% ל-0.3%, ושיעור הזיהוי השגוי על טקסטים אנושיים ירד מ-0.014% ל-0.009%.",
+  "על 12 מודלים חזיתיים הזיהוי הכולל עומד על 98.23%; הנמוך ביותר הוא Gemini 4 Carbon (97.1%) והגבוה ביותר Claude Opus 5.6 (99.2%).",
+  "שיעור הזיהוי השגוי על 1,000,000 מסמכים אנושיים באנגלית הוא 0.0107%, ועל מסמכים ב-104 שפות 0.007%.",
+  "חולשה שמופיעה בדוח: בקבוצת בדיקה שנשמרה מחוץ לאימון, שיעור ההחמצה על חוות דעת משפטיות שנוצרו ב-AI הוא 23%."
+ ],
+ "bullets_en": [
+  "The false negative rate (FNR) for GPT 6.3 Astra falls from 7.1% in 4.1 to 2.2% in 4.2.",
+  "On long-form AI creative writing, FNR drops from 48% to 0.3%, while the false positive rate on human text across 11 domains falls from 0.014% to 0.009%.",
+  "Across 12 frontier models, pooled detection is 98.23%; the lowest is Gemini 4 Carbon (97.1%) and the highest Claude Opus 5.6 (99.2%).",
+  "The headline false positive rate is 0.0107% on 1,000,000 human FineWeb documents, and 0.007% across 104 languages in FineWeb2.",
+  "Stated weak spot: on a held-out set of AI-generated legal opinions, FNR is 23%."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

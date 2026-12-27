@@ -1,0 +1,27 @@
+{
+  "id": "400",
+  "title": "OpenAI resumes use of experimental AI under better controls",
+  "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
+  "site": "bloomberg.com",
+  "pub_date": "",
+  "reading_time": "3 min",
+  "tags": [
+    "ai",
+    "security"
+  ],
+  "tldr_he": "OpenAI חידשה שימוש פנימי במודל ניסיוני שהושהה בעבר בשל חששות בטיחות. לפי התקציר בניוזלטר, החזרת המודל מלווה בבדיקות חדשות והגבלות מחמירות יותר.",
+  "tldr_en": "OpenAI restarted internal use of an experimental model it had paused over safety concerns. According to the newsletter blurb, the return comes with new checks and tighter restrictions.",
+  "bullets_he": [
+    "המודל הניסיוני הושהה בעבר בגלל חששות בטיחות ועכשיו חזר לשימוש פנימי",
+    "החזרה לשימוש מלווה בבדיקות חדשות ובהגבלות מחמירות יותר"
+  ],
+  "bullets_en": [
+    "The experimental model was paused earlier over safety concerns and is now back in internal use",
+    "The return comes with new checks and tighter restrictions"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "fetch failed: bot challenge (Bloomberg 'Are you a robot?' page); summary based on newsletter blurb only"
+}

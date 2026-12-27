@@ -1,0 +1,34 @@
+{
+ "id": "424",
+ "title": "I Never Thought to Call an MCP Server From My Own Code",
+ "source_url": "https://benenewton.com/blog/call-mcp-server-from-server-code",
+ "site": "benenewton.com",
+ "pub_date": "2026-12-24",
+ "reading_time": "6 min",
+ "tags": [
+  "devtools",
+  "ai",
+  "security"
+ ],
+ "tldr_he": "אפשר לקרוא לשרת MCP ישירות מקוד backend רגיל, בבקשת POST פשוטה עם JSON ו-bearer token, בלי SDK ובלי מודל בדרך. זה מתאים כשההחלטה כבר ידועה מראש (למשל תשלום שהתקבל), ולא כשצריך שיקול דעת של סוכן.",
+ "tldr_en": "You can call an MCP server directly from ordinary backend code with a plain JSON POST and a bearer token, no SDK and no model involved. It fits when the decision is already made (such as a cleared payment), not when an agent needs to judge.",
+ "bullets_he": [
+  "קריאת tools/list מחזירה את כל הכלים עם שמותיהם, תיאוריהם וסכמות הקלט שלהם, כך שההפניה נשלפת ישירות מהשרת.",
+  "שרת יכול להחזיר HTTP 200 גם כשהכלי נכשל: יש לבדוק את isError בתשובה, אחרת הכשל נבלע בשקט.",
+  "בשרתים לפי spec מ-2025-11-25 ומוקדם יותר נדרש handshake של initialize וסשן; בגרסה 2026-07-28 כל קריאה עומדת בפני עצמה.",
+  "אבטחה: לתת לכל משימה token משלו עם ההרשאות המינימליות, לבדוק הרשאות בכל קריאה, ולהימנע מהעברת טקסט שהלקוח הקליד כחלק מהודעת הכלי.",
+  "ניסיונות חוזרים (retry) עלולים להפעיל את הכלי פעמיים; הכלי צריך פרמטר של מזהה ייחודי שמתעלם מכפילויות, או שיש לכבות retry אוטומטי."
+ ],
+ "bullets_en": [
+  "tools/list returns every tool with its name, description and input schema, so the reference comes from the server being called.",
+  "A server can return HTTP 200 while the tool failed: check isError in the response, or the failure is silently logged as success.",
+  "Servers on spec 2025-11-25 or earlier need an initialize handshake and session ID; the 2026-07-28 version drops sessions, so each call stands alone.",
+  "Security: one token per job with minimal scope, authorization checked on every call, and no customer-typed text passed into tool messages that agents may read.",
+  "Retries can execute a tool twice; the tool needs its own unique-ID argument that is idempotent, or the automatic retry should be disabled."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "402",
+ "title": "Humanoid Robots Take a Step Back From Legs",
+ "source_url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+ "site": "spectrum.ieee.org",
+ "pub_date": "2026-12-24",
+ "reading_time": "5 min",
+ "tags": [
+  "hardware",
+  "ai",
+  "business"
+ ],
+ "tldr_he": "חברות רובוטיקה בונות הומנואידים עם גוף עליון דמוי אדם על בסיס גלגלים במקום רגליים, כדי לוותר על יכולת תנועה מורכבת תמורת עלות נמוכה יותר, סוללה קטנה יותר ויציבות וביטחון טובים יותר. הגישה מתאימה במיוחד למפעלים ולמחסנים, שם כבר קיימים תקני בטיחות לרובוטים מבוססי גלגלים.",
+ "tldr_en": "Robotics companies are building humanoids with human-like upper bodies on wheeled bases instead of legs, trading mobility for lower cost, longer battery life and safer operation. The wheeled approach suits factories and warehouses, where wheeled-robot safety standards already exist.",
+ "bullets_he": [
+  "Walden Robotics, ספין-אוף של Toyota Research Institute, יצאה מהשלב החשאי ביולי 2026 ותתכנן להרחיב ייצור של הרובוט Walden 1 ב-2027",
+  "רובוטים עם רגליים צורכים סוללה כל הזמן רק כדי להחזיק את עצמם זקופים; גלגלים אינם צורכים חשמל כשאינם נעים",
+  "רובוט דו-רגלי שיכול להתאים ליכולת ההרמה של אדם דורש סוללה גדולה, מסגרת כבדה ומנועים חזקים יותר, וזה מעגל שמתרחב בעצמו",
+  "Agility Robotics הודיעה ב-Digit 5 על מנגנון שמוריד את הרובוט לקרקע ומכבה את המנועים כשאדם מתקרב, והתקן הבטיחות הבינלאומי ISO 25785-1 צפוי להסתיים רק ב-2028",
+  "גלגלים נכשלים במכשולים קטנים כמו כבלים, מחצלות או תפרים בבטון, ולכן לרגליים יתרון בסביבות לא מובנות כמו מדרגות וסולמות"
+ ],
+ "bullets_en": [
+  "Walden Robotics, a Toyota Research Institute spin-off, emerged from stealth in July 2026 and plans to scale production of its wheeled Walden 1 in 2027",
+  "Legged robots burn battery continuously just to stay upright, while wheels draw no power when stationary",
+  "A bipedal robot matching human lifting capacity needs a large battery, heavier frame and stronger motors, which in turn require an even larger battery",
+  "Agility Robotics' Digit 5 lowers itself and disables its motors when a person approaches; the ISO 25785-1 standard for dynamically stable industrial mobile robots likely won't be finalized until 2028",
+  "Wheels struggle with cords, floor mats and concrete seams, while legs handle stairs, ladders and complex terrain better"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

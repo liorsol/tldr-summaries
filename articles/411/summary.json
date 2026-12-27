@@ -1,0 +1,35 @@
+{
+ "id": "411",
+ "title": "Why isn't there a Spotify for movies?",
+ "source_url": "https://www.timwehrle.de/writing/why-isnt-there-a-spotify-for-movies/",
+ "site": "timwehrle.de",
+ "pub_date": "2026-12-24",
+ "reading_time": "4 min",
+ "tags": [
+  "business",
+  "web"
+ ],
+ "tldr_he": "המחבר תוהה למה מוזיקה בסטרימינג עובדת כמו ספרייה משותפת, בעוד סרטים ותוכניות טלוויזיה מפוזרים בין שירותים נפרדים. הוא בנה את Wianu, אפליקציית macOS שמאחדת את שירותי הסטרימינג לרשימת צפייה אחת, Continue Watching משותף וחיפוש אחד.",
+ "tldr_en": "The author asks why music streaming works like one shared catalog while movies and TV are split across separate services. He built Wianu, a macOS app that unifies streaming services with one watchlist, a shared Continue Watching section and a single search.",
+ "bullets_he": [
+  "Spotify, Apple Music ו-Amazon Music מרשים-רישיון ממג'ורים כמו Universal, Sony ו-Warner, ולכן הקטלוג זהה ברובו.",
+  "לפי מחקר של ה-CMA הבריטי מ-2022, הצרכנים מצפים לקטלוג מלא, ולכן השירותים מתחרים על מחיר, חוויית משתמש, המלצות ואיכות שמע.",
+  "ב-2016 אלבום Blonde של Frank Ocean יצא בבלעדיות ב-Apple Music, ו-Universal דווח כי אסרה על לייבליה לחתום הסכמים דומים.",
+  "ב-2017 הודיעה Disney שתסיים את ההסכם עם Netflix לסרטי Disney ו-Pixar החדשים בארה\"ב, החל מהפקות 2019, כדי להפעיל מנוי משלה.",
+  "המחבר רוצה חיפוש אחד בכל השירותים, המלצות על בסיס כל מה שצפה בו, ו-Continue Watching יחיד.",
+  "Wianu היא אפליקציית macOS שמציגה רשימת צפייה, Continue Watching משותף וחיפוש שמראה איפה כל סרט או סדרה זמינים, וניתן לצפות ישירות מתוכה."
+ ],
+ "bullets_en": [
+  "Spotify, Apple Music and Amazon Music license from the same three majors (Universal, Sony, Warner), so their catalogs are largely identical.",
+  "A 2022 UK CMA study found consumers expect a comprehensive catalog, so music services compete on price, UX, recommendations and audio quality.",
+  "In 2016 Frank Ocean's Blonde was exclusive to Apple Music; Universal reportedly then barred its labels from similar deals.",
+  "In 2017 Disney announced it would end its Netflix deal for new Disney and Pixar US films from 2019 releases, to feed its own streaming service.",
+  "The author wants one search across all services, recommendations based on everything watched, and a single Continue Watching section.",
+  "Wianu, a macOS app, shows a watchlist, a shared Continue Watching section and search that reveals where each title is available, with in-app playback."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "407",
+ "title": "The App Store and the end of software scarcity",
+ "source_url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+ "site": "manton.org",
+ "pub_date": "2026-12-24",
+ "reading_time": "3 min",
+ "tags": [
+  "devtools",
+  "business",
+  "web"
+ ],
+ "tldr_he": "מנטון ריס טוען שעלות פיתוח תוכנה צפויה לרדת כמעט לאפס, ולכן שוק האפליקציות המסחריות צפוי לקרוס. לדבריו, Apple צריכה לשנות את מודל ה-App Store במקום רק להגן על עמלת ה-30% שלה.",
+ "tldr_en": "Manton Reece argues that the cost of building software will approach zero, so the commercial app market is likely to implode. He says Apple needs to reinvent the App Store rather than just defend its 30% commission.",
+ "bullets_he": [
+  "Apple מגינה על עמלה של 30% על הכנסות ה-App Store באיחוד האירופי ובבתי משפט בעולם",
+  "ככל שיותר תוכנה הופכת לחינמית או זולה, יש פחות הכנסות מאפליקציות שאפל יכולה לגבות מהן אחוז",
+  "מפתחים יעברו יותר למודל מנויים, ותשתיות וצבר שירותים סביב אפליקציה קשים יותר להעתקה זול",
+  "יותר תוכנה תהיה cross-platform כברירת מחדל, מאחר שתחזוקה לשתי פלטפורמות ניידות תעלה כמעט כלום",
+  "הכותב מזכיר שפרסם ב-2011 שאפל טעתה עם אפליקציות חינמיות, וטוען שהאפשרות להפיץ מחוץ לחנות הוכחה כנכונה לאורך 15 שנה"
+ ],
+ "bullets_en": [
+  "Apple has spent years defending its 30% cut of App Store revenue in the EU and in courts worldwide",
+  "As more software becomes free or inexpensive, there is less app revenue for Apple to take a percentage of",
+  "Developers will increasingly move to subscriptions; backend infrastructure and app ecosystems will be harder for competitors to replicate cheaply",
+  "More software will be cross-platform by default, since maintaining two mobile platforms will cost very little",
+  "The author notes he wrote in 2011 about Apple's mistake with free apps and argues distribution outside the store has been proven right over 15 years"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

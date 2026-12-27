@@ -1,0 +1,33 @@
+{
+ "id": "409",
+ "title": "Open source, by invitation",
+ "source_url": "https://lemire.me/blog/2026/12/24/open-source-by-invitation/",
+ "site": "lemire.me",
+ "pub_date": "2026-12-24",
+ "reading_time": "4 min",
+ "tags": [
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "דניאל למייר סגר לציבור את ה-pull requests ברוב פרויקטי הקוד הפתוח שלו, כולל simdjson, simdutf, fast_float ו-Roaring bitmaps, כך שרק משתפי פעולה מוזמנים יכולים לפתוח PR. הוא מנמק זאת בכך שקוד AI נוצר כעת בקלות, ושמירה על הקשב שלו היא העדיפות העליונה.",
+ "tldr_en": "Daniel Lemire closed public pull requests on most of his open-source projects, including simdjson, simdutf, fast_float and Roaring bitmaps, so only invited collaborators can open PRs. He argues that AI makes code contributions cheap to produce, while his attention to reviewing them stays scarce, so protecting attention is now the priority.",
+ "bullets_he": [
+  "הסיבה: הוא מקבל יותר מדי pull requests שצורכים את תשומת ליבו מדי יום, ומגיע למסקנה שאת הערך של תרומת קוד הפחית מאוד כלי AI כמו Opus 5.6.",
+  "פרויקטים שהגבילו הגשות לאחרונה: Ghostty (רק אנשים שמאשר מתחזק), Ladybird (רק המתחזקים), OpenAI Codex (רק הצוות) ו-Streamlit (רק המתחזקים).",
+  "לדברי למייר, פאץ' גדול כבר אינו מעיד על מאמץ רב: פאץ' שדורש שבועיים עבודה נתן אינדיקציה לאכפתיות, אבל היום פאץ' גדול יכול לייצג חמש דקות עבודה.",
+  "המחיר: הוא צפוי לפספס רעיונות טובים ולהפסיק להכיר תורמים חדשים, כולל כאלה שהפכו לאחר מכן למשתפי פעולה קרובים שלו.",
+  "הפרויקטים נשארים זמינים לשימוש, שינוי והפצה; מה שמשתנה הוא שקשה יותר להגיע אליו עם שינויים. SQLite מוזכר כדוגמה: 'open-source, not open-contribution'."
+ ],
+ "bullets_en": [
+  "Reason: he gets too many pull requests draining his attention daily, and argues that AI such as Opus 5.6 has sharply reduced the value of a code contribution.",
+  "Projects that restricted submissions this year: Ghostty (people vouched for by a maintainer), Ladybird (maintainers only), OpenAI Codex (the team) and Streamlit (maintainers only).",
+  "Per Lemire, a large patch no longer signals effort: one that once took two weeks of work may now represent five minutes, so it tells the maintainer little about the author.",
+  "Cost: he will likely miss good ideas and stop meeting new contributors, some of whom later became close collaborators.",
+  "The code stays usable, modifiable and redistributable; what changes is that it is harder to get changes to the author. He cites SQLite's 'open-source, not open-contribution' model as precedent."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

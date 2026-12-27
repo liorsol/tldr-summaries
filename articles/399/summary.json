@@ -1,0 +1,30 @@
+{
+ "id": "399",
+ "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+ "source_url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other",
+ "site": "theguardian.com",
+ "pub_date": "2026-12-23",
+ "reading_time": "3 min",
+ "tags": [
+  "ai",
+  "hardware",
+  "business"
+ ],
+ "tldr_he": "הזמנות Nvidia שבוטלו יצרו עודף של שבבי AI משומשים בשוק. חוב מגובה GPU נמכר כעת למשקיעים מוסדיים וקרנות פנסיה, אבל ערכו תלוי בשאלה אם השבבים ישמרו על ערכם בשוק המשני, והעסקאות עדיין קטנות.",
+ "tldr_en": "Cancelled Nvidia orders have created a glut in the secondhand AI chip market. GPU-backed debt is now being sold to institutional investors and pension funds, but its value depends on whether the chips hold their value on secondary markets, and the deals remain small.",
+ "bullets_he": [
+  "חוב מגובה GPU נמכר למשקיעים מוסדיים וקרנות פנסיה.",
+  "ערך החוב תלוי בשאלה אם שבבי GPU ישמרו על ערכם בשוק המשני.",
+  "יש ביקוש, אבל העסקאות קטנות."
+ ],
+ "bullets_en": [
+  "GPU-backed debt is being sold to institutional investors and pension funds.",
+  "The value of that debt depends on whether GPU chips hold their value on secondary markets.",
+  "Demand exists, but the deals are small."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: 403 Forbidden (summary from newsletter blurb only)"
+}

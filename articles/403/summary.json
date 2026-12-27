@@ -1,0 +1,34 @@
+{
+ "id": "403",
+ "title": "Can we “prove” a browser spec?",
+ "source_url": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/",
+ "site": "nolanlawson.com",
+ "pub_date": "2026-12-24",
+ "reading_time": "6 min",
+ "tags": [
+  "web",
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "נולאן לוסון ביקש מ-Opus 5.5 להוכיח פורמלית ב-Lean את מפרט IndexedDB, במטרה למצוא באגים בדפדפנים ובמפרט עצמו. התהליך מצא תשעה באגים בדפדפנים (שלושה בכל אחד מ-Chromium, Firefox ו-WebKit) וכמה סתירות במפרט, ורובם בחומרה נמוכה.",
+ "tldr_en": "Nolan Lawson asked Opus 5.5 to formally prove the IndexedDB spec in Lean, aiming to find browser and spec bugs. The effort surfaced nine browser bugs (three each in Chromium, Firefox and WebKit) plus several spec inconsistencies, mostly low-severity.",
+ "bullets_he": [
+  "הוגשו 9 באגים לדפדפנים, לאחר בדיקת כפילויות, צמצום ה-repro ושחזור ידני של כל אחד.",
+  "הערך המרכזי היה מודל מצב של כל התוצאות האפשריות של המפרט (למשל put לא תקין, אחריו commit ו-abort בתוך onerror), לא ההוכחות עצמן.",
+  "רוב הבאגים נמצאו בשיטה דומה ל-fuzzing: יצירת אלפי תוכניות מהמודל והרצתן מול הדפדפנים.",
+  "הוכחה אחת מראה שטרנזקציות מתבצעות לפי סדר היצירה שלהן, דבר שרק משתמע מהמפרט.",
+  "הכותב מעריך שנכתבו כ-8,000 שורות Lean שהוא לא מסוגל לאמת בעצמו, ושלפני שנה Claude כבר הגיע כמעט לעבור את Web Platform Tests מפרומפט אחד."
+ ],
+ "bullets_en": [
+  "Nine bugs were filed to browsers (three each for Chromium, Firefox and WebKit), each checked for duplicates, narrowed and reproduced by hand.",
+  "The main value was a state machine of all possible spec outcomes (e.g. put() an invalid record, commit(), then abort() in an onerror handler), not the proofs themselves.",
+  "Most browser bugs came from fuzzer-like generation: thousands of programs produced from the model and run against Chromium, Firefox and WebKit.",
+  "One proof shows transactions apply in creation order, a property only implied by the spec.",
+  "The author cannot verify the roughly 8,000 lines of Lean himself and relies on Claude's comments; a year earlier Claude got close to passing the Web Platform Tests from one prompt."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

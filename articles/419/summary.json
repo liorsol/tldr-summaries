@@ -1,0 +1,29 @@
+{
+  "id": "419",
+  "title": "PLEASE BE CAREFUL WITH THE BAND-AIDS",
+  "source_url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids",
+  "site": "lesswrong.com",
+  "pub_date": "",
+  "reading_time": "11 min",
+  "tags": [
+    "ai",
+    "security"
+  ],
+  "tldr_he": "המאמר מזהיר שתיקון התנהגות בעייתית של מודלים באמצעות דאטהסטים, גריידרים או סביבות חדשות עשוי שלא להספיק לסיכונים בעלי משקל גבוה. לפי התקציר, גישה כזו עלולה גם לשחוק את ההבנה של בעיות יישור (alignment).",
+  "tldr_en": "The article warns that patching misbehavior with new datasets, graders or environments may be insufficient for high-stakes risks. According to the blurb, this approach could also erode understanding of alignment issues.",
+  "bullets_he": [
+    "הטענה המרכזית: תיקוני נקודתיים להתנהגות לא רצויה של מודלים אינם בהכרח מספיקים כשמדובר בסיכונים חמורים.",
+    "התיקונים שנבדקים: דאטהסטים חדשים, גריידרים (graders) או סביבות אימון/הערכה חדשות.",
+    "הסכנה הנוספת שהמאמר מזהיר ממנה: שחיקה בהבנה של בעיות יישור, כלומר פחות ידיעה על מה באמת קורה מאחורי התיקון."
+  ],
+  "bullets_en": [
+    "Core claim: point fixes for undesired model behavior may not be sufficient when the risks are high-stakes.",
+    "Fixes under discussion: new datasets, graders, or environments.",
+    "Additional danger the article flags: erosion of understanding of alignment issues, meaning less insight into what the fix actually changes."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "fetch failed: access denied (HTTP 401); summary from newsletter blurb only"
+}
