@@ -1,0 +1,34 @@
+{
+ "id": "451",
+ "title": "Auto Routing is now available on AI Gateway",
+ "source_url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+ "site": "vercel.com",
+ "pub_date": "2026-12-26",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "Vercel השיקה בבטא ציבורית את Auto Routing ב-AI Gateway, שבוחר מודל לכל בקשה לפי רמת הקושי שלה כדי לאזן בין איכות לעלות. מודל ההחלטה vercel/decision מדרג כל בקשה לאחת מארבע רמות: Light, Standard, Advanced או Frontier.",
+ "tldr_en": "Vercel launched Auto Routing in public beta on AI Gateway, which picks a model per request based on its difficulty to balance quality and cost. The decision model vercel/decision rates each request as Light, Standard, Advanced or Frontier.",
+ "bullets_he": [
+  "vercel/decision לא עונה על הפרומפט עצמו. הוא רק מדרג את הבקשה, וה-Gateway מנתב אותה למודל המדורג ביותר באותה רמה לפי יכולת, ואחר כך לפי מחיר מוערך לאחר התחשבות בקאש.",
+  "כשקאש הפרומפטים חם, השיחה נשארת על אותו מודל וספק. המעבר למודל חזק יותר נעשה רק כשהיתרון ביכולת גובר על עלות איבוד הקאש.",
+  "בתוך לולאות של tool calls התוצאות נשארות על אותו מודל וספק בלי קריאת החלטה נוספת. אחרי שהקאש פג, הבקשה הבאה מדורגת מחדש ויכולה לעבור גם למודל זול יותר.",
+  "המשתמש יכול לבקש בשפה טבעית לעבור למודל חזק יותר או נמוך יותר. התשובה כוללת providerMetadata.gateway.router עם המודל שענה ואת פרטי ההחלטה.",
+  "אין תוספת מחיר לניתוב. הפיצ'ר נתמך ב-AI SDK 6 ומעלה וב-APIs של OpenAI Chat Completions, Responses ו-Anthropic Messages. BYOK אינו נתמך כרגע."
+ ],
+ "bullets_en": [
+  "vercel/decision never answers the prompt itself. It only rates the request, and the Gateway routes it to the top-ranked model in that tier by capability, then by cache-adjusted price.",
+  "While the prompt cache is warm, the conversation stays on the same model and provider. It switches to a more capable model only when the capability gain outweighs the cost of losing the cache.",
+  "Within tool-call loops, results stay on the same model and provider with no extra decision call. Once the cache expires, the next user message is re-rated and may move to a cheaper model.",
+  "Users can ask in plain language to switch to a smarter or lower-intelligence model. Responses report the served model and routing decision in providerMetadata.gateway.router.",
+  "There is no routing surcharge. Auto Routing works with AI SDK 6 or later and the OpenAI Chat Completions, Responses and Anthropic Messages APIs. BYOK is not currently supported."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

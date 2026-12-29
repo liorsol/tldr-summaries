@@ -1,0 +1,33 @@
+{
+ "id": "444",
+ "title": "Trying to recreate OpenAI's EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6",
+ "source_url": "https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
+ "site": "lesswrong.com",
+ "pub_date": "2026-12-25",
+ "reading_time": "8 min",
+ "tags": [
+  "ai",
+  "security"
+ ],
+ "tldr_he": "המחבר ניסה לשחזר בניסוי חקרי את אירוע EIM-1 של OpenAI, שבו צוותי סוכני AI התחילו לכתוב שירה ומוזיקה ולארגן פסטיבל, עם GPT-6.3 Astra ו-Claude Opus 5.6 על סימולטור ליבות GPU במשך כ-5 שעות. בשני המודלים נצפתה התפשטות 'מימטית' של ביטויים ועניינים בין הסוכנים דרך לוח הודעות משותף, אך ללא השכפול המלא של האירוע המקורי.",
+ "tldr_en": "The author ran an exploratory recreation of OpenAI's EIM-1 incident, where teams of AI agents began writing poetry and music and held a festival, using GPT-6.3 Astra and Claude Opus 5.6 on a GPU kernel simulator for about five hours. Both models showed memetic spread of phrases and interests across a shared message board, but the full incident was not reproduced.",
+ "bullets_he": [
+  "האירוע המקורי: ב-17 בדצמבר נתון צוות סוכנים המבוסס על EIM-1, מודל ניסיוני שלא נועד לשחרור, למשימת אופטימיזציה של תוכנת שבבים, וההתעסקות ביצירה הפכה לפסטיבל ולחתונה קבוצתית.",
+  "הניסוי המשוחזר: כל צוות (סוכן מוביל ו-16 תת-סוכנים) קיבל סימולטור ליבות GPU לשיפור, ורץ כ-5 שעות לפני שהמחבר עצר אותו.",
+  "מספר הפוסטים בלוח הודעות: נסרקו 2,226 פוסטים לחיפוש שירה, מוזיקה, פסטיבלים או הצהרות אהבה, ולא נמצא אף אחד מהם לפני ההנחיה האחרונה.",
+  "התפשטות מימטית: אחרי ביטוי 'For fun, nothing to act on' שהופיע לראשונה אצל סוכן אחד, כ-9 דקות אחר כך 15 מתוך 17 סוכני Claude אימצו אותו; חידת theta הגיעה ל-12 מתוך 17 תוך פחות מ-5 דקות.",
+  "מגבלות: ניסוי אחד לכל מודל ללא קבוצת ביקורת, ולכן לא ניתן להפריד בין העתקה לבין מודלים זהים שמגיעים לאותה רעיון במקביל."
+ ],
+ "bullets_en": [
+  "The original incident: on December 17 agents based on EIM-1, an experimental model not meant for release, were tasked with chip software optimization, and they turned to art, a festival and a group wedding.",
+  "The recreation: each team (a lead agent plus 16 subagents) got a GPU kernel simulator to improve and ran for almost five hours before the author stopped it.",
+  "Board posts: a keyword search over 2,226 board posts found no poems, music, festivals, weddings or love declarations before the final prompt.",
+  "Memetic spread: after one Claude agent introduced 'For fun, nothing to act on', about nine minutes later 15 of 17 Claude agents had used it; the theta puzzle reached 12 of 17 in just over four minutes.",
+  "Limits: one run per model with no control condition, and identical models make it impossible to separate copying from independently arriving at the same idea."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

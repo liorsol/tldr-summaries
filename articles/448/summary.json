@@ -1,0 +1,33 @@
+{
+ "id": "448",
+ "title": "ARC-AGI-3",
+ "source_url": "https://arcprize.org/arc-agi/3",
+ "site": "arcprize.org",
+ "pub_date": "",
+ "reading_time": "2 min",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "ARC-AGI-3 הוא מבחן הסקה אינטראקטיבי לסוכני AI, שבו הסוכנים צריכים לחקור סביבות חדשות, להשיג מטרות תוך כדי משחק ולבנות מודל עולם שמתעדכן מתוך ניסיון. המטרה היא למדוד את הפער בין למידה אנושית ללמידה של AI, ולא רק את התשובה הסופית.",
+ "tldr_en": "ARC-AGI-3 is an interactive reasoning benchmark in which AI agents must explore novel environments, pick up goals on the fly, and build world models that update from experience. It aims to measure the gap between human and AI learning, not only final answers.",
+ "bullets_he": [
+  "הסוכנים לומדים בתוך כל סביבה מתוך ניסיון, בלי הוראות בשפה טבעית וללא ידע מוקדם או פרומפטים נסתרים",
+  "המבחן מודד יעילות רכישת מיומנויות לאורך זמן, תכנון לטווח ארוך עם משוב דליל והתאמה מניסיון מרובה שלבים",
+  "המשימות מתוכננות כך שאדם יוכל ללמוד אותן במהירות, וכל סביבה דורשת 100% פתירות על ידי אנשים",
+  "הפלטפורמה כוללת ריצות שניתן לנגן מחדש, ערכת כלים למפתחים ולוח תוצאות",
+  "ARC Prize 2026 הסתיים; האתר מפנה לסיכום התוצאות ולמאמר הטכני"
+ ],
+ "bullets_en": [
+  "Agents learn inside each environment from experience, with no natural-language instructions, pre-loaded knowledge, or hidden prompts",
+  "The benchmark measures skill-acquisition efficiency over time, long-horizon planning with sparse feedback, and adaptation across multiple steps",
+  "Environments are designed so humans can pick them up quickly, and 100% means agents beat every game as efficiently as humans",
+  "The platform includes replayable runs, a developer toolkit and SDK, and a public game set with leaderboards",
+  "ARC Prize 2026 has finished; the site links to its recap and results and to a technical paper"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: benchmark product site"
+}

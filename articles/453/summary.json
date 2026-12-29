@@ -1,0 +1,33 @@
+{
+ "id": "453",
+ "title": "2027 Predictions from VCs and Founders on X",
+ "source_url": "https://2027-predictions-from-x-wvdd.pages.grok.bot/",
+ "site": "2027-predictions-from-x-wvdd.pages.grok.bot",
+ "pub_date": "",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "דף שאוסף 163 תחזיות ל-2027 מ-75 משקיעים ומייסדים, ביניהם Elad Gil, Shaun Maguire מ-Sequoia ו-Aaron Levie מ-Box, ומסודר לפי נושאים. ההסכמה הרחבה היא שאבטחת סייבר תחמיר ושסוכני AI יהפכו לחברי צוות, והמחלוקות נוגעות לרפואה ולרובוטיקה.",
+ "tldr_en": "A page collecting 163 predictions for 2027 from 75 investors and founders, including Elad Gil, Shaun Maguire at Sequoia and Aaron Levie at Box, grouped by theme. The broad agreement is that cyber security gets worse and AI agents become teams and employees; the split is over medicine and robotics.",
+ "bullets_he": [
+  "תחום האבטחה: Elad Gil צופה האצה בהכנסות מהגנת סייבר, ו-Ed Sim אומר שכל חברה הופכת לחברת אבטחה.",
+  "סוכני AI: Michael Truell קורא ל-2027 'שנת העובד ה-AI', ו-Elad Gil רואה מעבר לנחילי סוכנים.",
+  "רפואה במחלוקת: Gene Munster צופה ש-AI ירפא מחלה, ו-Andrew Pignanelli צופה שטיפול סרטן של Anthropic ייכנס לניסוי שלב 1; Dan Robinson סבור שלביולוגיה עדיין יש מגבלות.",
+  "רובוטיקה: Dan Robinson צופה שאינטליגנציית הרובוטים תיפתר עד רבעון 4, אבל חומרת הרובוטים תגביל את ההשפעה ב-2027; Menlo Ventures צופה מכירות רובוטים מבוססות AI של 500 מיליון דולר, בזמן שהומנואידים מפגרים.",
+  "הדף מציג תחזיות של 75 אנשים, מסונן לפי אדם, ומאפשר הורדה ל-PDF."
+ ],
+ "bullets_en": [
+  "Security: Elad Gil expects cyber defense revenue to accelerate, and Ed Sim says every company is a security company.",
+  "AI agents: Michael Truell calls 2027 the year of the AI employee, and Elad Gil sees a shift to agentic swarms.",
+  "Medicine is debated: Gene Munster expects AI to cure a disease, and Andrew Pignanelli expects an Anthropic cancer treatment to enter phase 1 trials; Dan Robinson says biology is still jagged.",
+  "Robotics: Dan Robinson expects robot intelligence to be solved by Q4 but says hardware limits 2027 impact; Menlo Ventures expects AI-powered robot sales to reach $500M while humanoids lag.",
+  "The page lets you filter predictions by person and download a PDF."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: prediction roundup page"
+}

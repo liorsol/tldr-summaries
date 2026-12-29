@@ -1,0 +1,33 @@
+{
+ "id": "427",
+ "title": "Amazon Is Discussing AI Shopping Deals With Meta and OpenAI",
+ "source_url": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks",
+ "site": "thekeyword.co",
+ "pub_date": "2026-12-26",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "אמזון מנהלת שיחות לחיבור החנות שלה לסוכני הקניות של Meta ו-OpenAI, שאותם היא חוסמת כרגע, אבל עדיין אין הסכם וההתקדמות איטית. הנושאים הפתוחים הם איסוף הנתונים, עמלות עתידיות ופרסום, והסכם Instinct מראה שאמזון מוכנה לוותר על המלצות רק כשהיא שומרת על החשבון והתשלום.",
+ "tldr_en": "Amazon is in talks to connect its store to the shopping agents built by Meta and OpenAI, which it currently blocks, but no agreement has been announced and progress is slow. The open issues are data collection, possible future commissions and advertising; the Instinct deal shows Amazon will allow recommendations only while it keeps the account and checkout.",
+ "bullets_he": [
+  "לפי ה-Financial Times (25 בדצמבר), אמזון דנה בחיבור לסוכנים של Meta (Muse) ו-OpenAI (Dots), ששתיהם נחסמו על ידה, אך לא הוכרז הסכם.",
+  "אמזון חוששת מכמות הנתונים ש-Meta תאסוף ומעמלה אפשרית בעתיד; היא רוצה \"עמלה הוגנת\" שתשקף את ערך הנתונים שלה.",
+  "הסוכן Instinct, שפועל מ-21 בדצמבר, ממליץ על מוצרים של אמזון ב-iMessage וב-RCS, אבל המשתמשים משלמים דרך אמזון, וייתכנו מוצרים ממומנים בהמלצות.",
+  "המשא ומתן כולל גם מודעות ותוצאות חיפוש: סוכן שבוחר מוצר עבור המשתמש עלול לדלג על מיקומים ממומנים שמותגים משלמים עליהם.",
+  "לפי BrightEdge, חלקה של אמזון בציטוטים בתשובות הקניות של ChatGPT בארה\"ב ירד ל-2.6% בשבוע סייבר מאנדיי, מ-61.7% שנה קודם, אך הדוח לא קובע כמה מהירידה נובעת מחסימת הסוכנים."
+ ],
+ "bullets_en": [
+  "According to the Financial Times (Dec 25), Amazon is discussing links to agents from Meta (Muse) and OpenAI (Dots), both of which it currently blocks; no agreement has been announced.",
+  "Amazon is wary of how much data Meta would collect and of a possible future commission; it wants a \"fair fee\" that reflects the value of its data.",
+  "The Instinct agent, live since Dec 21, recommends Amazon products in iMessage and RCS, but shoppers pay through Amazon, and sponsored products can appear in its recommendations.",
+  "Ads and search placement are also on the table: an agent that picks a product for a user could skip the sponsored slots brands pay for.",
+  "BrightEdge says Amazon fell to 2.6% of citations in ChatGPT US shopping answers in Cyber Monday week, from 61.7% a year earlier, but does not establish how much of that comes from the agent block."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

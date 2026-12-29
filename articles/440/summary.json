@@ -1,0 +1,34 @@
+{
+ "id": "440",
+ "title": "O(my god)",
+ "source_url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god",
+ "site": "lesswrong.com",
+ "pub_date": "2026-12-26",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "science",
+  "other"
+ ],
+ "tldr_he": "מאמר שמודד את קצב גילוי אלגוריתמים מהירים יותר בבעיות מדעי המחשב הקלאסיות, בעזרת מערכות AI כמו Claude ו-GPT. מאז אוקטובר 2026 מתפרסמת יותר מתוצאה אחת ביום, לעומת כ-אחת לשנתיים וחצי בין 2015 ל-2025, אך רובן אלגוריתמים גלקטיים שאינם ניתנים למימוש מעשי.",
+ "tldr_en": "An article measuring how fast faster algorithms for classic computer-science problems are being discovered, with AI systems such as Claude and GPT doing much of the work. Since October 2026 there has been more than one new result per day, versus about one every two and a half months in 2015–2025, but almost all are galactic algorithms that will not be usable in practice.",
+ "bullets_he": [
+  "מאז אוקטובר 2026 נמצאו יותר מ-106 תוצאות חדשות בשיפור זמני ריצה, לעומת כ-תוצאה אחת כל שני חודשים וחצי בין 2015 ל-2025 — עלייה של כ-95 פעמים בקצב.",
+  "מתוך 46 בעיות שקיבלו אלגוריתם מהיר יותר מאז 2015, 33 קיבלו שיפור ב-3 החודשים האחרונים.",
+  "ב-24 בנובמבר OpenAI הוכיחה חסמים תחתונים למעגלים אלגבריים עבור כפל מטריצות ו-DFT — רק שניים נוספים מתוך 237 הבעיות במאגר.",
+  "הפרכת השערות כמו SETH ו-ETH ביטלה את החסמים התחתונים המותנים של 28 בעיות.",
+  "מתוך תוצאות 2026: 0 בשימוש בפועל, 6 ניתנות למימוש, 99 גלקטיות (אלגוריתמים שמנצחים רק בקלטים עצומים מאוד), ו-1 שלא ניתן היה להכריע."
+ ],
+ "bullets_en": [
+  "Since October 2026 there have been more than 106 new results improving running times, versus about one every two and a half months in 2015–2025 — roughly a 95-fold increase in the rate.",
+  "Of the 46 problems that got a faster algorithm since 2015, 33 got one in the last three months.",
+  "On November 24 OpenAI proved algebraic circuit lower bounds for matrix multiplication and the discrete Fourier transform — only two more of the 237 problems in the wiki.",
+  "Refuted conjectures such as SETH and ETH removed the conditional lower bounds for 28 of the problems.",
+  "Of the 2026 results: 0 in use, 6 implementable, 99 galactic (faster only on absurdly large inputs), and 1 the author could not assess."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

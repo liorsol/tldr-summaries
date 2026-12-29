@@ -1,0 +1,35 @@
+{
+ "id": "443",
+ "title": "Bloodshot: a code-first film studio written in Blood",
+ "source_url": "https://github.com/anomalyco/bloodshot",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "other"
+ ],
+ "tldr_he": "Bloodshot הוא כלי קוד פתוח בשפת Blood שמאפשר לכתוב סרטים בקוד במקום להרכיב אותם בעורכים שונים. הוא משלב מודלינג תלת-ממדי, path tracing, סימולציות, גרפיקת תנועה דו-ממדית, עריכה וסאונד בבסיס קוד אחד, וקומפיילר אותו לבינארי מקומי יחיד.",
+ "tldr_en": "Bloodshot is an open-source film studio written in Blood, where films are authored as code instead of assembled across several apps. It combines 3D modeling, path tracing, simulation, 2D motion graphics, editing and sound in one codebase, compiling each film to a single native binary.",
+ "bullets_he": [
+  "הגרסה 0.1.0 בשלב מוקדם, מיועדת ל-Blood 0.0.23, ואין תאימות לאחור לפני 1.0",
+  "כל סרט מתקמפל לבינארי נייטיב יחיד של כ-5 MB, וכל פריים מתרנדר באופן דטרמיניסטי ובלתי תלוי",
+  "מודלינג בקוד עם סיבובים, splines ו-SDF sculpting מקבילי עד רזולוציה של 1024³, וטקסטורות PBR מבוססות פרוצדורה",
+  "path tracing מואץ חומרה על Apple Silicon (MetalRT), עם OpenPBR ו-physical cameras",
+  "בדיקת כל פריים על ה-CPU בתוך מילישניות לזיהוי clipping וחפיפות לפני רינדור, והתקנה דרך סקריפט, Homebrew או הורדה ישירה",
+  "ייצוא ל-H.264, HEVC, ProRes ו-EXR, וערבוב סאונד עם יעד loudness לפי BS.1770-4"
+ ],
+ "bullets_en": [
+  "Version 0.1.0, early stage, targets Blood 0.0.23, with no backward compatibility before 1.0",
+  "Each film compiles to a single native binary of about 5 MB, and every frame renders independently with deterministic output",
+  "Modeling in code with lathes, sweeps, lofts, splines and parallel sparse SDF sculpting up to 1024³, plus procedural 16-bit PBR textures",
+  "Hardware-accelerated path tracing via MetalRT on Apple Silicon, with OpenPBR materials and physical cameras",
+  "Per-frame CPU checks in milliseconds for clipping and overlaps before rendering; installs via script, Homebrew or direct download",
+  "Export to H.264, HEVC, ProRes and EXR, with sound mastered to a BS.1770-4 loudness target"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: github repo"
+}

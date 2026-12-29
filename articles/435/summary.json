@@ -1,0 +1,34 @@
+{
+ "id": "435",
+ "title": "Endings and beginnings",
+ "source_url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+ "site": "lucumr.pocoo.org",
+ "pub_date": "2026-12-27",
+ "reading_time": "14 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "lang"
+ ],
+ "tldr_he": "ארמין רונאכר כותב שבינואר חשב שהמודלים הגיעו לשיא, וכיום הוא רואה שינוי עמוק בתעשיית התוכנה. לדבריו, חלק מהמהנדסים לא ילכו עם המגמה, וקוד נכתב יותר ויותר בשביל סוכנים ופחות בשביל בני אדם.",
+ "tldr_en": "Armin Ronacher writes that he was wrong in January to think models had peaked, and now sees profound change in the software industry. He argues some engineers will not follow this shift, as code and languages are increasingly built for agents rather than humans.",
+ "bullets_he": [
+  "Blood היא שפת תכנות של כ-1.5 מיליון שורות קוד, שנכתבה בתוך חודשיים.",
+  "הכותב אומר שהוא כבר פחות קורא קוד, וצופה שחלק משפות התכנות והתיעוד ייבנו קודם כול לסוכנים.",
+  "לדבריו, ביצועי rustc אפשר לשפר תוך זמן קצר בעזרת סוכנים, אבל תהליך הביקורת והRFC של פרויקט Rust מקשה על מעבר כזה.",
+  "בשלושת החודשים האחרונים הוא בנה מימוש חדש של Python ו-JavaScript, תכנן כמה שפות תכנות והחליף את הקושחה של הראוטר שלו.",
+  "לדבריו, יש כבר פרויקטים שנבנו כולם עם סוכנים, ולחלק מהמפתחים שלהם אין כבר יכולת לתרום לקוד בלעדיהם."
+ ],
+ "bullets_en": [
+  "Blood is a programming language of about 1.5 million lines of code, written in two months.",
+  "The author says he increasingly skips reading code, and expects languages and docs to be built first for agents.",
+  "He argues rustc performance could be fixed quickly with agents, but Rust's RFC and code-review process makes that switch hard.",
+  "In the last three months he built a new Python and JavaScript implementation, designed several languages, and replaced his router firmware.",
+  "He notes some projects are now built entirely with agents, and some developers can no longer contribute without them."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

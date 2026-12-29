@@ -1,0 +1,34 @@
+{
+ "id": "430",
+ "title": "Cognitive-Adaptive UIs",
+ "source_url": "https://blog.mgechev.com/2026/12/23/cognitive-adaptive-ui-system1-system2/",
+ "site": "blog.mgechev.com",
+ "pub_date": "2026-12-23",
+ "reading_time": "9 min",
+ "tags": [
+  "ai",
+  "web",
+  "security"
+ ],
+ "tldr_he": "מחקר ואב טיפוס של ממשק שמסתגל למצב החשיבה של המשתמש: מסווג בצד הלקוח, בדפדפן, מזהה אם המשתמש במצב System 1 (אינטואיטיבי, גלישה רגועה) או System 2 (אנליטי, השוואה ואימות), ומתאים את הדף בהתאם באמצעות Gemini Flash Live. הכיוון מתאים לאפליקציות רב-מסכיות בעלות החלטות מורכבות, ולא לכלים ממוקדי משימה.",
+ "tldr_en": "A prototype of a UI that adapts to the user's cognitive mode: a client-side classifier infers whether the visitor is in System 1 (intuitive browsing) or System 2 (analytical comparison) from browser behavior, and Gemini Flash Live adapts the page accordingly. Best suited to multi-screen, high-stakes web apps, not single-purpose utilities.",
+ "bullets_he": [
+  "הסיווג רץ בתוך הדפדפן בפחות מ-1 אלפית השנייה, במודל Hidden Markov בן 3 מצבים (System 1, Balanced, System 2).",
+  "האות הוא התנהגותי: מהירות וקינמטיקה של הסמן, קצב גלילה, בחירות טקסט וחזרה בניווט; מצלמה (getUserMedia) היא אופציונלית בלבד, והזיהוי מתבצע על המכשיר.",
+  "הדמו כולל שלוש אפליקציות בנות חמישה מסכים כל אחת: חנות אודיו, פלטפורמת נופש ופרסום מדעי.",
+  "Gemini Flash Live מוסיף 200-400 מילישניות לכל יצירה, ולכן המערכת מחממת מראש את הממשק הבא לפי חיזוי הניווט.",
+  "הכותב ממליץ על ממשק קבוע לכלים ממוקדים כמו לוח שנה, עורך קוד או גיליון אלקטרוני, ומציין שהכיוון דורש כיול מנתונים אמיתיים לפני ייצור."
+ ],
+ "bullets_en": [
+  "Classification runs in under 1 ms in the browser tab, using a 3-state Hidden Markov Model (System 1, Balanced, System 2).",
+  "Signals are behavioral: pointer kinematics, scroll rhythm, text selections, and navigation loops. The getUserMedia camera signal is opt-in, and processing stays on-device.",
+  "The demo has three five-screen apps: an audio storefront, a weekend travel platform, and a science publication.",
+  "Gemini Flash Live adds 200-400 ms per generation, so the client pre-warms the next view based on route prediction.",
+  "The author advises a fixed layout for single-purpose tools like calendars, code editors, and spreadsheets, and calls for empirical calibration before productionizing."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

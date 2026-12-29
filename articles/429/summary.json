@@ -1,0 +1,34 @@
+{
+  "id": "429",
+  "title": "A Golden Age for the Living",
+  "source_url": "https://snscratchpad.com/posts/a-golden-age-for-the-living/",
+  "site": "snscratchpad.com",
+  "pub_date": "2026-12-27",
+  "reading_time": "7 min",
+  "tags": [
+    "ai",
+    "security",
+    "other"
+  ],
+  "tldr_he": "המאמר משתמש בהיסטוריה של הרנסנס, בעקבות ספרה של אדה פאלמר, כדי לטעון שתקופת ה-AI תיזכר כ'עידן זהב' רק אם האנשים שחיים בה ירוויחו ממנה בפועל. הכותב מציע למדוד התקדמות לפי תוצאות ולא לפי מדדי ביצועים, לשמור על סמכות אנושית על מערכות AI, ולבנות מוסדות שמסוגלים ללמוד ולשתף פעולה חוצה גבולות.",
+  "tldr_en": "Drawing on Ada Palmer's history of the Renaissance, the essay argues that the AI era will only be a golden age if the people living through it actually benefit. The author proposes measuring progress by outcomes rather than benchmarks, keeping human authority over AI systems, building institutions that learn, and cooperating across borders.",
+  "bullets_he": [
+    "בשנת 1506 חבר של מקיאוולי ביקש ממנו לתעד את העשור שחי בו, למרות שאותו עשור הניב את דוד של מיכלאנג'לו ואת המונה ליזה.",
+    "הדפוס של גוטנברג לא הפך לכלכלי מיד: רק עשרות שנים אחר כך, כשהמדפיסים הצליחו להגיע לקוראים מפוזרים ברחבי אירופה.",
+    "הכותב מציע לטפל בסוכני AI כסיכון מבפנים: זהות נפרדת לכל סוכן, הרשאות מוגבלות למשימה, יומן קריא לאדם ו'בלם חירום' שמפעיל מורשה יכול למשוך.",
+    "צ'זארה בורג'ה גדל על קיקרו ואפלטון ובכל זאת הפך לאחד האכזריים בתקופתו, כטיעון נגד ההנחה שחינוך או יכולת לבדה מייצרים חברה טובה יותר.",
+    "החברה המלכותית בלונדון, שנוסדה ב-1660, אימצה את הסיסמה Nullius in verba: 'אל תקחו את דברו של אף אחד'."
+  ],
+  "bullets_en": [
+    "In 1506, a friend urged Machiavelli to record the decade he had just lived through, even though it had produced Michelangelo's David and Leonardo's Mona Lisa.",
+    "Gutenberg's printing press only became economically viable decades later, once printers found ways to reach readers scattered across Europe.",
+    "The author argues AI agents should be treated as insider risks: each with its own identity, access limited to the task, a human-readable action record, and an emergency brake that authorized people can pull.",
+    "Cesare Borgia grew up reading Cicero and Plato yet became one of the most ruthless figures of the Renaissance, which the author uses to challenge the idea that better models alone yield better societies.",
+    "The Royal Society, founded in London in 1660, adopted the motto Nullius in verba, 'take nobody's word for it'."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}

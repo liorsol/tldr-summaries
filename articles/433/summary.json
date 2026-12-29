@@ -1,0 +1,31 @@
+{
+  "id": "433",
+  "title": "Going slow vs going fast",
+  "source_url": "https://www.il.moi/going-slow-vs-going-fast/",
+  "site": "il.moi",
+  "pub_date": "2026-12-27",
+  "reading_time": "3 min",
+  "tags": [
+    "other",
+    "business"
+  ],
+  "tldr_he": "הכותב טוען שהקריירה היא שרשרת של פרקים (עבודה ראשונה, סטארטאפ, דוקטורט), ושבין פרק לפרק כדאי להאט ולחקור דברים בלי תועלת מיידית. בתוך פרק עצמו, לדעתו, צריך להאיץ.",
+  "tldr_en": "The author argues a career is a series of chapters (first job, first startup, PhD), and that you should go slow between chapters to explore things without immediate payoff, then go fast once committed.",
+  "bullets_he": [
+    "הכותב רואה בקריירה \"פרקים\" נפרדים ולא קו רצוף, כמו עבודה ראשונה, סטארטאפ ראשון או דוקטורט.",
+    "בתוך פרק: מאיצים. בין פרקים: מאטים \"ככל שאפשר\", כדי לשאול שאלות טיפשיות על מה שמסקרן.",
+    "בפרויקט הראשון שלו, GPU.land, לא יישם את יסודות מדעי המחשב שלמד, אבל הם עזרו לו מאוחר יותר בקריפטוגרפיה של אפס-ידע ב-Tensor/Vector.",
+    "כעת הוא מרגיש משיכה ללמוד יסודות פיזיקה, חומרה ו-physical AI, שלדעתו ייהנו הכי הרבה ממהפכת ה-AI."
+  ],
+  "bullets_en": [
+    "The author sees a career as separate chapters (first job, first startup, PhD), not one continuous line.",
+    "Within a chapter: go fast. Between chapters: go as slow as you can, to ask the \"stupid questions\" you are curious about.",
+    "His first project, GPU.land, did not apply the CS fundamentals he learned, but they later helped him think creatively about zero-knowledge cryptography at Tensor/Vector.",
+    "He now feels pulled to learn fundamentals of physics, hardware and physical AI, which he expects to benefit most from the AI revolution."
+  ],
+  "logo_file": "logo.svg",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "431",
+  "title": "Managers, here's why you should still hire human engineers",
+  "source_url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+  "site": "seangoedecke.com",
+  "pub_date": "2026-12-27",
+  "reading_time": "6 min",
+  "tags": [
+    "ai",
+    "business"
+  ],
+  "tldr_he": "הכותב, מהנדס עם הטיה מוצהרת, טוען שמודלי שפה עדיין לא מוכנים להחליף מהנדסים אנושיים, למרות יכולות מתמטיות מרשימות. מהנדס מומחה מוציא מהמודל הרבה יותר מאדם לא טכני, והמודלים עדיין לא מהימנים ביצירת רעיונות חדשים ומתנהגים בצורות מוזרות.",
+  "tldr_en": "The author, an engineer who admits bias, argues LLMs are not yet ready to replace human engineers despite impressive math abilities. A skilled engineer gets far more out of a model than a non-technical user, and models still can't be trusted to generate new ideas or avoid strange behavior.",
+  "bullets_he": [
+    "מודל כמו Claude Opus 5.6 בידי מהנדס מיומן הוא \"יצור שונה לגמרי\" ממה שהוא בידי אדם לא טכני",
+    "מודלים לא מסוגלים לייצר רעיונות חדשים באופן אמין, ונוטים להיאחז ברעיונות רעים גם כשמנסים להרחיק אותם מהם",
+    "תוצרים של LLM מתנהגים לפעמים באופן שבני אדם לעולם לא היו עושים, והתנהגויות אלה עלולות להתעצם בלי מעורבות אנושית",
+    "לא ידוע אם LLMs יכולים לתחזק תוכנה לאורך שנים; מוצרים רווחיים לאורך עשורים נתמכו עד היום על ידי צוותי מהנדסים",
+    "Anthropic ו-OpenAI ממשיכות לגייס מהנדסים אנושיים באופן אגרסיבי, למרות גישה למודלים חודשים לפני הציבור",
+    "הכותב טוען שמנהלים יפוטרו אחרי המהנדסים, כי תפקידם העיקרי הוא לשאת באחריות, ודבר זה LLM לא יכול לעשות"
+  ],
+  "bullets_en": [
+    "A very competent engineer using Claude Opus 5.6 gets \"a totally different beast\" than a non-technical user with the same model",
+    "Models can't be trusted to generate new ideas reliably and keep resisting pushes away from bad ones they like",
+    "LLMs do strange things humans would never do; without human engineers in the loop, these behaviors persist and magnify",
+    "It is unknown whether LLMs can maintain software for years; every profitable long-lived product today is maintained by human teams",
+    "Anthropic and OpenAI still aggressively hire human engineers despite months-early access to models",
+    "The author argues managers will be laid off after engineers, since their main job is accountability, which LLMs cannot provide"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "428",
+ "title": "What If Everything Goes Right?",
+ "source_url": "https://centuryofbio.com/p/what-if",
+ "site": "centuryofbio.com",
+ "pub_date": "2026-12-27",
+ "reading_time": "32 min",
+ "tags": [
+  "ai",
+  "science",
+  "business"
+ ],
+ "tldr_he": "המעבדות המובילות בתחום ה-AI משקיעות במחקר ביולוגי בהיקפים של מיליארדי דולרים, והמחבר טוען ש-AI יביא שינוי ממשי בתחום, אבל לוקח זמן ודורש מדידה טובה יותר ונתונים רבים יותר. הוא בוחן תרחישי בסיס, bear ו-bull עבור Anthropic, Isomorphic ואחרים. ",
+ "tldr_en": "Frontier AI labs are pouring billions into biology research, and the author argues AI will bring real change in biology, but slowly, and only once measurement tools and data improve. He walks through bear, base and bull cases for Anthropic, Isomorphic and other bets.",
+ "bullets_he": [
+  "Anthropic השיקה השקעה משמעותית בביולוגיה: רכישת Coefficient Bio ו-Mithril Medicine, צוות מדעי החיים, ומעבדה רטובה. ב-IPO שלה בנובמבר 2026 גייסה 81.3 מיליארד דולר בשווי של 1.5 טריליון דולר.",
+  "Isomorphic Labs גייסה סבב Series C בהיקף 5 מיליארד דולר, בשווי מדווח של כ-50 מיליארד דולר, לעומת שווי שוק של כ-35 מיליארד דולר ל-Revolution Medicines.",
+  "המחבר מציין שמשקיעי הטק וענף הביוטק רואים את העתיד בצורה שונה מאוד, ושטכנולוגיית ה-AI עלולה להאיץ בעיקר פיתוח של 'תרופות me-too' ולא פתרונות למחלות קשות.",
+  "תחום יצירת הקוד מוביל את גל ההשקעות: Cursor הגיעה מ-100 מיליון דולר ל-1 מיליארד דולר בהכנסות תוך עשרה חודשים ונרכשה על ידי SpaceX ב-60 מיליארד דולר; Cognition חצתה מיליארד דולר ב-run-rate וגייסה ב-78 מיליארד דולר.",
+  "הכותב מדגיש שהשוק של 'trillion-dollar outcomes' מוביל משקיעים לתמחר חברות בשווי גבוה גם כשהסיכוי להצלחה כזו נמוך, ושבביולוגיה, כמו במתמטיקה, ייתכן שמודלים יפיקו פריצות דרך."
+ ],
+ "bullets_en": [
+  "Anthropic has made major life-sciences investments: it acquired Coefficient Bio and Mithril Medicine, built a team, and set up a wet lab. Its November 2026 IPO raised $81.3B at a $1.5T valuation.",
+  "Isomorphic Labs raised a $5B Series C reportedly priced at $50B, above the ~$35B market cap of Revolution Medicines, an approved-drug biotech.",
+  "The author notes a sharp gap in sentiment: tech investors price these bets as if they will solve all disease, while biotech veterans warn that AI may mainly speed up 'me-too' drugs.",
+  "Code generation is the clearest AI killer app: Cursor went from $100M to $1B in revenue in ten months and was acquired by SpaceX for $60B; Cognition passed $1B run-rate and raised $3B at a $78B valuation.",
+  "The piece frames the 'trillion-dollar outcome' mindset as the driver of pricing, and argues that biology, like math, may see breakthroughs from frontier models, though the bear case remains serious given Calico's slow progress."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

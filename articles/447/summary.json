@@ -1,0 +1,33 @@
+{
+ "id": "447",
+ "title": "Pulling Up the Ladder, Locking Down the Future",
+ "source_url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+ "site": "joshstrange.com",
+ "pub_date": "2026-12-27",
+ "reading_time": "8 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "הכותב טוען שמעבדות ה-AI הגדולות, תחת כותרת הבטיחות, מגבילות את אופן השימוש במודלים שלהן – בין היתר באיסור על pre-training וחסימת גישת סוכנים ל-Amazon ללא הסבר. לדבריו, הדבר מרחיב את הפער בין בעלי היכולת לבין השאר, ומסכן את המודלים הפתוחים ואת היכולת ללמוד ולבנות.",
+ "tldr_en": "The author argues that the biggest AI labs, under a safety banner, are restricting how others may use their models, including banning pre-training work and blocking agent access to Amazon without explanation. He says this widens the gap between the haves and have-nots and threatens open-weight models and the ability to learn and build.",
+ "bullets_he": [
+  "הכותב מציין שAnthropic חסמה גישת סוכנים ל-Amazon ללא הסבר, ומונעת מהמודל לסייע ביצירת LLM או בתיקון באגים בקוד של המשתמש.",
+  "לפי המאמר, שתי חברות גדולות מציעות תוכניות מיוחדות לגישה לגרסאות של מודלים עם פחות הגבלות, בעוד הגרסאות הזמינות לציבור מוגבלות הרבה יותר.",
+  "הוא טוען שאיסור על pre-training הוא צעד מדאיג במיוחד, ומשווה זאת לכך שאינטל תכבה מעבד כשמישהו עוסק בתכנון שבבים.",
+  "הכותב מזהיר ממצב שבו רק מעבדות החזית או הצבא יחזיקו במודלים החזקים ביותר, ומפני איסור על מודלים בקוד פתוח (open-weight).",
+  "המאמר מקשר את הנושא למצלמות Flock למעקב המוני, וטוען ששליטה במודלים עלולה לאפשר הסתרה או עיוות של אמת לא נוחה."
+ ],
+ "bullets_en": [
+  "The author notes Anthropic blocked agent access to Amazon with no explanation, and that its models are prevented from helping create an LLM or from fixing bugs in a user's own code.",
+  "According to the essay, two major labs run special programs giving select parties access to less-safeguarded model versions, while public versions are far more restricted.",
+  "He calls banning pre-training especially worrying, comparing it to Intel shutting down a CPU when someone works on chip design.",
+  "He warns of a future where only frontier labs or the military hold the strongest models, and that open-weight models could be banned or limited to approved ones.",
+  "The essay links the topic to Flock's mass-surveillance cameras and argues that control over models could let governments hide or distort uncomfortable truths."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

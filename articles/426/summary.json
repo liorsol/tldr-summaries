@@ -1,0 +1,36 @@
+{
+ "id": "426",
+ "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+ "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+ "site": "tomshardware.com",
+ "pub_date": "2026-12-27",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "hardware",
+  "business"
+ ],
+ "tldr_he": "אנבידיה מתכננת להפוך לחברת מודלי AI מובילה: היא תפתח מודלי בסיס פתוחים שקרובים ליכולות ה-LLM המסחריים המובילים, ותשכיר את חומרת ה-AI שלה במקום למכור אותה כדי לשמור על שליטה בשימוש בה. המהלך עשוי להעמיד אותה בתחרות ישירה מול הלקוחות הגדולים שלה, ולהפוך אותה לאחת הנהנות מהכנסות חוזרות גדולות בעולם.",
+ "tldr_en": "Nvidia plans to become a frontier AI model developer, offering open foundation models close to the capabilities of leading proprietary LLMs, and will rent out its AI hardware instead of selling it so it keeps control over how it is used. The move could put it in direct competition with its largest customers, while also making it one of the world's largest recipients of recurring revenue.",
+ "bullets_he": [
+  "הואנג טען שאנבידיה כבר מובילה בתחומים: Cosmos (AI פיזי), GR00T (רובוטיקה הומנואידית), Alpamayo (רכבים autonomous) ו-BioNeMo (ביולוגיה). בתחום ה-LLM היא מודה שהיא מפגרת, ותטפל בכך עם Nemotron-4.",
+  "החברה לא מצפה לעקוף את מודלי ה-LLM הכלליים של Anthropic, Google, OpenAI ו-xAI בטווח הקרוב, אלא להציע מודלים פתוחים שהשותפים יוכלו לכוונן באמצעות למידת חיזוק. שותפים שהוזכרו: Cognition, Mistral ו-Perplexity.",
+  "Mistral 5 Nano ו-Mistral 5 Flash, שפותחו בשיתוף עם אנבידיה ושוחררו ב-17 בדצמבר כמודלים פתוחי משקולות. לפי הדיווח, ל-Mistral 5 Flash בגודל 422 מיליארד פרמטרים יש ביצועים בקנה אחד עם המודלים האחרונים של DeepSeek, GLM ו-Qwen.",
+  "אנבידיה תשכיר שרתי AI במקום למכור אותם, כדי לצמצם הברחה לסין. הואנג אמר: \"במקום למכור את המוצר, אנחנו בעצם הולכים להשכיר אותו\", ושמירה על הבעלות בטכנולוגיה לאורך כל שרשרת האספקה.",
+  "אנבידיה תעסיק לראשונה ותיקי קהילת המודיעין האמריקאית, ותמנה קצין ציות ראשי שידווח ישירות לדירקטוריון. היא גם תצטרך לפקח על חלק מהנכסים שלה לאורך עשרות שנים, עד לסילוקם.",
+  "עסקת רכישת Hugging Face בסך 12.93 מיליארד דולר, שהוכרזה בספטמבר, משכה תשומת לב של רשויות antitrust בארה\"ב ובאירופה. העסקה הייתה אמורה להיסגר, אם תתקדם, בחצי הראשון של 2026."
+ ],
+ "bullets_en": [
+  "Huang claims Nvidia already leads in Cosmos (physical AI), GR00T (humanoid robotics), Alpamayo (autonomous vehicles) and BioNeMo (biology). Its only admitted gap is LLMs, which it plans to address with Nemotron-4.",
+  "Huang does not expect Nvidia to surpass general-purpose LLMs from Anthropic, Google, OpenAI and xAI soon. Instead it plans open foundation models that partners can fine-tune with reinforcement learning. Named partners: Cognition, Mistral and Perplexity.",
+  "Mistral 5 Nano and Mistral 5 Flash, co-developed with Nvidia and released as open-weight models on December 17. Reportedly the 422-billion-parameter Mistral 5 Flash performs on par with the latest DeepSeek, GLM and Qwen models.",
+  "Nvidia will rent AI servers at $5 per GPU-hour instead of selling them, to curb smuggling to China. Huang: \"Rather than selling the product, we are essentially going to be renting the product,\" while keeping ownership of its technology across the supply chain.",
+  "Nvidia will hire US intelligence community veterans for the first time and appoint a chief compliance officer reporting directly to the board. It will also have to monitor some of its assets for decades, through to their disposal.",
+  "The proposed $12.93 billion Hugging Face acquisition, announced in September, has drawn the attention of antitrust authorities in the US and Europe. If it goes through, it was expected to close in the first half of 2026."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

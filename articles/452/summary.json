@@ -1,0 +1,33 @@
+{
+ "id": "452",
+ "title": "Google testers spot Gemini 4 Neon routing and Hydrogen Fast",
+ "source_url": "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/",
+ "site": "testingcatalog.com",
+ "pub_date": "2026-12-27",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "lang"
+ ],
+ "tldr_he": "טסטרים שמשתמשים ב-Antigravity מדווחים ש-Gemini 4 Neon מנותב כעת למודל Neon חדש יותר, אף שגוגל לא אישרה שום שינוי. במקביל, מזהה מכסה בשם gemini-4-hydrogen-fast-qcd הופיע ברשומות Google Cloud, מה שמרמז על מודל נוסף שטרם הוכרז.",
+ "tldr_en": "Testers using Antigravity report that Gemini 4 Neon is routing to a newer Neon model, though Google has not confirmed any change. A quota identifier, gemini-4-hydrogen-fast-qcd, also appeared in Google Cloud records, hinting at another unannounced model.",
+ "bullets_he": [
+  "טסטר טען ש-Gemini 4 Neon מנותב למודל Neon חדש, וש-Carbon מנותב ל-carbon-ultra-b. גוגל לא אישרה את הטענות.",
+  "בסשן מנותב, המודל ענה ש-Claude Opus 4.7 הושק ב-16 באפריל 2026, ואז בנה SVG של פליקן על אופניים במשך 32 דקות.",
+  "המודל המנותב לוקח כ-1 עד 2 דקות עד להפקת הפלט.",
+  "הקודנאם Cobalt הוא ה-Neon. טסטרים מצאו לפחות 10 snapshots חדשים מאז השקת Neon, תחת השם Cobalt-C.",
+  "המזהה gemini-4-hydrogen-fast-qcd הופיע במכסות Google Cloud ב-15 בדצמבר, שלושה ימים לפני השקת Gemini Helium."
+ ],
+ "bullets_en": [
+  "A tester claimed Gemini 4 Neon routes to a new Neon model and Carbon routes to carbon-ultra-b. Google has not confirmed either claim.",
+  "In a routed session, the model answered that Claude Opus 4.7 launched on April 16, 2026, then spent 32 minutes building an SVG of a pelican riding a bike.",
+  "The routed model takes about 1 to 2 minutes to produce output.",
+  "The Cobalt codename is the Neon family. Testers found at least 10 new snapshots since Neon launched, under the name Cobalt-C.",
+  "The identifier gemini-4-hydrogen-fast-qcd appeared in Google Cloud quota records on December 15, three days before Gemini Helium launched."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

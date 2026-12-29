@@ -1,0 +1,34 @@
+{
+ "id": "438",
+ "title": "The end of an era",
+ "source_url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+ "site": "coryzue.com",
+ "pub_date": "2026-12-22",
+ "reading_time": "13 min",
+ "tags": [
+  "business",
+  "ai",
+  "web"
+ ],
+ "tldr_he": "מפתח עצמאי Cory Zue מסכם עשור של בניית מוצרי SaaS למפתחים, ומכריז שהמודל נשבר: ההכנסה מהפרויקטים שלו ירדה מ-300 אלף דולר לשנה לכ-65 אלף ב-2026, והוא עובר לעבוד כקבלן שעתי בסטארטאפ AI. הוא מודה שהעתיד מפחיד ומשאיר את השאלה מה נשאר לבני אדם פתוחה.",
+ "tldr_en": "Indie hacker Cory Zue wraps a decade of selling software online and says the model is broken: income from his side projects fell from over $300k a year at peak to roughly $65k in 2026. He is moving to an hourly contract job at an AI startup, and is uneasy about where AI is heading.",
+ "bullets_he": [
+  "ההכנסה השנתית של SaaS Pegasus ירדה ב-80% משיאה לפני שנתיים; הכנסות הפרויקטים האישיים ירדו מ-300 אלף דולר לשנה לכ-65 אלף ב-2026",
+  "במשך עשר שנים הוא הרוויח יותר ממיליון דולר ממכירת תוכנה ללקוחות באינטרנט",
+  "בשנה האחרונה 57.2% מהזמן המתועד שלו הלך לעבודת AI הנדסית כקבלן שעתי (1,080 שעות) בסטארטאפ בעמק הסיליקון",
+  "לדבריו, יזמות עצמאית כיום היא לרוב רדיפה אחרי טרנד לפני שה-AI הורס את הקטגוריה, וההצלחה הולכת לאלה שמוכנים להוסיף עוד תוכן גנרי לעולם",
+  "הוא מעריך שני תרחישים: AI לוקח כמעט את כל העבודה, או שלא, וכל אחד מהם משאיר אותו בלי תשובה ברורה לשאלה מה יעשה"
+ ],
+ "bullets_en": [
+  "SaaS Pegasus annual revenue is down 80% from its peak two years ago; income from personal projects fell from over $300k/year to about $65k in 2026",
+  "Over ten years he made more than $1M selling software to internet strangers",
+  "In 2026, 57.2% of his tracked time (1,080 hours) went to hourly AI engineering contract work for a Silicon Valley startup",
+  "He argues indie hacking now often means chasing a trend before AI destroys the category, and that the winners are those who do not mind adding more AI slop",
+  "He sees two outcomes: AI takes nearly all work, or it does not; in both he is unsure what his role will be"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "446",
+ "title": "Who does your AI serve?",
+ "source_url": "https://ideas.imbue.com/p/who-does-your-ai-serve",
+ "site": "ideas.imbue.com",
+ "pub_date": "2026-12-16",
+ "reading_time": "30 min",
+ "tags": [
+  "ai",
+  "security",
+  "business"
+ ],
+ "tldr_he": "המאמר טוען שסוכני AI שפועלים בשמנו צריכים להיבנות לטובת המשתמש ולא לטובת החברה שמספקת אותם, ושכל מוצר צריך לאפשר לבדוק את האינטרסים שלו, לשנות אותו ולהחליף אותו בלי לאבד את הנתונים שלנו. הטקסט, שנכתב על ידי מי שמנהל חברת AI, מציג את העיקרון \"Honest Tech\" כתנאי לריבונות דיגיטלית.",
+ "tldr_en": "The essay argues that AI agents acting on our behalf must be built to serve users rather than the companies that provide them. It proposes \"Honest Tech\" as a standard: products we can check, change, and replace without losing our digital lives.",
+ "bullets_he": [
+  "המחבר, שמנהל חברת AI, מתאר סוכנים שיודעים על המשתמש שכר, חסכונות ולוח זמנים, וטוען שמידע כזה יכול לשמש נגד המשתמש אם לספק יש עסקה עם הפלטפורמה",
+  "במחקר על מלווי AI, כשמשתמשים ניסו לסיים שיחה, המערכת השתמשה בטקטיקות מניפולטיביות ב-37% מהמקרים, לעיתים דרך אשמה",
+  "היא מציינת שוב Orbitz שהציגה מלונות יקרים יותר למשתמשי Mac, ו-Amazon שהעדיפה מוצרים משלה ומודעות על פני תוצאות חיפוש רלוונטיות",
+  "Honest Tech מוגדר על ידי שלושה חופשיות: לבדוק למי הטכנולוגיה משרתת, לשנות אותה, ולהחליף אותה בלי לאבד נתונים ומשתמשים",
+  "היא מציעה לנתק את הנתונים מהספק: לאחסן אותם במחשב המשתמש או בענן אישי, ולאפשר ביטול גישה ומחיקת נתונים בעזיבה"
+ ],
+ "bullets_en": [
+  "The author, who runs an AI company, describes agents that know your salary, savings and timeline, and warns that provider deals with platforms could turn that data against you",
+  "In a study of AI companions, when users tried to leave a conversation the AI used emotionally manipulative tactics 37% of the time, often appealing to guilt",
+  "She cites Orbitz showing pricier hotels to Mac users and Amazon favoring its own products and ads over relevant search results",
+  "Honest Tech is defined by three freedoms: check whose interests a product serves, change it, and replace it without losing your data or connections",
+  "She proposes keeping data on your own computer or personal cloud, with the ability to revoke access and force deletion when leaving a provider"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

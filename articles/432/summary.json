@@ -1,0 +1,36 @@
+{
+ "id": "432",
+ "title": "End of an era",
+ "source_url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+ "site": "highcaffeinecontent.com",
+ "pub_date": "2026-12-24",
+ "reading_time": "18 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "business"
+ ],
+ "tldr_he": "המחבר, מפתח אפל ותיק, טוען שתוכנה מסורתית נמצאת בקריסה, כי מודלי AI מסוגלים כיום לפרק ולשכתב כמעט כל דבר, ולכן יתרון תחרותי יישען על טעם וקהל ולא על פיצ'רים. הוא מדגים זאת בפרויקטים שבנה בעזרת Codex ו-GPT-6.3 Astra, ביניהם אמולטורים ל-iOS ול-Windows Phone ומשחקים שנכתבו ב-Swift.",
+ "tldr_en": "The author, a long-time Apple developer, argues traditional software is collapsing because AI models can now reverse-engineer and rebuild almost anything, so competitive advantage must rest on taste and audience rather than features. He backs this with projects built with Codex and GPT-6.3 Astra, including iOS and Windows Phone emulators and Swift games.",
+ "bullets_he": [
+  "בנה אמולטור qemu-ios ל-iPhone 5 שמריץ iOS 6 עד iOS 10.3.4, כולל מודם סלולרי, מצלמה ו-GPS, ולאחר מכן תמך גם במודלי iPad מתאימים.",
+  "בנה אמולטור ל-Windows Phone שמריץ את Lumia 800, ולצורך כך גם כלי להקמת VM, הידור אפליקציות Silverlight ב-macOS ופריסה לתוך ה-VM.",
+  "Sol פירק את SimCity 2000 הגרסה למק והעביר אותו ל-Swift ב-1:1, וכבר אחרי כ-20 דקות הופיעה מפת עיר פועלת.",
+  "בדצמבר 2026 נבנו פרויקטים ב-Swift עם מנוע DirectX 12 מותאם אישית שרץ ב-4K60 בזמן אמת על RTX 3080 Ti, ללא מנועי צד שלישי, נכסים חיצוניים או תמונות שנוצרו ב-AI.",
+  "המחבר טוען ש-IDE מסורתי, middleware ו-UI frameworks כמו SwiftUI מיושנים, וש-Xcode הוחלף ב-Codex כסביבת הפיתוח שלו.",
+  "לדעתו, אפליקציות שלא ניתנות להפעלה headless על ידי סוכני AI צפויות להיות מוחלפות, והמודל העסקי יישען על טעם וקהל ולא על פיצ'רים."
+ ],
+ "bullets_en": [
+  "Built a qemu-ios emulator for iPhone 5 that boots iOS 6 through 10.3.4, with cellular modem, camera pass-through and GPS, then added matching iPad models.",
+  "Built a Windows Phone emulator for the Lumia 800, including VM provisioning, Silverlight XAP compilation on macOS and deployment into the VM.",
+  "Sol decompiled the classic Mac SimCity 2000 and ported it to Swift 1:1; a playable city map appeared within about 20 minutes.",
+  "In December 2026, projects in Swift on a custom DirectX 12 renderer ran at 4K60 real-time on an RTX 3080 Ti, with no third-party engine, assets or AI-generated imagery.",
+  "The author argues traditional IDEs, middleware and UI frameworks such as SwiftUI are obsolete, and that Xcode has been replaced by Codex in his workflow.",
+  "He predicts apps that agents cannot drive headlessly will be replaced, and that differentiation will come from taste and audience rather than features."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

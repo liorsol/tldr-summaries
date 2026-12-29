@@ -1,0 +1,34 @@
+{
+ "id": "450",
+ "title": "Open-sourcing Ling-3.3-flash for more efficient AI agents",
+ "source_url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+ "site": "developer.ant-ling.com",
+ "pub_date": "2026-12-26",
+ "reading_time": "6 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "Ant Group שחררה את Ling-3.3-flash, מודל מולטימודאלי בקוד פתוח עם חלון הקשר מקורי של 1M טוקנים, שנבנה במיוחד לסוכני AI. המודל שומר על כ-560B פרמטרים (25B פעילים לטוקן) ומשפר את הביצועים תוך צריכת פלט קטנה יותר למשימה.",
+ "tldr_en": "Ant Group released Ling-3.3-flash, an open-source multimodal model with a native 1M-token context window, built for AI agents. It keeps about 560B parameters (25B active per token) and improves results while using fewer output tokens per task.",
+ "bullets_he": [
+  "מדד Artificial Analysis Intelligence Index עלה מ-30 ל-41 לעומת Ling-3.2-flash.",
+  "ממוצע הפלט לכל משימה ירד מ-267,000 ל-195,000 טוקנים (ירידה של 27%).",
+  "שיעור ההזיות ירד מ-34.7% ל-20.8% ב-AA-Omniscience; בבדיקות קוד עם 128K-256K טוקני קלט, התפוקה המרבית הגיעה ל-2.75 פי מהמודל הקודם.",
+  "ב-Terminal-Bench 4.1 שיעור השלמת המשימות של סוכני קוד עלה מ-35.4% ל-61.1%; ב-AutomationBench-AA השלמת יעדים עלתה מ-54.5% ל-78.7%.",
+  "המודל מחליף שכבות MLA ב-compressed sparse attention ומריץ מעל 250 טוקנים לשנייה בבקשה בודדת על שמונה GPU H20-3E בכל אורכי הבדיקה מ-20K עד 1M."
+ ],
+ "bullets_en": [
+  "Artificial Analysis Intelligence Index rose from 30 to 41 compared with Ling-3.2-flash.",
+  "Average output per task fell from 267,000 to 195,000 tokens (a 27% reduction).",
+  "Hallucination rate on AA-Omniscience fell from 34.7% to 20.8%; peak throughput on 128K-256K-token code generation reached 2.75x the previous model.",
+  "Task completion on Terminal-Bench 4.1 rose from 35.4% to 61.1%; average goal completion on AutomationBench-AA rose from 54.5% to 78.7%.",
+  "The model replaces MLA layers with compressed sparse attention and exceeds 250 tokens/s single-request generation on eight H20-3E GPUs at all test lengths from 20K to 1M tokens."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

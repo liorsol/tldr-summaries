@@ -1,0 +1,33 @@
+{
+ "id": "439",
+ "title": "Ilya Sutskever's Safe Superintelligence is laying the groundwork for a commercial launch",
+ "source_url": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+ "site": "calcalistech.com",
+ "pub_date": "2026-12-24",
+ "reading_time": "6 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "חברת Safe Superintelligence של Ilya Sutskever רושמת סדרת סימני מסחר בארה\"ב, בבריטניה ובאיחוד האירופי, כולל שירותי SaaS ו-AI-as-a-service. הרישומים מעידים על הכנה אפשרית למסחור, אבל עדיין לא הוכרז מוצר או מודל.",
+ "tldr_en": "Ilya Sutskever's Safe Superintelligence is filing trademarks in the US, UK and EU covering SaaS and AI-as-a-service. The filings suggest possible commercialization preparation, but no product or launch has been announced.",
+ "bullets_he": [
+  "ב-7 בדצמבר קיבלה SSI מה-USPTO הארכה שנייה להוכחת שימוש מסחרי בסימן SAFE SUPERINTELLIGENCE; יש לה עד 6 ביולי 2027.",
+  "הבקשה לסימן בארה\"ב הוגשה במאי 2025 על בסיס כוונת שימוש (intent-to-use), ולפי הכתבה טרם הוגשו ראיות לשימוש מסחרי.",
+  "בבריטניה ובאיחוד האירופי הוגשו בקשות לסימן \"ssi Safe Superintelligence\" ולווריאציות בצרפתית, גרמנית ושוודית, בחודשים ספטמבר ואוקטובר (ללא ציון שנה בכתבה).",
+  "ביולי הכריזה Nvidia על שותפות והשקעה ב-SSI, שהערכתה כ-5 מיליארד דולר ללא סכום רשמי, יחד עם גישה לפלטפורמת Vera Rubin.",
+  "החברה מעולם לא פרסמה מודל, מוצר מסחרי או מאמר מחקר טכני, ושומרת על ניסוח של \"מטרה אחת ומוצר אחד\"."
+ ],
+ "bullets_en": [
+  "On December 7 the USPTO granted SSI a second extension to show commercial use of its SAFE SUPERINTELLIGENCE mark; the deadline is July 6, 2027.",
+  "The US application was filed in May 2025 on an intent-to-use basis, and the article says SSI has not yet submitted evidence of commercial use.",
+  "SSI filed UK and EU applications for \"ssi Safe Superintelligence\", plus French, German and Swedish variants, in September and October (the article gives no year for these).",
+  "In July Nvidia announced a partnership and investment in SSI, estimated at about $5 billion without an official figure, plus access to its Vera Rubin platform.",
+  "SSI has not released a model, commercial product or technical paper, and its website still describes one goal and one product."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}
