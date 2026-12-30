@@ -1,0 +1,34 @@
+{
+ "id": "461",
+ "title": "Humane",
+ "source_url": "https://www.yanirnulman.com/humane",
+ "site": "yanirnulman.com",
+ "pub_date": "",
+ "reading_time": "11 min",
+ "tags": [
+  "hardware",
+  "ai",
+  "business"
+ ],
+ "tldr_he": "יניר נולמן, עובד מספר 4 ב-Humane, מתאר איך פותחה והושקה ה-Ai Pin: מכשיר לבישה עם מקרן לייזר ואינטראקציה בעיקר בקול, שהושק ב-9 בנובמבר 2023. המוצר יצא לשוק כשהאיכות עדיין לא הייתה מוכנה, והוא מוצג כשיעור על יהירות, החלטות מוצר ותקשורת ערך של AI לפני שהאנשים התחילו להשתמש בו.",
+ "tldr_en": "Yanir Nulman, Humane's employee #4, describes how the Ai Pin was built and launched: a wearable with a laser projector, mainly voice-driven, released on November 9, 2023. It shipped before the product quality was ready, and he presents it as a lesson in hubris, product decisions, and communicating AI's value before people used it.",
+ "bullets_he": [
+  "הטאץ'-פד נכשל בגלל התפשטות וכיווץ של החומרים בחום: שינויים זעירים הספיקו כדי לגרום למגע רפאים או לפספס מגע אמיתי.",
+  "הצוות התחיל עם מקלדת מלאה ומגע היפר-רזולוציה עם ריחוף, אבל כמה חודשים לפני ההשקה הבינו שלא יוכלו לשלוח מגע כלל והסתמכו על רשת מגע פשוטה יותר.",
+  "בשלב מאוחר יותר נבנתה תמיכה ב-LLM, ונבנה מערכת הפעלה בשם CosmOS סביב סוכנים מתמידים ותמיד פעילים.",
+  "ההופעה הציבורית הראשונה הייתה ב-TED 2023 בוונקובר, שם הוצגה תרגום חי שנבנה תוך פחות משבועיים, והמכשיר נשאר מוסתר מהקהל.",
+  "העיצוב הוצג בשבוע האופנה בפריז עם Coperni, וההשקה ב-9 בנובמבר 2023 נעשתה תחת השם Ai Pin; המוצר התחמם, פעל לאט וכלל קושי בשימוש."
+ ],
+ "bullets_en": [
+  "Touchpad failed because materials expanded and contracted with heat, so tiny shifts caused phantom touches or missed real ones.",
+  "The team started with a high-fidelity touch system with hover, but a few months before launch realized touch could not ship at all and fell back to a simpler touch grid.",
+  "An LLM layer came later, and CosmOS, an AI OS built around persistent always-on agents, was designed for the device.",
+  "The first public appearance was TED 2023 in Vancouver, where live translation was built in under two weeks and the device stayed hidden.",
+  "The design was revealed at Paris Fashion Week with Coperni; the product launched on November 9, 2023 as the Ai Pin, but it overheated, ran slowly and was hard to use."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

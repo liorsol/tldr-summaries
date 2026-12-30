@@ -1,0 +1,33 @@
+{
+ "id": "480",
+ "title": "Build and Publish Live Web Apps Straight from Antigravity",
+ "source_url": "https://discuss.ai.google.dev/t/build-and-publish-live-web-apps-straight-from-antigravity/218876",
+ "site": "discuss.ai.google.dev",
+ "pub_date": "2026-12-28",
+ "reading_time": "2 min",
+ "tags": [
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "Google הוסיפה ל-Antigravity את Antigravity Apps, שמאפשרת להפוך פרומפט לאפליקציית web חיה בלי הקמת שרת או מעבר בקונסולת הענן. האפליקציה נפרסת ל-Cloud Run עם כתובת .cloud.run, ומקבלת Cloud Firestore ו-Google Sign-In דרך Firebase Authentication.",
+ "tldr_en": "Google added Antigravity Apps, which turns a prompt into a live web app without server setup or cloud console steps. The app deploys to Cloud Run with a .cloud.run URL and gets Cloud Firestore and Google Sign-In via Firebase Authentication.",
+ "bullets_he": [
+  "הפריסה מתבצעת ב-Google Cloud Run, עם כתובת .cloud.run מותאמת אישית ומסד Cloud Firestore קבוע",
+  "כניסה עם Google Sign-In דרך Firebase Authentication",
+  "חשבונות Google AI Pro ו-Google AI Ultra אישיים מקבלים עד 10 אפליקציות חיות ללא עלות, בלי כרטיס אשראי, על Google Cloud Starter Tier",
+  "אפשר לפרוס לפרויקט Google Cloud משלם משלכם, או לשדרג במקום ככל שהאפליקציה גדלה",
+  "זמין ב-Remote Agents: אפליקציית Antigravity, antigravity.google.com, Antigravity Mobile ו-Antigravity CLI (agy --remote-agent)"
+ ],
+ "bullets_en": [
+  "Deploys on Google Cloud Run with a custom .cloud.run address and a persistent Cloud Firestore database",
+  "Google Sign-In via Firebase Authentication",
+  "Eligible personal Google AI Pro and Google AI Ultra accounts get up to 10 no-cost live apps (no credit card) on Google Cloud Starter Tier",
+  "Can deploy to your own standard-billed Google Cloud project, or upgrade in place as an app grows",
+  "Available in Remote Agents across the Antigravity App, antigravity.google.com, Antigravity Mobile and the Antigravity CLI (agy --remote-agent)"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

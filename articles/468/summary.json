@@ -1,0 +1,35 @@
+{
+ "id": "468",
+ "title": "Inside the Mind of a DeepSeek Engineer",
+ "source_url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+ "site": "fredgao.com",
+ "pub_date": "2026-12-28",
+ "reading_time": "18 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "מהנדס הקרנלים של DeepSeek, ליו שנגיו, כתב רפלקסיה לסוף השנה על מרוץ ה-AI בין סין לארה\"ב, על קוד פתוח מול סגור ועל הסיבה שהוא נשאר בחברה למרות שהעבודה שלו הופכת אותו ללא רלוונטי. הוא רואה את עצמו מזרז את יום החלפתו בכך שהוא מלמד מודלים לכתוב קרנלים, ומתאר את הפיתוי של \"שינה גדולה\" – לחכות למודל הבא במקום לעבוד.",
+ "tldr_en": "DeepSeek kernel engineer Liu Shengyu wrote a year-end reflection on the US-China AI race, open versus closed models, and why he stays at DeepSeek even though his work makes his own skills obsolete. He describes accelerating his own replacement by teaching models to write kernels, and rejects the \"Big Sleep\" idea of waiting for better models instead of working.",
+ "bullets_he": [
+  "ליו שנגיו הצטרף ל-DeepSeek באפריל 2025 ועבד על ה-attention kernel המרכזי של DeepSeek V4.1.",
+  "בחצי הראשון של 2026 הוא הגיע לניצולת של מעל 98% ביחידות הטנזור בקרנל ה-Attention שכתב לפלטפורמות Huawei, לפי הכתבה.",
+  "בחצי השני של השנה ה-AI התחיל לקחת את המשימות הקרובות לליבת עבודת הקרנלים, ולדבריו עבודתו כיום מלמדת מודלים לכתוב קרנלים.",
+  "הוא טוען ששיטת \"השינה הגדולה\" (לחכות למודל הבא) מונעת את המודלים העתידיים מלהתקיים, כי העבודה של היום היא שמייצרת אותם.",
+  "לדבריו, RSI (שיפור עצמי רקורסיבי) יוציא בהדרגה את בני האדם מלולאת הפיתוח, וכל מקום שבו נשאר אדם הוא צוואר הבקבוק של קצב ההתפתחות.",
+  "הוא מציין שה-AI חורג מבני אדם בקצב ובאנרגיה: עד 300 טוקנים בשנייה, אלפי סוכנים במקביל, ופעולה ללא הפסקה."
+ ],
+ "bullets_en": [
+  "Liu Shengyu joined DeepSeek in April 2025 and delivered the primary attention kernel for DeepSeek V4.1.",
+  "In the first half of 2026 he reports pushing tensor unit utilization above 98% in an attention kernel he wrote for Huawei platforms.",
+  "In the second half of the year AI moved from peripheral kernel tasks into kernel design itself; his current work is training models to write kernels.",
+  "He argues the \"Big Sleep\" approach (wait for a better model) is self-defeating, because the work done now is what produces those future models.",
+  "He expects recursive self-improvement to remove humans from the development loop, with any remaining human becoming the bottleneck.",
+  "He notes AI's edge in speed and energy: up to 300 tokens per second, hundreds or thousands of subagents, and round-the-clock operation."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

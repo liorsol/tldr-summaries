@@ -164,6 +164,16 @@
    "date": "2026-12-28",
    "from": "TLDR AI",
    "subject": "Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️"
+  },
+  {
+   "date": "2026-12-29",
+   "from": "TLDR",
+   "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+  },
+  {
+   "date": "2026-12-29",
+   "from": "TLDR AI",
+   "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
   }
  ],
  "items": [
@@ -6012,6 +6022,357 @@
     }
    ],
    "minutes": "5"
+  },
+  {
+   "id": "454",
+   "url": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/",
+   "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "2"
+  },
+  {
+   "id": "455",
+   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+   "title": "Anthropic under fire for hoovering up metadata on Claude users",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "5"
+  },
+  {
+   "id": "456",
+   "url": "https://www.bloomberg.com/opinion/articles/2026-12-28/the-race-to-the-moon-is-a-national-security-imperative?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODUzMDM3NSwiZXhwIjoxNzk5MTM1MTc1LCJhcnRpY2xlSWQiOiJUUVIzVUhLR0lGUEwwMCIsImJjb25uZWN0SWQiOiI2QjRFOEJDNTlCNEM0MjE1OEEzMzEyN0Y4Njg1Nzk4RCJ9.tSM3HtGRCNlFogSLpzHvEQuuV9TczBJetwTtKtt9i8A%3Futm_source%3Dtldrnewsletter",
+   "title": "The US can't afford to lose the race to the moon",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "7"
+  },
+  {
+   "id": "457",
+   "url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?st=pQMctF&reflink=desktopwebshare_permalink",
+   "title": "China has edge over US as it races to bring robots to battlefield",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "9"
+  },
+  {
+   "id": "458",
+   "url": "https://flaviocopes.com/issues-only/",
+   "title": "Why open source repos are closing pull requests",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "8"
+  },
+  {
+   "id": "459",
+   "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+   "title": "Beyond the git bottleneck: scaling git on any server",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "14"
+  },
+  {
+   "id": "460",
+   "url": "https://kevinkelly.substack.com/p/ridiculous-predictions",
+   "title": "Ridiculous predictions",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "5"
+  },
+  {
+   "id": "461",
+   "url": "https://www.yanirnulman.com/humane",
+   "title": "Humane",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "11"
+  },
+  {
+   "id": "462",
+   "url": "https://ashe.ai/blog/on-the-strangeness/",
+   "title": "A techno-optimist's musings ahead of 2027",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "14"
+  },
+  {
+   "id": "463",
+   "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?st=rfec7r&reflink=desktopwebshare_permalink",
+   "title": "AI's impact on jobs is becoming clearer",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "7"
+  },
+  {
+   "id": "464",
+   "url": "https://dynomight.net/feed-readers/",
+   "title": "Why people don't use RSS readers",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "34"
+  },
+  {
+   "id": "465",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/amazon-makeshift-delivery-hubs-bring-chaos-to-nyc-sidewalks?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODUyMDg2OSwiZXhwIjoxNzk5MTI1NjY5LCJhcnRpY2xlSWQiOiJUUTI5NktUOTZPU00wMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.46hKBdbNp800VRV2P0LH_IM9hoRUQ539iBtJ9zh4ExQ",
+   "title": "Amazon makeshift delivery hubs bring 'chaos' to NYC sidewalks",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "6"
+  },
+  {
+   "id": "466",
+   "url": "https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers",
+   "title": "Google's rigged plan for rivals, publishers, and itself",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "13"
+  },
+  {
+   "id": "467",
+   "url": "https://blog.alexmaccaw.com/the-ai-is-here/",
+   "title": "The AI is here",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR",
+     "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻"
+    }
+   ],
+   "minutes": "1"
+  },
+  {
+   "id": "468",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "title": "Inside the Mind of a DeepSeek Engineer",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR AI",
+     "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+    }
+   ],
+   "minutes": "18"
+  },
+  {
+   "id": "469",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "title": "Amazon Bedrock Introduces Managed Agents for OpenAI",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR AI",
+     "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+    }
+   ],
+   "minutes": "17"
+  },
+  {
+   "id": "470",
+   "url": "https://www.argmin.net/p/open-problems-for-ai-evaluations",
+   "title": "Open Problems for AI Evaluations",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR AI",
+     "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+    }
+   ],
+   "minutes": "14"
+  },
+  {
+   "id": "471",
+   "url": "https://ana15.substack.com/p/as-ai-becomes-easier-to-build",
+   "title": "As AI Becomes Easier to Build...",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR AI",
+     "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+    }
+   ],
+   "minutes": "18"
+  },
+  {
+   "id": "472",
+   "url": "https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/do-language-models-report-what-they-actually-want",
+   "title": "Do Language Models Report What They Actually Want?",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR AI",
+     "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+    }
+   ],
+   "minutes": "4"
+  },
+  {
+   "id": "473",
+   "url": "https://supermemory.ai/learner-1/",
+   "title": "Introducing Learner-1",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR AI",
+     "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+    }
+   ],
+   "minutes": "24"
+  },
+  {
+   "id": "474",
+   "url": "https://huggingface.co/plasmova/Superintelligence-1",
+   "title": "Superintelligence 1 (Hugging Face Repo)",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR AI",
+     "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+    }
+   ],
+   "minutes": ""
+  },
+  {
+   "id": "475",
+   "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+   "title": "Claude Opus 5.6 Is Capable but Troubled",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR AI",
+     "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+    }
+   ],
+   "minutes": "37"
+  },
+  {
+   "id": "476",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR AI",
+     "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+    }
+   ],
+   "minutes": "3"
+  },
+  {
+   "id": "477",
+   "url": "https://whattotelltherobot.com/p/what-a-robot-does-with-a-billion",
+   "title": "What a Robot Does with a Billion Tokens a Day",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR AI",
+     "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+    }
+   ],
+   "minutes": "11"
+  },
+  {
+   "id": "478",
+   "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+   "title": "OpenAI Adds iPhone App Previews to Codex Cloud",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR AI",
+     "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+    }
+   ],
+   "minutes": "3"
+  },
+  {
+   "id": "479",
+   "url": "https://discuss.google.dev/t/claude-opus-5-6-and-claude-sonnet-5-6-are-now-available-on-google-cloud/427982",
+   "title": "Claude Opus 5.6 and Sonnet 5.6 Are Now Available on Google Cloud",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR AI",
+     "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+    }
+   ],
+   "minutes": "2"
+  },
+  {
+   "id": "480",
+   "url": "https://discuss.ai.google.dev/t/build-and-publish-live-web-apps-straight-from-antigravity/218876",
+   "title": "Build and Publish Live Web Apps Straight from Antigravity",
+   "emails": [
+    {
+     "date": "2026-12-29",
+     "from": "TLDR AI",
+     "subject": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+    }
+   ],
+   "minutes": "2"
   }
  ]
 }

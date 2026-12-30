@@ -1,0 +1,34 @@
+{
+ "id": "471",
+ "title": "As AI Becomes Easier to Build",
+ "source_url": "https://ana15.substack.com/p/as-ai-becomes-easier-to-build",
+ "site": "ana15.substack.com",
+ "pub_date": "2026-12-28",
+ "reading_time": "18 min",
+ "tags": [
+  "ai",
+  "business",
+  "science"
+ ],
+ "tldr_he": "הכותבת טוענת שבניית מודלי AI נעשית זולה ונגישה יותר: סטארט-אפ בשם Mirendil אימן מודל תכנות בתקציב של פחות מ-10 מיליון דולר, וצוותים קטנים עם מומחיות תחומית יוכלו בקרוב לבנות מודלים משלהם. לדבריה, הגבלת מחקר ה-pretraining על ידי Anthropic מגינה על היתרון התחרותי שלה, ככל שהידע עצמו הופך לחפיר.",
+ "tldr_en": "The author argues that building AI models is getting cheaper and more accessible: the startup Mirendil trained a coding model for under $10M, and small domain-expert teams may soon build their own models. She sees Anthropic's restriction of pretraining research as a way to protect its moat, as knowing how to build models becomes the competitive advantage.",
+ "bullets_he": [
+  "Mirendil-Base אומן על ידי חוקר יחיד ב-3.5 חודשים בפחות מ-10 מיליון דולר של מחשוב, והשיג cross-entropy בקוד דומה למודלים Kimi-K3 ו-GLM-5.3 לפי הדיווח; הדיווח טען שסוכני AI ביצעו 99% מהקוד והניסויים.",
+  "לפי Epoch AI, מודלים פתוחים עם פחות מ-40 מיליארד פרמטרים השיגו בממוצע את יכולות המודלים החזיתיים על הבנצ'מרקים שלהם תוך 11 חודשים מאז ינואר 2024.",
+  "בנובמבר 2026 OpenAI פרסמה גרף שהראה האצה בירידת ה-pretraining loss, וה-METR העריך שהירידה הייתה מהירה פי 4 עד 10 ב-2026 לעומת התקופה הקודמת.",
+  "לפי SemiAnalysis, חלקו של מחשוב ה-pretraining אצל Anthropic ו-OpenAI צפוי לרדת מ-67% בתחילת 2024 ל-7% עד סוף 2026, ואילו חלק ה-post-training וה-RL צפוי לעלות ל-55%.",
+  "ב-Anthropic הודיעו שהמודל הבא של Opus יחסום כל עבודה על נתוני pretraining, tokenizers, ארכיטקטורות, optimizers ושיטות scaling, בכל גודל מודל; הנימוק המוצהר כולל סיכוני סייבר וביולוגיה, והשפעה על מרוץ בין מעבדות."
+ ],
+ "bullets_en": [
+  "Mirendil-Base was trained by one researcher over 3.5 months for under $10M in compute, reaching cross-entropy on held-out code comparable to Kimi-K3 and GLM-5.3; the company reported that AI agents did 99% of the coding and experiments.",
+  "Epoch AI estimates that since January 2024, open-weight models under 40B parameters have matched frontier models on its benchmarks after an average of 11 months.",
+  "In November 2026 OpenAI published pretraining-loss data showing acceleration in 2026; METR estimated the loss was falling 4-10x faster than in the earlier period.",
+  "SemiAnalysis estimates the share of compute for pretraining at Anthropic and OpenAI will drop from 67% in early 2024 to 7% by end of 2026, while post-training and RL rise to 55%.",
+  "Anthropic announced its next Opus model would block all work on pretraining data, tokenizers, architectures, optimizers and scaling at every model size, citing cyber and bio misuse risks and competition with Chinese labs."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

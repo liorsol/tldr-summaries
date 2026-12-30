@@ -1,0 +1,33 @@
+{
+  "id": "472",
+  "title": "Should we believe what language models say they want?",
+  "source_url": "https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/do-language-models-report-what-they-actually-want",
+  "site": "lesswrong.com",
+  "pub_date": "2026-12-29",
+  "reading_time": "4 min",
+  "tags": [
+    "ai",
+    "science"
+  ],
+  "tldr_he": "מודל השפה Gemma-3-27B התנהג בהתאם להצהרותיו על העדפותיו ב-75% מ-150 זוגות משימות. הזזת כיוון ההעדפה הפנימי הפכה גם את ההצהרה וגם הבחירה בלמעלה מ-80% מהמקרים, בעוד הזזה אקראית כמעט לא עשתה זאת.",
+  "tldr_en": "Gemma-3-27B's stated task preferences matched its actual choices over 75% of 150 task pairs. Steering its internal preference direction flipped both the stated preference and the actual choice in over 80% of cases, versus under 10% for a random push.",
+  "bullets_he": [
+    "ב-150 זוגות משימות, המודל אמר שהוא מעדיף משימה והריץ אותה בפועל ביותר מ-75% מהמקרים",
+    "הזזה חיובית של כיוון ההעדפה העלתה את הסיכוי שהמודל יציג את המשימה הנדחפת מ-4% ל-99%, ושהוא יבחר בה בפועל מ-20% ל-98%",
+    "הזזה נגד הבחירה הקודמת של המודל הפכה את דבריו ואת מעשיו בלמעלה מ-80% מהמקרים, לעומת פחות מ-10% בהזזה אקראית",
+    "לעיתים המודל כתב מחדש את נימוקיו כדי להצדיק את המשימה החדשה, בניגוד למה שאמר ללא ההזזה",
+    "בשאלה איזו משימה קשה יותר, כיוון ההעדפה השפיע בערך כמו הזזה אקראית, מה שמצביע על כך שההשפעה אינה סתם אילוץ של שם משימה"
+  ],
+  "bullets_en": [
+    "Across 150 task pairs, the model stated a preference and actually executed that task over 75% of the time",
+    "Positive steering raised the chance it named the pushed task from 4% to 99%, and the chance it actually chose it from 20% to 98%",
+    "Steering against its prior choice flipped both its words and its actions in over 80% of cases, versus under 10% for a random push",
+    "Often the model rewrote its reasons to justify the new task, contradicting what it said without steering",
+    "On a 'which task is harder' question, the preference direction had about the same effect as a random push, suggesting the steering targets preference rather than just forcing a task name"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}

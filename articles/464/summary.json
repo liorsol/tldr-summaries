@@ -1,0 +1,33 @@
+{
+ "id": "464",
+ "title": "Why people don't use RSS readers",
+ "source_url": "https://dynomight.net/feed-readers/",
+ "site": "dynomight.net",
+ "pub_date": "2026-12-14",
+ "reading_time": "34 min",
+ "tags": [
+  "web",
+  "other"
+ ],
+ "tldr_he": "הכותב, dynomight, טוען שרוב האנשים לא משתמשים ב-RSS readers כי החוויה בהם פשוט לא טובה: מונה 'לא נקראו' מרגיש כמו נטל, ורשימה שטוחה של כל הפוסטים מציפה את המשתמש. הוא מציע להחליף את המונים בתאריך הפרסום האחרון של כל בלוג, ומסביר שאין פתרון קסם, רק טרייד-אופים בין 'מה חדש', 'בלי הצפה' ו'המלצה מותאמת'.",
+ "tldr_en": "The author, dynomight, argues most people don't use RSS readers because the experience is poor: unread counts feel like a chore, and a flat list of all posts overwhelms. He suggests replacing counts with each blog's last publication date, and says there is no magic bullet, only trade-offs between showing what's new, avoiding dread and personalized ranking.",
+ "bullets_he": [
+  "הכותב טוען שאחרי שניסה לשכנע אנשים לעבור ל-RSS, אפס אחוז מהם השתמשו בו כמה חודשים אחר כך.",
+  "הוא מציע להחליף מונה 'לא נקראו' בתאריך הפרסום האחרון של כל בלוג, כדי שהרשימה תיראה כמו תפריט אפשרויות ולא כמו רשימת משימות.",
+  "בתחום הפודקאסטים, Overcast ביטלה מונים ב-2014 ו-Castro ב-2016 עם 'תיבת מיון' של פרקים חדשים, ורוב האפליקציות אימצו גישה דומה.",
+  "לפי הכותב, אין עיצוב שמשיג בבת אחת: הצגת מה חדש, הימנעות מתחושת מצוקה, המלצה על תוכן מתאים ושמירה על סדר צפוי; כל עיצוב הוא טרייד-אוף.",
+  "ניסוי ביוטיוב במצב גלישה נקי הציג תשעה סרטונים ראשונים, רובם תוכן זעם פוליטי או תוכן מושך-תשומת-לב."
+ ],
+ "bullets_en": [
+  "After trying to convince people to switch to RSS, the author says none of them were still using it a few months later.",
+  "He proposes replacing unread counts with each blog's last publication date, so the list reads as a menu of options rather than a to-do list.",
+  "In podcasts, Overcast dropped unread counts in 2014 and Castro replaced them with a triage inbox in 2016; most apps then followed a similar approach.",
+  "By the author's account, no design achieves everything at once: showing what's new, avoiding dread, recommending well and keeping a predictable order; each design is a trade-off.",
+  "A test on YouTube in a clean browser session showed nine top videos, mostly political outrage and attention-grabbing content."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

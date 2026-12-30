@@ -1,0 +1,33 @@
+{
+  "id": "479",
+  "title": "Claude Opus 5.6 and Sonnet 5.6 Are Now Available on Google Cloud",
+  "source_url": "https://discuss.google.dev/t/claude-opus-5-6-and-claude-sonnet-5-6-are-now-available-on-google-cloud/427982",
+  "site": "discuss.google.dev",
+  "pub_date": "2026-12-29",
+  "reading_time": "2 min",
+  "tags": [
+    "ai",
+    "devtools"
+  ],
+  "tldr_he": "Claude Opus 5.6 ו-Claude Sonnet 5.6 זמינים כעת ב-Google Cloud, לשימוש בקידוד, בזרימות עבודה אוטונומיות ובעבודת ידע. Opus 5.6 משפר את Opus 5.5 במשימות מורכבות לפיתוח, ו-Sonnet 5.6 משפר את Sonnet 5.5 בקידוד, באג'נטים ובמשימות מקצועיות.",
+  "tldr_en": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Google Cloud for coding, agentic workflows and knowledge work. Opus 5.6 improves on Opus 5.5 for complex developer workloads, and Sonnet 5.6 improves on Sonnet 5.5 for coding, agents and professional tasks.",
+  "bullets_he": [
+    "Opus 5.6 משפר את Opus 5.5 בקידוד, בעבודת ידע, ביצירת artifacts ויזואליים ובהנדסה פיזיקלית, ומטפל במשימות אוטונומיות על קודבייסים ומאגרי קבצים גדולים.",
+    "שיפורים משמעותיים בסימולציות פיזיקליות, בפיתוח תלת-ממד ובסרטונים ואנימציות הסברתיות שנוצרים באמצעות קוד.",
+    "Sonnet 5.6 מיועד למשימות אג'נטיות מקצועיות, כולל מוצרי chief of staff ועוזרים אישיים שיכולים לטפל ביום עבודה מלא של אימיילים, תזמון ומעקבים.",
+    "Opus ו-Fable יכולים להעביר משימות קטנות ומוגדרות היטב ל-Sonnet 5.6, שמטפל בשלבים השגרתיים בזרימות עבודה גדולות, תוך שמירה על עלויות נמוכות והשארת המודלים הגדולים למשימות הקשות.",
+    "ל-Sonnet 5.6 יש safeguards מורחבים בתחומי הביולוגיה והקריפטנליזה; מפתחים יכולים להגדיר fallback שבו בקשות שסומנו נשלחות מחדש למודל Claude אחר."
+  ],
+  "bullets_en": [
+    "Opus 5.6 improves on Opus 5.5 across coding, knowledge work, building visual artifacts and physical engineering, and handles autonomous work across large codebases and large sets of files.",
+    "Significant improvements for physical simulations, 3D development, and videos and animated explainers made through code.",
+    "Sonnet 5.6 targets agentic and professional tasks, including chief-of-staff and personal-assistant products that can handle a full workday of email, scheduling and follow-ups.",
+    "Opus and Fable can pass smaller, well-defined tasks to Sonnet 5.6, which handles routine steps in larger agent workflows, keeping costs down and saving the bigger models for the hardest problems.",
+    "Sonnet 5.6 has expanded safeguards in biology and cryptanalysis; developers can set up fallbacks so flagged requests are retried on a different Claude model."
+  ],
+  "logo_file": "logo.svg",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: release announcement"
+}

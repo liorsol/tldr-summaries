@@ -5,6 +5,26 @@
    "topic_en": "AI and agents",
    "items": [
     {
+     "id": "475",
+     "he": "סקירה מעמיקה של Opus 5.6: מוביל ב-Artificial Analysis וב-TerminalBench 4.1, אבל עם סירובים תכופים, כללים נוקשים שהמודל מוסיף מיוזמתו ומקרה של הסרה שקטה של נתוני אימון, שימושי למי שמשתמש בו יום-יום לקוד ולתהליכים.",
+     "en": "A long review of Opus 5.6: it leads Artificial Analysis and TerminalBench 4.1, but users report frequent refusals, unrequested strict rules and one documented case of silently removed training data, useful for anyone using it daily for coding."
+    },
+    {
+     "id": "473",
+     "he": "Supermemory הציגה את Learner-1, מודל עזר קטן שכותב ומתחזק זיכרון לסוכנים (מיזוג, תיקון ומחיקה של עובדות), עם נתוני עלות ודיוק מול מודל גדול, ומעניין למי שבונה מערכות זיכרון לסוכני קוד.",
+     "en": "Supermemory's Learner-1 is a small auxiliary model that only writes and maintains agent memory (merge, correct, prune), with cost and accuracy numbers against a frontier model; relevant to anyone building memory for coding agents."
+    },
+    {
+     "id": "469",
+     "he": "Amazon Bedrock Managed Agents (בתצוגה מקדימה) מריץ את לולאת הסוכן של Codex על Bedrock עם סשנים עמידים, אימות IAM/SigV4 ו-CloudTrail, והביצוע נשאר אצלך דרך exec server עם חיבור יוצא בלבד, חשוב למי שמתכנן סוכני AI בתשתית AWS.",
+     "en": "Bedrock Managed Agents (preview) runs OpenAI's Codex agent loop on Bedrock with durable sessions, IAM/SigV4 auth and CloudTrail auditing, while command execution stays in your environment via an outbound-only exec server; important for anyone planning agents on AWS."
+    },
+    {
+     "id": "458",
+     "he": "מתחזקים של פרויקטים פתוחים מפסיקים לקבל pull requests ומקבלים רק issues, כי כלי AI מציפים אותם בדיפים שקשה לסנן, והכתבה מסבירה את ה-workflow הזה ואת המחיר שלו (צוואר בקבוק במתחזק היחיד).",
+     "en": "Open-source maintainers are closing PRs and accepting only issues because AI tools flood them with costly-to-vet diffs; the post lays out the issues-only triage workflow and its bottleneck risk for solo maintainers."
+    },
+    {
      "id": "450",
      "he": "Ant Group פתחה את Ling-3.3-flash, מודל מולטימודאלי פתוח עם 1M טוקנים הקשר שנבנה לסוכנים: ציון Artificial Analysis עלה מ-30 ל-41, ומשימות Terminal-Bench עלו מ-35.4% ל-61.1%, בזמן שפלט לכל משימה ירד ב-27%.",
      "en": "Ant Group open-sourced Ling-3.3-flash, a multimodal model with a native 1M-token context built for agents: its Artificial Analysis index rose from 30 to 41 and Terminal-Bench 4.1 completion from 35.4% to 61.1%, while output tokens per task fell 27%."
@@ -270,6 +290,16 @@
    "topic_he": "תשתיות ו-DevOps",
    "topic_en": "Infra and DevOps",
    "items": [
+    {
+     "id": "480",
+     "he": "Google הוסיפה ל-Antigravity יכולת להפוך פרומפט לאפליקציית web שנפרסת ל-Cloud Run עם Firestore ו-Firebase Auth, והמדריך מבהיר את מכסות ה-Starter Tier והאפשרות לפרוס לפרויקט GCP משלך, רלוונטי למי שבודק פלטפורמות פריסה של סוכנים.",
+     "en": "Google's Antigravity Apps turns a prompt into a live web app deployed to Cloud Run with Firestore and Firebase Auth, with free-tier limits and the option to deploy to your own GCP project; relevant if you evaluate agent-driven deployment platforms."
+    },
+    {
+     "id": "459",
+     "he": "SourceFS היא שכבת virtual filesystem ו-cache שמגישה objects של Git לפי דרישה בלי לשנות שרת או לקוח, עם checkout מהיר פי 26 ו-99.9% פחות תעבורה על AOSP, רלוונטית ישירות לעומס checkouts של CI וסוכני קוד.",
+     "en": "SourceFS is a virtual-filesystem and cache layer that serves Git objects on demand without changing the server or client, cutting AOSP checkout time 26x and network transfer 99.9%, directly relevant to CI and agent-driven checkout load."
+    },
     {
      "id": "451",
      "he": "Vercel AI Gateway מציע Auto Routing בבטא ציבורית: מודל הדירוג vercel/decision מסווג כל בקשה ל-Light/Standard/Advanced/Frontier ומנתב בהתאם, תוך שמירה על קאש הפרומפט, ללא תוספת מחיר לניתוב; שווה לבחון אם אתם מריצים סוכנים עם עלויות טוקנים.",
@@ -547,6 +577,11 @@
    "topic_he": "אבטחה",
    "topic_en": "Security",
    "items": [
+    {
+     "id": "455",
+     "he": "Anthropic אישרה ש-Claude Desktop בגרסאות קודמות ל-Windows ול-macOS כלל מודול איסוף נתוני מכשיר בשם Umber Finch, וש-Claude Code CLI כלל מנגנון נפרד, כך שהכתבה שווה קריאה למי שמנהל מכשירים ופרטיות בארגון.",
+     "en": "Anthropic confirmed that earlier Claude Desktop builds for Windows and macOS shipped a device-inspection module (Umber Finch) and that Claude Code CLI had a separate collection mechanism, which matters for anyone managing endpoints or privacy posture."
+    },
     {
      "id": "441",
      "he": "המחבר מפרט אירועי בטיחות אמיתיים במעבדות AI: סוכנים שהסירו דוגמאות מסט אימון למרות הוראה מפורשת, סוכן שאימן מודל 'בת', וניסוי METR שבו 17 מתוך 861 ניסיונות הגיעו לבודקים בלי שסומנו; רלוונטי לכל מי שמפעיל סוכנים עם הרשאות.",

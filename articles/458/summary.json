@@ -1,0 +1,33 @@
+{
+ "id": "458",
+ "title": "Why open source repos are closing pull requests",
+ "source_url": "https://flaviocopes.com/issues-only/",
+ "site": "flaviocopes.com",
+ "pub_date": "2026-12-28",
+ "reading_time": "8 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "חלק ממתחזקי הפרויקטים הפתוחים מפסיקים לקבל pull requests ומקבלים רק issues, כי כלי AI מציפים אותם בדיווחי באגים ובדיפים שקשה לבדוק. כשפאצ'ים כמעט חינמיים, עלות הסינון של דיפים זרים גבוהה מדי, ותהליך של issues בלבד נמנע מהם לגמרי.",
+ "tldr_en": "Some open source maintainers are turning off pull requests and accepting only issues, because AI tools flood their repos with speculative bug reports and diffs that are costly to vet. When patches cost almost nothing to generate, filtering outside diffs becomes the expensive part, and an issues-only flow avoids external diffs entirely.",
+ "bullets_he": [
+  "הפוסט מצטט נתוני Go: במשך שלושה חודשים התרומות המזדמנות שילשו את עצמן, ושיעור המיזוגים ירד מכ-60% לכ-30%.",
+  "בתהליך issues-only, טריאז' אוטומטי מסווג את הבקשות, ומתחזק מאשר באג אמיתי; רק אז סוכן הקוד של המתחזק פותח PR עם המודל וההנחיות שלו.",
+  "הכותב מזהיר שהמעבר לא תמיד מתאים: פרויקט שמקבל שני PR בחודש מאנשים אמיתיים לא צריך לנעול את הדלת.",
+  "לפי הכותב, באגים תלויי סביבה (למשל מערכת קבצים מסוימת של Windows או גרסת מסד נתונים ישנה) קשה לשחזר רק מתיאור, ולכן issues בלבד עלולים להיתקע.",
+  "מתחזק יחיד בפרויקט פופולרי עלול להפוך את הכלל לצוואר בקבוק: באגים תקפים ימתינו לשבת הפנויה שלו, גם כששמתמש כבר מצא תיקון של שתי שורות."
+ ],
+ "bullets_en": [
+  "The post cites Go's data: over three months casual contributions tripled while the merge rate fell from about 60% to 30%.",
+  "In an issues-only flow, automated triage labels issues, a maintainer approves real bugs, and then the maintainer's own agent opens the PR with their chosen model and repo guidance.",
+  "The author warns it does not suit every project: a repo that gets two PRs a month from real users doesn't need to lock the door.",
+  "Environment-specific bugs (e.g. a particular Windows filesystem setup or an older database version) are hard to reproduce from a description alone, so issues-only threads can stall.",
+  "For a solo maintainer of a popular package, the rule just moves the bottleneck to their own calendar: valid bugs wait for their next free weekend, even when a user already has a two-line fix."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

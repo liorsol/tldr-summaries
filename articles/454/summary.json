@@ -1,0 +1,33 @@
+{
+ "id": "454",
+ "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud",
+ "source_url": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/",
+ "site": "testingcatalog.com",
+ "pub_date": "2026-12-28",
+ "reading_time": "2 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "OpenAI הוסיפה ל-Codex Cloud תצוגה חיה של אפליקציות iPhone ו-iPad, כך שמשתמשים יכולים לבנות ולהציג אפליקציית iOS בלי להגדיר Xcode. התצוגה זמינה למנויי ChatGPT Plus, Pro ו-Business, אך עדיין נדרש Mac עם Xcode כדי לבנות, לחתום ולהתקין את האפליקציה.",
+ "tldr_en": "OpenAI has added live iPhone and iPad app previews to Codex Cloud, so users can build and preview iOS apps without setting up Xcode. The feature is available on ChatGPT Plus, Pro and Business plans, but a Mac with Xcode is still required to build, sign and install the native app.",
+ "bullets_he": [
+  "התצוגה החיה מוצגת לצד הצ'אט, ומשתמשים יכולים לבדוק אותה ולבקש שינויים תוך כדי בנייה.",
+  "כדי לפתוח את האפליקציה בטלפון, נכנסים עם החשבון שבבעלותו סביבת הענן ופותחים את הקישור הפרטי מתוך הצ'אט.",
+  "לא נתמכות תצוגות ל-Android ול-Apple Watch, והאתר מציין ש-Android נמצאת בהמשך.",
+  "פתיחת קישור התצוגה לא מתקינה את האפליקציה; לבנייה, לחתימה ולהתקנה עדיין נדרש Mac עם Xcode.",
+  "מפתח של OpenAI ציין שבנה את אפליקציית ה-iOS הראשונה שלו מהטלפון."
+ ],
+ "bullets_en": [
+  "The live preview appears alongside the chat, and users can test it and request changes while they build.",
+  "To open the app on a phone, users sign in with the account that owns the cloud environment and open the private link from the chat.",
+  "Android and Apple Watch previews are not supported; OpenAI has said Android support is coming soon.",
+  "Opening the preview link does not install the app; building, signing and installing still requires a Mac with Xcode.",
+  "An OpenAI developer said he built his first iOS app from his phone."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

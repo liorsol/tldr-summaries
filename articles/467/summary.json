@@ -1,0 +1,33 @@
+{
+ "id": "467",
+ "title": "The AI is here",
+ "source_url": "https://blog.alexmaccaw.com/the-ai-is-here/",
+ "site": "blog.alexmaccaw.com",
+ "pub_date": "2026-12-28",
+ "reading_time": "1 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "אלכס מקאו טוען שכבר יש היום AGI שמסוגל לאוטומציה של רוב המשימות המשרדיות. הוא קורא את עקומות ה-perplexity ש-OpenAI ו-Anthropic פרסמו כסימן ששני המעבדות הגיעו ל-ASI מוקדם באופן פנימי, ושהשיפור העצמי הרקורסיבי כבר התחיל.",
+ "tldr_en": "Alex MacCaw argues that today's models already amount to AGI capable of automating most white-collar tasks. He reads the perplexity curves published by OpenAI and Anthropic as signs that both labs have reached early ASI internally and that recursive self-improvement is underway.",
+ "bullets_he": [
+  "המאמר נכתב כמה שנים אחרי פוסט קודם מ-ספטמבר 2022 ('The AI is coming'), שנכתב אחרי שהמחבר שיחק עם GPT-3; אז חלק מהחברים בתחום העריכו שזה רחוק בעשור.",
+  "לפי המחבר, המודלים העדכניים כבר מסוגלים לאוטומציה של 'הרוב המכריע' של המשימות המשרדיות.",
+  "המחבר קורא את עקומות ה-perplexity שפרסמו OpenAI ו-Anthropic כראיה למעבר ל-early ASI פנימי ולשיפור עצמי רקורסיבי, ומזהיר ש-2027 'יהיה פרוע'.",
+  "הוא מודה שמצב כזה מפחיד, ושלא ברור כמה מהמעבר יהיה קשה או איך ייראה עולם שבו רוב העבודה מאוטומטית.",
+  "לטענתו, לטכנולוגיה יש פוטנציאל לרפא את כל המחלות ואת ההזדקנות; לדעתו זה חשוב בהרבה מהעבודות והמעמדות היומיומיים."
+ ],
+ "bullets_en": [
+  "The essay follows a September 2022 post ('The AI is coming') written after the author played with GPT-3; at the time, even insiders he knew thought it was about a decade away.",
+  "According to the author, current models can already automate the vast majority of white-collar tasks.",
+  "He reads the perplexity curves published by OpenAI and Anthropic as evidence both reached early ASI internally and that recursive self-improvement is underway, and predicts 2027 will be 'wild'.",
+  "He acknowledges the prospect is scary: nobody knows how rough the transition will be or what society looks like when most work is automated.",
+  "He argues the technology could cure all disease and aging, which he considers far more important than everyday jobs and status games."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

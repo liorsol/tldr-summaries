@@ -1,0 +1,33 @@
+{
+ "id": "470",
+ "title": "Open Problems for AI Evaluations",
+ "source_url": "https://www.argmin.net/p/open-problems-for-ai-evaluations",
+ "site": "argmin.net",
+ "pub_date": "2026-12-28",
+ "reading_time": "14 min",
+ "tags": [
+  "ai",
+  "other"
+ ],
+ "tldr_he": "ג'סיקה דאי טוענת שהערכות מודלי AI (evals) מספקות תמונה חלקית בלבד: הציבור רואה מעט מאוד על השימוש האמיתי ועל מה שחברות שומרות בסוד, ולכן הערכות אינן מביאות לשינוי מוסדי. לדבריה, כוחן של הערכות נובע בעיקר מערך רטורי ומארגון, והציבור לא צריך לקבל רק את מידת השליטה שנהוגה כיום.",
+ "tldr_en": "Jessica Dai argues that AI evaluations give only a partial, patchy view: the public sees little about real usage and about what companies keep private, so evals rarely drive institutional change. Their power comes mostly from rhetorical value within organizing efforts, and the public should not accept only precedented levels of leverage over AI.",
+ "bullets_he": [
+  "הערכות מודלים מתיישנות, לא עוזרות לאנשי מקצוע לקבל החלטות פנימיות ולא נראה שהן משפיעות על החלטות של מפתחי AI מובילים.",
+  "לפי הכותבת, מידע על התנהגות מודלים זמין בשפע, אבל מידע על מה שחברות שומרות בסוד, שהוא לעיתים החשוב ביותר, כמעט לא זמין.",
+  "אודיטורים שאין להם גישה למודל, לנתונים או למשאבי חישוב עלולים לא להגיע לרף ההוכחה הנדרש לפעולה משפטית או רגולטורית, גם כשההערכה טכנית תקינה.",
+  "ארגון נהגי רייד-שיתוף השתמש בביקורות על אלגוריתמי השכר כ'מגן כמותי', שנתן לדרישותיהם לגיטימיות.",
+  "בבריאות ובמדיניות ציבורית, מומחים שמקבלים החלטות נתקלים בתגובה ציבורית גם כשהם פועלים בתום לב, והכותבת מציעה להתייחס להערכות כנקודת פתיחה לשיח ציבורי ולא רק ככלי אחריותיות."
+ ],
+ "bullets_en": [
+  "Evals expire, do not help practitioners make internal decisions, and do not seem to change the actions of frontier AI developers.",
+  "By the author's account, information about model behavior is abundant, but information about what companies keep private, arguably the most important, is scarce.",
+  "Auditors without access to models, data or compute may fail to meet the burden of proof needed to trigger a legal or regulatory mechanism, even when their evaluations are technically sound.",
+  "Rideshare driver organizers used audits of pay algorithms as a 'quantitative shield' that legitimized their demands.",
+  "In public health and policy, expert decision-makers face backlash even when acting in good faith; the author suggests treating evals as a starting point for public sensemaking, not only as tools for institutional accountability."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

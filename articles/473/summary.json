@@ -1,0 +1,33 @@
+{
+ "id": "473",
+ "title": "Introducing Learner-1, the frontier model for dreaming",
+ "source_url": "https://supermemory.ai/learner-1/",
+ "site": "supermemory.ai",
+ "pub_date": "2026-12-22",
+ "reading_time": "19 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Supermemory הציגה את Learner-1, מודל עזר קטן שמטרתו היחידה לכתוב ולתחזק את זיכרון הסוכן: למזג הערות, לתקן עובדות שגויות ולמחוק מידע מיושן. כך מודל המשימה הראשי לא צריך לכתוב זיכרון בעצמו, והעלות יורדת.",
+ "tldr_en": "Supermemory introduced Learner-1, an auxiliary model whose only job is to write and maintain an agent's memory: merging notes, correcting wrong facts and pruning stale ones. The main task model no longer has to write memory itself, which cuts cost.",
+ "bullets_he": [
+  "Supermemory מדווחת על דיוק של 94.3% במדד הפנימי שלה, בעלות של כ-$0.028 למשימה, לעומת 98.5% ב-$0.099 כש-GPT-6.3 Astra כותב את ההערות.",
+  "הכותבים טוענים ש-95% מההערות שנכתבו על ידי סוכנים מעולם לא נקראו או שומשו.",
+  "לפי המאמר, הנסיגה ב-OpenAI ו-Anthropic לתהליך 'חלום' (dreaming) יקרה ואינה מתרחבת היטב; OpenAI הצליחה להפוך את זה לזמין למשתמשים חינמיים רק לאחר קיצוץ של כ-5x בחישוב.",
+  "הנימוקים של המודל צומחים בעיקר עם מספר הזיכרונות שהוא כותב (בערך 120 + 50 מילים לכל זיכרון), ופחות עם אורך המקור; ברבע הארוך של המקורות הנימוק היה ארוך פי 2.4 בלבד מהרבע הקצר, למרות פער של פי 56 באורך המקור.",
+  "המודל מפעיל חמש פעולות על הזיכרונות: new, update, extend, derive ו-forget; update משאיר את הגרסה הקודמת כקשר היסטורי ואינו מוחק אותה."
+ ],
+ "bullets_en": [
+  "Supermemory reports 94.3% accuracy on its internal benchmark at about $0.028 per task, versus 98.5% at $0.099 per task when GPT-6.3 Astra writes the notes.",
+  "The authors say 95% of agent-written notes are never read or used.",
+  "The article argues that OpenAI's and Anthropic's dreaming-style consolidation is expensive and does not scale well; OpenAI reportedly needed to cut compute by about 5x before offering it to free users.",
+  "Reasoning grows mainly with the number of memories written (roughly 120 + 50 words per memory), not with source length: the longest quarter of sources was 56x longer than the shortest but its reasoning only 2.4x longer.",
+  "The model applies five operations to memory: new, update, extend, derive and forget. An update keeps the previous version as a linked history entry rather than deleting it."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

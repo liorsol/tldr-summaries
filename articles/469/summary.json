@@ -1,0 +1,34 @@
+{
+ "id": "469",
+ "title": "Amazon Bedrock Introduces Managed Agents for OpenAI",
+ "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+ "site": "aws.amazon.com",
+ "pub_date": "2026-12-28",
+ "reading_time": "17 min",
+ "tags": [
+  "ai",
+  "infra",
+  "devtools"
+ ],
+ "tldr_he": "Amazon Bedrock Managed Agents (BMA, בתצוגה מקדימה) מריץ עבורך את לולאת הסוכן של Codex מבית OpenAI על Bedrock, כולל ניהול סשנים ארוכי טווח. הכלים והרשאות הביצוע נשארים אצלך, דרך IAM ו-exec server שמתחבר החוצה.",
+ "tldr_en": "Amazon Bedrock Managed Agents (BMA, in preview) runs OpenAI's Codex agent loop on Bedrock, including durable long-running sessions. Tool execution and permissions stay with you, via IAM and an outbound-connecting exec server.",
+ "bullets_he": [
+  "BMA מנהל את לולאת הסוכן (קריאה למודל, הרצת כלים, החזרת תוצאות) ואת אחסון הסשנים; אתה בוחר מודל ומגדיר הוראות וכלים.",
+  "סשנים נשמרים בשירות וממשיכים גם אחרי ימים; הקשר לא עובר בין סשנים שונים, ולכן מומלץ סשן אחד לכל יחידת עבודה.",
+  "הרצת פקודות מתבצעת בסביבת ביצוע שאתה מספק: ללא סביבה, self-hosted, או AgentCore runtime; ה-exec server יוצר חיבור יוצא בלבד, ללא פורטים נכנסים.",
+  "אימות דרך IAM עם SigV4 ללא מפתח API, והתנהגות שניתנת לביקורת ב-CloudTrail; ה-API תואם ל-OpenAI Agents API.",
+  "בדוגמת חשבוניות, הסוכן עצר תשלום של 18,400$ שהיה 15% מעל הזמנת רכש של 16,000$, ואחרי תיקון הספק אישר את החשבונית בסשן הקיים; הוא לא יכול לשלם בעצמו."
+ ],
+ "bullets_en": [
+  "BMA manages the agent loop (model calls, tool runs, feeding results back) and session storage; you choose the model and provide instructions and tools.",
+  "Sessions persist on the service and can resume days later; context does not carry across sessions, so use one session per unit of work.",
+  "Commands run in an execution environment you provide: none, self-hosted, or AgentCore runtime. The exec server uses an outbound connection, so no inbound ports are needed.",
+  "Auth is IAM with SigV4 instead of an API key, requests can be logged in CloudTrail, and the API follows OpenAI's Agents API.",
+  "In the invoice example, the agent held an $18,400 invoice that was 15% (USD 2,400) over a $16,000 purchase order, then cleared the hold in the same session after the supplier corrected it; it cannot pay."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

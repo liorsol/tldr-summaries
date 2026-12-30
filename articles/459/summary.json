@@ -1,0 +1,33 @@
+{
+  "id": "459",
+  "title": "Beyond the Git bottleneck: scaling Git on any server",
+  "source_url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+  "site": "source.dev",
+  "pub_date": "",
+  "reading_time": "14 min",
+  "tags": [
+    "devtools",
+    "infra"
+  ],
+  "tldr_he": "Agentic coding ו-CI מייצרים מספר עצום של checkouts, ושרתי Git נתקעים. SourceFS הוא שכבת virtual filesystem ו-cache שמשרתת objects לפי דרישה, בלי לשנות את שרת או לקוח Git, ומציגה checkouts מהירים יותר בהרבה.",
+  "tldr_en": "Agentic coding and CI generate huge numbers of Git checkouts, and Git servers buckle under the load. SourceFS is a virtual filesystem and cache that serves Git objects on demand, without changing the Git server or client, and delivers much faster checkouts.",
+  "bullets_he": [
+    "בשיטה של SourceFS, checkout של Android Open Source Project מהיר פי 26, עם 99.9% פחות תעבורת רשת.",
+    "שימוש הדיסק המקומי ירד מ-120GB ל-307MB (ירידה של 99.7%).",
+    "הקבצים נוצרים כ-virtual files ומורדים רק בפעם הראשונה שנפתחים מקומית (open()).",
+    "בעומס כבד, גם ירידה של 99.7% בתעבורת packfiles לא מנעה כשלי checkout, ולכן נוספה שחזור של checkouts מ-cache של commit objects בלי לבקש packfile מהשרת.",
+    "מערכת ה-cache מאמתת את השחזור דרך ה-Merkle tree: root hash של ה-commit המשוחזר חייב להתאים למקור."
+  ],
+  "bullets_en": [
+    "With SourceFS, checkout of the Android Open Source Project is 26x faster, with 99.9% less network transfer.",
+    "Local disk usage dropped from 120 GB to 307 MB (a 99.7% reduction).",
+    "Files are created as virtual files and downloaded only on first local open().",
+    "Under heavy load, even a 99.7% cut in packfile traffic still caused dropped connections, so SourceFS also reconstructs checkouts from cached raw commit objects without requesting a packfile.",
+    "The rebuilt root hash is checked against the original commit, using the Merkle tree structure, to verify every path, mode and content hash."
+  ],
+  "logo_file": "logo.svg",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}

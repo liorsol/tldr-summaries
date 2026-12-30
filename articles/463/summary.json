@@ -1,0 +1,30 @@
+{
+  "id": "463",
+  "title": "AI's impact on jobs is becoming clearer",
+  "source_url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?st=rfec7r&reflink=desktopwebshare_permalink",
+  "site": "wsj.com",
+  "pub_date": "",
+  "reading_time": "7 min",
+  "tags": [
+    "ai",
+    "business",
+    "infra"
+  ],
+  "tldr_he": "לפי תקציר הניוזלטר, ההשפעה הגדולה ביותר של AI על שוק העבודה עד כה עוברת דרך בניית מרכזי הנתונים. הכתבה המלאה לא נפתחה, ולכן הסיכום מבוסס על התקציר בלבד.",
+  "tldr_en": "According to the newsletter, AI's biggest labor-market impact so far runs through the data center build-out. The full article could not be fetched, so this summary relies on the blurb only.",
+  "bullets_he": [
+    "לפי הכתבה, ההשפעה הגדולה ביותר של AI על שוק העבודה עד כה היא עקיפה: היא עוברת דרך בניית מרכזי הנתונים.",
+    "האתר החזיר אתגר בוטים (CAPTCHA) ולא את הטקסט, ולכן לא אומתו נתונים, מספרים או ציטוטים מהכתבה.",
+    "הכתבה מופיעה במדור הטכנולוגיה של וול סטריט ג'ורנל, ובניוזלטר TLDR מ-29.12.2026 היא מסומנת כ-7 דקות קריאה."
+  ],
+  "bullets_en": [
+    "Per the article, AI's biggest labor-market impact so far is indirect: it runs through the data center build-out.",
+    "The site returned a bot challenge (CAPTCHA) instead of the text, so no data, figures or quotes from the article were verified.",
+    "The piece sits in the WSJ Tech section; the TLDR newsletter of 2026-12-29 lists it as a 7-minute read."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "fetch failed: bot challenge (CAPTCHA page, HTTP 401)"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "477",
+ "title": "What a Robot Does with a Billion Tokens a Day",
+ "source_url": "https://whattotelltherobot.com/p/what-a-robot-does-with-a-billion",
+ "site": "whattotelltherobot.com",
+ "pub_date": "2026-12-28",
+ "reading_time": "11 min",
+ "tags": [
+  "ai",
+  "hardware",
+  "business"
+ ],
+ "tldr_he": "המאמר טוען שהתעניינות חברות ה-AI ברובוטיקה נובעת מהצורך במקור חדש לביקוש לטוקנים, כשהשוק של מפתחים ועובדי ידע מתחיל להירוות. לדבריו, הכיוון המוצלח לרובוטים הוא להשתמש במודל גבולי רק בשלב הפיתוח ולשלוח לשטח פוליסות קפואות שרצות מקומית בלי קריאות ל-LLM.",
+ "tldr_en": "The article argues that AI labs' interest in robotics is driven by the need for a new source of token demand, as the developer and knowledge-worker market starts to saturate. The author's view is that robots work best when a frontier model is used only during development, shipping frozen policies that run locally with zero LLM calls in the control loop.",
+ "bullets_he": [
+  "Apollo: הוצאות עסקים אמריקאיות על טוקני AI צמחו בין 1% ל-3% בחודש בין אוגוסט לנובמבר 2026, לעומת 87% בחודש במרץ 2025.",
+  "חציון ההוצאה על AI לעובד עמד על 16.10 דולר בחודש בנובמבר, ואף ירד מעט.",
+  "ב-OpenRouter מחיר הטוקן הממוצע ששולם ירד ב-84% במהלך 2026, ולכן ההוצאה נותרה שטוחה בערך למרות גידול בנפח הטוקנים.",
+  "ACE-CaP-0 פיתח מדיניות להחדרת תקע מטען לשקע באמצעות 730,000 עד 1.09 מיליון טוקנים פלט לאורך 2.6 עד 3.7 שעות.",
+  "בגישה שצרכה הכי הרבה טוקנים ב-ACE-CaP-0 נכשלה כל הערכה בעולם האמיתי, מכיוון שהסימולציה סיפקה מידע חזותי ועומק נקיים יותר ממה שהרובוט באמת רואה. מדיניות שנשלחת קפואה הגיעה ל-70% עד 92% הצלחה ללא קריאות LLM בלולאת הבקרה."
+ ],
+ "bullets_en": [
+  "Apollo: U.S. business spending on AI tokens grew only 1% to 3% a month between August and November 2026, down from 87% monthly growth in March 2025.",
+  "Median AI spend per employee was $16.10 a month in November, and actually ticked down slightly.",
+  "On OpenRouter, the average price per paid token fell 84% in 2026, so paid spend stayed roughly flat even as raw token volume kept climbing.",
+  "ACE-CaP-0 developed a charger-insertion policy using 730,000 to 1.09 million output tokens over 2.6 to 3.7 hours.",
+  "In ACE-CaP-0's comparison, the approach that consumed the most tokens failed every real-world evaluation, because the simulation gave cleaner visual and depth input than the physical robot could observe. Frozen policies from RHO and ACE-CaP-0 reached 70% to 92% success with zero LLM calls in the control loop."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "478",
+ "title": "OpenAI Adds iPhone App Previews to Codex Cloud",
+ "source_url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+ "site": "community.openai.com",
+ "pub_date": "2026-12-28",
+ "reading_time": "3 min",
+ "tags": [
+  "devtools",
+  "ai",
+  "hardware"
+ ],
+ "tldr_he": "OpenAI הוסיפה ל-Codex Cloud תצוגה מקדימה חיה של אפליקציות iPhone ו-iPad, כך שאפשר לבנות ולבדוק אפליקציות iOS ישירות מהאייפון, בלי Xcode מקומי. התכונה זמינה למשתמשי ChatGPT Plus, Pro ו-Business שבוחרים סביבת ענן ב-Codex.",
+ "tldr_en": "OpenAI added live iPhone and iPad app previews to Codex Cloud, so you can build and test iOS apps straight from your iPhone without a local Xcode setup. The feature is available to ChatGPT Plus, Pro and Business users who select a cloud environment in Codex.",
+ "bullets_he": [
+  "התצוגה המקדימה חיה ומוצגת לצד הצ'אט, ואפשר לחזור על שינויים תוך כדי בנייה",
+  "התמיכה כוללת פיתוח לאייפון ולאייפד",
+  "לא נדרשת הגדרת Xcode, בניגוד לחיבור מרחוק ל-MacBook שבו Xcode רץ",
+  "הזמין במסלולי ChatGPT Plus, Pro ו-Business, עם בחירת סביבת ענן ב-Codex",
+  "הפרסום באתר הקהילה של OpenAI בתאריך 28 בדצמבר 2026"
+ ],
+ "bullets_en": [
+  "The live preview appears alongside the chat, so you can iterate while you build",
+  "Supports both iPhone and iPad app development",
+  "No Xcode setup required, unlike the Codex remote workflow that needs a reachable MacBook running Xcode",
+  "Available on ChatGPT Plus, Pro and Business plans; select a cloud environment in Codex to start",
+  "Announced on the OpenAI Developer Community on December 28, 2026"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

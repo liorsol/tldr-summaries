@@ -1,0 +1,31 @@
+{
+  "id": "456",
+  "title": "The US can't afford to lose the race to the moon",
+  "source_url": "https://www.bloomberg.com/opinion/articles/2026-12-28/the-race-to-the-moon-is-a-national-security-imperative?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODUzMDM3NSwiZXhwIjoxNzk5MTM1MTc1LCJhcnRpY2xlSWQiOiJUUVIzVUhLR0lGUEwwMCIsImJjb25uZWN0SWQiOiI2QjRFOEJDNTlCNEM0MjE1OEEzMzEyN0Y4Njg1Nzk4RCJ9.tSM3HtGRCNlFogSLpzHvEQuuV9TczBJetwTtKtt9i8A%3Futm_source%3Dtldrnewsletter",
+  "site": "bloomberg.com",
+  "pub_date": "2026-12-28",
+  "reading_time": "7 min",
+  "tags": [
+    "other",
+    "business"
+  ],
+  "tldr_he": "הכותב טוען שהחזרת בני אדם לירח היא צו של ביטחון לאומי, משום שהירח צפוי להפוך למחסן דלק לרקטות ולאתר שיגור חלופי. לפי הטיעון, מי שיגיע ראשון ייקבע את הכללים, והוא ממסגר את המרוץ הזה מול ההתחמשות הצבאית של סין.",
+  "tldr_en": "The author argues that returning humans to the Moon is a national security imperative, since it is likely to become a rocket fuel depot and alternative launch site. On this view, whoever arrives first sets the rules, and the race is framed against China's military build-out.",
+  "bullets_he": [
+    "הטיעון המרכזי: החזרת בני אדם לירח היא עניין של ביטחון לאומי ולא רק של מדע או יוקרה.",
+    "הירח צפוי לשמש מחסן דלק לרקטות (rocket fuel depot) ואתר שיגור חלופי.",
+    "לפי הכותב, מי שיגיע לירח ראשון יקבע את הכללים שיחולו שם.",
+    "המאמר ממסגר את המרוץ כמענה להתחמשות הצבאית של סין."
+  ],
+  "bullets_en": [
+    "Core argument: returning humans to the Moon is a national security matter, not just a science or prestige project.",
+    "The Moon is likely to become a rocket fuel depot and an alternative launch site.",
+    "According to the author, whoever arrives there first will set the rules.",
+    "The piece frames the race as a response to China's military build-out."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "fetch failed: bot challenge (403, Bloomberg 'Are you a robot?' captcha); summary from newsletter blurb only"
+}

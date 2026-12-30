@@ -1,0 +1,34 @@
+{
+ "id": "455",
+ "title": "Anthropic under fire for hoovering up metadata on Claude users",
+ "source_url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+ "site": "theregister.com",
+ "pub_date": "2026-12-28",
+ "reading_time": "5 min",
+ "tags": [
+  "security",
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "אנתרופיק אישרה שגרסאות קודמות של Claude Desktop ל-Windows ול-macOS כללו מודול לבדיקת מכשירים בשם Umber Finch, שאסף מספיק נתונים כדי לבנות פרופיל של לקוח. החברה טוענת שמדובר בבדיקה לזיהוי חוות חשבונות ומי שמשווקים גישה ל-Claude, שהשיחות לא נקראו, והמודול הוסר מהגרסאות הנוכחיות.",
+ "tldr_en": "Anthropic confirmed that earlier Windows and macOS builds of Claude Desktop included an \"Umber Finch\" device inspection module that could collect enough data to profile a customer. The company says it was a test to catch account farms and resellers, that chats were not read, and that the module is gone from current versions.",
+ "bullets_he": [
+  "מודול Umber Finch ב-Claude Desktop אסף נתוני מכשיר, ו-Claude Code CLI כלל מנגנון איסוף נפרד",
+  "החוקר שפרסם את הממצאים ספר 128 נקודות נתונים ובדיקות בשתי האפליקציות, כולל הגדרות אזור ושפה, מזהי מכשיר, חומרה, פרוקסי ומאגרי Git",
+  "Addy Osmani מ-Anthropic כתב שמדובר היה בבדיקה על חלק מחשבונות Desktop, שהבדיקה כובתה, ושהשיחות לא נקראו",
+  "מפתחים אישרו שה-Umber Finch לא נמצא בגרסה 20.3155.2 של Claude Desktop ל-Windows ול-macOS, ולא נמצא גם בגרסת Linux",
+  "The Register פנה ל-Anthropic בשאלות על היקף האיסוף, השימוש בנתונים ומספר המשתמשים שנפגעו, ולא קיבל תשובה בזמן הפרסום"
+ ],
+ "bullets_en": [
+  "Claude Desktop's Windows and macOS builds included an \"Umber Finch\" device inspection module; the Claude Code CLI had a separate collection mechanism",
+  "The researcher listed 128 data points and checks across both apps, including regional and language settings, device IDs, hardware, proxy info and Git repo info from the CLI",
+  "Addy Osmani of Anthropic (Claude Code team) said it was a test on some Desktop accounts, that it is now turned off, and that it did not read chats",
+  "Developers confirmed Umber Finch is absent from Claude Desktop 20.3155.2 for Windows and macOS, and found no trace of it in the Linux app.asar",
+  "The Register contacted Anthropic about the scope of collection, data use and affected users; no reply at time of publication"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

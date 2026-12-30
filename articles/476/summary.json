@@ -1,0 +1,32 @@
+{
+ "id": "476",
+ "title": "Intruder Breached Mistral AI's Vibe Sandboxes",
+ "source_url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+ "site": "thehackernews.com",
+ "pub_date": "",
+ "reading_time": "3 min",
+ "tags": [
+  "security",
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "פורץ קיבל גישה לחלק מסביבות ה-sandbox של Vibe של Mistral AI בתחילת נובמבר. לפי הדיווח, באותן סביבות היו ייתכן קוד מקור של לקוחות, קבצים שהועלו והיסטוריות סשנים.",
+ "tldr_en": "An intruder gained access to some of Mistral AI's Vibe sandboxes in early November. According to the report, those sandboxes may have held customer source code, uploaded files and session histories.",
+ "bullets_he": [
+  "מתקיף קיבל גישה לחלק מסביבות ה-sandbox של Vibe בתחילת נובמבר",
+  "ייתכן שהסביבות הכילו קוד מקור של לקוחות",
+  "ייתכן שהסביבות הכילו קבצים שהועלו על ידי משתמשים",
+  "ייתכן שהסביבות הכילו היסטוריות של סשנים"
+ ],
+ "bullets_en": [
+  "The intrusion reached some Vibe sandboxes in early November",
+  "Those sandboxes may have held customer source code",
+  "They may also have held files uploaded by users",
+  "They may also have held session histories"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: 403 (Cloudflare bot challenge); summary written from the newsletter blurb only"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "466",
+ "title": "Google's rigged plan for rivals, publishers and itself",
+ "source_url": "https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers",
+ "site": "rickysutton.substack.com",
+ "pub_date": "2026-12-28",
+ "reading_time": "13 min",
+ "tags": [
+  "ai",
+  "business",
+  "web"
+ ],
+ "tldr_he": "במסמכים החדשים שהוגשו בתיק הסעדים נגד גוגל, היא מבקשת מהשופט לאסור על מתחריה לגרד את האתר, לקבוע מחיר של 5 דולר לכל 1,000 חיפושים, ולהגביל את השימוש בתוצאות לתשובות AI. הכותב טוען שההסדר עלול דווקא לשמר את יתרונה של גוגל בתשובות AI ובשוק הפרסום.",
+ "tldr_en": "In the new court filings in Google's remedies case, Google asks the judge to bar rivals from scraping it, set a $5-per-1,000-searches price for its results, and limit how rivals use those results for AI answers. The author argues the remedy could end up protecting Google's lead in AI answers and in the ad market.",
+ "bullets_he": [
+  "גוגל מבקשת מהשופט עמית מהטה לאסור על מתחרים מוסמכים לגרד אותה, ולהפוך את הוראות robots.txt לאיסור חוזי מחייב.",
+  "גוגל הציעה תמחור של 5 דולר לכל 1,000 חיפושים לתוצאות חיפוש שנבנו מסריקת האינטרנט; רשויות התביעה והמדינות טוענות שזה יותר ממה שגוגל גובה בעסקאות המוסכמות שלה.",
+  "לשימוש בתוצאות לתשובות AI, גוגל מציעה רק קישורים חשופים בלי כותרות וקטעים, וללא הרשאה לאימון או לאחסון; השופט אמר בדיון ב-21 בדצמבר שחברות AI יכולות להשתמש בתוצאות לסיכומים, לפי Law360.",
+  "גוגל דורשת ממתחרים לפרסם שם של בוט ייעודי שאתרים יוכלו לחסום, אך היא עצמה לא מציעה הפרדה כזו: Google-Extended לא חל על AI Overviews או AI Mode.",
+  "הוועדה הטכנית בת חמשת החברים הציעה מחיר נמוך יותר, אך הערך עצמו עדיין מושחר במסמכים שפורסמו."
+ ],
+ "bullets_en": [
+  "Google asks Judge Amit Mehta to bar Qualified Competitors from scraping it, and to turn its robots.txt rules into a binding licence ban.",
+  "Google proposes $5 per 1,000 searches for search results built from web crawling; the DOJ and states say that is more than Google charges in any of its negotiated deals.",
+  "For AI answers, Google offers only bare links with no titles or snippets, and no rights to train, store or use agents. Judge Mehta said at a December 21 hearing that AI firms can use results for summaries, per Law360.",
+  "Google wants rivals to publish a named bot that publishers can block, yet its own AI is not covered: Google-Extended does not apply to AI Overviews or AI Mode.",
+  "The five-member technical committee proposed a lower price, but the figure itself is still redacted in the filings."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

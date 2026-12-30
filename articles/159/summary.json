@@ -23,7 +23,7 @@
   "Current AI models are built to turn a well-defined task into a solution, so they can optimize confidently toward the wrong goal.",
   "The author proposes separating automation agents, suited to clear tasks, from collaboration agents for evolving goals, each trained and evaluated differently."
  ],
- "logo_file": "",
+ "logo_file": "logo.webp",
  "hero_file": "hero.webp",
  "hero_caption_he": "סידור פריטים לטבע דומם",
  "hero_caption_en": "Rearranging items for a still life",
