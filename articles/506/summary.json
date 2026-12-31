@@ -1,0 +1,34 @@
+{
+ "id": "506",
+ "title": "Giving coding agents their own GitHub identity",
+ "source_url": "https://www.alexghr.me/blog/coding-agent-identity/",
+ "site": "alexghr.me",
+ "pub_date": "2026-12-29",
+ "reading_time": "4 min",
+ "tags": [
+  "devtools",
+  "security",
+  "ai"
+ ],
+ "tldr_he": "המחבר נתן לסוכני קוד חשבון GitHub נפרד (alexghr-bot) ומפתח SSH משלהם, כדי שחברי צוות יוכלו לראות מי דחף ענף או פתח pull request. הסוכנים חותמים על commits ודוחפים דרך מתווך שרץ על המארח, כך שהמפתח הפרטי לעולם לא נמצא בתוך קונטיינר.",
+ "tldr_en": "The author gave coding agents a separate GitHub account (alexghr-bot) and their own SSH key, so teammates can see who pushed a branch or opened a pull request. Agents sign commits and push through a broker on the host, so the private key never enters the Docker container.",
+ "bullets_he": [
+  "הסוכנים רצים בקונטיינרי Docker של הכלי Pact; מפתח ה-SSH הפרטי נשאר על המארח ולא נחשף לסוכן.",
+  "Git מופנה באמצעות gpg.ssh.program ו-core.sshCommand לפקודות pact-git-sign ו-pact-git-ssh, שמעבירות את הבקשות דרך HTTP למתווך על המארח.",
+  "המתווך בודק את ה-committer לפני החתימה, ומאפשר רק git-upload-pack ו-git-receive-pack מול מאגרים מורשים (git.allowedRemotes).",
+  "הסוכן יכול לדחוף לכל ענף שלבוט יש אליו הרשאה; הגנת הענפים (branch protection) נשארת באחריות שרת ה-Git.",
+  "בגרסה הנוכחית המחבר עובד על Forgejo עם חשבון בוט בשם codex, וחוסם push ישיר ל-main דרך כללי ענפים; הוא עדיין עושה code review ומאשר merge בעצמו."
+ ],
+ "bullets_en": [
+  "Agents run in Docker containers under Pact; the SSH private key stays on the host and never reaches the agent.",
+  "Git is pointed at pact-git-sign and pact-git-ssh via gpg.ssh.program and core.sshCommand, which relay requests over HTTP to a broker on the host.",
+  "Before signing, the broker checks the configured committer and allows only git-upload-pack and git-receive-pack against repos listed in git.allowedRemotes.",
+  "The agent can push to any branch the bot can write to; branch protection remains the Git server's responsibility.",
+  "On the author's current self-hosted Forgejo setup the bot account is named codex; direct pushes to main are blocked by branch rules, and the author still reviews and merges."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

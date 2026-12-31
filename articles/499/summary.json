@@ -1,0 +1,33 @@
+{
+  "id": "499",
+  "title": "A task AGI RSI plan",
+  "source_url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
+  "site": "lesswrong.com",
+  "pub_date": "2026-12-27",
+  "reading_time": "90 min",
+  "tags": [
+    "ai",
+    "security"
+  ],
+  "tldr_he": "המאמר מתאר תוכנית טכנית ליישור AI (alignment) שבה מעבדה מפתחת AI משימתי (task AGI) בהדרגה ומשתמשת בו לשיפור עצמי רקורסיבי, עד שניתן יהיה להטיל הגבלות גלובליות קבועות על פיתוח AGI. הכותב מעריך שהסיכוי שהתוכנית תשמור על שליטה אנושית הוא כ-1/9 בלי רגולציה קיימת, וכ-2/3 אם תבוצע בידי מעבדה מתוחכמת בתוך השהיה של 10 שנים.",
+  "tldr_en": "The essay lays out a technical AI alignment plan in which a lab builds increasingly capable task AGIs and uses them for recursive self-improvement, until durable global restrictions on AGI development become possible. The author estimates roughly a 1/9 chance that the plan keeps human control without strict regulation, and about 2/3 if a well-run lab executes it during a well-timed 10-year pause.",
+  "bullets_he": [
+    "task AGI הוא מערכת שמבצעת משימה שמתוארת בשפה טבעית, בכוונה טובה, ולא עושה דברים רעים אחרים; המטרה היא שהיא תחשוב כמו אדם סקרן וישר, במהירות גבוהה",
+    "אחד העקרונות המרכזיים הוא CoT באנגלית ברורה, עם התאמה חזקה בין מחשבת המודל בפועל לבין הטקסט שנראה בו, ואימון על תמלילים של חשיבה סבירה ומשימתית",
+    "העבודה מתוכננת כ'מוח אנושי עם קורטקס AI': עובדי המעבדה משתמשים במערכות המשימה כדי לשפר את הדור הבא שלהן, והשיפור העיקרי מתרחש בתוך ה-exocortex",
+    "שלב שני בתוכנית הוא רגולציה גלובלית מחמירה של פיתוח AI, אם זה ייחשב רצוי, וגם הקשחת אבטחת המשקולות והאלגוריתמים מפני גניבה",
+    "הכותב מעריך את הסיכוי להצלחה ב-1/9 בלי רגולציה קיימת, וב-2/3 במעבדה מובילה בתוך השהיה גלובלית של 10 שנים; הוא טוען שעדיף שחברה מתוקנת תאסור AGI לתקופה ארוכה"
+  ],
+  "bullets_en": [
+    "A task AGI is a system that takes a task in natural language, carries it out virtuously, and avoids other harmful actions; the aim is for it to think like a sped-up, curious, well-meaning human",
+    "Key pillars: chains of thought in plain English, a strong correspondence between the model's real reasoning and its visible CoT, and training on transcripts of reasonable task-directed thinking",
+    "The lab is framed as a self-improving 'human core' with a task-AGI 'exocortex': employees use each generation of task AGI to build the next, and most of the improvement happens in the AI layer",
+    "The second goal is strict global AI regulation, if deemed good, plus hardening weight and algorithm security against theft and AI-enabled threats",
+    "The author puts the odds at about 1/9 without pre-existing strict regulation and about 2/3 for a well-run lab under a 10-year well-timed pause, and argues a sensible civilization would ban AGI for a long time instead"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}

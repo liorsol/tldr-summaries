@@ -1,0 +1,33 @@
+{
+ "id": "492",
+ "title": "Was math's 'grand unified theory' just uploaded to GitHub?",
+ "source_url": "https://mashable.com/tech/grand-unified-theory-mathematics-uploaded-github-anonymously-ai",
+ "site": "mashable.com",
+ "pub_date": "2026-12-29",
+ "reading_time": "8 min",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "משתמש GitHub אנונימי בשם constantterm העלה הוכחות Lean שמתיימרות לפתור את תוכנית Langlands, שנחשבת ל'איחוד הגדול' של המתמטיקה, יחד עם השערת Riemann הגדולה ובעיות פתוחות נוספות. ההוכחות כמעט בוודאות נוצרו בעזרת בינה מלאכותית, והאימות העצמאי עדיין בעיצומו.",
+ "tldr_en": "An anonymous GitHub user, 'constantterm', uploaded Lean proofs claiming to resolve Langlands reciprocity over number fields, the Grand Riemann Hypothesis and several other open problems. The results were almost certainly AI-assisted, and independent verification is still in progress.",
+ "bullets_he": [
+  "ההעלאה כוללת קובץ Lean בשם Challenge.lean ללא מחבר מזוהה; בקבצים מופיעים שני תאריכים: 12/25/66 ו-12/25/26.",
+  "תוכנית Langlands הוצעה על ידי Robert Langlands בשנות ה-60 והיא מקשרת בין תורת המספרים לבין צורות אוטומורפיות.",
+  "אנדרו סאת'רלנד ממכון MIT מריץ אימות חי באתרו: עד כה עברו 5 מתוך 8 בדיקות אוטומטיות עצמאיות.",
+  "סאת'רלנד מציין שהבדיקות מאמתות את הטענות שבקובץ האתגר בלבד, ואינן בודקות אם ההצהרות אכן אומרות את מה ששמן מרמז.",
+  "שמועות מצביעות על המתמטיקאי Levent Alpöge מ-Anthropic, אך אין לכך אישור; בתחילת השנה הוא דיווח על שימוש במודל Fable 5 להפרכת השערת Jacobian."
+ ],
+ "bullets_en": [
+  "The upload is a Lean file named Challenge.lean with no identified author; the files carry two dates: 12/25/66 and 12/25/26.",
+  "The Langlands program was proposed by Robert Langlands in the 1960s and links number theory with automorphic forms.",
+  "MIT mathematician Andrew V. Sutherland is running a live verification on his website: so far 5 of 8 independent automated checks have passed.",
+  "Sutherland notes the checks cover only the statements in the author's challenge file, not whether those statements mean what their names suggest.",
+  "Online rumors point to mathematician Levent Alpöge of Anthropic, unconfirmed; earlier this year he said he used the Fable 5 model to disprove the Jacobian Conjecture."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

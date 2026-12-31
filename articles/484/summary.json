@@ -1,0 +1,34 @@
+{
+ "id": "484",
+ "title": "What AI needs next",
+ "source_url": "https://www.mixtureofexperts.co/p/what-ai-needs-next",
+ "site": "mixtureofexperts.co",
+ "pub_date": "2026-12-29",
+ "reading_time": "14 min",
+ "tags": [
+  "ai",
+  "science",
+  "business"
+ ],
+ "tldr_he": "הכותב טוען שמודלים כבר מתקדמים מהר יותר מהסביבה שלהם: אימות העבודה, ארגון מחדש של חברות, פריסה פיזית, חשמל ואבטחה הם צווארי הבקבוק הבאים. החברות שייבנו בשנה הבאה יהיו אלה שיטפלו בחלקים האיטיים האלה.",
+ "tldr_en": "The author argues models are outpacing everything around them: verification, reorganizing companies, physical deployment, power and security are the next bottlenecks. The companies built next will be the ones that tackle those slower-moving parts.",
+ "bullets_he": [
+  "מדד Epoch של בעיות Erdős פתוחות התחיל את 2026 על אפס ועבר שליש מהבעיות עד סוף השנה.",
+  "במחקר של Google ו-MIT, 44% מהמדענים דיווחו שהצוואר בקבוק עבר לשלב האימות, ו-41% מדווחים על הצטברות של השערות שלא נבדקו.",
+  "מספר בעיות האבטחה שפורסמו קפץ מ-48,000 ב-2025 ל-124,000 ב-2026.",
+  "התחזית לצריכת החשמל של מרכזי נתונים בארה״ב ב-2035 הוכפלה ביותר מ-15 חודשים.",
+  "הכותב טוען שבתחום הרובוטיקה היתרון יהיה לחברות שמתחילות במשימות צרות שלקוחות משלמים עליהן, ואוספות מהן נתוני פריסה."
+ ],
+ "bullets_en": [
+  "Epoch's open-Erdős-problems benchmark started 2026 at zero and is already above a third.",
+  "In a Google, Google DeepMind and MIT FutureTech study, 44% of surveyed scientists say their main bottleneck has moved downstream, and 41% report a growing backlog of untested hypotheses.",
+  "Published software flaws jumped from 48,000 in 2025 to 124,000 in 2026.",
+  "The forecast for US data-center power needs in 2035 has more than doubled in 15 months.",
+  "The author argues robotics winners will start with narrow, paid tasks and use deployment data to expand toward general robots."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

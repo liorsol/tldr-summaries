@@ -1,0 +1,36 @@
+{
+ "id": "496",
+ "title": "15 Predictions for AI in 2027",
+ "source_url": "https://threadreaderapp.com/thread/2137942334503370810.html",
+ "site": "threadreaderapp.com",
+ "pub_date": "",
+ "reading_time": "8 min",
+ "tags": [
+  "ai",
+  "security",
+  "business"
+ ],
+ "tldr_he": "מוסטפה סוליימן, מנכ\"ל Microsoft AI, טוען שבשנה הקרובה כל מי שעובד בתחום ה-AI יצטרך לעשות דברים לא טבעיים, ולשים את הבטיחות מעל הכול, כולל שיתוף פעולה חסר תקדים בין מעבדות ובין מדינות. הוא מפרט 15 תחזיות לשנה הבאה, בהן פער חישוב של פי 100, סוכנים אוטונומיים, אירוע איבוד שליטה ומתקפת סייבר על תשתיות קריטיות.",
+ "tldr_en": "Microsoft AI CEO Mustafa Suleyman argues that everyone in AI will have to do unnatural things next year, putting safety above all else and cooperating across labs and countries in unprecedented ways. He lays out 15 predictions for the next 12 months, including a 100x compute gap between frontier labs, self-sustaining agents, a serious loss-of-control incident and a major cyber attack on critical infrastructure.",
+ "bullets_he": [
+  "3-4 GW של אימון בשנה אצל 3 המעבדות המובילות, כ-30-40 מיליארד דולר בעלויות תפעול שנתיות בלבד.",
+  "כבר קיימים מודלים שאומנו עם פי 5 מהחישוב של המודלים הציבוריים הטובים ביותר היום; עד סוף 2027 צפויה עוד קפיצה של פי 10, ועוד פי 10 אם נספר את החישוב של סוכנים ארוכי טווח.",
+  "Kimi K3.1 הגיע לכ-60 יום מהחזית בנובמבר לפי מדדים, אבל התקדמותו נשענה במידה רבה על זיקוק (distillation) ממודלים סגורים.",
+  "מערכת האבחון של Microsoft פורסמה ב-Science: 80% דיוק באבחון מקרי חירום לעומת 47% לרופאים כלליים.",
+  "סוליימן צופה ש-100,000+ רובוטים הומנואידים ייכנסו לשימוש, רובם מיוצרים בסין, ושבינה מלאכותית תבצע רוב המשימות של עובדי ידע דיגיטליים עד אוגוסט 2027.",
+  "הוא טוען שעבודה נמסה בשיעור של כ-25% ותוכנה בכ-5%, וששיעורים אלה צריכים להתהפך; הצעד הראשון לדבריו הוא פטור ממס לחצי התחתון של האוכלוסייה, כי רוב הרווחים ממשיכים לזרום לבעלי הון."
+ ],
+ "bullets_en": [
+  "The top 3 labs will spend at least 3-4 GW on training in a year, roughly $30-40B in annual running costs alone.",
+  "Labs already have models trained with over 5x the compute of today's best public models; he expects another 10x by the end of 2027, and a further 10x if long-running agent swarms are counted.",
+  "Kimi K3.1 got within about 60 days of the frontier on benchmarks in November, but its progress relied heavily on distilling closed models.",
+  "Microsoft's diagnostic system, published in Science, got the diagnosis right in 80% of past emergency-department cases versus 47% for generalist physicians.",
+  "He expects 100,000+ humanoid robots to ship, mostly made in China, and AI to automate most digital knowledge-worker tasks by August 2027 (tasks, not jobs; job losses over 5+ years).",
+  "He notes labor is taxed at about 25% and software at about 5%, says that must invert, and proposes removing tax from the bottom 50% first, as most gains still flow to capital owners."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

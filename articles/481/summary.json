@@ -1,0 +1,29 @@
+{
+  "id": "481",
+  "title": "Google Says Hackers Stole Code From Two Gemini Models",
+  "source_url": "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e?st=EUwwau&reflink=desktopwebshare_permalink",
+  "site": "wsj.com",
+  "pub_date": "",
+  "reading_time": "3 min",
+  "tags": [
+    "ai",
+    "security"
+  ],
+  "tldr_he": "גוגל מדווחת שתוקפים גנבו קוד משני מודלי Gemini, Gemini 4 Hydrogen ו-Gemini 4 Carbon, דרך פגיעות שכללה אישור כניסה (credential) של עובד. לא ברור אם גם משקלי המודלים (model weights) נגנבו.",
+  "tldr_en": "Google says attackers stole code from two Gemini models, Gemini 4 Hydrogen and Gemini 4 Carbon, via a vulnerability involving an employee credential. It is unclear whether the model weights were taken as well.",
+  "bullets_he": [
+    "התוקפים לקחו קוד משני מודלים: Gemini 4 Hydrogen ו-Gemini 4 Carbon.",
+    "הכניסה התאפשרה דרך פגיעות שכללה אישור כניסה (credential) של עובד.",
+    "לא ידוע אם משקלי המודלים (model weights) נגנבו."
+  ],
+  "bullets_en": [
+    "Attackers took code from two models: Gemini 4 Hydrogen and Gemini 4 Carbon.",
+    "Access came through a vulnerability involving an employee credential.",
+    "It is unclear whether the model weights were taken."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "fetch failed: bot challenge (captcha) on wsj.com; summary written from the newsletter blurb only"
+}

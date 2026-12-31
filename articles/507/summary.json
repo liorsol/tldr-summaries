@@ -1,0 +1,33 @@
+{
+ "id": "507",
+ "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+ "source_url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+ "site": "tomshardware.com",
+ "pub_date": "2026-12-29",
+ "reading_time": "2 min",
+ "tags": [
+  "hardware",
+  "ai"
+ ],
+ "tldr_he": "Moore Threads חשפה את כרטיס המסך S180, בעל 96GB של VRAM ‏ומבנה מרובה-דיים שנועד למשחקים ולמודלי AI מקומיים. החברה טוענת לביצועים תיאורטיים בסדר גודל של RTX 5080, אך הנתונים עדיין לא נבדקו עצמאית.",
+ "tldr_en": "Moore Threads unveiled the S180, a high-end GPU with 96GB of VRAM and a multi-die design aimed at gaming and local AI models. The company claims theoretical performance in the range of the RTX 5080, but independent benchmarks are still needed.",
+ "bullets_he": [
+  "96GB VRAM מ-16 שבבים על פני פס זיכרון של 768-bit, עם רוחב פס של 920 GB/s.",
+  "ביצועי FP32 תיאורטיים של 57.6 TFLOPS ו-920 TFLOPS ב-FP4 צפוף לעומסי AI.",
+  "החברה טוענת לעד פי 2.5 ב-prefill ופי 2.9 ב-decode לעומת RTX 5080 במודל DeepSeek V4 Flash דרך llama.cpp, אך הכרטיס של Nvidia מוגבל ל-16GB ונאלץ להשתמש בזיכרון המערכת.",
+  "ה-GPU בנוי משתי שבבי-דיי קטנים על אותה חבילה; טרם פורטו פרטי החיבור בין הדיים, יעד ההספק או מהירויות השעון.",
+  "יחידות ייעודיות ל-ray tracing, path tracing ו-neural rendering, לצד מנוע MTAGR למטריצות ולאפסקיילינג ו-frame generation."
+ ],
+ "bullets_en": [
+  "96GB VRAM from 16 chips on a 768-bit bus, giving 920 GB/s of memory bandwidth.",
+  "Theoretical 57.6 TFLOPS FP32 and 920 TFLOPS dense FP4 for AI workloads.",
+  "The company claims up to 2.5x prefill and 2.9x decode throughput vs. an RTX 5080 running DeepSeek V4 Flash via llama.cpp, but the 16GB RTX 5080 would need system memory for the weights, which inflates the gap.",
+  "The GPU appears to use two smaller dies on one package; die-interconnect details, power target and clock speeds were not disclosed.",
+  "Dedicated units for ray tracing, path tracing and neural rendering, plus MTAGR matrix/upscaling/frame-generation engines."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

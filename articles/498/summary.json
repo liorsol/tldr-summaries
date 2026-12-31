@@ -1,0 +1,34 @@
+{
+ "id": "498",
+ "title": "Can You Master a Tool You Can't Understand?",
+ "source_url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+ "site": "dbreunig.com",
+ "pub_date": "2026-12-29",
+ "reading_time": "17 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "lang"
+ ],
+ "tldr_he": "דרייק ברויניג בדק למה Claude Code נראה לו גרוע יותר אחרי compaction, וגילה שבאופוס 5.6 הפרומפט לסיכום השתנה: הסיכום הפך למפה של מצביעים לקבצים במקום תוכן, והמודל קורא כפליים מקבצים לפני המשך העבודה. הוא מסיק שמודלים אטומים נלמדים רק דרך ניסוי, ושכל מודל חדש מאפס את הניסיון הזה, ולכן כדאי להשקיע בסביבה שמשקפת את מה שאנחנו רוצים ולא בניחושים על מגבלות המודל.",
+ "tldr_en": "Drew Breunig checked why Claude Code felt worse after compaction and found that Opus 5.6's compaction prompt changed: summaries became maps of file pointers rather than content, and the model reads about twice as many files before the next user message. He concludes that opaque models are learned only through use, each new model resets that learning, so it is better to shape your environment to your goals than to chase a model's quirks.",
+ "bullets_he": [
+  "ב-Claude Code הוסר סעיף ה-analysis מפרומפט ה-compaction ב-9 בדצמבר; היום נכתב סיכום אחד בלבד, וזמן ה-compaction החציוני ירד מ-62 שניות ל-33 שניות אצל Opus 5.6 (ללא analysis).",
+  "הסעיף 'Files and Code' התקצר ב-47% (מ-4,972 ל-2,658 תווים חציונית), ובאופוס 5.6 רק 9% מהסעיפים כוללים קטע קוד לעומת 56% באופוס 5.5.",
+  "אופוס 5.6 קורא בממוצע 2.0 קבצים לקריאה לעומת 1.3 באופוס 5.5, וחציון השורות לקריאה עלה מ-36 ל-76.",
+  "בטורן הראשון אחרי compaction, אופוס 5.6 צורך כ-39,150 תווים מקבצים לעומת כ-14,900 תווי סיכום (פי 2.6), לעומת פי 0.7 באופוס 5.5.",
+  "המחבר מציין שלא ניתן לקבוע בוודאות שזו הסיבה, ומציע ש-AGENTS.md, skill files וקבצי ניסוי ישנים בריפו עשויים לתרום לאותה התנהגות."
+ ],
+ "bullets_en": [
+  "Claude Code removed the analysis section from its compaction prompt on December 9; it now writes a single summary, and median compaction time for Opus 5.6 (no analysis) dropped from 62 seconds to 33 seconds versus Opus 5.5 with analysis.",
+  "The 'Files and Code' section's median length fell 47% (4,972 to 2,658 characters), and only 9% of Opus 5.6 sections include a code snippet, versus 56% for Opus 5.5.",
+  "Opus 5.6 opens 2.0 files per call on average versus 1.3 for Opus 5.5, and its median lines requested per read rose from 36 to 76.",
+  "In the first turn after compaction, Opus 5.6 reads about 39,150 characters from files against a 14,900-character summary (2.6x), while Opus 5.5 reads 0.7x its summary.",
+  "The author cannot prove this is the cause; he suggests repository hygiene issues such as AGENTS.md, skill files and stale experiment scratch files could contribute."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

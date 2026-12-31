@@ -1,0 +1,34 @@
+{
+  "id": "501",
+  "title": "Meta's Stem Fission (GitHub repo)",
+  "source_url": "https://github.com/facebookresearch/stem-fission",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "ai",
+    "data",
+    "devtools"
+  ],
+  "tldr_he": "Stem Fission הוא מודל קוד פתוח של Meta להפרדת שירים לווקאל, תופים, בס וכלי נגינה אחרים. המחברים מדווחים שמאזינים אנושיים מדרגים את התוצאות בערך כמו הרצועות המקוריות, וגרסה קטנה יותר רצה בכ-40 פעמים מהר יותר למכשירים אישיים.",
+  "tldr_en": "Stem Fission is Meta's open-source model that separates a song into vocals, drums, bass and other instruments. The authors report that human listeners rate its output about as highly as the original tracks, and a smaller version runs about 40x faster for on-device use.",
+  "bullets_he": [
+    "שלוש גרסאות: v1-Large (1034M פרמטרים, 7 GB vRAM ב-bf16) כברירת מחדל, v1-Small (444M פרמטרים, 4 GB vRAM) וגרסת dereverb להסרת הד מווקאל.",
+    "גרסת v1-Small רצה בערך פי 40 מהר יותר מ-v1-Large ומיועדת להרצה על חומרה צרכנית.",
+    "המודל מעבד את השיר בחלונות חופפים של 8 שניות; הגדרת quality מגדירה כמה מעברי חידוד (עד 3) ואת כמות החפיפה, עם מקדם מהירות של עד 6× לאיכות הגבוהה ביותר.",
+    "הפרדת רק ווקאל, בס או תופים ב-v1-Large אורכת שליש מהזמן, כי הרשת רצה פעם אחת לכל stem.",
+    "הקוד והמשקולות מתפרסמים ברישיון MIT; המשקולות נטענות אוטומטית מ-Hugging Face בשימוש הראשון, ותמיכה ב-WAV נתמכת מהקופסה."
+  ],
+  "bullets_en": [
+    "Three variants: v1-Large (1034M parameters, 7 GB vRAM at bf16) as the default, v1-Small (444M parameters, 4 GB vRAM), and a dereverb model that removes reverb from isolated vocals.",
+    "v1-Small runs about 40x faster than v1-Large and is aimed at on-device and consumer hardware.",
+    "Songs are processed in overlapping 8-second chunks; the quality setting controls up to 3 refinement passes and overlap, with the highest setting taking about 6x the time of medium on v1-Large.",
+    "Separating only vocals, bass or drums with v1-Large takes one third of the time, since one network runs per stem.",
+    "Code and weights are MIT-licensed; weights download from Hugging Face on first use, and WAV works out of the box while other formats need TorchCodec's system libraries."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: GitHub repository"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "482",
+  "title": "Google's Labs group is 'chasing the future' to find its next big AI hit",
+  "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products",
+  "site": "bloomberg.com",
+  "pub_date": "2026-12-29",
+  "reading_time": "8 min",
+  "tags": [
+    "ai",
+    "business"
+  ],
+  "tldr_he": "צוות Google Labs מהמר על הרבה התנסויות קטנות בתחום ה-AI. במקום לבנות מההווה קדימה, הוא עובד לאחור מהמוצרים העתידיים שהוא מדמיין כדי למצוא את ההצלחה הבאה שלו ב-AI.",
+  "tldr_en": "Google Labs makes many small AI bets. Rather than building forward from today, the team works backward from the future products it imagines to find its next AI hit.",
+  "bullets_he": [
+    "Google Labs מפעילה הרבה התנסויות קטנות במקביל.",
+    "הצוות עובד לאחור: מתחיל מהמוצר העתידי הרצוי ומשם מחפש את הדרך אליו.",
+    "המטרה המוצהרת היא למצוא את ההצלחה הבאה הגדולה של Google ב-AI, על בסיס Gemini.",
+    "הכתבה לא נפתחה (חסימת בוטים), ולכן הסיכום מבוסס על התקציר בניוזלטר בלבד."
+  ],
+  "bullets_en": [
+    "Google Labs runs many small bets in parallel.",
+    "The team works backward: it starts from the future product it wants and looks for the path to it.",
+    "The stated goal is to find Google's next big AI hit, built on Gemini.",
+    "The article was not accessible (bot challenge), so this summary relies on the newsletter blurb only."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "fetch failed: bot challenge (403, Bloomberg 'Are you a robot?' page)"
+}

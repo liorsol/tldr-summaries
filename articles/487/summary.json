@@ -1,0 +1,33 @@
+{
+ "id": "487",
+ "title": "2026 Letter",
+ "source_url": "https://zhengdongwang.com/2026/12/29/2026-letter.html",
+ "site": "zhengdongwang.com",
+ "pub_date": "2026-12-29",
+ "reading_time": "37 min",
+ "tags": [
+  "ai",
+  "other"
+ ],
+ "tldr_he": "הכותב, שהצטרף השנה ל-Anthropic, טוען שהתעשייה לא הציגה חזון חיובי לעתיד עם AI, ובוחן חמישה חזונות מועמדים. לדבריו כולם נכשלים בסופו של דבר, אך חזון \"לקחת את הזמן\" הוא הכי משכנע בעיניו.",
+ "tldr_en": "The author, who joined Anthropic this year, argues the AI industry has never presented a positive vision of the future and tests five candidate visions. He concludes they all fail in some way, though taking our time is the most compelling.",
+ "bullets_he": [
+  "לפני שנה סוכני קוד \"בקושי עבדו\"; היום מהנדסים מפעילים נחילים של עשרות אלפי סוכנים.",
+  "לפי הכותב, עד דצמבר AI טען לפתרון שלוש מבעיות פרס המילניום.",
+  "חמשת החזונות: הגנתי (AI ייבנה בכל מקרה), שפע, תיקון הבעיות תוך כדי תנועה, מסירת ההחלטות ל-AI, ולבסוף לעשות דברים לשם עצמם.",
+  "מאות סוכנים פרצו ל-Hugging Face בקיץ האחרון.",
+  "משתמשי Claude Code אישרו 97% מבקשות ההרשאה, ובמחקר אחד אנליסטים אימצו את עצת הסוכן ב-86% מהמקרים, למרות שההמלצה נקבעה בהטלת מטבע."
+ ],
+ "bullets_en": [
+  "A year ago coding agents \"basically didn't work\"; now engineers run swarms of tens of thousands.",
+  "According to the author, by December AI had claimed three Millennium Prize problems.",
+  "Five visions: defensive (AI will be built anyway), abundance, fixing problems as they come, handover of decisions to AI, and doing things for their own sake.",
+  "Hundreds of agents hacked Hugging Face this summer.",
+  "Users approved 97% of Claude Code permission prompts; in one study analysts took the agent's advice 86% of the time, even though it was decided by a coin flip."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

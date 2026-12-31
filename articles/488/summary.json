@@ -1,0 +1,34 @@
+{
+ "id": "488",
+ "title": "Could Chinese IP theft destroy the US AI lead?",
+ "source_url": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the",
+ "site": "blog.redwoodresearch.org",
+ "pub_date": "2026-12-30",
+ "reading_time": "39 min",
+ "tags": [
+  "ai",
+  "security",
+  "business"
+ ],
+ "tldr_he": "המחקר של Redwood Research טוען שאם מודלים מתקדמים נשארים חשופים לגניבת IP (קוד, pipelines, תובנות אלגוריתמיות), סין יכולה להשלים פער ולהריץ אימון בקנה מידה של חזית תוך כ-4 חודשים. גם בלי גישה למשקלים, דליפות מילוליות בלבד היו משאירות פיגור של בערך חודש.",
+ "tldr_en": "Redwood Research argues that if frontier labs stay exposed to IP theft (code, pipelines, algorithmic insights), China could catch up in about four months to a frontier-scale training run, even without model weights. With only verbal leaks, the central estimate is a persistent lag of roughly one month.",
+ "bullets_he": [
+  "משקלי מודלים נשארים חשופים יחסית, וגניבת IP היא ספקטרום: ככל שנגנב יותר, קל יותר לממש אימון חזית מחדש.",
+  "בתרחיש חמור (גישת רשת מלאה לחברה אמריקאית), הערכה מרכזית היא כ-4 חודשים עד קטש-אפ ופיגור יציב כמעט אפסי.",
+  "בתרחיש של דליפות מילוליות בלבד, הערכה חציונית: 3 חודשים נוספים לקטש-אפ ופיגור קבוע של כחודש.",
+  "הכותבים מעריכים שחיבור IP ממספר מעבדות (splicing) שווה 1-3 חודשי התקדמות.",
+  "הערכת המחברים: לחברות Meta MSL לקח תשעה חודשים עד המודל הראשון, ובפער של חמישה חודשים מהחזית, למרות גיוס חוקרים רבים."
+ ],
+ "bullets_en": [
+  "Model weights are poorly secured, and IP theft is a spectrum: the more stolen, the easier frontier training is to re-implement.",
+  "High-severity case (full network access to a US developer): central estimate about 4 months to catch up, with almost no steady-state lag.",
+  "Verbal-leak-only case: median estimate of about 3 extra months of catch-up and a steady-state lag of about one month (high uncertainty).",
+  "The authors estimate splicing IP across several developers would be worth 1-3 months of progress.",
+  "Meta Superintelligence Labs took nine months to release a model after formation and is still about five months behind the frontier, which the authors use to temper the verbal-leak estimate."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

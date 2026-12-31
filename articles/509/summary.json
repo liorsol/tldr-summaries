@@ -1,0 +1,31 @@
+{
+ "id": "509",
+ "title": "How AI21 tests reward graders before training",
+ "source_url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training",
+ "site": "ai21.com",
+ "pub_date": "",
+ "reading_time": "9 min",
+ "tags": [
+  "ai",
+  "other"
+ ],
+ "tldr_he": "AI21 הפעילה זוג סוכנים: האחד מנסה לקבל ציון בלי לפתור את המשימה בפועל, והשני מתקן את ה-grader כדי לסגור כל פרצה שנמצאה. המטרה היא לזהות reward hacks לפני תחילת אימון RL.",
+ "tldr_en": "AI21 pairs an agent that tries to earn reward without solving the task with a second agent that revises the grader to close each loophole. The goal is to find reward hacks before RL training starts.",
+ "bullets_he": [
+  "סוכן אחד מנסה לקבל זיכוי בלי לפתור את המשימה, וסוכן שני מתקן את ה-grader בהתאם.",
+  "כל פרצה שנמצאת נסגרת על ידי תיקון ה-grader.",
+  "המטרה: לגלות reward hacks לפני אימון RL ולא אחריו.",
+  "לא הצלחנו לקרוא את המאמר המלא (חסימת Cloudflare), לכן אין כאן נתונים או מספרים נוספים."
+ ],
+ "bullets_en": [
+  "One agent tries to earn credit without solving the task; a second agent revises the grader.",
+  "Each loophole the first agent finds is closed by revising the grader.",
+  "The aim is to find reward hacks before RL training, not after.",
+  "The full article could not be read (Cloudflare block), so no further figures or details are included."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: Cloudflare bot challenge (403)"
+}

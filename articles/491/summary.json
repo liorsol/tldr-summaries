@@ -1,0 +1,34 @@
+{
+ "id": "491",
+ "title": "Why is everyone excited to be unemployed?",
+ "source_url": "https://foal.neocities.org/post/llm_programming",
+ "site": "foal.neocities.org",
+ "pub_date": "2026-12-24",
+ "reading_time": "37 min",
+ "tags": [
+  "ai",
+  "business",
+  "other"
+ ],
+ "tldr_he": "הכותב טוען שהשכר הגבוה והבונוסים של מפתחים מעולם לא היו כוח אמיתי, שכן מעסיקים השתמשו בהם כדי למנוע מעובדים להתארגן, וש-LLM מאיימים כעת על הכוח המיקוחי שנותר להם. לטענתו, עסקים שופטים קוד שנכתב על ידי AI אך ורק לפי הרווח ולא לפי איכותו, וזו הסיבה שרבים מתלהבים ממנו.",
+ "tldr_en": "The author argues that developers' high pay and perks were never real power, since employers used them to keep workers from organizing, and that LLMs now threaten the bargaining power developers still have. He claims businesses judge AI-written code only by its effect on profit, not by its quality, which he says is why many people embrace it.",
+ "bullets_he": [
+  "הכותב מתאר את הטבות המשרד כמו בירה חינם, תאי שינה וכריות כדור כהוצאות זולות, פחות מהעלאת שכר של 1000 דולר לכל מפתח, שנועדו ליצור רושם של עושר.",
+  "לטענתו, גיוס מתמחים ומפתחים זוטרים, וחודשי ניסיון לעובדים חדשים, משמשים כלי לשמירה על תחרותיות במקום שיתוף פעולה והתארגנות בין העובדים.",
+  "אחרי חוק Taft-Hartley משנת 1947 ירדו תוכניות פנסיה בהגדרת תשלום (defined benefit) בארה\"ב, וגדלו תוכניות בהגדרת הפקדה כמו 401k ו-IRA, והכותב מקשר זאת להחלשת האיגודים.",
+  "לפי הכותב, החציון של חסכונות הפנסיה של מי שקרובים לגיל פרישה בשנת 2026 בארה\"ב נמוך מ-250,000 דולר.",
+  "הכותב טוען שכלי AI מאיצים לא רק כתיבת קוד אלא גם ארכיטקטורה וסקירת קוד, ושהוא נמנע משימוש ב-LLM לא בגלל שהפלט גרוע, אלא כי הוא שופט אותם רק לפי השפעתם על רווחי העסקים."
+ ],
+ "bullets_en": [
+  "The author describes office perks like free beer, nap pods and ball pits as cheap compared with a $1000 raise, meant to create an impression of wealth.",
+  "He says hiring juniors and probation periods for new hires are levers that keep employees competing with each other rather than organizing.",
+  "After the Taft-Hartley Act of 1947, defined benefit pensions declined in the US while 401k and IRA-style plans grew, which he links to weakened unions.",
+  "He cites a median retirement savings figure of under $250,000 for people near retirement age in 2026 in the US.",
+  "He argues that LLM agents speed up architecture and code review, not just coding, and that he abstains from them not because the output is bad but because he judges them only by their effect on business profit."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

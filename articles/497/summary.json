@@ -1,0 +1,34 @@
+{
+ "id": "497",
+ "title": "Can You Take Pass@k to the Cost-Intelligence Frontier?",
+ "source_url": "https://lukasschwab.me/blog/gen/pass-at-k.html",
+ "site": "lukasschwab.me",
+ "pub_date": "2026-12-29",
+ "reading_time": "26 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "הכותב טוען שבמקום להשוות מודלים יקרים בניסיון אחד (pass@1), אפשר להריץ כמה ניסיונות זולים במקביל ולבחור את הטוב ביותר, ולקבל תוצאה טובה יותר בעלות נמוכה יותר. הוא מציג נתונים מ-Terminal-Bench 4.1 ומראה שמודל פתוח מסין מוביל את הגבול בעלות-אינטליגנציה כשמריצים אותו כמה פעמים.",
+ "tldr_en": "The author argues that instead of comparing expensive models on a single attempt (pass@1), you can run several cheap attempts in parallel and keep the best one, getting better results for less money. Using Terminal-Bench 4.1 data, he shows an open-weight model from a Chinese lab leading the cost-intelligence frontier when run several times.",
+ "bullets_he": [
+  "pass@k הוא ההסתברות שלפחות אחד מ-k ניסיונות יפתור את המשימה; pass@1 הוא מדד הניסיון הבודד הרגיל.",
+  "ב-Terminal-Bench 4.1 (66 משימות) ל-GPT-6.3 Astra (max) יש pass@1 של 0.682, אך הוא נכשל לחלוטין ב-17 משימות.",
+  "Kimi K3.1 Pro, שאינו על גבול pass@1, פתר כמעט את כל המשימות לפחות פעם אחת (חוץ מעשר) ומשיג pass@5 של 84.8%, הגבוה ביותר במדד.",
+  "ב-Meta (2025) אימנו מודל לקוד עם מטרת pass@8 במקום pass@1: pass@1 ירד מ-24.9% ל-22.6%, אבל pass@100 עלה מ-41.1% ל-56.3%.",
+  "לפי מחקר של Mercor (נובמבר 2026), בחירה לפי ציון פיתוח מנצלת כ-55% מהרווח שהיה מתקבל מבחירה מושלמת בדיעבד, מה שמהווה את הבעיה העיקרית ביישום pass@k בפועל."
+ ],
+ "bullets_en": [
+  "pass@k is the probability that at least one of k attempts solves the task; pass@1 is the ordinary single-attempt score.",
+  "On Terminal-Bench 4.1 (66 tasks), GPT-6.3 Astra (max) scores pass@1 = 0.682, yet completely fails 17 tasks.",
+  "Kimi K3.1 Pro, which is not on the pass@1 frontier, solved all but ten tasks at least once and scores 84.8% at pass@5, the highest on the benchmark.",
+  "Tang et al. (Meta, 2025) optimized RL for pass@8: pass@1 fell from 24.9% to 22.6%, while pass@100 rose from 41.1% to 56.3%.",
+  "Per Mercor (Nov 2026), selecting by development score captures about 52–57% of the gain of choosing the best attempt in hindsight, making the oracle problem the main obstacle to best-of-k in practice."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

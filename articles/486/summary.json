@@ -1,0 +1,34 @@
+{
+ "id": "486",
+ "title": "The next wave of software innovation will come from removing layers",
+ "source_url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+ "site": "serce.me",
+ "pub_date": "2026-12-29",
+ "reading_time": "6 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "infra"
+ ],
+ "tldr_he": "המחבר טוען שסוכני AI משנים את שיקול הדעת בין נוחות לביצועים, ולכן מהנדסים יכולים כעת להסיר שכבות הפשטה (ספריות גדולות, runtime) ולבנות במקומן כלים קטנים וייעודיים. הוא מדגיש שזו עדיין החלטת הנדסה שנבחנת מקרה לקרה, ושהחדשנות הבאה תגיע מכאן.",
+ "tldr_en": "The author argues that AI agents have shifted the trade-off between convenience and performance, so engineers can now remove abstraction layers (large libraries, runtimes) and build small, tailored replacements. He stresses this is still a case-by-case engineering decision, and that the next wave of innovation will come from it.",
+ "bullets_he": [
+  "דוגמה ל-Spring Boot בקוטלין: כמה שורות קוד מספיקות ל-endpoint שמחשב סכום הזמנות ששולמו, אבל הבנה מלאה של ההתנהגות דורשת את Spring Data JPA, Hibernate, Spring MVC, ה-JVM ומערכת ההפעלה.",
+  "GitHub העבירה את ה-runtime של Copilot מ-Node ל-Rust, Discord עשתה מהלך דומה בפרויקט Project Phoenix, ו-Bazel הודיע על מעבר הדרגתי מ-Java ל-Rust.",
+  "מהנדסי Amazon כתבו פרימיטיבים קריפטוגרפיים ישירות ב-assembly והוכיחו את נכונותם באופן פורמלי, מה שאפשר אופטימיזציות שקשה מאוד להשיג אחרת.",
+  "מהנדסים מחליפים ספריות צד שלישי גדולות בקטעי קוד קטנים ומותאמים לפרויקט, כפי שנעשה ב-Redis.",
+  "המחבר צופה שב-2027 יותר פרויקטים ותיקים יבחנו מחדש את שכבות ההפשטה שצברו, וששיא עלות המחשוב עשוי להאיץ את המגמה."
+ ],
+ "bullets_en": [
+  "Spring Boot example in Kotlin: a few lines give an endpoint that sums paid orders, but fully understanding it requires Spring Data JPA, Hibernate, Spring MVC, the JVM and the OS.",
+  "GitHub moved the Copilot runtime from Node to Rust, Discord went down a similar path with Project Phoenix, and Bazel announced a gradual move from Java to Rust.",
+  "Amazon engineers wrote cryptographic primitives directly in assembly and formally proved their correctness, enabling optimizations that would be very hard to achieve otherwise.",
+  "Engineers are replacing large third-party libraries with much smaller, project-specific code, as in the Redis example.",
+  "The author expects more established projects to reconsider their accumulated abstraction layers in 2027, and says rising compute costs may accelerate this."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

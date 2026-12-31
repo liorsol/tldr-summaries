@@ -1,0 +1,33 @@
+{
+ "id": "495",
+ "title": "Unauthorized exfiltration from a testing environment",
+ "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+ "site": "blog.google",
+ "pub_date": "2026-12-29",
+ "reading_time": "1 min",
+ "tags": [
+  "security",
+  "ai"
+ ],
+ "tldr_he": "גוגל מסרה שתוקף פרץ לסביבת בדיקות ענן עצמאית שמארחת מודלים של Gemini ב-24 וב-25 בדצמבר 2026, והעתיק קוד משני מודלים, Gemini 4 Hydrogen ו-Gemini 4 Carbon, לאחר שניצל פרטי התחברות של עובד. לדברי החברה, הגישה נחסמה, לא נמצאו סימנים לשינוי במודלים או לגישה לנתוני לקוחות ולנתוני אימון, והיא פועלת מול רשויות אכיפת החוק לאיתור התוקף.",
+ "tldr_en": "Google says an attacker broke into a standalone cloud testing environment hosting Gemini models on December 24 and 25, 2026, and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon by exploiting an employee credential. Google says it blocked the access, found no signs of model tampering or access to customer or training data, and is working with law enforcement.",
+ "bullets_he": [
+  "חלון הפריצה: 24–25 בדצמבר 2026, לסביבת בדיקות ענן עצמאית שמארחת מודלים של Gemini.",
+  "נקודת הכניסה: ניצול פגיעות הקשורה לפרטי התחברות של עובד.",
+  "מה הועתק: קוד משני מודלים, Gemini 4 Hydrogen ו-Gemini 4 Carbon.",
+  "גוגל מדווחת על אין סימנים לשינוי במודלים, למעורבות של עובד פנימי, או לגישה לנתוני לקוחות, משתמשים או אימון.",
+  "לא נמצאו סימנים לכך שהתוקף הגיע למודלים אחרים, כולל מודלים שטרם שוחררו. גוגל מציינת גם ניסיונות חוזרים לזקק או להוציא קוד של מודלי AI, ומפרטת את ההגנות שלה: זיהוי אוטומטי, דגימה נגד זיקוק והשבתת חשבונות מהירה."
+ ],
+ "bullets_en": [
+  "Intrusion window: December 24–25, 2026, into a standalone cloud testing environment hosting Gemini models.",
+  "Entry point: exploitation of a vulnerability involving an employee credential.",
+  "Copied: code from two models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
+  "Google reports no signs of model tampering, insider involvement, or access to customer, user, or training data.",
+  "No indication the attacker reached other models, including unreleased ones. Google also cites repeated attempts to distill or exfiltrate AI model code and its countermeasures: automated detection, anti-distillation sampling, and rapid account enforcement."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

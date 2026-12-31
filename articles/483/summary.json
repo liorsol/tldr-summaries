@@ -1,0 +1,29 @@
+{
+  "id": "483",
+  "title": "SpaceX asks to launch satellite network for moon communications",
+  "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications",
+  "site": "bloomberg.com",
+  "pub_date": "2026-12-29",
+  "reading_time": "2 min",
+  "tags": [
+    "infra",
+    "business"
+  ],
+  "tldr_he": "SpaceX הגישה ל-FCC בקשה להשקת רשת של 605 לוויינים לתקשורת סביב הירח ובמרחב שבין כדור הארץ לירח. מדובר בבקשה להשקה, לא בהשקה שכבר אושרה.",
+  "tldr_en": "SpaceX has filed an FCC application for a 605-satellite network to provide communications around the Moon and in cislunar space. The filing is a request, not an approved launch.",
+  "bullets_he": [
+    "הבקשה הוגשה לוועדה הפדרלית לתקשורת (FCC) של ארצות הברית, עבור רשת של 605 לוויינים.",
+    "מתוכם 288 לוויינים יקיפו את הירח, ו-317 ימוקמו במרחב שבין כדור הארץ לירח (cislunar space).",
+    "זו בקשה להשקה, ולא השקה שכבר אושרה."
+  ],
+  "bullets_en": [
+    "The application was filed with the US Federal Communications Commission (FCC) for a 605-satellite network.",
+    "Of these, 288 satellites would orbit the Moon and 317 would be placed in cislunar space.",
+    "This is a request to launch, not an approved launch."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "fetch failed: bot challenge (Bloomberg \"Are you a robot?\" page, HTTP 403); summary written from newsletter blurb only"
+}

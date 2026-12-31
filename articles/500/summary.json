@@ -1,0 +1,34 @@
+{
+ "id": "500",
+ "title": "Verification files for Lean proofs of Langlands reciprocity for GLn",
+ "source_url": "https://math.mit.edu/~drew/gln/",
+ "site": "math.mit.edu",
+ "pub_date": "2026-12-30",
+ "reading_time": "7 min",
+ "tags": [
+  "science",
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "אנדרו סאתרלנד פרסם קבצי אימות עצמאיים לספריית ההוכחות ב-Lean של constantterm/gln, שמנסה להוכיח את הדדיות של לנגלנדס עבור GL(n). מתוך 8 בדיקות, 6 עברו בהצלחה ו-2 לא נתנו פסיקה, ולא נדחתה אף הוכחה; עם זאת, הבדיקות לא מראות אם המשפטים באמת אומרים את מה שהשמות שלהם מרמזים.",
+ "tldr_en": "Andrew Sutherland published independent verification files for the Lean proof library constantterm/gln, which aims to prove Langlands reciprocity for GL(n). Of 8 checks, 6 passed and 2 gave no verdict, and nothing was rejected; however, the checks do not show whether the statements mean what their names suggest.",
+ "bullets_he": [
+  "הספרייה: 129,496 קבצי Lean ו-18,164,373 שורות, עם Lean v4.34.1 ו-Mathlib באותה גרסה.",
+  "האתגר מגדיר 3,858 משפטים; 29 מהם בnamespace Results, והשאר משפטי עזר, מתוכם 3,337 הוכחות שנוצרו אוטומטית בתוך הגדרות.",
+  "שתי בדיקות לא נתנו פסיקה: הייצוא גדול מדי לבודק con-ron, והריצה ארכה 42 שעות ללא תוצאה, עם צריכת זיכרון של כ-110 GB.",
+  "בדיקת comparator הושלמה בהגדרת allocator שונה (MIMALLOC_GENERIC_COLLECT), שלפי המחבר האיצה את הקרנל מספר פעמים.",
+  "הכותב מציין שהקוד נבנה ונבדק עם Claude Code, והמסמך מדגיש שהבדיקה אינה מאמתת את משמעות ההצהרות, שמוגדרות ב-37,779 שורות מעל Mathlib."
+ ],
+ "bullets_en": [
+  "The library: 129,496 Lean files and 18,164,373 lines, built with Lean v4.34.1 and Mathlib at the matching tag.",
+  "The challenge defines 3,858 theorems: 29 in the Results namespace and 3,829 auxiliary ones, of which 3,337 are proofs Lean generates inside definitions.",
+  "Two checks gave no verdict: the export was too large for the con-ron checker, and a run was still going after 42 hours at about 110 GB of kernel memory when the machine was removed.",
+  "The comparator check was run with a changed mimalloc setting (MIMALLOC_GENERIC_COLLECT=1000000), which the author says made the kernel several times faster on a large export.",
+  "The author notes the checks were run with Claude Code, and states that they do not answer whether the statements mean what their names suggest, since the challenge defines its terms in 37,779 lines on top of Mathlib."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

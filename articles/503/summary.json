@@ -1,0 +1,33 @@
+{
+ "id": "503",
+ "title": "Where AI is heading in 2027",
+ "source_url": "https://foundationcapital.com/ideas/where-ai-is-heading-in-2027",
+ "site": "foundationcapital.com",
+ "pub_date": "2026-12-29",
+ "reading_time": "19 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "אשו גארג מ-Foundation Capital מעריך ש-Anthropic תזכה בעובדי הידע, Meta בצרכנים ו-Google במפתחים, בעוד OpenAI נמצאת בשנה קריטית. הוא גם צופה שסוכנים יהפכו למשתמשים העיקריים של תוכנה ארגונית, וששאלת האמון הציבורי ב-AI תהפוך לסיכון מרכזי.",
+ "tldr_en": "Ashu Garg of Foundation Capital expects Anthropic to win knowledge workers, Meta consumers and Google developers, while OpenAI faces a make-or-break year. He also expects agents to become the primary users of enterprise software, and public trust in AI to become a major risk.",
+ "bullets_he": [
+  "מתוך 1.2 מיליארד משתמשים שבועיים של ChatGPT, יותר מ-90% משתמשים בגרסה החינמית; OpenAI צפויה לשרוף כ-45 מיליארד דולר ב-2026, כמעט פי 2 מהתחזית המקורית.",
+  "הכותב מעריך ששוק תוכנת הפרודוקטיביות הארגונית יגדל לפחות פי 10, למשל ארגון שמשלם 500 דולר לשנה על Microsoft 365 ו-5,000 דולר לשנה על Claude לאותו עובד.",
+  "לפי סקר Pew, 72% מהאמריקאים חושבים ש-AI מתקדם מהר מדי, ולמעלה מ-50% צופים שה-AI יזיק יותר משיועיל.",
+  "הכותב צופה שעד סוף 2027, רוב 100 החברות הגדולות בעולם יפעילו לפחות מודל משלהן בייצור, מאומן על נתונים פרטיים.",
+  "לדבריו, אבטחת סייבר תהיה בשנת 2027 הצרכן השני בגודלו של טוקנים של AI בארגונים, מיד אחרי קוד."
+ ],
+ "bullets_en": [
+  "Of ChatGPT's 1.2B weekly users, over 90% use the free tier; OpenAI is on track to burn B in 2026, nearly 2x its original projection.",
+  "He estimates the enterprise productivity software market will grow at least 10x, e.g. a firm paying /yr for Microsoft 365 and ,000/yr for Claude per knowledge worker.",
+  "Per Pew, 72% of Americans think AI is advancing too quickly, and over 50% expect it to do more harm than good.",
+  "He expects a majority of the world's 100 largest companies to have at least one self-owned model, post-trained on proprietary data, in production by end of 2027.",
+  "He expects cybersecurity to be the second-largest consumer of enterprise AI tokens by end of 2027, behind coding."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

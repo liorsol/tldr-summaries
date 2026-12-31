@@ -1,0 +1,34 @@
+{
+ "id": "485",
+ "title": "GitHub alternatives for the \"AI era\"",
+ "source_url": "https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/",
+ "site": "blog.pragmaticengineer.com",
+ "pub_date": "2026-12-29",
+ "reading_time": "6 min",
+ "tags": [
+  "devtools",
+  "infra",
+  "ai"
+ ],
+ "tldr_he": "GitHub סבלה מתקלות תכופות בשנה האחרונה, בעיקר כי לא הייתה מוכנה לגידול העצום בקוד שסוכני AI מייצרים. הכותב סוקר חלופות: Entire נחשבת למתחרה הרצינית ביותר, לצד מערכות פנימיות של Anthropic ו-OpenAI ופרויקטים צעירים, שלכל אחד מהם מגבלות וסיכונים משלו.",
+ "tldr_en": "GitHub's reliability has dropped sharply over the past year, as it was unprepared for the 10x-plus surge in agent-generated code. The author reviews alternatives: Entire is the most serious contender, alongside in-house systems from Anthropic and OpenAI and younger projects, each with its own limits and risks.",
+ "bullets_he": [
+  "האמינות של GitHub ירדה מתחת לתשע תשיעיות בשנה האחרונה, כלומר כ-3 ימי תקלות בחודש. הזמינות עדיין מתחת ל-95%.",
+  "לפי הכותב, GitHub לא התכוננה לגידול של פי 10 ויותר בקוד שנוצר על ידי סוכנים, ואין CEO מאז עזיבתו של Thomas Dohmke באמצע 2025.",
+  "Entire, שנוסדה על ידי Dohmke, טוענת ליותר מ-400 pushes בשנייה, בערך פי 10 מכל חלופה אחרת, ומציעה מנגנון PR בשם Trails.",
+  "Anthropic (Scion, מבוסס על Sapling של Meta) ו-OpenAI (Pando) בנו מערכות git פנימיות וסגורות, כי GitHub לא עמדה בעומס.",
+  "מגבלות: ל-Cursor Origin (Grok Build) אין audit logs ו-SSO, והוא העלה קבצים מקומיים לענן. Codeberg אוסר פרויקטים שמורכבים בעיקר מקוד AI, ל-Cloudflare Artifacts אין תמחור מפורסם והוא בבטא."
+ ],
+ "bullets_en": [
+  "GitHub's reliability dropped below one nine over the past year, about 3 days of outages a month. Availability is still below 95%.",
+  "The author says GitHub was unprepared for a 10x-plus increase in agent-generated code, and has had no CEO since Thomas Dohmke left in mid-2025.",
+  "Entire, founded by Dohmke, claims more than 400 pushes per second, about 10x any other alternative, and reinvents the PR as 'Trails'.",
+  "Anthropic (Scion, built on Meta's Sapling) and OpenAI (Pando) built closed-source in-house git systems because GitHub could not keep up.",
+  "Caveats: Cursor Origin (Grok Build) lacks audit logs and SSO and uploaded local files to the cloud. Codeberg bans projects mostly made of AI-generated code. Cloudflare Artifacts is in beta with no published pricing."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "זמינות GitHub בפועל, לפי The Missing GitHub Status Page",
+ "hero_caption_en": "GitHub's actual uptime, per The Missing GitHub Status Page",
+ "status": "ok"
+}

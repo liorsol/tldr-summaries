@@ -1,0 +1,36 @@
+{
+ "id": "493",
+ "title": "Three levels of AI independence: from open-weight models to open source software and hardware",
+ "source_url": "https://optimizedbyotto.com/post/three-levels-of-ai-independence/",
+ "site": "optimizedbyotto.com",
+ "pub_date": "2026-12-29",
+ "reading_time": "10 min",
+ "tags": [
+  "ai",
+  "hardware",
+  "lang"
+ ],
+ "tldr_he": "המאמר מציג שלוש רמות של עצמאות ב-AI: שימוש במודלים עם משקולות פתוחות, הרצת תוכנה חופשית ופתוחה, ולבסוף הרצת המודל על חומרה פתוחה בבית. הכותב מדגים את הרמה השלישית עם מעבד RISC-V של SpacemiT, שמריץ מודל Qwen4-35B-A3B במהירות של כ-10 טוקנים לשנייה.",
+ "tldr_en": "The article presents three levels of AI independence: using open-weight models, running open source software, and finally running the AI on open hardware at home. The author demonstrates the third level with a SpacemiT RISC-V board that runs Qwen4-35B-A3B at about 10 tokens per second.",
+ "bullets_he": [
+  "רמה 1: שימוש במודלים עם משקולות פתוחות (כמו DeepSeek, Kimi, GLM, Qwen ו-Mistral) דורש מאמץ נמוך ועלות שירות סבירה.",
+  "רמה 2: הרצת כלי AI על Linux עם harness ואפליקציית צ'אט פתוחים, כדי להימנע מנעילה לספק ולאפשר התאמה אישית.",
+  "לוח ה-DC-ROMA RISC-V Mainboard III מבוסס על מעבד SpacemiT K3 ומפורסם בעד 60 TOPS (INT4, sparse), וצורך עד 30W בעומס מלא.",
+  "המודל Qwen4-35B-A3B רץ על הלוח במהירות של כ-11.2 טוקנים לשנייה, מספיק למשימות רקע אך לא לצ'אט אינטראקטיבי.",
+  "לפי הכותב, Qwen4 השיג מעל 80% ב-GPQA Diamond (קוונטיזציה Q4_0, חשיבה xhigh), והבנצ'מארק לקח יום שלם.",
+  "שבב ה-K3 אינו חומרה פתוחה לחלוטין: ה-instruction set פתוח, אך תכנון השבב עצמו אינו פומבי, והמשלוח התעכב יותר מחצי שנה."
+ ],
+ "bullets_en": [
+  "Level 1: using open-weight models (such as DeepSeek, Kimi, GLM, Qwen and Mistral) requires low effort and an affordable service fee.",
+  "Level 2: running AI tools on Linux with an open harness and open chat app, avoiding vendor lock-in and allowing customization.",
+  "The DC-ROMA RISC-V Mainboard III is based on the SpacemiT K3 processor, advertised at up to 60 TOPS (INT4, sparse), and draws up to 30W at full load.",
+  "Qwen4-35B-A3B runs on the board at about 11.2 tokens per second, enough for background tasks but not interactive chat.",
+  "According to the author, Qwen4 scored above 80% on GPQA Diamond (Q4_0 quantization, xhigh reasoning), a run that took a full day.",
+  "The K3 is not fully open hardware: the instruction set is open but the chip design is not public, and the initial shipment was delayed by over half a year."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

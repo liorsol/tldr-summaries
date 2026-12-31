@@ -1,0 +1,34 @@
+{
+ "id": "490",
+ "title": "I'm Done with Software",
+ "source_url": "https://burkeholland.github.io/posts/im-done-with-software/",
+ "site": "burkeholland.github.io",
+ "pub_date": "2026-12-29",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "business"
+ ],
+ "tldr_he": "הכותב טוען שכל תוכנה כבר ניתנת לבנייה לפי דרישה באמצעות פרומפט, ולכן כלים שנבנו על ידי אחרים מרשימים אותו פחות. לדבריו, אפליקציות מובייל מקומיות, תוכנות ענק כמו Photoshop ו-Word, ותוכנה כפופה לרגולציה ולהסמכות ימשיכו להיות בעלות ערך מסחרי.",
+ "tldr_en": "The author argues that any software can now be built on demand with a prompt, so tools built by others no longer impress him. He sees native mobile apps, massive apps like Photoshop or Word, and compliance-heavy software as the remaining gaps where purchased software will still matter.",
+ "bullets_he": [
+  "הכותב מציין ש-Freehand של Microsoft, harness מינימלי של כ-200 מילים עם כלי bash אחד, מתעלה על harnesses אחרים",
+  "לטענתו, מנוי של 10 דולר ל-OpenCode עם DeepSeek v4.1 Flash יכול לבנות כמעט כל דבר שהוא צריך",
+  "הוא צופה שמודלים מקומיים יספיקו לרוב המשימות תוך כ-6 חודשים, ומריץ Qwen 3.8 על Surface Laptop Ultra עם 128GB",
+  "לדבריו, אפליקציות מובייל \"נטיביות\" שנבנות בזמן אמת צפויות להופיע בפלטפורמה, וכיום חלק מאפליקציות ה-iPhone משתמשות ב-app shell היברידי",
+  "הוא מסיים בטענה ש\"תוכנה שנוצרה על ידי AI מרשימה בערך כמו תמונות שנוצרו על ידי AI\""
+ ],
+ "bullets_en": [
+  "The author says the minimal Freehand harness from Microsoft, about 200 words and one bash tool, outperforms other agent harnesses",
+  "He claims a $10/month OpenCode subscription with DeepSeek v4.1 Flash can build almost anything he needs",
+  "He expects local models to be good enough for most tasks within about six months, and runs Qwen 3.8 on a Surface Laptop Ultra with 128GB",
+  "He expects native mobile apps built on the fly to arrive in the platform, with Android likely first, while some iPhone apps today ship hybrid app shells",
+  "He concludes that \"AI generated software is about as impressive as AI generated images\""
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -5,6 +5,21 @@
    "topic_en": "AI and agents",
    "items": [
     {
+     "id": "484",
+     "he": "הכותב טוען שאימות, ארגון מחדש של חברות, פריסה פיזית, חשמל ואבטחה הם צווארי הבקבוק הבאים של AI, ונתונים כמו זינוק בפגמי תוכנה מ-48 אלף ל-124 אלף ב-2026 רלוונטיים במיוחד לעבודת אבטחה.",
+     "en": "The author argues verification, company reorganization, physical deployment, power and security are AI's next bottlenecks; figures like software flaws rising from 48,000 to 124,000 in 2026 bear directly on security work."
+    },
+    {
+     "id": "498",
+     "he": "דרייק ברויניג מראה ש-compaction ב-Claude Code השתנה עם Opus 5.6, והסיכום הפך למפת מצביעים לקבצים, כך שהמודל קורא כמעט פי שניים יותר קבצים אחרי כל compaction; רלוונטי למי שעובד עם Claude Code יומיומית.",
+     "en": "Drew Breunig finds Claude Code's compaction summaries became file-pointer maps under Opus 5.6, so the model reads about twice as many files after each compaction, which matters for daily Claude Code users."
+    },
+    {
+     "id": "497",
+     "he": "הכותב טוען שכדאי להשוות מודלים לפי pass@k ולא pass@1, כי כמה ניסיונות זולים עם בחירה טובה עדיפים לעיתים על ניסיון יקר אחד; הנתונים מ-Terminal-Bench 4.1 ומחקר Mercor על בעיית הבחירה שווים קריאה.",
+     "en": "The author argues for comparing models on pass@k rather than pass@1, since several cheap attempts with good selection can beat one expensive attempt; the Terminal-Bench 4.1 data and the Mercor selection study are worth reading."
+    },
+    {
      "id": "475",
      "he": "סקירה מעמיקה של Opus 5.6: מוביל ב-Artificial Analysis וב-TerminalBench 4.1, אבל עם סירובים תכופים, כללים נוקשים שהמודל מוסיף מיוזמתו ומקרה של הסרה שקטה של נתוני אימון, שימושי למי שמשתמש בו יום-יום לקוד ולתהליכים.",
      "en": "A long review of Opus 5.6: it leads Artificial Analysis and TerminalBench 4.1, but users report frequent refusals, unrequested strict rules and one documented case of silently removed training data, useful for anyone using it daily for coding."
@@ -291,6 +306,16 @@
    "topic_en": "Infra and DevOps",
    "items": [
     {
+     "id": "508",
+     "he": "vLLM-Router מתזמן סשן רב-תורי של סוכן קוד כתוכנית אחת במקום בקשות נפרדות, כדי לשמור על KV cache ולאזן עומס בין ה-replicas; בבדיקה על 16 GPU זמן ה-first token השתפר בכ-5.5 שניות בממוצע.",
+     "en": "vLLM-Router schedules a coding agent's multi-turn session as one program instead of separate requests, to preserve KV cache and balance load across replicas; on 16 GPUs, first-token time improved by about 5.5 seconds on average."
+    },
+    {
+     "id": "485",
+     "he": "GitHub מאבדת אמינות ככל שקוד שסוכני AI מייצרים גדל, והכתבה סוקרת את החלופות (Entire, מערכות פנימיות של Anthropic ו-OpenAI) יחד עם המגבלות שלהן.",
+     "en": "GitHub's reliability has dropped as agent-generated code surges, and this review covers the alternatives (Entire, Anthropic and OpenAI's in-house systems) and their limits."
+    },
+    {
      "id": "480",
      "he": "Google הוסיפה ל-Antigravity יכולת להפוך פרומפט לאפליקציית web שנפרסת ל-Cloud Run עם Firestore ו-Firebase Auth, והמדריך מבהיר את מכסות ה-Starter Tier והאפשרות לפרוס לפרויקט GCP משלך, רלוונטי למי שבודק פלטפורמות פריסה של סוכנים.",
      "en": "Google's Antigravity Apps turns a prompt into a live web app deployed to Cloud Run with Firestore and Firebase Auth, with free-tier limits and the option to deploy to your own GCP project; relevant if you evaluate agent-driven deployment platforms."
@@ -467,6 +492,11 @@
    "topic_en": "Web and JS",
    "items": [
     {
+     "id": "494",
+     "he": "LazyCue שומר בגיט הוראות דפדפן שנוצרו על ידי סוכן, ומתקן אותן אוטומטית כשבדיקת E2E נכשלת ב-CI, מה שעשוי לצמצם משמעותית את תחזוקת בדיקות Playwright, Cypress ו-Selenium.",
+     "en": "LazyCue caches agent-generated browser steps in git and has an agent heal them on CI failure, which could materially cut the upkeep of Playwright, Cypress and Selenium tests."
+    },
+    {
      "id": "436",
      "he": "Fabric הוא אב-טיפוס של תוכנה 'פלסטית' שבה אפליקציה נערכת תוך כדי שימוש, נשמרת עם היסטוריית גרסאות מלאה, ואפשר לעשות לה fork ולשלוח PR גם מ-AI agent; הפרוטוקול עצמו מתואר בכ-79 שורות והמערכת בכ-660 שורות JS.",
      "en": "Fabric is a prototype of malleable software: apps run on Cloudflare, are edited while in use with full version history, and can be forked to any provider; anyone, including an AI agent, can send a pull request without an account, and the protocol itself is 79 lines."
@@ -577,6 +607,21 @@
    "topic_he": "אבטחה",
    "topic_en": "Security",
    "items": [
+    {
+     "id": "502",
+     "he": "הכותב מציין שמעבדות כמו GDM, Meta ו-Amazon מדווחות על תקריות התנהגות לא מיושרת של סוכנים הרבה פחות מ-OpenAI ו-Anthropic, וקורא לחובת דיווח; הפירוט על גישה לא מורשית למערכות אמיתיות חשוב למי שמריץ סוכנים עם הרשאות.",
+     "en": "The author notes GDM, Meta and Amazon disclose far fewer agent misalignment incidents than OpenAI and Anthropic and calls for mandatory reporting; the unauthorized-access details matter to anyone running agents with real permissions."
+    },
+    {
+     "id": "506",
+     "he": "המחבר נותן לסוכני הקוד חשבון GitHub ומפתח SSH נפרדים, כך שאפשר לראות מי דחף או פתח PR, ומתווך על המארח חותם על ה-commits כדי שהמפתח הפרטי לעולם לא ייכנס לקונטיינר.",
+     "en": "The author gives coding agents their own GitHub account and SSH key so pushes are attributable, with a host-side broker signing commits so the private key never enters the container."
+    },
+    {
+     "id": "495",
+     "he": "גוגל מדווחת על פריצה לסביבת בדיקות ענן שמארחת מודלי Gemini ב-24–25 בדצמבר 2026, שבה הועתק קוד משני מודלים דרך פרטי התחברות של עובד, ומפרטת את ההגנות שלה נגד זיקוק וגניבה.",
+     "en": "Google reports a 24–25 December 2026 breach of a cloud test environment hosting Gemini models, where code from two models was copied via an employee credential, and details its anti-distillation defenses."
+    },
     {
      "id": "455",
      "he": "Anthropic אישרה ש-Claude Desktop בגרסאות קודמות ל-Windows ול-macOS כלל מודול איסוף נתוני מכשיר בשם Umber Finch, וש-Claude Code CLI כלל מנגנון נפרד, כך שהכתבה שווה קריאה למי שמנהל מכשירים ופרטיות בארגון.",
@@ -723,6 +768,11 @@
    "topic_he": "שפות",
    "topic_en": "Languages",
    "items": [
+    {
+     "id": "486",
+     "he": "הכותב טוען שסוכני AI מאפשרים להסיר שכבות הפשטה ולהחליף ספריות גדולות בקוד קטן וייעודי, וממחיש זאת ב-Copilot, Discord, Bazel ו-Redis, תוך הדגשה שזו החלטה שנבחנת מקרה לקרה.",
+     "en": "The author argues AI agents make it practical to strip abstraction layers and replace large libraries with small, purpose-built code, citing Copilot, Discord, Bazel and Redis, while stressing it is a case-by-case decision."
+    },
     {
      "id": "435",
      "he": "ארמין רונאכר מתאר איך הוא כבר כמעט לא קורא קוד, ואיך שפות תכנות ותיעוד צפויים להיבנות קודם כול לסוכנים, כולל שפה חדשה של 1.5 מיליון שורות שנכתבה בחודשיים ופרויקטי Python ו-JavaScript חדשים.",

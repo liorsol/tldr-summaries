@@ -1,0 +1,34 @@
+{
+ "id": "494",
+ "title": "Let Your Browser Tests Heal Themselves",
+ "source_url": "https://blog.exe.dev/lazycue",
+ "site": "blog.exe.dev",
+ "pub_date": "2026-12-29",
+ "reading_time": "4 min",
+ "tags": [
+  "devtools",
+  "web",
+  "ai"
+ ],
+ "tldr_he": "LazyCue הוא כלי שמתרגם תיאור טקסטואלי של בדיקת דפדפן להוראות Playwright-like שנשמרות כ-cache בגיט. כשבדיקה נכשלת ב-CI, סוכן AI משמש לתיקון ה-cache ונעשה commit אוטומטי, כך שבדיקות E2E לא נשברות בכל שינוי ב-UI.",
+ "tldr_en": "LazyCue turns a plain-language description of a browser test into cached browser instructions stored in git. When a cached test fails in CI, an embedded agent heals the cache and commits the fix so CI can continue, reducing the upkeep of Selenium, Playwright, or Cypress tests.",
+ "bullets_he": [
+  "הבדיקה נכתבת כפסקה טקסט חופשי; בהרצה הראשונה הסוכן מייצר רצף פעולות שנשמר כ-cache (למשל v1).",
+  "הרצה עם cache לוקחת כ-861ms לעומת כ-3.0 שניות בהרצה הראשונה, כי הסוכן לא נקרא שוב.",
+  "כשל ב-CI מפעיל את לולאת הסוכן לתיקון ה-cache; אם התיקון מצליח, השינוי נשמר ב-commit ו-CI ממשיך.",
+  "המחבר מדווח על churn נמוך של ה-cache, וטוען שגיט הוא ה-cache הטבעי כי CI כבר נושא אותו.",
+  "LazyCue נכתב ב-Go ומשתמש ב-chromedp, כך שאינו דורש Node להרצת בדיקות דפדפן; הקוד נמצא ב-repo של Shelley."
+ ],
+ "bullets_en": [
+  "Tests are a paragraph of free text; the first run has the agent generate browser steps that are stored as a cache (e.g. v1).",
+  "A cached run takes about 861ms versus about 3.0s on the first run, because the agent is not called again.",
+  "A CI failure starts the agent loop to heal the cache; if the fix works, it is committed and CI moves on.",
+  "The author reports low cache churn and argues git is the natural cache because CI already carries the repo.",
+  "LazyCue is written in Go on chromedp, so running browser tests does not require Node; the code lives in the Shelley repo."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}
