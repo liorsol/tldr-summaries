@@ -1,0 +1,31 @@
+{
+ "id": "522",
+ "title": "AI Is Taking Away My Vacation",
+ "source_url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
+ "site": "mikolajbiernat.com",
+ "pub_date": "2026-12-30",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "הכותב, שהיה ספקן כלפי AI, הבין אחרי מפגש Claude Code שהוא מרגיש מאחור בעבודה. כש-AI הפך לברירת המחדל בצוות, הוא דחה חופשה בלי הגבלת זמן, כי חשש שעזיבה של שבוע תגרום לו להתחיל מחדש.",
+ "tldr_en": "The author, once an AI skeptic, felt left behind after a Claude Code meetup. When AI became the default at his work, he postponed his vacation indefinitely, fearing that a week away would leave him behind.",
+ "bullets_he": [
+  "הכותב צבר חודשים של ימי PTO שנצברו ושוקל לקחת סבטיקל של רבעון שלם.",
+  "בכנס מקומי של Claude Code, מעצבת עבדה ישירות מול המהנדסים בתוך הריפו במקום ב-Figma, ומישהו אחר הציג מגרש משחקים לאנימציות שנשלחו לפרודקשן.",
+  "עמית שחזר מחופשה של שבוע הרגיש שהוא צריך להתחיל מחדש, ולכן הכותב דחה את תוכניות החופשה שלו ללא הגבלת זמן.",
+  "הכותב מציע לקחת שישי חופש בכל שבוע במשך השנה הבאה, בעזרת ה-PTO שצבר."
+ ],
+ "bullets_en": [
+  "The author has months of accumulated PTO and considers taking a full-quarter sabbatical.",
+  "At a local Claude Code meetup, a designer ditched Figma to work directly with engineers in the repo, and another presenter shipped microinteractions built with a motion playground.",
+  "A colleague returning from a one-week vacation felt he had to start fresh, so the author postponed his own vacation indefinitely.",
+  "The author proposes taking every Friday off for the next year using his accumulated PTO."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

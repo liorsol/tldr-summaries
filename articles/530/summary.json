@@ -1,0 +1,33 @@
+{
+ "id": "530",
+ "title": "Qwen-Audio-4-Live listens while it speaks",
+ "source_url": "https://www.qwencloud.com/models/qwen-audio-4-live",
+ "site": "qwencloud.com",
+ "pub_date": "",
+ "reading_time": "3 min",
+ "tags": [
+  "ai",
+  "lang"
+ ],
+ "tldr_he": "Alibaba השיקה את Qwen-Audio-4-Live, מודל קול full-duplex שמאפשר למשתמש להפסיק את התשובה ולשנות בקשה או להוסיף הוראות באמצע. המודל מבחין בין הפסקה, הסכמה קצרה והפרעה מכוונת לפי השהיות, intonation וההקשר של השיחה.",
+ "tldr_en": "Alibaba launched Qwen-Audio-4-Live, a full-duplex voice model that lets users interrupt a reply to change a request or add instructions. It tells an interruption apart from a hesitation or a quick acknowledgment using pauses, intonation and conversational context.",
+ "bullets_he": [
+  "מודל קול full-duplex: מאזין ומדבר בו-זמנית, ותומך בהפרעות דו-כיווניות ובהתערבויות יזומות",
+  "ארכיטקטורה משולבת: מודל קול קדמי לשיחה ומודל הסקה רקע למשימות מורכבות, עם רישום כלים נפרד לכל אחד",
+  "המשתמש יכול להמשיך לשוחח, לשנות בקשה או לבטל משימה בזמן ביצועה, והתוצאות משתלבות בשיחה",
+  "תמחור: 0.00065$ לשנייה בזמן פעיל ו-0.000325$ לשנייה במצב המתנה (Standby)",
+  "מגבלות: עד 64K טוקנים קלט, 100,000 TPM ו-60 בקשות לדקה"
+ ],
+ "bullets_en": [
+  "Full-duplex voice model: listens and speaks at the same time, with bidirectional interruptions and proactive interjections",
+  "Collaborative architecture: a foreground speech model for conversation and a background reasoning model for complex tasks, each with its own tool registry",
+  "Users can keep talking, modify a request or cancel a task mid-execution, and results are merged into the ongoing conversation",
+  "Pricing: $0.00065 per second of active session and $0.000325 per second in Standby mode",
+  "Limits: 64K max input tokens, 100,000 TPM and 60 RPM"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: product page"
+}

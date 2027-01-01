@@ -1,0 +1,34 @@
+{
+ "id": "536",
+ "title": "Musk disputes report on SpaceX's use of Claude to train Grok",
+ "source_url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+ "site": "thenextweb.com",
+ "pub_date": "2026-12-30",
+ "reading_time": "6 min",
+ "tags": [
+  "ai",
+  "business",
+  "security"
+ ],
+ "tldr_he": "לפי דיווח של ניו יורק טיימס, מהנדסים ב-SpaceX השתמשו במשך יותר משנה ב-Claude של Anthropic כדי לשפר את Grok, והגישה נותקה לאחר תלונה של Anthropic. מאסק מכחיש שאנתרופיק ניתקה אותם, טוען שהוא זה שניתק, ומגדיר את השימוש כזניח.",
+ "tldr_en": "According to a New York Times report, SpaceX engineers used Anthropic's Claude for over a year to improve Grok, and access was cut after Anthropic complained. Musk disputes that Anthropic cut them off, says he cut Anthropic off himself, and calls the use of Claude's answers \"microscopic\".",
+ "bullets_he": [
+  "מאסק טוען ש-Grok אומן על כ-130 טריליון טוקנים, ושמספר דוגמאות הקוד של Anthropic שנכנסו לאימון הוא זניח",
+  "פרויקט פנימי ביקש לאסוף מיליון דוגמאות של Claude שפותר משימות קוד צעד אחר צעד, ונעצר ב-100,000",
+  "Anthropic משכירה ל-SpaceX כוח מחשוב, והייתה הלקוח הגדול שלה ברבעון השלישי לפי Bloomberg; החיוב מגיע לכ-3 מיליארד דולר בחודש",
+  "לפי הדיווח, הגישה של Tesla ו-SpaceX ל-Claude שוחזרה תוך ימים, אך העובדים שמאמנים את Grok נותקו לצמיתות",
+  "מאסק אמר שנחתם הסכם ארוך טווח בין Tesla ל-Anthropic, אך אף אחת מהחברות לא פרסמה הודעה על כך"
+ ],
+ "bullets_en": [
+  "Musk claims Grok was trained on about 130 trillion tokens, and that a \"microscopic\" number of Anthropic coding examples is irrelevant",
+  "An internal project aimed to collect one million step-by-step examples of Claude solving coding tasks and stopped at 100,000",
+  "Anthropic rents compute from SpaceX and was its biggest customer in Q3, per Bloomberg, with the bill reaching about $3bn a month",
+  "According to the report, Tesla and SpaceX access was restored within days, but staff training Grok were cut off for good",
+  "Musk said Tesla signed a long-term deal with Anthropic, but neither company has announced it"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

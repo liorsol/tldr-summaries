@@ -1,0 +1,35 @@
+{
+ "id": "527",
+ "title": "Heuristic Learning as LLM Evaluation",
+ "source_url": "https://www.wangxisen.com/blogs/hl-for-llm-eval",
+ "site": "wangxisen.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "6 min",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "המחבר מציע להפוך למידה היוריסטית (מודל כותב תוכנית, מריץ אותה ומתקן אותה) להערכה של מודלים: המשימות, הלולאה והתקציב קבועים, ומשתנה רק המודל. כל מודל מדורג לפי התוכניות שכתב במדדי עלות, שימושיות וגודל.",
+ "tldr_en": "The author proposes turning heuristic learning (a model writes a program, runs it and revises it) into an evaluation: tasks, loop and budget stay fixed while only the model changes. Each model is ranked by the programs it wrote on cost, usefulness and size.",
+ "bullets_he": [
+  "בניסוי ImageNet על 1,000 מחלקות, התוכנית של GPT-6.3 Astra הגיעה ל-66.0% דיוק, לעומת 56.5% של AlexNet.",
+  "בניסוי הגו על 512 משחקים שלא נראו קודם, התוכנית של 6.2 ניצחה ב-15.6% מהמשחקים ושל 6.3 ב-75.0%; הרצה אחת לכל מודל.",
+  "תוכנית בגודל 365 בייט מפעילה יד רובוטית מדומה שתופסת עט נופל ומסובבת אותו; היא מצליחה ב-89.2% מתוך 1,024 נפילות.",
+  "לפי צוות חיצוני, עם 20–30% פחות חיכוך ההצלחה נשארת כ-89%, ואילו עם 40% פחות היא יורדת ל-50%.",
+  "שלושה מדדים מוצעים: עלות (זמן, טוקנים וניסיונות עד תוכנית שימושית ראשונה), שימושיות (הצלחה במקרים חדשים ושינויי פיזיקה בלי לפגוע במשימות הישנות) וגודל (אורך התוכנית ועלות ההרצה).",
+  "התחזית: ספרייה ציבורית של תוכניות יחד עם הערכה חיה, שבה מודל חדש נכנס רק אם הוא מנצח את התוכנית הטובה ביותר שכבר קיימת."
+ ],
+ "bullets_en": [
+  "In the ImageNet experiment (1,000 classes), GPT-6.3 Astra's program reached 66.0% validation accuracy, versus 56.5% for AlexNet.",
+  "In the Go experiment (512 held-out games), 6.2's program won 15.6% and 6.3's won 75.0%; one run per model.",
+  "A 365-byte program makes a simulated Unitree hand catch a falling pen and spin it; it succeeds on 89.2% of 1,024 drops.",
+  "An outside team found success stays around 89% with 20–30% less friction but falls to 50% with 40% less.",
+  "Three proposed metrics: cost (time, tokens and trials before the first useful program), usefulness (unseen cases and changed physics, with no loss on old tasks) and size (program length and running cost).",
+  "Prediction: a public library of programs plus a live evaluation, where a new model enters only by beating the best stored program."
+ ],
+ "logo_file": "",
+ "hero_file": "hero.svg",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "517",
+ "title": "RSS is the best social media network/platform/protocol, here's why",
+ "source_url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+ "site": "chrs.wales",
+ "pub_date": "2026-12-29",
+ "reading_time": "6 min",
+ "tags": [
+  "web",
+  "other"
+ ],
+ "tldr_he": "הכותב טוען שרשתות חברתיות גדולות מדי ומהירות מדי לאנושות, ורואה ב-RSS קצב מתון ומכבד יותר לקריאה ולכתיבה. לדבריו, RSS פשוט מאוד ליצור ולאחסן, ההתראות בו הן מרצון בלבד, ותגובות נכתבות כפוסטים בבלוג של הכותב.",
+ "tldr_en": "The author argues that social networks are too vast and too fast for people, and sees RSS as a calmer, more humane way to read and write online. He notes RSS is trivial to generate and self-host, notifications are opt-in, and replies are written as blog posts.",
+ "bullets_he": [
+  "הכותב טוען שכל הרשתות החברתיות בעייתיות, בין השאר בשל גודלן: בני אדם לא תוכננו לכיכר עיר בגודל כל האנושות.",
+  "RSS מציע קצב איטי יותר: קריאת מאמרים מעמיקים במקום פוסטים קצרים ומהירים, ואפשר לקרוא אותו גם בנייד.",
+  "יצירת פיד RSS היא פשוטה מאוד, בעוד ש-ActivityPub דורש הרבה יותר שלבים ותוכנת שרת כבדה כדי להריץ אותו עצמית.",
+  "ב-RSS אין התראות כברירת מחדל, וההתראות לכל פיד הן מרצון בלבד. אין גם דרך לאחרים להעיר את הקורא.",
+  "מי שרוצה להגיב לפוסט כותב תגובה בבלוג שלו, בדומה לכתיבת מכתבים. הכותב אסף את פידי ה-RSS של כמה חברים מ-Freebooters Discord לפיד אחד."
+ ],
+ "bullets_en": [
+  "The author argues all social networks are problematic, partly due to their sheer size: humans weren't built for a town square the size of humanity.",
+  "RSS offers a slower pace: reading considered long-form writing instead of short-form posts, and it works well on mobile.",
+  "Generating an RSS feed is trivial, while ActivityPub needs many more steps and a sizeable server to self-host.",
+  "RSS has no notifications by default; per-feed notifications are opt-in, and nobody can ping you.",
+  "To reply to a post, you write a considered response on your own blog, like letter writing. He also merged several Freebooters Discord members' RSS feeds into one."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

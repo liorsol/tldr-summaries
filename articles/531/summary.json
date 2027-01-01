@@ -1,0 +1,33 @@
+{
+ "id": "531",
+ "title": "LLaDA3.0-Air-Preview",
+ "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+ "site": "huggingface.co",
+ "pub_date": "",
+ "reading_time": "6 min",
+ "tags": [
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "LLaDA3.0-Air-Preview מנבא מספר טוקנים במקביל ומאמת אותם במעבר אחד, בלי מודל טיוטה נפרד. Ant Group מדווחת שהמודל מהיר פי 3.27 בממוצע במשימות כלליות לעומת יצירה טוקן-אחרי-טוקן.",
+ "tldr_en": "LLaDA3.0-Air-Preview drafts several tokens at once and verifies them in one pass, with no separate draft model. Ant Group reports 3.27x faster general-task speed than token-by-token generation.",
+ "bullets_he": [
+  "מודל MoE בגודל 124B פרמטרים כולל (כ-5.5B פעילים), שנבנה על Ling-3.2-Air עם קשב היברידי (KDA + Gated MLA).",
+  "Self-Spec משתמש ב-block diffusion כדי לנבא טוקנים במקביל, ומעבר autoregressive אחד לאימות, ללא מודל טיוטה.",
+  "האצה מקצה לקצה לעומת AR על אותו מודל: 3.27 פעמים במשימות כלליות, 2.44 באג'נטים, 2.58 במשימות ראייה-שפה.",
+  "ציונים: 93.33 ב-AIME 2026, 86.11 ב-GPQA Diamond, 90.82 ב-OmniDocBench 1.5 ו-73.03 ב-Terminal-Bench 2.1.",
+  "גרסת preview ברישיון MIT. ההרצה דורשת SGLang (ענף asahi/llada3_moe), ארבע כרטיסי GPU עם תמיכה ב-BF16 ו-FlashAttention-3, והורדה של כ-233 GiB."
+ ],
+ "bullets_en": [
+  "A 124B-total MoE model (about 5.5B active) built on Ling-3.2-Air with hybrid attention (KDA + Gated MLA).",
+  "Self-Spec uses block diffusion to draft tokens in parallel, then one autoregressive pass to verify them, with no draft model.",
+  "End-to-end speedup vs. AR on the same model: 3.27x general, 2.44x agentic, 2.58x vision-language.",
+  "Scores: 93.33 on AIME 2026, 86.11 on GPQA Diamond, 90.82 on OmniDocBench 1.5, 73.03 on Terminal-Bench 2.1.",
+  "Preview release under MIT. Serving needs SGLang (asahi/llada3_moe branch) on four BF16/FlashAttention-3 GPUs and a ~233 GiB download."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "532",
+ "title": "10 Predictions for 2027",
+ "source_url": "https://aspiringforintelligence.substack.com/p/predictions-for-2027",
+ "site": "aspiringforintelligence.substack.com",
+ "pub_date": "2026-12-30",
+ "reading_time": "11 min",
+ "tags": [
+  "business",
+  "ai",
+  "security"
+ ],
+ "tldr_he": "מחברי Aspiring for Intelligence מפרסמים 10 תחזיות ל-2027, ובהן שנת מימון שיא לסייבר, Palo Alto Networks כחברת סייבר טהורה ב-500 מיליארד דולר, ו-OpenAI שתנפיק לציבור. הם צופים גם שסוכני AI בארגונים יהיו מספרם גדול מזה של בני האדם.",
+ "tldr_en": "The authors of Aspiring for Intelligence publish 10 predictions for 2027, including a record year for cybersecurity funding, Palo Alto Networks becoming a $500B pure-play security company, and OpenAI going public. They also expect AI agents in production to outnumber the humans they work alongside.",
+ "bullets_he": [
+  "הם צופים שתקציבי ההון בסייבר יעברו את שיא 2021 של 22.8 מיליארד דולר, אחרי זינוק של כ-63% בהשקעות בשנה על שנה ברבעון השלישי של 2026.",
+  "Palo Alto Networks עם שווי שוק של מעל 400 מיליארד דולר; התחזית היא שתגיע ל-500 מיליארד דולר. כיום פחות מ-30 חברות בעולם שוויין מעל 500 מיליארד, ורובן חברות שבבים או Mag7.",
+  "Nebius ירדה ב-68% ב-6 החודשים האחרונים ו-CoreWeave ב-54%; Nscale דחתה את הנפקתה ל-2027. הכותבים מהמרים שלפחות נאו-ענן גדול אחד יקרוס.",
+  "המחברים צופים שסך ההשקעות ההון סיכון יירד בפעם הראשונה מאז 2023, לאחר שהשקעות הגיעו ל-515 מיליארד דולר עד הרבעון השלישי של 2026.",
+  "לפי התחזית, סוכני AI בייצור יעלו על מספר העובדים האנושיים עד סוף 2027, וייווצרת קטגוריה חדשה של ניהול סוכנים: onboarding, הערכת ביצועים ובקרה."
+ ],
+ "bullets_en": [
+  "They expect cybersecurity venture funding to top the 2021 peak of $22.8B, after roughly 63% year-over-year growth in Q3 2026.",
+  "Palo Alto Networks has a market cap slightly above $400B; the authors predict it reaches $500B, which would make it the first pure-play security company that size.",
+  "Nebius is down 68% and CoreWeave 54% over six months, and Nscale delayed its IPO to 2027. The authors bet at least one large neocloud goes bust in 2027.",
+  "They expect venture deal activity to fall for the first time since 2023, after a record $515B deployed through Q3 2026.",
+  "By end-2027 they expect AI agents in production to outnumber the humans working alongside them, creating a new category for managing agents."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

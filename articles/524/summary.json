@@ -1,0 +1,30 @@
+{
+  "id": "524",
+  "title": "Grok 5",
+  "source_url": "https://threadreaderapp.com/thread/2138440381725319215.html",
+  "site": "threadreaderapp.com",
+  "pub_date": "2026-12-31",
+  "reading_time": "1 min",
+  "tags": [
+    "ai"
+  ],
+  "tldr_he": "אילון מאסק מציין שמודל Grok החדש עולה כעת על כל מודלי הקצה שפורסמו לציבור בכמה מבחני הנדסה מהעולם האמיתי של Tesla ו-SpaceX, והוא ממשיך להשתפר. המודל נקרא Grok 5, וגרסת הבטא שלו נפתחה למשתמשים נבחרים לצורך משוב.",
+  "tldr_en": "Elon Musk says the new Grok model now beats all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks, and it keeps improving. It is called Grok 5, and the Grok 5 beta is open to a select group of users for feedback.",
+  "bullets_he": [
+    "Grok 5 עולה על כל מודלי הקצה שפורסמו לציבור בחלק ממבחני ההנדסה מהעולם האמיתי של Tesla ו-SpaceX",
+    "לפי הפוסט, המודל ממשיך להשתפר",
+    "גרסת הבטא של Grok 5 נפתחה למספר מוגבל של משתמשים כדי לאתר נקודות שעוד צריכות שיפור",
+    "מדובר בפוסט בודד ב-X מ-31 בדצמבר 2026, לא במאמר מלא"
+  ],
+  "bullets_en": [
+    "Grok 5 exceeds all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks",
+    "According to the post, the model keeps getting better",
+    "The Grok 5 beta is open to a select number of users for feedback on rough edges that still need fixing",
+    "The source is a single X post dated Dec 31, 2026, not a full article"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: tweet"
+}

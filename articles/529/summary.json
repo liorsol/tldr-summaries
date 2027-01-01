@@ -1,0 +1,33 @@
+{
+  "id": "529",
+  "title": "Xiaomi-Robotics-2: a generalist robot foundation model for the real world",
+  "source_url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+  "site": "github.com",
+  "pub_date": "2026-12-30",
+  "reading_time": "2 min",
+  "tags": [
+    "ai",
+    "hardware"
+  ],
+  "tldr_he": "Xiaomi-Robotics-2 (XR-2) הוא מודל בסיס כללי לרובוטים שפועל על משימות חדשות בלי כוונון נוסף, ומבצע הוראות בשפה טבעית ביותר מ-200 משימות. בתחנת קיפול הקופסאות במפעל ה-EV של Xiaomi, שני רובוטים עם XR-2 קיפלו 3,294 קופסאות באופן אוטונומי במשך 20 שעות.",
+  "tldr_en": "Xiaomi-Robotics-2 (XR-2) is a generalist robot foundation model that handles novel tasks out of the box, following natural-language instructions across more than 200 tasks without fine-tuning. At the box-folding station of Xiaomi's EV factory, two robots running XR-2 autonomously folded 3,294 boxes over 20 hours.",
+  "bullets_he": [
+    "עם משקל אחד ובלי כוונון נוסף, XR-2 מבצע יותר מ-200 משימות בסביבות חדשות, כולל עצמים גמישים, עצמים מפרקיים וכלים.",
+    "במשימות חדשות בעולם האמיתי, כמו שליפת חלק ממדפסת תלת-ממד, הזזת עגלה וסיבוב ברז, המודל הצליח גם במשימות שלא הופיעו בנתוני האימון.",
+    "עם כוונון של פחות משעתיים בממוצע, XR-2 מגיע ליותר מפי 2 שיעור הצלחה ממוצע לעומת Xiaomi-Robotics-1 ו-π0.5 בשש משימות מניפולציה.",
+    "עם פי 5 יותר נתונים, ביצועי המודלים האחרים מתקרבים לאלה של XR-2.",
+    "בבית, בשילוב תכנון משימות עם LLM, הרובוט השלים כביסה ואחסון למעלה מ-25 דקות ללא התערבות אנושית."
+  ],
+  "bullets_en": [
+    "With a single set of weights and no fine-tuning, XR-2 completes more than 200 tasks in novel environments, including deformable objects, articulated objects and tools.",
+    "In seven unseen real-world tasks, such as retrieving a part from a 3D printer, pushing a cart and turning on a faucet, it succeeded even though the training data had no robot operating a 3D printer.",
+    "With less than 2 hours of fine-tuning on average, XR-2 reaches more than 2x the average success rate of Xiaomi-Robotics-1 and π0.5 across six manipulation tasks.",
+    "With 5x as much data, the other models only match XR-2's performance, per the project's own comparison.",
+    "At home, paired with LLM task planning, the robot completed laundry loading and storage for over 25 minutes without human intervention."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: github repo"
+}

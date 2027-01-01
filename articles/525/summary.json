@@ -1,0 +1,34 @@
+{
+  "id": "525",
+  "title": "Anthropic is making security its top priority in the new year",
+  "source_url": "https://threadreaderapp.com/thread/2138418069097906601.html",
+  "site": "threadreaderapp.com",
+  "pub_date": "2026-12-30",
+  "reading_time": "1 min",
+  "tags": [
+    "security",
+    "ai",
+    "business"
+  ],
+  "tldr_he": "Anthropic הקצתה חלק ממיטב כוח האדם ביכולות הליבה שלה לאבטחה במהלך החודשים האחרונים, ותגביר את הדגש הזה עוד יותר בינואר. החברה תומכת בחקיקה שמקשרת את כמות מחשוב ה-R&D של AI לאבטחה למידה ברורה של אבני דרך או תקנים.",
+  "tldr_en": "Anthropic has reallocated some of its best capabilities staff to security over recent months and plans to increase that focus further in January. The company broadly supports legislation that ties the AI R&D compute available to clear security milestones or standards.",
+  "bullets_he": [
+    "Anthropic העבירה חלק מאנשי היכולות המובילים שלה לעבודת אבטחה במהלך החודשים האחרונים",
+    "החברה מתכוונת להגביר את תעדוף האבטחה עוד יותר בינואר",
+    "לפי הפוסט, Anthropic נמנעה מלהיפרץ בהתקפות של השבוע, אך מציינת שהתוצאה תלויה במזל חלקית",
+    "דריו אמודיי כתב שיש להשקיע הרבה יותר באבטחה גם אם זה יאט את פיתוח המודלים",
+    "Anthropic תומכת בחקיקה שמקשרת את כמות מחשוב ה-R&D של AI לאבטחה לאבני דרך או תקנים"
+  ],
+  "bullets_en": [
+    "Anthropic moved some of its top capabilities staff to security over the last few months",
+    "The company plans to increase the security focus further in January",
+    "Per the post, Anthropic avoided being compromised by this week's attacks, but notes the outcome partly depends on luck",
+    "Amodei wrote that investment in security should ramp up greatly even if it slows model development",
+    "Anthropic supports legislation tying available AI R&D compute to clear security milestones or standards"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: tweet thread"
+}

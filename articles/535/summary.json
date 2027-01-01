@@ -1,0 +1,34 @@
+{
+ "id": "535",
+ "title": "What is a pause for?",
+ "source_url": "https://www.greaterwrong.com/posts/xk6mwCddkQbyGEpAM/what-is-a-pause-for",
+ "site": "greaterwrong.com",
+ "pub_date": "2026-12-30",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "security",
+  "business"
+ ],
+ "tldr_he": "הפוסט טוען שהשהיה בפיתוח AI צריכה לשמש להשגת זמן למחקר ביישור AI ולמדיניות, ולא להפצת AI לתעשיות אחרות. לדבריו, חברות ה-AI הגדולות צריכות להתמקד באבטחה וביישור, ושאר החברות אחראיות על יישום התועלות בענפים השונים.",
+ "tldr_en": "The post argues that an AI pause should give alignment research and policy time to catch up, not mainly spread AI into other sectors. It says frontier labs should focus on alignment and security, while other companies handle applying AI productivity gains across industries.",
+ "bullets_he": [
+  "הכותבים הם רכל בדארד וג׳יין פלג, שטענו בניו יורק טיימס שיש לעצור את חברות ה-AI מלהשיג AGI ולהפנות את המשאבים ליישומים בתחומים כמו רפואה וייצור.",
+  "המחבר מסכים שיש להאט או לעצור את מחקר היכולות, אבל חולק על מטרת ההשהיה: היא צריכה לתת זמן למחקר יישור ולמדיניות.",
+  "לדבריו, אם חברה מובילה תפתח יכולות מתקדמות בזמן ההשהיה ותפנה אותן ליישומים, היא עלולה לרכז שוק ומונופול טכנולוגי.",
+  "המחבר מציע לקבוע מאבני דרך מראש כדי להעריך את ההתקדמות ואת בטיחות המודלים, ולהתאים אותן לאורך הזמן.",
+  "לדברי המחבר, על מעבדות החזית להתמקד ביישור, באבטחת משקלי מודלים ובמחקר שיתופי תחת פיקוח חיצוני, וחברות יישום צריכות לעבור רגולציה דומה לזו של ה-FDA."
+ ],
+ "bullets_en": [
+  "The authors, Rachael Bedard and Jane Flegal, argued in the NYT that the government should stop AI companies from pursuing AGI and redirect AI toward sectors like medicine and manufacturing.",
+  "The author agrees AI capabilities R&D should slow or stop, but disagrees on the purpose: a pause should give alignment research and policy time to catch up.",
+  "The author warns that if a leading lab used advanced capabilities during a pause to build application products, it could corner the market and concentrate power.",
+  "The author proposes setting milestones before a pause begins, and updating them over time, to assess progress and model safety against ASI risks.",
+  "The author says frontier labs should focus on alignment, securing model weights and shared research under external oversight, while application companies face FDA-style risk-based review."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

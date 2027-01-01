@@ -1,0 +1,33 @@
+{
+ "id": "526",
+ "title": "Qwen-Image-3.5 takes 10 reference images",
+ "source_url": "https://www.qwencloud.com/models/qwen-image-3.5",
+ "site": "qwencloud.com",
+ "pub_date": "",
+ "reading_time": "2 min",
+ "tags": [
+  "ai",
+  "web"
+ ],
+ "tldr_he": "Qwen-Image-3.5 הוא מודל אחד ליצירה ולעריכה של תמונות, שמקבל עד 10 תמונות רפרנס בבקשה אחת ומשלב אנשים, מוצרים, רקעים וסגנונות. לפי הדף, המודל שומר על עקביות ברמת פיקסל גם אחרי יותר מ-100 סבבי עריכה.",
+ "tldr_en": "Qwen-Image-3.5 is a single model for image generation and editing that accepts up to 10 reference images per request and combines people, products, backgrounds and styles. According to the page, it keeps pixel-level consistency across more than 100 rounds of iterative editing.",
+ "bullets_he": [
+  "תומך בעד 10 תמונות רפרנס בבקשה אחת, עם בחירת אזורים, מסכות והערות מברשת",
+  "שומר על עקביות ברמת פיקסל ביותר מ-100 סבבי עריכה איטרטיביים",
+  "פלט RGBA עם ערוץ אלפא, כך שאפשר לייצר תמונות מוצר, לוגואים ואייקונים עם רקע שקוף",
+  "תומך ברינדור טקסט בעשרות שפות ליצירת תמונות מסחריות גלובליות",
+  "לפי הדף, המהירות גבוהה בהרבה ממקודמו, ומתבסס על ארכיטקטורה אג'נטית חדשה"
+ ],
+ "bullets_en": [
+  "Accepts up to 10 reference images per request, with region selection, masking and brush annotations",
+  "Maintains pixel-level consistency across more than 100 rounds of iterative editing",
+  "Outputs four-channel RGBA with an alpha channel, for transparent-background product images, logos and icons",
+  "Supports text rendering in dozens of languages for global commercial image generation",
+  "According to the page, inference is significantly faster than its predecessor and it uses a new agentic architecture"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: product page"
+}

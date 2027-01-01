@@ -1,0 +1,33 @@
+{
+ "id": "528",
+ "title": "Is Robot Learning Over?",
+ "source_url": "https://itcanthink.substack.com/p/is-robot-learning-over",
+ "site": "itcanthink.substack.com",
+ "pub_date": "2026-12-30",
+ "reading_time": "18 min",
+ "tags": [
+  "ai",
+  "hardware"
+ ],
+ "tldr_he": "המאמר בוחן אם למידת רובוטים הפכה ללא רלוונטית, כשמודלי קצה כלליים משתפרים במהירות גם במשימות רובוטיקה. הכותב טוען שהתחום עדיין רחוק מפתרון, ושהיתרון הגדול עובר לאיסוף נתונים מהפריסות בפועל.",
+ "tldr_en": "The article asks whether robot learning is becoming obsolete as general frontier models improve quickly at robotics tasks. The author argues the field is still early, and that the edge shifts to collecting and testing data from real deployments.",
+ "bullets_he": [
+  "רובוט של Dyna קיפל 850 מפיות ב-24 שעות, בהצלחה של 99.4%, בכ-60% ממהירות אדם וללא התערבות אנושית.",
+  "מתוך 20 המודלים המובילים בלוח ה-RoboColosseum (נכון ל-28.12.2026), 7 הם מודלים ייעודיים לרובוטיקה שאינם מודלי שפה קדמיים.",
+  "מודל SuperMimic (המאמר המצטיין ב-CoRL) השיג ביום אחד תוצאה טובה מ-baseline שאומן 7 ימים על 128 GPU, עם 25 כשלים מתוך 129,514 תנועות לעומת 179 ב-baseline.",
+  "המודל pi-0.5, שעדיין נחשב baseline חזק, אומן על יותר מ-10,000 שעות של נתוני רובוטים איכותיים.",
+  "מודל Ora בן כ-9 מיליארד פרמטרים, המבוסס על Qwen 3.5, משלב טוקנים של פעולה והנמקה ואומן באמצעות למידת חיזוק."
+ ],
+ "bullets_en": [
+  "A robot from Dyna folded 850 napkins in 24 hours at a 99.4% success rate, at about 60% of human speed and with zero human interventions.",
+  "Of the top 20 models on the RoboColosseum leaderboard (as of 2026-12-28), 7 are robotics-specific, non-frontier-LLM models.",
+  "SuperMimic (CoRL best paper) surpasses a baseline trained for 7 days on 128 GPUs after 3 hours on a single GPU, failing on 25 of 129,514 motions versus 179 for the baseline.",
+  "pi-0.5, still a hard baseline, was trained on more than 10,000 hours of high-quality robot data.",
+  "The Ora model, about 9B parameters and based on Qwen 3.5, interleaves action and reasoning tokens and is fine-tuned with reinforcement learning."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

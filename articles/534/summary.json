@@ -1,0 +1,31 @@
+{
+ "id": "534",
+ "title": "Almost every model on the intelligence vs time per task frontier was released in the last month",
+ "source_url": "https://threadreaderapp.com/thread/2138440325429616781.html",
+ "site": "threadreaderapp.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "1 min",
+ "tags": [
+  "ai",
+  "data"
+ ],
+ "tldr_he": "ניתוח של Artificial Analysis מראה שכמעט כל המודלים על חזית ה-Pareto של אינטליגנציה מול זמן לכל משימה הושקו בחודש האחרון. רק Anthropic, OpenAI ו-Google נמצאות על החזית, ו-GPT-6 Luna הוא המודל המהיר ביותר שנמצא עליה.",
+ "tldr_en": "An Artificial Analysis chart shows that almost every model on the intelligence vs time-per-task Pareto frontier was released in the last month. Only Anthropic, OpenAI and Google sit on the frontier, and GPT-6 Luna is the fastest model on it.",
+ "bullets_he": [
+  "רק Anthropic, OpenAI ו-Google נמצאות על חזית ה-Pareto של מדד האינטליגנציה מול זמן לכל משימה.",
+  "המודלים הדומיננטיים הם מאי דצמבר: Claude Opus ו-Sonnet 5.6, GPT-6.3 Astra ו-Gemini Helium.",
+  "GPT-6 Luna הוא המודל היחיד על החזית שהושק לפני דצמבר, והוא גם המהיר ביותר: 29 שניות למשימה ברמת מאמץ נמוכה.",
+  "Claude Opus 5.6 (max) הוא המודל האינטליגנטי ביותר, אבל לוקח לו 27 דקות למשימה."
+ ],
+ "bullets_en": [
+  "Only Anthropic, OpenAI and Google are on the Pareto frontier of the Intelligence Index vs time per task.",
+  "The dominant December releases are Claude Opus and Sonnet 5.6, GPT-6.3 Astra and Gemini Helium.",
+  "GPT-6 Luna is the only frontier model released before December, and also the fastest: 29 seconds per task at low effort.",
+  "Claude Opus 5.6 (max), the most intelligent model, takes 27 minutes per task."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

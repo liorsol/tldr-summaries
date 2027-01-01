@@ -1,0 +1,33 @@
+{
+ "id": "513",
+ "title": "Do we still need preprints?",
+ "source_url": "https://moritz.so/thoughts/future-information-exchange/",
+ "site": "moritz.so",
+ "pub_date": "",
+ "reading_time": "1 min",
+ "tags": [
+  "ai",
+  "science"
+ ],
+ "tldr_he": "הכותב טוען שכאשר סוכני AI יכולים לעבוד ישירות על הוכחות פורמליות ב-Lean, קובץ PDF ארוך מתחרה בתקציר שנוצר על ידי סוכן. לכן יש לשאול אם פרסום preprint עדיין מועיל בתחומים שיפורמלו בעתיד.",
+ "tldr_en": "The author argues that once agents can work directly on formal Lean proofs, a hundreds-of-pages PDF adds little beyond a summary an agent can produce. He asks whether preprints still make sense for fields that become formalized, as tokens get cheaper and context windows grow.",
+ "bullets_he": [
+  "התרחיש: אדם אחד יוצר הוכחה חדשה ב-Lean בעזרת סוכן, ואדם שני מבקש מסוכן לסכם את הפרויקט במקום לקרוא PDF בן מאות עמודים.",
+  "לפי הכותב, מספר פריצות הדרך עולה במהירות, ולכן פחות אנשים יהיו מסוגלים לקרוא ולהבין את ה-PDF לעומק.",
+  "המגבלות הנוכחיות הן עלות הטוקנים וגודל חלון ההקשר, אך הכותב מציין שהטכנולוגיה והמחירים עשויים להשתפר תוך שנתיים.",
+  "הכותב מעריך שרוב התחומים עשויים להיות מפורמלים עד 2030, וכבר רואים זאת בפיזיקה תיאורטית ובמדעי המחשב עם Physlib ו-CSlib.",
+  "לדברי הכותב, הקוראים הנותרים של preprint בתחום מפורמל הם רק המתעניינים מאוד, שיכולים לקבל הסבר מותאם מהמקור הפורמלי."
+ ],
+ "bullets_en": [
+  "The scenario: one person has an agent build a novel Lean proof and publish the code, while a second person asks an agent to summarize the hundreds-of-pages Typst PDF instead of reading it.",
+  "The author notes breakthroughs are increasing rapidly, so fewer people will have the time and capacity to read and understand the PDF rather than a summary.",
+  "Current limits are token cost and context window size; the author suggests both could improve within about two years.",
+  "He estimates most fields may be formalized by 2030, already visible in theoretical physics and computer science via Physlib and CSlib.",
+  "Per the author, the only likely readers of a preprint in a formalized field are deeply interested specialists, who could instead have an agent tailor an explanation from the formal source."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

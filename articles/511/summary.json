@@ -1,0 +1,33 @@
+{
+ "id": "511",
+ "title": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+ "site": "bloomberg.com",
+ "pub_date": "2026-12-30",
+ "reading_time": "3 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "SpaceX ו-Anthropic יישבו את המחלוקת על הגישה למודלים של Anthropic, אחרי שספייסX חסמה את הגישה של עובדיה בעקבות דיווח ב-NYT שלפיו השתמשו במודלים באופן סמוי כדי לפתח מוצרים מתחרים. מאסק טען שהדיווח לא מדויק, וגם עובדי Tesla איבדו גישה לפי הדיווח.",
+ "tldr_en": "SpaceX and Anthropic resolved their dispute over access to Anthropic’s models after SpaceX cut off staff access following an NYT report that its engineers covertly used the models to build competing products. Musk disputed the report, and the NYT also said Tesla staff lost access.",
+ "bullets_he": [
+  "לפי ה-NYT, Anthropic התלוננה שמהנדסי SpaceX השתמשו במודלים בסתר כדי לפתח מוצרים מתחרים",
+  "ספייסX כיבתה את הגישה של העובדים למודלים של Anthropic בעקבות הטענה",
+  "לפי הדיווח, גם לעובדי Tesla נחסמה הגישה למודלים",
+  "מאסק אמר ש-SpaceX ו-Anthropic יישבו את הפערים והגישה שוחזרה",
+  "הכתבה המלאה מאחורי פייवול; הסיכום מבוסס על הסיכום שמופיע בעמוד והתקציר בניוזלטר"
+ ],
+ "bullets_en": [
+  "According to the NYT, Anthropic complained that SpaceX engineers were covertly using its models to develop competing products",
+  "SpaceX shut off its employees’ access to Anthropic’s models in response",
+  "According to the report, Tesla staff also lost access to the models",
+  "Musk said SpaceX and Anthropic had resolved their differences and access was restored",
+  "The full article is paywalled; this summary relies on the page takeaways and the newsletter blurb"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: paywall"
+}

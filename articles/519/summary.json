@@ -1,0 +1,33 @@
+{
+  "id": "519",
+  "title": "Wet Pixels",
+  "source_url": "https://github.com/DeadInternetStudios/wet-pixels",
+  "site": "github.com",
+  "pub_date": "",
+  "reading_time": "",
+  "tags": [
+    "ai",
+    "devtools"
+  ],
+  "tldr_he": "Wet Pixels הוא סקיל לסוכני AI (Claude Code ו-Codex) שמאפשר ליצור משחקי פיקסל-ארט ב-Godot או במנועים אחרים. הכלי מתייחס לפיקסלים כאובייקטים חכמים בתוך מנוע המשחק, עם תאורה ומזג אוויר בזמן אמת.",
+  "tldr_en": "Wet Pixels is a skill for AI agents (Claude Code and Codex) that builds pixel-art games in Godot or other engines. It treats pixels as smart objects inside the game engine, with real-time lighting and weather.",
+  "bullets_he": [
+    "גרסה 0.2.0 alpha.1, רישיון MIT. ההתקנה: שולחים לסוכן את הקישור לעמוד, והוא מתקין את הסקיל",
+    "מפעילים עם /pixel ב-Claude Code או עם $pixel ב-Codex; המחברים ממליצים על Opus 5.6 או Sonnet 5.6",
+    "כלי Python בשם pixel לציור, בדיקה ויצוא של sprite sheets, גם בלי Godot; ליצוא הדוגמה נדרשים Python ו-Pillow בלבד",
+    "מנוע התאורה והמזג אוויר בזמן אמת משתמש ב-Godot 4.8 stable, עם תאורה בשלושה גדלים, שלג וגשם",
+    "כל פיקסל נשאר מקושר לשכבת המקור שלו, כך שתיקון אחד חל על כל הפוזות, וניתן לראות אילו פוזות מושפעות לפני השינוי"
+  ],
+  "bullets_en": [
+    "Version 0.2.0 alpha.1, MIT license. Install by sending the page link to your agent, which sets up the skill",
+    "Invoke with /pixel in Claude Code or $pixel in Codex; the authors recommend Opus 5.6 or Sonnet 5.6",
+    "A Python tool named pixel draws, checks and exports sprite sheets, even without Godot; the sample export needs only Python and Pillow",
+    "The real-time lighting and weather renderer uses Godot 4.8 stable, with lighting at three sizes, snow and rain",
+    "Each pixel stays linked to its source layer, so one fix applies across all poses, and you can see which poses are affected before changing it"
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: GitHub repo"
+}

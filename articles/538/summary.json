@@ -1,0 +1,34 @@
+{
+ "id": "538",
+ "title": "Testing Google's research-visuals agent skill",
+ "source_url": "https://flaviocopes.com/research-visuals/",
+ "site": "flaviocopes.com",
+ "pub_date": "2026-12-30",
+ "reading_time": "10 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "data"
+ ],
+ "tldr_he": "פלביו קופס בדק את סקיל research-visuals של Google, שמניב תרשימים ומפות באמצעות הרנדור המתאים לכל סוג ויזואליה במקום לשלוח הכול למודל תמונות. הוא הריץ שלושה ניסויים על נושא כבלי תת-ימיים: תרשים נתונים מדויק ב-HTML ו-SVG, חתך מתויג עם Nano Banana 3 ותוויות HTML, ומפה שנוצרה ישירות על ידי המודל.",
+ "tldr_en": "Flavio Copes tested Google's research-visuals skill, which routes each visual to the rendering tool that fits it instead of sending everything to an image model. He ran three experiments on submarine cables: an exact data chart in HTML and SVG, a labeled cutaway built from a transparent Nano Banana 3 cutout with HTML labels, and a map generated directly by the model.",
+ "bullets_he": [
+  "כללי העיצוב מחייבים רקע #FFFFFF, טקסט #111111, ומניעת כרטיסים, צללים וגרדיאנטים; צבע מבליט אחד בלבד.",
+  "תרשים הנתונים ב-HTML/SVG נותן אורכי עמודות מדויקים ואפס מספרים שהומצאו; זמן ההשהיה של כבל תת-ימי בקו ניו יורק-לונדון הוא 65 ms, לעומת 600 ms ל-GEO.",
+  "חתך הכבל נוצר בכ-60 שניות כ-PNG שקוף ללא טקסט, והתוויות נשארו ב-HTML, כך שתיקון ריווח לא דרש יצירה מחדש של התמונה.",
+  "מפת המודל נוצרה בכ-39 שניות בגודל 2496x1664, עם גיאוגרפיה מדויקת ותוויות ערים קריאות, אך הרנדור הישיר אינו מתאים לנתונים מדויקים.",
+  "המחבר מציין שהסקריפט לא עובד כמו שהוא ב-macOS: הנתיב ל-Chrome הקשיח מתאים ל-Linux, ו-headless Chrome לא יוצא לאחר כתיבת ה-PNG."
+ ],
+ "bullets_en": [
+  "Craft rules mandate a #FFFFFF background, #111111 ink, no cards, shadows or gradients, and one accent color.",
+  "The HTML/SVG data chart gives exact bar lengths and zero invented numbers: 65 ms for submarine fiber versus 600 ms for GEO on New York to London.",
+  "The cable cutaway took about 60 seconds as a text-free transparent PNG; labels stayed in HTML, so spacing fixes needed no regeneration.",
+  "The directly generated map took about 39 seconds at 2496x1664, with accurate geography and legible city labels, but direct generation is unsuitable for exact data.",
+  "On macOS the script needs fixes: the hardcoded Linux Chrome path fails, and headless Chrome writes the PNG then hangs without exiting."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

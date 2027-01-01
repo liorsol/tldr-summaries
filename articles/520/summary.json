@@ -1,0 +1,31 @@
+{
+ "id": "520",
+ "title": "Mozilla says Europe's DMA helped Firefox gain 8 million users",
+ "source_url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
+ "site": "9to5mac.com",
+ "pub_date": "2026-12-30",
+ "reading_time": "2 min",
+ "tags": [
+  "business",
+  "web"
+ ],
+ "tldr_he": "מנכ\"ל Mozilla, Anthony Enzor-DeMeo, אמר לـFortune שחוק השווקים הדיגיטליים (DMA) של האיחוד האירופי הביא ל-Firefox יותר מ-8 מיליון משתמשים חדשים. המנגנון שמאפשר זאת הוא מסך בחירת הדפדפן שאפל נדרשה להציג למשתמשים באיחוד.",
+ "tldr_en": "Mozilla CEO Anthony Enzor-DeMeo told Fortune that the EU's Digital Markets Act helped Firefox gain more than 8 million users. The driver is the browser choice screen Apple must show EU users, which lists Firefox among the alternatives.",
+ "bullets_he": [
+  "מסך בחירת הדפדפן של Apple ב-iOS וב-iPadOS מופיע למשתמשים באיחוד בפעם הראשונה שהם פותחים Safari, בגרסאות iOS 17.4 ו-iPadOS 18.2 ומעלה.",
+  "רשימת הדפדפנים המוצעים משתנה לפי מדינה ומכילה עד 11 הדפדפנים המובילים בהורדות באותה מדינה בשנה הקודמת.",
+  "Firefox מופיע בכל הרשימות, ולפי ה-CEO, החשיפה הזו הביאה יותר מ-8 מיליון משתמשים \"רק מה-DMA\".",
+  "אפל עומדת בערעור על קנס של 500 מיליון יורו שהוטל עליה בגין הגבלת מפתחים בהפניית משתמשים להצעות מחוץ ל-App Store."
+ ],
+ "bullets_en": [
+  "Apple's browser choice screen on iOS and iPadOS appears to EU users the first time they open Safari, on iOS 17.4 and iPadOS 18.2 or later.",
+  "The list of alternative browsers varies by country and includes up to 11 of the most-downloaded eligible browsers there in the prior year.",
+  "Firefox appears in every list, and according to the CEO that visibility brought in over 8 million users \"just from the DMA\".",
+  "Apple is appealing a €500 million EU fine for restricting developers from directing users to offers outside the App Store."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

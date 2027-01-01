@@ -5,6 +5,21 @@
    "topic_en": "AI and agents",
    "items": [
     {
+     "id": "537",
+     "he": "צוות שמריץ coding agents במקביל על אותו repo גילה שהבעיה הגדולה אינה merge conflicts אלא state משותף ותשתית; worktrees לא מספיקים, וכללים קריטיים חייבים להיאכף בקוד ולא בהנחיות לסוכן. חובה למי שמפעיל סוכנים בקנה מידה.",
+     "en": "A team running coding agents in parallel on one repo found shared state and infrastructure break before merge conflicts do; worktrees are not enough, and critical rules must be enforced in code, not agent instructions. A must-read if you run agents at scale."
+    },
+    {
+     "id": "527",
+     "he": "הצעה להפוך למידה היוריסטית (מודל כותב תוכנית, מריץ, ומתקן) להערכה של מודלים: המשימות והתקציב קבועים והמודל הוא המשתנה היחיד; שיטה מעניינת להשוואת מודלים לפי תוצאה ועלות.",
+     "en": "Proposes turning heuristic learning (a model writes, runs and revises a program) into a model benchmark with fixed tasks and budget, ranking models by cost and usefulness; a practical evaluation idea."
+    },
+    {
+     "id": "515",
+     "he": "מאמר על כך שבניית תוכנה זולה יותר עם AI, אבל הקושי נשאר בהגדרה מדויקת של מה לבנות, ושהחוב שנוצר מבאגים נסתרים יכול לבטל את החיסכון; קצר ושימושי לתהליכי פיתוח עם סוכנים.",
+     "en": "Short piece arguing AI makes building cheaper but specifying what to build is still the hard part, and hidden-bug debt can erase the time saved; useful for agent-driven development workflows."
+    },
+    {
      "id": "484",
      "he": "הכותב טוען שאימות, ארגון מחדש של חברות, פריסה פיזית, חשמל ואבטחה הם צווארי הבקבוק הבאים של AI, ונתונים כמו זינוק בפגמי תוכנה מ-48 אלף ל-124 אלף ב-2026 רלוונטיים במיוחד לעבודת אבטחה.",
      "en": "The author argues verification, company reorganization, physical deployment, power and security are AI's next bottlenecks; figures like software flaws rising from 48,000 to 124,000 in 2026 bear directly on security work."
@@ -305,6 +320,11 @@
    "topic_he": "תשתיות ו-DevOps",
    "topic_en": "Infra and DevOps",
    "items": [
+    {
+     "id": "510",
+     "he": "OpenAI מרחיבה את השליטה לשבבים ולתשתית פיזית כדי להוריד עלות inference; שווה לקרוא כדי להבין לאן הולכת העלות של הרצת מודלים בקנה מידה.",
+     "en": "OpenAI is extending control into its own chips and physical infrastructure to cut inference cost; worth reading to see where the cost of running models at scale is heading."
+    },
     {
      "id": "508",
      "he": "vLLM-Router מתזמן סשן רב-תורי של סוכן קוד כתוכנית אחת במקום בקשות נפרדות, כדי לשמור על KV cache ולאזן עומס בין ה-replicas; בבדיקה על 16 GPU זמן ה-first token השתפר בכ-5.5 שניות בממוצע.",
@@ -608,6 +628,11 @@
    "topic_en": "Security",
    "items": [
     {
+     "id": "525",
+     "he": "Anthropic מעבירה כישרונות בכירים לאבטחה ומתכננת להגביר את זה בינואר, ותומכת בחקיקה שמקשרת משאבי מחשוב לסטנדרטים של אבטחה; רלוונטי למי שמעריך סיכוני אבטחה של כלי AI בארגון.",
+     "en": "Anthropic is moving top capability staff into security and plans to step that up in January, and backs legislation tying compute to security milestones; relevant if you assess security risk of AI tooling."
+    },
+    {
      "id": "502",
      "he": "הכותב מציין שמעבדות כמו GDM, Meta ו-Amazon מדווחות על תקריות התנהגות לא מיושרת של סוכנים הרבה פחות מ-OpenAI ו-Anthropic, וקורא לחובת דיווח; הפירוט על גישה לא מורשית למערכות אמיתיות חשוב למי שמריץ סוכנים עם הרשאות.",
      "en": "The author notes GDM, Meta and Amazon disclose far fewer agent misalignment incidents than OpenAI and Anthropic and calls for mandatory reporting; the unauthorized-access details matter to anyone running agents with real permissions."
@@ -768,6 +793,16 @@
    "topic_he": "שפות",
    "topic_en": "Languages",
    "items": [
+    {
+     "id": "523",
+     "he": "תחזיות ל-2027 על Python בעידן סוכני AI, מספר ה-CVE בתוכנה ותוכניות ענן; מעניין כהקשר לבחירות טכנולוגיות וליעדי הענן שלך, אם כי חלק מהתחזיות ספקולטיביות.",
+     "en": "Predictions for 2027 on Python in the age of AI agents, CVE trends and cloud hosting share; useful context for tech and cloud choices, though several bets are speculative."
+    },
+    {
+     "id": "514",
+     "he": "טיעון חד על כך ש-AI הופך תאימות לאחור לפחות חשובה ושהנכונות לשנות היא ההבדל היחיד בין שפות; רלוונטי למי שמתחזק ספריות ו-ecosystem של JavaScript או TypeScript.",
+     "en": "A sharp argument that with AI, backward compatibility matters less and willingness to change becomes the only differentiator between languages; relevant if you maintain JS or TS libraries."
+    },
     {
      "id": "486",
      "he": "הכותב טוען שסוכני AI מאפשרים להסיר שכבות הפשטה ולהחליף ספריות גדולות בקוד קטן וייעודי, וממחיש זאת ב-Copilot, Discord, Bazel ו-Redis, תוך הדגשה שזו החלטה שנבחנת מקרה לקרה.",

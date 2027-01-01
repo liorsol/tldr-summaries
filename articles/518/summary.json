@@ -1,0 +1,33 @@
+{
+ "id": "518",
+ "title": "tgk: Terminal Graphics Kit",
+ "source_url": "https://github.com/terminal-graphics/tgk",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "devtools",
+  "web"
+ ],
+ "tldr_he": "tgk הוא כלי בשם tg, וספריית Rust לבניית אפליקציות טרמינל, שמציגים גרפיקה אינטראקטיבית ואנימטיבית ישירות בתוך חלון הטרמינל. הוא תומך בעמודי אינטרנט, גרפים מבוססי Apache ECharts, SVG ותמונות, כולל AVIF ו-JPEG XL.",
+ "tldr_en": "tgk is a tool called tg, plus a Rust library, that renders interactive, animated graphics directly inside a terminal window. It supports web pages, Apache ECharts charts, SVG and images, including AVIF and JPEG XL.",
+ "bullets_he": [
+  "לפי ה-README, מספר משטחי WebGL זורמים לטרמינל בקצב יציב של 60 FPS על שבב M1 ברזולוציית Retina",
+  "הפרויקט נבדק מול Ghostty, kitty, iTerm2, Rex, cmux ו-Herdr, ועובד גם דרך SSH ו-tmux",
+  "פקודת tg chart מרנדרת גרפי ECharts מקובצי JSON או JavaScript, וכוללת מצב live וחלון אינטראקטיבי מלא",
+  "הפצה: Homebrew ל-macOS על Apple silicon (macOS 15 ומעלה), חבילת deb ל-Ubuntu 24.04 ו-Debian 13 ומעלה, ו-tarball לשאר הפצות Linux עם glibc 2.39 ומעלה",
+  "ספריית Rust מספקת ניהול טרמינל, פרוטוקול Terminal Graphics (Kitty), ו-renderers מותאמים כמו tgk::ladybird לתוכן אינטרנט"
+ ],
+ "bullets_en": [
+  "According to the README, multiple WebGL surfaces stream into the terminal at a steady 60 FPS on an M1 chip at Retina resolution",
+  "It is tested with Ghostty, kitty, iTerm2, Rex, cmux and Herdr, and also works over SSH and inside tmux",
+  "The tg chart command renders Apache ECharts configs from JSON or JavaScript files, with a live-streaming mode and a full-screen interactive mode",
+  "Distribution: Homebrew cask for macOS on Apple silicon (macOS 15+), a .deb for Ubuntu 24.04 and Debian 13+, and a tarball for other Linux distros with glibc 2.39+",
+  "The Rust crate handles terminal ownership, the Terminal Graphics Protocol (Kitty), and pluggable renderers such as tgk::ladybird for web content"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "not an article: GitHub repo"
+}

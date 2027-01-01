@@ -1,0 +1,32 @@
+{
+ "id": "512",
+ "title": "NSA Confirms Weaknesses in ECC, DSA, and Diffie-Hellman Cryptography",
+ "source_url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+ "site": "bleepingcomputer.com",
+ "pub_date": "",
+ "reading_time": "3 min",
+ "tags": [
+  "security"
+ ],
+ "tldr_he": "ה-NSA מאשר חולשות בקריפטוגרפיה מבוססת ECC, DSA ו-Diffie-Hellman. לפי התקציר, גילויים מתמטיים שנעשו בעזרת AI מעמידים בסיכון את DSA, קבוצות Diffie-Hellman מיושנות וקריפטוגרפיה מבוססת ECC עם pairing. עדיין אין פרטים על הישימות המעשית של הפגיעות או על אופן ניצולה.",
+ "tldr_en": "The NSA confirms weaknesses in ECC, DSA and Diffie-Hellman cryptography. According to the blurb, AI-driven mathematical discoveries put DSA, deprecated Diffie-Hellman groups and pairing-based ECC at risk. Practical impact and exploitation details are not yet known.",
+ "bullets_he": [
+  "הממצאים קשורים לגילויים מתמטיים שנעשו בעזרת בינה מלאכותית.",
+  "בסיכון: אלגוריתם החתימות DSA.",
+  "בסיכון: קבוצות Diffie-Hellman שכבר הוגדרו כמיושנות.",
+  "בסיכון: ECC מבוסס pairing.",
+  "עדיין אין פרטים על הישימות המעשית או על אופן הניצול."
+ ],
+ "bullets_en": [
+  "The findings are tied to AI-driven mathematical discoveries.",
+  "At risk: the DSA signature algorithm.",
+  "At risk: deprecated Diffie-Hellman groups.",
+  "At risk: pairing-based ECC.",
+  "No details yet on practical impact or exploitation."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "fetch failed: Cloudflare bot challenge (\"Just a moment...\"); summary from newsletter blurb only"
+}

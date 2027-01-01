@@ -1,0 +1,34 @@
+{
+ "id": "533",
+ "title": "2027 AI predictions",
+ "source_url": "https://cocohearts.substack.com/p/2027-ai-predictions",
+ "site": "cocohearts.substack.com",
+ "pub_date": "2026-12-30",
+ "reading_time": "7 min",
+ "tags": [
+  "ai",
+  "infra",
+  "business"
+ ],
+ "tldr_he": "אלכס ג'או מציג תחזיות ל-2027: בניית התשתית למחשוב תתנגש עם שיפור עצמי רקורסיבי (RSI) והתערבות ממשלתית. לדבריו, חמשת המעבדות המובילות יגיעו כל אחת ל-10 ג'יגה-ואט של מחשוב שווה-ערך ל-Blackwell, ועובדים וירטואליים מלאים יופיעו באמצע השנה.",
+ "tldr_en": "Alex Zhao forecasts that in 2027 the compute buildout, recursive self-improvement (RSI) and government intervention will collide. He expects the top five frontier labs to each reach 10 GW of Blackwell-equivalent compute, with full virtual coworkers arriving in mid-2027.",
+ "bullets_he": [
+  "חמש המעבדות המובילות צפויות להגיע כל אחת ל-10 GW של מחשוב שווה-ערך ל-Blackwell עד סוף 2027.",
+  "המחבר צופה שרק שלוש מעבדות - OpenAI, Anthropic ו-Google - יישארו בחזית; Meta ו-xAI ייפלו מאחור.",
+  "עובדים וירטואליים מלאים יגיעו באמצע 2027 ויעלו על 60% מההכנסות של מעבדות החזית עד סוף השנה.",
+  "לדבריו, ממשל ארה\"ב יהפוך לשחקן ישיר בתוך המעבדות, וכתב שמדיניות האטה רשמית תכפה לפחות 50% האטה ביחס ל-RSI בלתי מוגבל.",
+  "עד סוף 2027 ביולוגיה תעקוף סייבר כווקטור הסיכון הגדול ביותר של מודלי חזית, לפי התחזית."
+ ],
+ "bullets_en": [
+  "The top five frontier labs are each expected to reach 10 GW of Blackwell-equivalent compute by end of 2027.",
+  "The author expects only three labs - OpenAI, Anthropic and Google - to remain at the frontier, with Meta and xAI falling behind.",
+  "Full virtual coworkers arrive mid-2027 and are forecast to exceed 60% of top frontier lab revenue by year-end.",
+  "He argues the US government becomes a hands-on controller inside labs, and that a formal pacing policy imposes at least a 50% slowdown versus unbounded RSI.",
+  "By end of 2027 biology is predicted to overtake cyber as the greatest X-risk vector for frontier models."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

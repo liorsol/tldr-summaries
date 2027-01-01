@@ -1,0 +1,33 @@
+{
+ "id": "516",
+ "title": "Nobody Asked for This AI Future",
+ "source_url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+ "site": "natesilver.net",
+ "pub_date": "2026-12-30",
+ "reading_time": "10 min",
+ "tags": [
+  "ai",
+  "business"
+ ],
+ "tldr_he": "נייט סילבר טוען שהתגובה הזועמת לדבריו של אלכסנדר וואנג, בכיר ה-AI של Meta, חושפת בעיה פוליטית אמיתית: רוב האנשים אינם רוצים עולם ללא עבודה או עולם שבו בני אדם מאבדים כוח. לדבריו, מעבדות ה-AI מציגות את העתיד הזה כבלתי נמנע, ובכך רק מעמיקות את הפער.",
+ "tldr_en": "Nate Silver argues that the backlash to Meta AI chief Alexandr Wang's remarks, in which he used the r-word for humans, exposes a real political problem for AI labs. He says most people don't want a work-free world or human disempowerment, and that labs presenting this future as inevitable only widens the gap.",
+ "bullets_he": [
+  "וואנג נשמע מתאר את בני האדם באמצעות מילת ה-r המשפילה בכנס של יזמים, לפי דיווח ב-New York Times. סילבר סבור שהבעיה העיקרית אינה המילה אלא הלגיטימיות של החשש הציבורי מההשפעה של ה-AI.",
+  "לפי סילבר, הרוב המכריע של האנשים אינו רוצה עולם ללא עבודה, ורובם לא ביקשו את העתיד שמעבדות ה-AI מבשרות.",
+  "מעבדות ה-AI צופות שחלק ניכר מכוח העבודה יהפוך לעודף בתוך שנים ספורות. סילבר סבור שהתחזית הזו כנראה שגויה, אך מציין שהיא מעלה שאלות דמוקרטיות חמורות.",
+  "סילבר טוען שלמעבדות יש בעיה פוליטית ממשית ולא רק בעיית יחסי ציבור, משום שרוב הבוחרים אינם רוצים את העולם שהן מבקשות לבנות.",
+  "סילבר סבור שנשיא אחר, מכל מפלגה, היה נוקט עמדה מחמירה הרבה יותר כלפי ה-AI, עד כדי הלאמת המעבדות."
+ ],
+ "bullets_en": [
+  "Wang reportedly used the r-word for humans at a gathering of startup founders, per the New York Times. Silver thinks the bigger issue is the legitimate public anxiety about AI's effects, not the word itself.",
+  "Silver says overwhelming majorities of people don't want a world without work, and few asked for the future AI labs are promising.",
+  "AI labs predict that a substantial share of the labor force will become obsolete within a few years. Silver thinks that forecast is probably wrong, but says it raises serious democratic concerns.",
+  "Silver argues the frontier labs have a real political problem, not just a PR one, because most voters don't want the world they are building.",
+  "Silver expects that a more hawkish president of either party would take a far harsher line on AI, up to and including nationalizing the labs."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "521",
+ "title": "Ladybird Is Now Available for Windows",
+ "source_url": "https://ladybird.org/posts/windows-alpha/",
+ "site": "ladybird.org",
+ "pub_date": "2026-12-30",
+ "reading_time": "2 min",
+ "tags": [
+  "web",
+  "devtools"
+ ],
+ "tldr_he": "דפדפן Ladybird שוחרר כ-alpha גם ל-Windows, בגרסה 2026.53.0, עם אותו מנוע שרץ כבר ב-macOS וב-Linux. הבנייה הזו היא native ל-Windows ומשתמשת ב-Direct3D לציור דפים, ובפענוח וידאו על ה-GPU.",
+ "tldr_en": "The Ladybird browser is now available as an alpha for Windows, starting with version 2026.53.0, using the same engine already shipped on macOS and Linux. The native Windows build draws pages with Direct3D and decodes video on the GPU.",
+ "bullets_he": [
+  "זו בנייה native ל-Windows עם אותו מנוע כמו ב-macOS וב-Linux, לא שכבת תאימות.",
+  "דפים מצוירים ב-Direct3D, ופענוח וידאו מתבצע על ה-GPU; תוכן אינטרנט רץ בתוך sandbox.",
+  "הדפדפן משתלב עם שירותי Windows כמו בדיקת איות ובקרי מדיה, וגם יכול להוריד ולהתקין גרסאות חדשות בעצמו.",
+  "כרגע נתמך רק במחשבי x64, והגרסה ל-Windows היא הצעירה מבין השלוש, ולכן צפויים בה יותר באגים.",
+  "הצוות מזהיר שאין הבטחות אבטחה בשלב ה-alpha, וביקש לדווח על פרצות; הדפדפן מאפשר לדווח על אתרים תקולים ולבחור אם לשלוח דוחות קריסה."
+ ],
+ "bullets_en": [
+  "This is a native Windows build using the same engine as macOS and Linux, not a compatibility layer.",
+  "Pages are drawn with Direct3D, video is decoded on the GPU, and web content runs inside a sandbox.",
+  "The browser integrates with Windows services such as spell checking and media controls, and can download and install new versions itself.",
+  "For now it supports x64 PCs only, and the Windows version is the youngest of the three, so expect more bugs than on macOS and Linux.",
+  "The team makes no security promises during the alpha and asks users to report exploits; users can report broken sites and choose whether to send crash reports."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

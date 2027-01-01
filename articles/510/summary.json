@@ -1,0 +1,34 @@
+{
+ "id": "510",
+ "title": "OpenAI's Chip Guru Considers Going 'Full Vertical'",
+ "source_url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical",
+ "site": "semafor.com",
+ "pub_date": "2026-12-30",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "hardware",
+  "infra"
+ ],
+ "tldr_he": "OpenAI מתכננת להרחיב את שליטתה מעבר למודלים, אל שבבים ותשתיות פיזיות, כדי להוריד את עלות ה-inference ולשפר את הרווחיות. הסמנכ\"ל להנדסת חומרה, ריצ'רד הו, אומר שהמודלים כבר עוזרים לייעל קירור, רשתות שבבים ועיצוב שרתים.",
+ "tldr_en": "OpenAI plans to extend its control beyond models into chips and physical infrastructure to cut inference costs and improve margins. VP of hardware Richard Ho says its models already help optimize cooling, chip networking and server rack design.",
+ "bullets_he": [
+  "שבבי Jalapeño של OpenAI תוכננו בזמן שיא בעזרת מודלי החברה, ומיועדים להפחית את עלות ה-inference.",
+  "מרכז נתונים מתוכנן באוהיו בשנת 2028, עם כ-8 ג'יגה-וואט של קיבולת מחשוב IT, שיציג את תפקיד ה-AI בתשתית הפיזית.",
+  "השבבים דורשים חשמול ורשתות יעילות; שבבים מתחברים כיום בעיקר בנחושת, אך חיבורים אופטיים מתפתחים בבניית מרכזי נתונים חדשים.",
+  "OpenAI משתמשת במודלים לתחזית שרשרת האספקה, למשל זמינות מחברים, ברגים ולייזרים לחיבור.",
+  "OpenAI שוקלת שיתוף פעולה עם AMD, ולא שוללת עבודה עם Nvidia או Google; בעתיד היא אפילו לא שוללת בניית מפעל שבבים משלה."
+ ],
+ "bullets_en": [
+  "OpenAI's in-house Jalapeño chips were designed in record time with help from its AI models, aiming to lower inference costs.",
+  "A planned Ohio data center for 2028, reportedly with 8 GW of IT compute capacity, will house the Jalapeño accelerators.",
+  "Chips depend on power and networking; today's racks are mostly copper-connected, but optical links are gaining traction in new builds.",
+  "OpenAI uses its models to forecast supply-chain needs, such as connectors, rack screws and lasers for interconnects.",
+  "OpenAI is partnering with AMD on chips, does not rule out Nvidia or Google, and does not rule out building its own fab someday."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

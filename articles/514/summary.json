@@ -1,0 +1,34 @@
+{
+ "id": "514",
+ "title": "Break or Die",
+ "source_url": "https://fzakaria.com/2026/12/30/break-or-die",
+ "site": "fzakaria.com",
+ "pub_date": "2026-12-30",
+ "reading_time": "8 min",
+ "tags": [
+  "lang",
+  "devtools",
+  "business"
+ ],
+ "tldr_he": "הכותב טוען שתאימות לאחור כבר אינה ערך עליון בשפות תכנות, משום ש-AI מאפשר לכל שפה לאמץ כל תכונה מכל שפה אחרת, ולכן היכולת והנכונות לשנות ולהתפתח הופכות לגורם התחרותי היחיד. לדבריו, אקוסיסטמים של שפות נבנים בפועל על ידי קבוצה קטנה של תורמים, וה-AI רק מגביר זאת.",
+ "tldr_en": "The author argues that backwards compatibility is no longer a prized virtue for programming languages, since AI lets any language adopt any feature from another, leaving the willingness to change as the only differentiator. He notes that language ecosystems are built by a tiny group of contributors, and AI only amplifies this.",
+ "bullets_he": [
+  "הכותב מציין ששפת Blood, שהושקה לאחרונה על ידי Kit Langton, צברה תוך שמונה ימים 27,677 כוכבים ו-1,341 forks, ו-1,977 מאגרים מתויגים blood-lang ב-GitHub.",
+  "לטענתו, Python 3.0 יצאה בדצמבר 2008 ו-Python 2 פרשה רק בינואר 2020, פער של יותר מעשור.",
+  "שופיפיי (Ruby) ו-Anthropic (Python) הציגו מעבר מהיר לראסט בלי לשבור פונקציונליות, מה שלדבריו מרמז שמעברים מראסט עצמה יהיו מהירים עוד יותר.",
+  "לפי הכותב, semantic versioning הוא 'שקר', כי חוק Hyrum מבטיח שכל שינוי יישבר מישהו, ולכן לעבוד על HEAD הוא האסטרטגיה היחידה הקיימת לספריות ולשפות.",
+  "לדבריו, ב-Amazon, Google ו-Meta אקוסיסטמים פנימיים מתוחזקים על ידי פחות מ-10 מהנדסים, בהתאם לכלל ה-1% לקהילות קוד פתוח."
+ ],
+ "bullets_en": [
+  "The author notes Blood, a new language launched by Kit Langton, reached 27,677 stars and 1,341 forks within eight days, with 1,977 GitHub repositories tagged blood-lang.",
+  "He points out Python 3.0 shipped in December 2008 and Python 2 was only retired in January 2020, a gap of over a decade.",
+  "Shopify (Ruby) and Anthropic (Python) publicly described fast migrations to Rust without breaking functionality, which he argues suggests later migrations away from Rust could be even faster.",
+  "He calls semantic versioning 'a lie', since Hyrum's law means any change will break someone, making living at HEAD the only viable strategy for libraries and now languages.",
+  "He says ecosystems at Amazon, Google and Meta are driven internally by fewer than 10 engineers, consistent with the 1% rule for community projects."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

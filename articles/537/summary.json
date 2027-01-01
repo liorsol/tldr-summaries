@@ -1,0 +1,34 @@
+{
+ "id": "537",
+ "title": "Ten coding agents, one repo: what breaks first?",
+ "source_url": "https://discuss.huggingface.co/t/ten-coding-agents-one-repo-what-breaks-first/194935",
+ "site": "discuss.huggingface.co",
+ "pub_date": "2026-12-30",
+ "reading_time": "4 min",
+ "tags": [
+  "devtools",
+  "infra",
+  "ai"
+ ],
+ "tldr_he": "צוות שהריץ סוכני קוד במקביל על אותו repo גילה שההתנגשויות ב-Git הן הבעיה הקטנה, והבעיות האמיתיות הן state משותף ותשתית. לדבריו, worktrees עוזרים אבל אינם מספיקים, וכללים קריטיים צריכים להיאכף בקוד ולא רק בהוראות לסוכנים.",
+ "tldr_en": "A team running coding agents in parallel on one repo found that Git merge conflicts were the smaller problem; shared state and infrastructure broke first. They found worktrees help but aren't enough, and that critical rules must be enforced in code rather than in agent instructions.",
+ "bullets_he": [
+  "ב-30 ימים (29 בנובמבר עד 28 בדצמבר 2026) נכתבו 1,052 commits ל-main, מהם 845 משויכים ל-709 sessions של סוכנים.",
+  "66% מה-commits נחתו תוך 10 דקות מ-commit של session אחר, ועד 17 sessions כתבו commits באותה שעה.",
+  "132 worktrees תפסו 82 GB והשאירו 115 MB פנויים; יומיים אחר כך כבר היו 193 worktrees.",
+  "סוכנים החליפו branches וביצעו commit לשינויים לא גמורים של אחרים, ושינוי הגדרות ב-Git השפיע על כל ה-sessions הפעילים.",
+  "29 test workers ב-3 worktrees גרמו לכישלונות לסירוגין, ו-27 deployments ביום אחד הובילו ל-2 deployments במרחק 2 שניות כי ה-lock היה מקומי למכונה."
+ ],
+ "bullets_en": [
+  "Over 30 days (Nov 29 to Dec 28, 2026) there were 1,052 commits on main, 845 of them tied to 709 agent sessions.",
+  "66% of commits landed within 10 minutes of another session's commit, with up to 17 sessions committing in a single hour.",
+  "132 worktrees consumed 82 GB, leaving 115 MB free; two days later there were 193 worktrees.",
+  "Agents switched branches and committed each other's unfinished changes, and one config change in the shared Git state affected every active session.",
+  "29 test workers across 3 worktrees caused intermittent failures, and 27 deployments in one day led to two starting 2 seconds apart because the lock was local to each machine."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}
