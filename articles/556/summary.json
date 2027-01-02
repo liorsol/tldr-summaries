@@ -1,0 +1,34 @@
+{
+ "id": "556",
+ "title": "The State of LLMs 2026: What Changed, What Worked, and What's Next",
+ "source_url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+ "site": "magazine.sebastianraschka.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "50 min",
+ "tags": [
+  "ai",
+  "hardware",
+  "data"
+ ],
+ "tldr_he": "סבסטיאן ראשקה מסכם את 2026: נספרו 98 שחרורים גדולים של מודלים בעלי משקלים פתוחים, ופער של כ-3 עד 6 חודשים נותר בינם לבין המודלים הקנייניים. רוב השינויים בארכיטקטורה נועדו לייעל את ה-KV cache, ומודלי סיווג טקסט כלליים (decision models) הפכו לקטגוריה חדשה ומעניינת.",
+ "tldr_en": "Sebastian Raschka recaps 2026: he counted 98 major open-weight LLM releases, and the best open-weight models trail proprietary ones by about 3 to 6 months. Most architecture changes aim to improve efficiency, and general-purpose text classifiers (decision models) emerged as a new category.",
+ "bullets_he": [
+  "נספרו 98 שחרורים גדולים של מודלים בעלי משקלים פתוחים ב-2026; דצמבר היה החודש העמוס ביותר.",
+  "הפער בין מודלים פתוחים לקנייניים: Kimi K3.1 Pro מאחורי Claude Fable 5.1 ב-113 ימים (כ-4 חודשים), לפי מדד Artificial Analysis Progress Index v1.",
+  "72 מתוך 110 מודלים שנבדקו (כ-65.5%) משתמשים ב-GQA; 34 מהם משלבים גם sliding-window attention.",
+  "חציון הטוקנים לאימון מודלים פתוחים עלה מ-14.8 טריליון ב-2025 ל-18.8 טריליון ב-2026.",
+  "Decision models כמו Jev מסווגים טקסט חופשי מתוך רשימת אפשרויות ומחזירים הסתברויות מכוילות, מהר וזול יותר מ-LLM רגיל, וכמעט כל חברת AI גדולה השיקה מודל כזה."
+ ],
+ "bullets_en": [
+  "98 major open-weight LLM releases counted in 2026; December was the busiest month.",
+  "Open-weight gap: Kimi K3.1 Pro is 113 days (about 4 months) behind Claude Fable 5.1 on the Artificial Analysis Progress Index v1.",
+  "72 of the 110 LLMs reviewed (65.5%) use GQA; 34 of those also use sliding-window attention.",
+  "Median pretraining tokens for open-weight models rose from 14.8 trillion in 2025 to 18.8 trillion in 2026.",
+  "Decision models like Jev classify free-form text against a list of options and return calibrated probabilities: faster and cheaper than a general LLM, and almost every major AI company has shipped one."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

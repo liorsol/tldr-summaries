@@ -1,0 +1,34 @@
+{
+ "id": "551",
+ "title": "A few predictions for 2027",
+ "source_url": "https://ex.rs/a-few-predictions-for-2027/",
+ "site": "ex.rs",
+ "pub_date": "2027-01-01",
+ "reading_time": "8 min",
+ "tags": [
+  "ai",
+  "security",
+  "science"
+ ],
+ "tldr_he": "ארתור בראיטמן, בלוגר וחוקר קריפטוגרפיה, מפרסם לשנת 2027 רשימה של תחזיות שמייחסות להן הסתברויות, ומתמקד בהן בעיקר בקריאות שסוטות מההסכמה הרווחת. בין התחזיות: אוטומציה של מחקר בתוך מעבדות AI (60%), הפסקת יתרון קבוע למעבדה אחת, וחתימות פוסט-קוונטיות לביטקוין שייכנסו לפעולה עד סוף השנה (70%).",
+ "tldr_en": "Arthur Breitman, a blogger and applied cryptographer, publishes his 2027 predictions with explicit probabilities, focusing on calls that depart from consensus. They include automated AI research inside frontier labs (60%), Bitcoin post-quantum signatures going live by year end (70%), and a broken 256-bit elliptic curve key being publicly demonstrated (10%).",
+ "bullets_he": [
+  "מעבדות AI ימשיכו להיות במרוץ צמוד: ארבע עד חמש מעבדות בטווח של כחצי שנה זו מזו (65%), וייצור מחקר אוטומטי לא יעניק יתרון קבוע.",
+  "הכנסות המעבדות החזיתיות יעברו 600 מיליארד דולר (45%), ו-OpenAI ו-Anthropic יגישו לפחות 1,000 בקשות פטנט בארה\"ב, לעומת 34 ב-2025 (75%).",
+  "ניתוח AI יעלה את הסיכוי לגלות את הסיבה למחלה גדולה שעדיין לא מוסברת (80%), וכימיה וחומרים יניבו יותר תגליות AI מעשיות מרפואה (60%).",
+  "התחזית לקריפטוגרפיה: חישוב קוונטי ל-ECDLP של 256 סיביות ייזקק פחות ממחצית מספר הקיובטים של 2026 (65%), אך פריצה מוכחת של מפתח כזה נותרת בסיכוי של 10% בלבד.",
+  "התחזית על ביטקוין היא ש-PQ signatures יעלו לאוויר עד סוף השנה (70%), והמחיר יעלה, אבל קצב המעבר האיטי וסיכון לגניבה מסיבית יהפכו לדאגה המרכזית."
+ ],
+ "bullets_en": [
+  "Frontier labs stay in a tight race: four or five within roughly six months of each other (65%), and automating research does not confer a permanent advantage.",
+  "Frontier lab revenue exceeds $600bn (45%), and OpenAI and Anthropic file at least 1,000 US patent applications, up from 34 in 2025 (75%).",
+  "AI finds the cause of a major, so far unexplained disease by analysing existing medical data (80%), and chemistry and materials produce more confirmed practical AI discoveries than medicine (60%).",
+  "Quantum: the lowest published qubit estimate for breaking 256-bit ECDLP falls below half of its 2026 value (65%), but a publicly demonstrated recovery of a 256-bit elliptic curve private key is only 10%.",
+  "Bitcoin: post-quantum signatures go live by end of year (70%); the price rallies, but slow migration and the risk of massive theft become the new concern."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "540",
+ "title": "SpaceXSI launches Grok 5 in beta for coding and engineering",
+ "source_url": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/",
+ "site": "testingcatalog.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "3 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "SpaceXSI פתחה בטא מוגבלת של Grok 5, המודל החדש שלה לקידוד, הנדסה ועבודת ידע. מי שרוצה להצטרף יכול להגיש בקשה, ושימוש ב-API בתקופת הבטא מוגבל לצוותים ארגוניים נבחרים.",
+ "tldr_en": "SpaceXSI opened a limited beta of Grok 5, its new model for coding, engineering and knowledge work. Users can apply to join, while API access during the beta is limited to selected enterprise teams.",
+ "bullets_he": [
+  "Grok 5 הוא טרנספורמר עם לולאות בגודל 1.8 טריליון פרמטרים, שאומן על 100 טריליון טוקנים ב-11 ימים על 220,000 GPU של NVIDIA.",
+  "ב-TeslaBench, מבחן לתוכנה מוטמעת לרכבי Tesla ולרובוטים Optimus, Grok 5 קיבל 85.3% לעומת 82.7% ל-Claude Opus 5.6 ו-68.9% ל-Grok 4.7 (נתוני החברה).",
+  "ב-Artificial Analysis Intelligence Index Grok 5 קיבל 60, מאחורי Claude Opus 5.6 (65) ו-GPT-6.3 Astra (61).",
+  "מודל ה-API בבטא הוא grok-5-beta עם חלון הקשר של 576,000 טוקנים. המחיר בבטא הוא $1 לכל מיליון טוקנים קלט ו-$3 פלט (עד 256 אלף טוקנים בפרומפט), לעומת $2 ו-$6 במחיר הרגיל.",
+  "ב-Grok Bot, לפי תוצאות ראשוניות של החברה, כל תור מהיר ב-25% עד 40% והתשובה הראשונה מגיעה בערך 60% מהר יותר. תוכנית לחלון הקשר של מיליון טוקנים במחיר פי שלושה נמצאת אחרי הבטא."
+ ],
+ "bullets_en": [
+  "Grok 5 is a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens in 11 days on 220,000 NVIDIA GPUs.",
+  "On TeslaBench, an embedded-software benchmark for Tesla vehicles and Optimus robots, SpaceXSI reports Grok 5 at 85.3%, vs 82.7% for Claude Opus 5.6 and 68.9% for Grok 4.7.",
+  "On the Artificial Analysis Intelligence Index Grok 5 scores 60, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61).",
+  "Beta API model is grok-5-beta with a 576,000-token context window. Beta pricing is $1 per million input and $3 output tokens for prompts under 256K, vs the standard $2 and $6.",
+  "In Grok Bot, early results show 25–40% faster per-turn speed and a first response about 60% faster. A 1M-token context option is planned after the beta at three times the standard price."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

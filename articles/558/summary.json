@@ -1,0 +1,33 @@
+{
+ "id": "558",
+ "title": "Introducing River-1-Base: Open-Weight Pretraining Beyond Frontier Efficiency",
+ "source_url": "https://river.ai/river-1-base",
+ "site": "river.ai",
+ "pub_date": "2026-12-31",
+ "reading_time": "11 min",
+ "tags": [
+  "ai",
+  "infra"
+ ],
+ "tldr_he": "River AI הוציאה את River-1-Base, מודל בסיס פתוח-משקלים עם 2.66 טריליון פרמטרים, שמפעיל 52.8 מיליארד פרמטרים לכל טוקן וחלון הקשר מקורי של מיליון טוקנים. לפי החברה, הצוות בן ארבעה אנשים בנה אותו בכ-60 ימים, והמודל עוקף מודלי בסיס ומודלים מאומנים לאחר מכן שנבנו עם פי 2 עד פי 10 יותר חישוב אימון.",
+ "tldr_en": "River AI released River-1-Base, an open-weight foundation model with 2.66 trillion parameters that activates 52.8B per token and has a native 1M-token context window. The company says a four-person team built it in about 60 days, and that it outperforms base and post-trained models built with 2× to 10× more pretraining compute.",
+ "bullets_he": [
+  "ארכיטקטורת MoE עם 1,536 מומחים לכל שכבה ו-16 פעילים לכל טוקן, 62 שכבות: יחס דלילות של 50.4×, הגבוה ביותר שפורסם למודל autoregressive ציבורי.",
+  "אומן על 15.42 טריליון טוקנים, בריצה של כ-1.38 מיליון שעות GB300 ב-2,304 GPU, עם MFU של 57.3% ו-goodput של 97.7% לאורך 24 שעות.",
+  "העלות המשוערת של כל הריצה: כ-7.5 מיליון דולר לפי תעריף שוק לדוגמה של 5.45 דולר לשעה (כ-6 מיליון דולר בקצב יציב).",
+  "חלון הקשר מקורי של מיליון טוקנים בלי YaRN: שכבות הקשב הגלובליות משתמשות ב-NoPE ו-Clipped Scalable Softmax, וה-KV cache במימוש FP8 הוא 576 בייט לטוקן בשכבה גלובלית.",
+  "המשקולות פתוחות ב-Hugging Face ברישיון מתירני, עם דרישה אחת: מודלים נגזרים חייבים לשמור על המילה \"River\" בשם."
+ ],
+ "bullets_en": [
+  "Sparse Latent MoE with 1,536 experts per layer, 16 active per token, across 62 layers: 50.4× sparsity, which the authors say is the highest of any public autoregressive foundation model.",
+  "Trained on 15.42T tokens in a run of about 1.38M GB300 GPU-hours on 2,304 GPUs, at 57.3% MFU and 97.7% rolling 24-hour goodput.",
+  "Estimated all-in cost of the run: about $7.5M at an example market rate of $5.45/hr (about $6M at steady-state speed).",
+  "Native 1M-token context without YaRN: global layers use NoPE plus Clipped Scalable Softmax; in FP8 serving each global layer caches 576 bytes per token.",
+  "Full weights on Hugging Face under a permissive license that requires downstream models to keep \"River\" in their name."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

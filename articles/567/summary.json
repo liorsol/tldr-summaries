@@ -1,0 +1,36 @@
+{
+ "id": "567",
+ "title": "Introducing Baseten Trusted Access",
+ "source_url": "https://www.baseten.co/blog/introducing-baseten-trusted-access",
+ "site": "baseten.co",
+ "pub_date": "2026-12-30",
+ "reading_time": "5 min",
+ "tags": [
+  "security",
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "Baseten השיקה את Trusted Access, תוכנית שנותנת לצוותי אבטחה מאומתים גישה למודלים פתוחים מכווננים-העדפות לעבודת הגנה סייברית, עם ניטור הפעלות של Goodfire לזיהוי שימוש לרעה בזמן אמת. השלב הראשון כולל גם את Inkling 2 Small, DeepSeek V4.1 Flash, GLM 5.3 Flash ו-GLM 5.3, ועוד בהמשך.",
+ "tldr_en": "Baseten launched Trusted Access, a program giving verified security teams access to open-weight models preference-tuned for cyber defense, with Goodfire activation monitoring to detect misuse in real time. The first release covers Inkling 2 Small, DeepSeek V4.1 Flash, GLM 5.3 Flash and GLM 5.3, with more to come.",
+ "bullets_he": [
+  "המודלים מכווננים-העדפות כך שיפחיתו סירובים על עבודה לגיטימית בתחום האבטחה, למשל כתיבת regression test שמשחזר פגיעות, תוך שמירה על יכולת הנמקה לצורך code review.",
+  "בשלב ההשקה התוכנית תומכת ב-secure code review, penetration testing, red teaming ו-adversary emulation, וב-detection engineering.",
+  "לפני מתן גישה Baseten מאמתת כל ארגון, מבצעת בדיקת סינון compliance בסחר, ומסכימה על היקף הבדיקות; כל הצוותים חייבים להסכים לניטור שימוש לרעה.",
+  "במחקר של Ramp מ-2026, מודל DeepSeek בעל משקלים פתוחים זיהה 34 פגיעויות פוטנציאליות בתקציב של 1,000 דולר, יותר מפי שלושה מכל אחד משני מודלי הגבול.",
+  "לפי Baseten, שילוב מודלים פתוחים עם Cartographer, נחיל סוכנים שעושה red-teaming לקוד שלהם באופן רציף, הוריד את העלות לכל פגיעות מאומתת בכ-100 פעמים לעומת מודלי גבול בהרצה פשוטה.",
+  "בשיתוף עם Goodfire (Project Beacon) נוסף ניטור הפעלות לכל המודלים כדי לזהות התנהגות לא בטוחה בזמן אמת."
+ ],
+ "bullets_en": [
+  "The models are preference-tuned to reduce refusals on legitimate security work, such as writing a regression test that reproduces a vulnerability, while preserving the reasoning needed for code review.",
+  "At launch the program supports secure code review, penetration testing, red teaming and adversary emulation, and detection engineering.",
+  "Before granting access, Baseten verifies each organization, runs trade compliance screening, and agrees on testing scope; all participating teams must agree to abuse monitoring.",
+  "In a December 2026 Ramp study, the open-weight DeepSeek model flagged 34 potential vulnerabilities on a $1,000 budget, more than three times as many as either frontier model.",
+  "Baseten says open models powering Cartographer, a swarm of agents that continuously red-teams its codebase, cut cost per verified vulnerability by about 100x versus frontier models in a simple agent harness.",
+  "With Goodfire (Project Beacon), activation monitoring is added to every model to detect potentially unsafe behavior in real time."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

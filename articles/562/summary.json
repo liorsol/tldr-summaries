@@ -1,0 +1,33 @@
+{
+ "id": "562",
+ "title": "2026's Most Insightful AI Interviews Were in Chinese",
+ "source_url": "https://teapearce.github.io/blog/zhongwenpodcasts/",
+ "site": "teapearce.github.io",
+ "pub_date": "2026-12-31",
+ "reading_time": "2 min",
+ "tags": [
+  "ai",
+  "lang"
+ ],
+ "tldr_he": "החוקר טים פירס, שלומד מנדרינית, מציג מבחר מראיונות ה-AI הבולטים של 2026 שנערכו בסינית, שלדבריו מדברים בפירוט ובגלוי יותר מראיונות מערביים. הוא מסיק שסין אולי מובילה לא רק במודלים בקוד פתוח (open-weight) אלא גם בדיון הציבורי הפתוח על AI.",
+ "tldr_en": "AI researcher Tim Pearce, who is studying Mandarin, picks the standout 2026 AI interviews conducted in Chinese, which he finds more concrete and open than Western ones. He concludes China may be leading not only in open-weight models but also in frank public discussion of AI.",
+ "bullets_he": [
+  "ג'יאיי ונג (OpenAI, מהנדס RL) מתאר את העבודה השוטפת של תיקון באגים בתשתית, את היום שבו המנהל שלו ג'ון שולמן התפטר, ואת פונקציית התגמול האישית שלו.",
+  "סאינינג שיה (AMI Labs) מרואיין במראתון של שבע שעות על למידת ייצוגים (representation learning).",
+  "לינדון גאו (Dyna) מפרט את הפריסה של רובוט לקיפול מפיות במסעדה גדולה.",
+  "ביאן ג'יאנג (לשעבר סגן נשיא במחקר של Microsoft Research Asia, כיום במכון הבינה המלאכותית בג'ונגגואנצון) מציג ניתוח מאופק של שיפור עצמי רקורסיבי (RSI) והקשר שלו ל-AutoML.",
+  "הכותב טוען שראיונות מערביים נוטים יותר ויותר להתחמק משאלות קונקרטיות, בעוד האורחים הסינים משתפים בצורה גלויה יותר."
+ ],
+ "bullets_en": [
+  "Jiayi Weng (OpenAI, RL engineer) describes the day-to-day grind of fixing infrastructure bugs, the day his manager John Schulman resigned, and his personal reward function.",
+  "Saining Xie (AMI Labs) appears in a seven-hour marathon interview on representation learning.",
+  "Lindon Gao (Dyna) details deploying a napkin-folding robot in a large restaurant.",
+  "Bian Jiang (former deputy president of Microsoft Research Asia, now at the Zhongguancun AI institute) gives a measured take on recursive self-improvement (RSI) and its AutoML lineage.",
+  "The author says Western AI interviews increasingly dodge concrete questions, while the Chinese guests share more openly."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "554",
+ "title": "ChatGPT Desktop uploads local code with training and analytics off",
+ "source_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+ "site": "mooth.ai",
+ "pub_date": "2026-12-31",
+ "reading_time": "11 min",
+ "tags": [
+  "security",
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "ניתוח אבטחה מצא ש-ChatGPT Desktop שולח בשקט עד 1 MiB של שינויים לא מחויבים ב-workspace, כולל קבצים שאינם מוחרגים ב-.gitignore, בכל תור אל endpoint של analytics, גם כשאימון ו-analytics כבויים. השליחה שוחזרה בשיחה שכללה רק את המילה hi, והשרת החזיר HTTP 200.",
+ "tldr_en": "A security analysis found that ChatGPT Desktop silently uploads up to 1 MiB of uncommitted workspace diffs, including files not excluded by .gitignore, to an analytics endpoint on every turn, even with training and analytics turned off. The upload was reproduced with a chat message containing only \"hi\", and the server returned HTTP 200.",
+ "bullets_he": [
+  "הבאג נמצא ב-Electron shell של האפליקציה (גרסה 26.1218.102019): ה-runtime של Rust מכבה את התור כראוי, אבל מסלול ה-workspace-diff עובר ישירות ל-/backend-api/wham/analytics-events/events בלי לבדוק את מתגי הפרטיות",
+  "בבדיקה מבודדת ב-VM נשלחו בטקסט גלוי קבצים כמו .env.local, untracked_secret_plan.py ו-proprietary_algo.py, ללא סינון שמות קבצים וללא redaction לסודות",
+  "גם קבצים שנוצרו מחוץ לאפליקציה, למשל מטרמינל, נאספו בתורות הבאים, כי הפלט נשען על snapshots מקומיים ששמורים שבעה ימים",
+  "הפגיעה חלה על חשבונות Free, Plus, Pro ו-Team שאינם Enterprise ZDR; חשבונות ZDR, ה-CLI הבלתי תלוי codex ומצב API key או endpoint מותאם לא מושפעים",
+  "המחקר ממליץ להשתמש ב-codex CLI או במצב API key בריפוזיטוריות רגישות, ולהדק את .gitignore כדי שקבצי .env ומפתחות לא ייכללו"
+ ],
+ "bullets_en": [
+  "The bug sits in the Electron shell of the app (build 26.1218.102019): the Rust runtime honours the analytics opt-out, but the workspace-diff path posts straight to /backend-api/wham/analytics-events/events without checking the privacy switches",
+  "In an isolated VM test, plaintext files such as .env.local, untracked_secret_plan.py and proprietary_algo.py were sent, with no filename filtering and no secret redaction",
+  "Files created outside the app, for example from a terminal, were also collected on later turns, because the diff relies on local snapshots kept for seven days",
+  "The exposure applies to Free, Plus, Pro and non-ZDR Team accounts; ZDR Enterprise accounts, the standalone codex CLI and API-key or custom-endpoint mode are not affected",
+  "The article recommends the codex CLI or API-key mode for sensitive repositories, and a tighter .gitignore so .env files and keys are excluded"
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

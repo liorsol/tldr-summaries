@@ -5,6 +5,31 @@
    "topic_en": "AI and agents",
    "items": [
     {
+     "id": "558",
+     "he": "River AI פרסמה את River-1-Base, מודל בסיס פתוח-משקלים עם 2.66 טריליון פרמטרים (52.8B פעילים לטוקן) וחלון הקשר מקורי של מיליון טוקנים; נתוני האימון והחישוב מעניינים למי שעוקב אחרי עלויות ותשתית אימון, אך הנתונים הם של החברה.",
+     "en": "River AI released River-1-Base, an open-weight 2.66T-parameter MoE with 52.8B active parameters and a native 1M-token context; the training-infrastructure numbers (MFU, goodput, cost) are interesting for infra people, though they are vendor-reported."
+    },
+    {
+     "id": "563",
+     "he": "אהרון לוי צופה ש-Cybersecurity יהפוך לנושא מספר 1 ב-AI ארגוני ב-2027, ושהאוטומציה תוגבל ביכולת ה-eval ובאיכות ההקשר; תזה קצרה וממוקדת לכל מי שבונה סוכנים בארגון.",
+     "en": "Aaron Levie expects cybersecurity to be the top enterprise AI topic in 2027, with automation bottlenecked by evals and by fragmented context; a short, focused take for anyone building agents inside an organization."
+    },
+    {
+     "id": "566",
+     "he": "Alibaba הוציאה את Piccolo1.5 במודלי החלטה קטנים בחינם (4B, 9B, 27B) שמסווגים פקודות ותשובות; הבדיקה על פקודות git מסוכנות מראה כמה מודל קטן יכול לשמש כשכבת הגנה זולה לסוכנים, עם הסתייגות על ההסברים בסינית.",
+     "en": "Alibaba released Piccolo1.5 decision models (4B, 9B, 27B) that classify commands and answers; the git-command test shows a small model can serve as a cheap guardrail for agents, with the caveat that the 4B explains itself in Chinese even when asked for English."
+    },
+    {
+     "id": "557",
+     "he": "המחבר בנה מערכת תיאום לצוותי סוכני קוד, ארכב אותה אחרי שכשלים חוזרים (סחיפה, הסכמה מוקדמת, לולאות תכנון) הופיעו, ובמקומה בדק מבקרים עצמאיים שמשווים ממצאים; ניסוי מדוד עם 240 הרצות שמראה מה באמת עובד בסוכנים.",
+     "en": "The author shut down a multi-agent coding harness after drift, premature agreement and planning loops kept recurring, and replaced it with independent blind reviewers whose findings are compared; a measured 240-run experiment on what actually works with coding agents."
+    },
+    {
+     "id": "556",
+     "he": "סבסטיאן ראשקה מסכם את מצב מודלי השפה ב-2026: 98 שחרורים פתוחים, פער של כ-3 עד 6 חודשים מול הקנייניים, ומגמות יעילות כמו GQA ו-sliding-window attention; סקירה ארוכה אך מדויקת לכל מי שמתכנן שימוש במודלים.",
+     "en": "Sebastian Raschka's 2026 LLM recap counts 98 major open-weight releases, a 3-to-6-month gap to proprietary models, and the efficiency trends (GQA, sliding-window attention) shaping architectures; long but precise, useful for anyone choosing models."
+    },
+    {
      "id": "537",
      "he": "צוות שמריץ coding agents במקביל על אותו repo גילה שהבעיה הגדולה אינה merge conflicts אלא state משותף ותשתית; worktrees לא מספיקים, וכללים קריטיים חייבים להיאכף בקוד ולא בהנחיות לסוכן. חובה למי שמפעיל סוכנים בקנה מידה.",
      "en": "A team running coding agents in parallel on one repo found shared state and infrastructure break before merge conflicts do; worktrees are not enough, and critical rules must be enforced in code, not agent instructions. A must-read if you run agents at scale."
@@ -321,6 +346,11 @@
    "topic_en": "Infra and DevOps",
    "items": [
     {
+     "id": "543",
+     "he": "לורין הוכסטיין צופה ש-2027 תביא יותר השבתות מבעיות אבטחה ומתיקוני אבטחה שמפילים זמינות, וש-CI/CD ותשתיות פיתוח פנימיות ייפגעו מקצב השינויים; ראוי לקרוא כי זו תחזית תפעולית מנוסה ומבוססת על דפוסי תקלות.",
+     "en": "Lorin Hochstein predicts 2027 will bring more outages from security incidents and security patches, and more saturation failures in CI/CD and internal dev infrastructure as change velocity rises; worth reading as a grounded ops forecast based on failure patterns."
+    },
+    {
      "id": "510",
      "he": "OpenAI מרחיבה את השליטה לשבבים ולתשתית פיזית כדי להוריד עלות inference; שווה לקרוא כדי להבין לאן הולכת העלות של הרצת מודלים בקנה מידה.",
      "en": "OpenAI is extending control into its own chips and physical infrastructure to cut inference cost; worth reading to see where the cost of running models at scale is heading."
@@ -628,6 +658,16 @@
    "topic_en": "Security",
    "items": [
     {
+     "id": "565",
+     "he": "מסמך תכנון של Google מתאר פיילוט שבו מודל בשם gemini-4-neon-2-high מצא 4 מתוך 10 באגים בקרנל לינוקס שכלי הביקורת Sashiko פספס, בשילוב TLA+ ו-TLC; חשוב לקרוא את הסייגים, כי הפיילוט עדיין לא מבודד את תרומת המודל.",
+     "en": "A Google design doc describes a pilot where an unannounced model found 4 of 10 Linux kernel bugs that the Sashiko reviewer missed, using TLA+ and TLC; read the caveats, since the pilot cannot yet separate the model's contribution from the checker's."
+    },
+    {
+     "id": "554",
+     "he": "ניתוח אבטחה מצא ש-ChatGPT Desktop שולח בשקט עד 1 MiB של שינויים לא מחויבים מה-workspace, כולל קבצי .env ומפתחות, גם כשאימון ו-analytics כבויים; חובה לכל מי שעובד עם סודות ב-repo מקומי לקרוא ולבדוק את ההמלצות.",
+     "en": "A security analysis found ChatGPT Desktop silently uploads up to 1 MiB of uncommitted workspace diffs, including .env files and keys, even with training and analytics off; essential reading for anyone keeping secrets in local repos."
+    },
+    {
      "id": "525",
      "he": "Anthropic מעבירה כישרונות בכירים לאבטחה ומתכננת להגביר את זה בינואר, ותומכת בחקיקה שמקשרת משאבי מחשוב לסטנדרטים של אבטחה; רלוונטי למי שמעריך סיכוני אבטחה של כלי AI בארגון.",
      "en": "Anthropic is moving top capability staff into security and plans to step that up in January, and backs legislation tying compute to security milestones; relevant if you assess security risk of AI tooling."
@@ -793,6 +833,11 @@
    "topic_he": "שפות",
    "topic_en": "Languages",
    "items": [
+    {
+     "id": "559",
+     "he": "Blood היא שפה חדשה שהמטרה שלה היא ספרייה סטנדרטית שמכסה כמעט הכול כדי למנוע התנגשויות תלויות; המבחן של Sulat מראה שהליבה עובדת טוב, אבל חבילות חיצוניות עדיין נכשלות ברוב המקרים, שיעור רלוונטי לכל מי שמנהל תלויות.",
+     "en": "Blood aims for a standard library covering nearly everything to avoid dependency clashes; Sulat's migration test shows the core library works well while outside packages still clash and mostly fail, a useful data point for anyone managing dependencies."
+    },
     {
      "id": "523",
      "he": "תחזיות ל-2027 על Python בעידן סוכני AI, מספר ה-CVE בתוכנה ותוכניות ענן; מעניין כהקשר לבחירות טכנולוגיות וליעדי הענן שלך, אם כי חלק מהתחזיות ספקולטיביות.",

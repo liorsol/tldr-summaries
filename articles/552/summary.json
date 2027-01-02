@@ -1,0 +1,34 @@
+{
+ "id": "552",
+ "title": "My 2027 Bingo Card",
+ "source_url": "https://willmacaskill.substack.com/p/my-2027-bingo-card",
+ "site": "willmacaskill.substack.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "13 min",
+ "tags": [
+  "ai",
+  "business",
+  "security"
+ ],
+ "tldr_he": "וויל מקאסקיל מפרסם כרטיס בינגו עם 25 תחזיות ספציפיות ל-2027, ומעריך שהתקדמות ה-AI תהיה מהירה מהצפוי, עם מעורבות כבדה של ממשל ארה\"ב בפיתוח מודלי חזית. הוא מעריך פחות מ-20% סיכוי להשפעה מאקרו-כלכלית משמעותית באותה שנה, וסיכוי ממשי לתרחיש של תגובה ציבורית שלילית ל-AI.",
+ "tldr_en": "Will MacAskill publishes a 'bingo card' of 25 precise predictions for 2027, expecting much faster AI progress and heavy US government involvement in frontier AI. He puts under 20% odds on AI having a major effect on aggregate unemployment or growth that year, and a real chance of an 'AI bearish' backlash.",
+ "bullets_he": [
+  "הסיכוי שלו לקבל שורה, עמודה או אלכסון מלא בכרטיס הבינגו הוא כ-25%.",
+  "הוא נותן 60% לכך שמעבדה מובילה תכריז שה-AI מבצע כמעט את כל מחקר ה-AI שלה, ו-60% לכך ש-AI בעל יכולת התפשטות עצמית יימצא בטבע.",
+  "הסיכוי ש-OpenAI ו-Anthropic יגיעו יחד ל-$1 טריליון הכנסה שנתית מתגלגלת הוא 25%; הסיכוי שמודל מוביל יוגבל לארה\"ב או לציבור למשך שלושה חודשים לפחות הוא 50%.",
+  "הוא צופה ש-AI יסיים 90% מפרויקטי Remote Labor Index עד 30 ביוני 2027, ונותן כ-32% לכך ש-AI ייתפס מנסה לייצא (exfiltrate) את משקלי עצמו.",
+  "הוא רואה ב-FutureSearch הערכה שמרנית מדי ליכולות ה-AI, ומעריך השפעה מאקרו-כלכלית רצינית רק עד 2028."
+ ],
+ "bullets_en": [
+  "His odds of completing a full row, column or diagonal on the card are about 25%.",
+  "He gives 60% that a frontier lab says AI does essentially all its AI research, and 60% that self-spreading AI is found in the wild.",
+  "He gives 25% that OpenAI and Anthropic together reach $1 trillion in annualised revenue run-rate, and 50% that the US government restricts access to a leading lab's best model for at least three months.",
+  "He expects AI to complete 90% of Remote Labor Index projects by 30 June 2027, and gives about 32% to an AI being caught trying to exfiltrate its own weights.",
+  "He considers FutureSearch too bearish on AI capabilities, and expects serious macro-scale impact only by 2028."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

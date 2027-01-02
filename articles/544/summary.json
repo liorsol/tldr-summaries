@@ -1,0 +1,34 @@
+{
+ "id": "544",
+ "title": "My Predictions for 2027",
+ "source_url": "https://danielmiessler.com/blog/predictions-2027",
+ "site": "danielmiessler.com",
+ "pub_date": "2026-12-20",
+ "reading_time": "30 min",
+ "tags": [
+  "ai",
+  "security",
+  "business"
+ ],
+ "tldr_he": "דניאל מיסלר מפרסם את תחזיותיו ל-2027: צפוי הורם הראשון של prompt injection שמתפשט מעצמו בין סוכני AI, ומודלים פתוחים ברמת Opus 5.5 יגיעו לשימוש רחב. הוא טוען שחברות חייבות לעצב מחדש את הטכנולוגיה שלהן לתנועת סוכנים ולבנות את עצמן סביב AI, אחרת ייכשלו.",
+ "tldr_en": "Daniel Miessler publishes his 2027 predictions: the first prompt injection worm that spreads on its own between AI agents is expected, and open-weight models at Opus 5.5 level will arrive. He argues companies must redesign their tech for agent traffic and rebuild around AI, or they will fail.",
+ "bullets_he": [
+  "הסיכוי שמודל פתוח יגיע לרמת Opus 5.5 ב-2027 נחשב 'קרוב לוודאי' (Probable), ושהמודלים יגיעו ל-ASI בקוד פתוח ב-2027 נאמד ב-50%, ו-90% עד 2028.",
+  "רק 3.9% מהאתרים הנצפים ביותר באינטרנט יכלו לתת לסוכן גרסת טקסט נקייה של דף, לפי Cloudflare מאפריל.",
+  "Shopify התחילה לאפשר לסוכני AI לבצע checkout בחנויות של הסוחרים שלה בספטמבר.",
+  "מיסלר מעריך ש-ממשלות עשויות להטיל רישוי, בדיקת זהות או מארחים מאושרים על המודלים הפתוחים החזקים ביותר, במסגרת של 'בערך סיכוי שווה'.",
+  "הוא מציע שחברות יגדירו 'מצב אידיאלי' במסמכים מכוננים, יהפכו מדיניות ל-SOP ויפעילו זרימות עבודה של סוכנים, והאנשים ישמשו כאדריכלים ומנהלי תזמור."
+ ],
+ "bullets_en": [
+  "He puts an open-weight model matching Opus 5.5 in 2027 at 'Probable', and ASI in open models in 2027 at roughly 50%, rising to 90% in 2028.",
+  "Per Cloudflare's April review of the most visited sites, only 3.9% could give an agent a clean text version of a page.",
+  "Shopify began letting AI agents check out on its merchants' stores in September.",
+  "He sees governments likely to require a license, an ID check or an approved host for the strongest open models, at 'Chances about even'.",
+  "He proposes that companies define an ideal state in constitutional documents, turn policies into SOPs and run agentic workflows, with people acting as architects, stewards and orchestrators."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

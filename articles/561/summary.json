@@ -1,0 +1,34 @@
+{
+ "id": "561",
+ "title": "The Time You Didn't Hear",
+ "source_url": "https://www.hyperdimensional.co/p/the-time-you-didnt-hear",
+ "site": "hyperdimensional.co",
+ "pub_date": "2026-12-31",
+ "reading_time": "26 min",
+ "tags": [
+  "ai",
+  "business",
+  "science"
+ ],
+ "tldr_he": "דין בול מסכם את 2026 ומזהיר שהמדיניות של בטיחות AI מנסה לבנות מנגנוני בלימה של התעשייה בתוך חודשים, בלי שמישהו חשב על ההשלכות לטווח ארוך יותר משנה. הוא צופה ש-2027 יביא את הגלים הראשונים של \"סופר-אינטליגנציה תינוקית\" ושיח ציבורי חריף על זכותנו לשנות את מצב האדם.",
+ "tldr_en": "Dean Ball reviews 2026 and warns that AI safety policy is rushing to build industry brakes within months, without anyone having thought through the consequences beyond about twelve months. He expects 2027 to bring the first \"baby superintelligences\" and a sharp public backlash over who decides how the progress machine is used.",
+ "bullets_he": [
+  "בול מתאר את הדפוס של \"מדיניות בציר חד-כיווני\": בשנת 2026 ברירת המחדל עברה משקיפות, לביקורות, ל-IVO (ארגוני אימות עצמאיים המשובצים במעבדות) ולמנגנון \"האטת הגבול\".",
+  "רעיון ה-IVO עבר מהשוליים לעמדה מרכזית בתוך כ-18 חודשים, אך עדיין נשאר בעיקר פיילוט.",
+  "הוא טוען שחקיקה איטית לא מתאימה לבעיה שמתוזמנת בחודשים, וש\"חוק חצי-מגובש\" גרוע מפעולות ביצועיות כאוטיות.",
+  "בול צופה ש-2027 יביא \"סופר-אינטליגנציות תינוקיות\" שיוכלו לייצר ידע וגילויים חדשים בתחומים רבים, ושבעיקר ייצרו אותם כקבוצות (\"נחילים\").",
+  "הוא מזהיר שהדיון הציבורי מתמקד בסיכונים של RSI (שיפור עצמי רקורסיבי) ומתעלם כמעט לחלוטין מהתועלות, וכותב שהעתיד יוצר מחלוקת ציבורית על עצם הזכות לשנות את מצב האדם."
+ ],
+ "bullets_en": [
+  "Ball describes a \"one-way ratchet\": in 2026 the AI-safety default moved from transparency to audits, then to IVOs (independent verification organizations embedded in labs), then to a \"pace the frontier\" mechanism.",
+  "The IVO idea went from fringe to mainstream in about 18 months, but it is still only a pilot project.",
+  "He argues legislation is too slow for a problem on a timeline of months, and that a half-baked statute is worse than chaotic executive action.",
+  "Ball expects 2027 to bring \"baby superintelligences\" that reliably produce new knowledge across many fields, often working in swarms.",
+  "He warns that AI-risk discourse focuses almost entirely on recursive self-improvement risks and neglects its benefits, and expects a public backlash over who gets to change the human condition."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

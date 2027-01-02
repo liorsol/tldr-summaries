@@ -1,0 +1,33 @@
+{
+  "id": "564",
+  "title": "Here's what you can expect from Anthropic over the next few days and weeks",
+  "source_url": "https://threadreaderapp.com/thread/2138823724597948788.html",
+  "site": "threadreaderapp.com",
+  "pub_date": "2027-01-01",
+  "reading_time": "2 min",
+  "tags": [
+    "security",
+    "business"
+  ],
+  "tldr_he": "ראש ההנדסה של Anthropic, Rahul Patil, התנצל על שני אירועי פרטיות שדווחו בשבוע האחרון ועל איטיות התקשורת עם המשתמשים. החברה מתכננת לפרסם עקרונות לפרטיות משתמשים, לבדוק את כל יחסי הספקים שלה ואת איסוף הנתונים שלה, ולהגדיל את כוח האדם וההשקעה בתשתיות.",
+  "tldr_en": "Anthropic's head of engineering, Rahul Patil, apologized for two privacy incidents disclosed last week and for slow communication with users. The company plans to publish user privacy principles, audit its vendor relationships and data collection, and increase staffing and infrastructure investment.",
+  "bullets_he": [
+    "שני אירועי פרטיות דווחו בשבוע שלפני 1 בינואר 2027; הפרטים מופיעים במאמרי מרכז העזרה של Claude.",
+    "אירוע אחד: הוסרה מ-Claude בדיקה של מערכת מניעת הונאה (fraud prevention).",
+    "אירוע שני: כותרות צ'אטים ונתוני מיקום שותפו בטעות עם ספק מניעת ההונאה.",
+    "ההתחייבויות: פרסום עקרונות פרטיות שיתרחבו עם הזמן, ביקורת של כל יחסי הספקים עם דיווח על הממצאים.",
+    "ביקורת פנימית על איסוף הנתונים: הסרת כל מה שאינו נחוץ ושקיפות כלפי המשתמשים לגבי מה נאסף ואיך."
+  ],
+  "bullets_en": [
+    "Two privacy incidents were disclosed in the week before January 1, 2027; details are in Claude Help Center articles.",
+    "Incident one: a fraud prevention test was removed from Claude.",
+    "Incident two: chat titles and location data were mistakenly shared with a fraud prevention provider.",
+    "Commitments: publish user privacy principles that will grow over time, and audit all vendor relationships with findings reported.",
+    "Internal audit of data collection: remove anything not needed and be transparent with users about what is collected and how."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "not an article: tweet thread"
+}

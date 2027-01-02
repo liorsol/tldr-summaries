@@ -1,0 +1,34 @@
+{
+ "id": "559",
+ "title": "Blood wants a standard library for everything",
+ "source_url": "https://news.sulat.com/2027/01/01/blood-standard-library",
+ "site": "news.sulat.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "11 min",
+ "tags": [
+  "lang",
+  "devtools",
+  "ai"
+ ],
+ "tldr_he": "Blood היא שפת תכנות חדשה שהמתכנן שלה, קיט לנגטון, רוצה שתכלול כמעט כל מה שמפתח צריך בספרייה הסטנדרטית, כדי שהקומפיילר והספריות יתעדכנו יחד ויימנעו מהתנגשויות תלויות. הכתבה בודקת את הטענות באמצעות משחק דפדפן שנבנה ב-Blood בעזרת Codex, ומוצאת שהן מחזיקות חלקית בלבד.",
+ "tldr_en": "Blood is a new programming language whose creator, Kit Langton, wants its standard library to cover nearly everything a programmer needs, so the compiler and libraries upgrade together and avoid dependency clashes. Sulat's tests of the claims hold only in part: the core library works well, but outside packages still clash and older projects often break.",
+ "bullets_he": [
+  "Codex בנה במשך כ-9 דקות משחק דפדפן דו-שחקני, כולל שרת, צלילים וטריילר, אך נדרשו עדיין HTML, CSS ו-JavaScript לחלק מהעבודה.",
+  "מתוך 91 פרויקטים קהילתיים שהועברו מ-Blood 0.0.19–0.0.22 לגרסה 0.0.28, 34 עברו את בדיקת הקומפיילר ללא שינוי.",
+  "פרויקטים שהסתמכו רק על הספרייה הליבה הצליחו יותר: 23 מתוך 32. פרויקטים שהשתמשו בחבילות נוספות הצליחו רק ב-11 מתוך 59.",
+  "חבילות שאינן של Blood עדיין יכולות ליצור 'diamond dependency': Blood מזהה את ההתנגשות ומסרב להוסיף את החבילה השנייה, כך שלא ניתן להשתמש בשתיהן עד שאחת תשתנה.",
+  "אין ל-Blood כתיבת וידאו מובנית (MP4/WebM/AVI), ולכן Codex כתב כותב AVI משלו; הטריילר של 12 שניות שנוצר הוא בגודל 14MB."
+ ],
+ "bullets_en": [
+  "Codex built a two-player browser game, its sounds, server and a launch trailer in Blood in about nine minutes, though HTML, CSS and JavaScript still handled parts of the front end.",
+  "Of 91 community projects moved from Blood 0.0.19–0.0.22 to 0.0.28, 34 passed the compiler check unchanged.",
+  "Projects using only the core library did well (23 of 32 passed); those also using other Blood packages mostly failed (11 of 59).",
+  "Outside packages can still produce a diamond dependency: Blood detects the version clash and refuses to add the second package, so neither can be used until one changes.",
+  "Blood has no built-in video writer (MP4, WebM or AVI), so Codex wrote its own AVI writer; the resulting 12-second trailer is 14 MB."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

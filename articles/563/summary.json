@@ -1,0 +1,34 @@
+{
+ "id": "563",
+ "title": "Thoughts on what the diffusion of enterprise AI looks like in 2027",
+ "source_url": "https://threadreaderapp.com/thread/2138684821333537222.html",
+ "site": "threadreaderapp.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "4 min",
+ "tags": [
+  "ai",
+  "business",
+  "security"
+ ],
+ "tldr_he": "אהרון לוי (Aaron Levie) צופה ש-Cybersecurity יהפוך לנושא מספר 1 ב-AI ארגוני ב-2027, ושהשימוש בסוכנים יעביר את הלב של העבודה מאדם שמלווה כל צעד לסוכנים שרצים במקביל. הוא טוען שההטמעה תימשך שנים, וש-FDE (Forward Deployed Engineering) והשכבה היישומית ימשיכו לצמוח.",
+ "tldr_en": "Aaron Levie expects cybersecurity to become the top enterprise AI topic in 2027, and agentic work to shift from a person babysitting each step to agents running in parallel. He argues that diffusion will take many years, with forward-deployed engineering and the applied AI layer continuing to grow.",
+ "bullets_he": [
+  "אבטחה: צריך להגן על הארגון מכל וקטורי התקיפה החדשים שסוכנים מאפשרים, ולהפנות חלק משמעותי מאנרגיית IT והנדסה לכך עוד לפני היתרון של הסוכנים.",
+  "Swarms: כיום המינוף בולט בעיקר בקוד, כשהאדם מוגבל לכ-20-30% פרודוקטיביות; הכוונה לעבור למצב של שיפור של 10-100X כשסוכנים רצים במקביל ברקע.",
+  "Evals: האוטומציה תתקדם רק במידה שניתן לבחון (eval) את תהליכי הליבה של הארגון, כגון תביעות ביטוח, עיבוד הלוואות, מסחר והטמעת לקוחות, בכל שינוי של מודלים, harnesses, כלים או נתונים.",
+  "הקשר (Context): סוכנים אפקטיביים רק לפי ההקשר שיש להם גישה אליו, וההקשר מפוזר בין נתונים מובנים ובלתי מובנים; הדרך הסטנדרטית לארגן זאת עדיין בתחילתה.",
+  "FDE: הטמעת סוכנים ארוכי טווח דורשת שדרוגי מערכות, עיבוד מחדש של תהליכים ומיגרציות, ו'הכול מתחיל מחדש' בכל שינוי מהותי במודל."
+ ],
+ "bullets_en": [
+  "Security: enterprises must protect against all the new attack vectors agents enable, diverting a significant share of IT and engineering effort to this before agents deliver their upside.",
+  "Swarms: today the leverage is mostly in coding, where a person in the loop caps out at maybe 20-30% productivity; the thread expects 10-100X gains once agents run in parallel in the background.",
+  "Evals: automation will be bottlenecked by what can be evaluated, so each core workflow (insurance claims, loan processing, trading, client onboarding) needs its own eval and optimization suite as models, harnesses, tools and data change.",
+  "Context: agents are only as effective as the context they can access, which is fragmented across structured and unstructured data; the standard way to organize it is still very early.",
+  "FDE: deploying long-running agents involves system upgrades, process re-engineering, migrations and change management, and a meaningful model change often restarts the process."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "555",
+ "title": "AI labs hire outside safety auditors under White House accord",
+ "source_url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+ "site": "semafor.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "security",
+  "science"
+ ],
+ "tldr_he": "OpenAI, Anthropic, Meta ועוד חברות טכנולוגיה גדולות שכרו גורמים עצמאיים לניטור הבטיחות של מודלי ה-AI שלהן, במסגרת הסכם לא מחייב שחתמו עם הבית הלבן. עד ה-31 בדצמבר הן נדרשות למנות צוותי הבטחת איכות פנימיים ועדות עצמאיות ברמת הדירקטוריון.",
+ "tldr_en": "OpenAI, Anthropic, Meta and other major tech companies have hired independent firms to monitor their AI safety under a non-binding accord signed with the White House. By the Dec. 31 deadline they must also name internal assurance teams and independent board-level committees.",
+ "bullets_he": [
+  "ההסכם נקרא White House Accord on Super Intelligence והוא לא מחייב מבחינה משפטית.",
+  "החתומים כוללים את OpenAI, Anthropic, Meta, Google, SpaceX ו-Nvidia; Amazon ו-Microsoft הצטרפו מאוחר יותר.",
+  "המועד האחרון למינוי המפקחים והוועדות היה 31 בדצמבר.",
+  "החברות עדיין צריכות להגדיר מהו מודל \"בטוח\"; ביקורת חיצונית על AI עומדת בביקורת על מימון מהתעשייה ועל היכולת לבחון באופן מלא את התנהגות המודלים.",
+  "דיון בקונגרס עם מנכ\"לי חברות ה-AI הגדולות כבר מתוכנן, וקריאות לרגולציה מחמירה יותר צפויות להתעצם בינואר."
+ ],
+ "bullets_en": [
+  "The accord is called the White House Accord on Super Intelligence and is non-binding.",
+  "Signatories include OpenAI, Anthropic, Meta, Google, SpaceX and Nvidia; Amazon and Microsoft joined more recently.",
+  "The deadline to appoint the monitors and committees was Dec. 31.",
+  "Companies still have to define what makes a \"safe\" model; external AI auditing has been criticized as industry-funded and unable to fully scrutinize model behavior.",
+  "A congressional hearing with the CEOs of the major AI companies is already planned, and calls for stricter regulation are expected in January."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

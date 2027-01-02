@@ -1,0 +1,34 @@
+{
+ "id": "542",
+ "title": "Notes on Industrial Robotics in 2027",
+ "source_url": "https://urlahmed.com/2026/12/31/notes-on-industrial-robotics-in-2027/",
+ "site": "urlahmed.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "12 min",
+ "tags": [
+  "ai",
+  "hardware",
+  "business"
+ ],
+ "tldr_he": "הכותב טוען ש-2027 תהיה שנת הרובוטיקה, ושהתפוקה התעשייתית, ולא התוכנה, היא צוואר הבקבוק המרכזי. לדבריו, סין תסגור את הפער בתוכנה עד סוף 2027, וכבר היום יצרניות הרכב הופכות לחברות רובוטיקה.",
+ "tldr_en": "The author argues 2027 will be the year of robotics, with industrial throughput rather than software as the main bottleneck. He expects China to close most of the software gap by the end of 2027, and car manufacturers are already becoming robotics companies.",
+ "bullets_he": [
+  "ב-OpenAI Skydive, זמן הקלקה על יעד במבחן שולחן העבודה ירד מכ-4,656 מילישניות ל-178 מילישניות במצב המהיר, פי 26 בערך, עם אותו מודל שפה.",
+  "Current Robotics בדקה את GPT-6.2 ו-GPT-6.3 על ארבעה רובוטים ב-18 משימות בלי כוונון עדין, ושיעור ההצלחה הממוצע עלה מ-45.6% ל-67.8%.",
+  "בשנת 2025 ספקים סיניים התקינו 195,000 רובוטי תעשייה בסין לעומת 160,000 של ספקים זרים. הספקים הסיניים עקפו את הזרים ב-2024, ובשנת 2015 היו רק כ-20,000.",
+  "תעשיית הרכב הסינית לבדה התקינה 78,900 רובוטי תעשייה בשנה שעברה, יותר מפי שניים מכל מה שארה\"ב התקינה בכל התעשיות.",
+  "בטקסטיל, היצרנית Sunrise עם שבעה רובוטים של Jack Technology מייצרת באותו קו כמות חולצות ש-40 עובדים היו מייצרים, ו-12 עובדים מספיקים כיום."
+ ],
+ "bullets_en": [
+  "In OpenAI's Skydive demo, average click time on a moving target fell from about 4,656 ms with ChatGPT's earlier computer use to 178 ms on Skydive's fastest setting, roughly 26x, using the same language model.",
+  "Current Robotics tested GPT-6.2 and GPT-6.3 on four robots across 18 tasks without fine-tuning; average success rose from 45.6% to 67.8%.",
+  "In 2025 Chinese suppliers installed 195,000 industrial robots in China versus 160,000 from foreign suppliers. Chinese suppliers overtook foreign ones in 2024, up from about 20,000 in 2015.",
+  "The Chinese car industry alone installed 78,900 industrial robots last year, more than twice the US total across all industries.",
+  "At Sunrise, a Chinese garment maker, seven Jack Technology robots let 12 people make as many shirts as 40 on a conventional line."
+ ],
+ "logo_file": "",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

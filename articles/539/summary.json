@@ -1,0 +1,34 @@
+{
+ "id": "539",
+ "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+ "source_url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+ "site": "teslarati.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "3 min",
+ "tags": [
+  "hardware",
+  "ai",
+  "business"
+ ],
+ "tldr_he": "טסלה פרסמה סרטון של 159 שניות שמציג את רובוט Optimus Gen 3 מבצע משימות באופן אוטונומי לחלוטין, כולל משחק כדורגל ומעבר בשטח, בעזרת מצלמות ומחשוב על הרובוט עצמו, בלי שליטה מרחוק. במקביל, קו הייצור ב-Fremont מתחיל לעלות לפעולה.",
+ "tldr_en": "Tesla released a 159-second video showing the Optimus Gen 3 robot performing tasks fully autonomously, including playing soccer and navigating outdoors, using only onboard cameras and compute with no teleoperation. Meanwhile, the production line in Fremont is ramping up.",
+ "bullets_he": [
+  "הסרטון, באורך 159 שניות, מציג רובוטים שמשחקים כדורגל על מגרש דשא מוקף, מבצעים \"nutmeg\" (כדור שעובר בין רגליו של היריב), צועדים במסדרון משרד ומטפסים על מדרון עפר.",
+  "הרובוטים מעבירים ספה כחולה על רצפת מפעל, ומשחזרים אחיזה אחרי שכדור נפל מהשולחן, תוך המשך ניסיון עד להצלחה.",
+  "התצורה החדשה מחליפה את החלקים החשופים של Optimus Gen 2 (דצמבר 2023) בשלד חיצוני נקי, ללא חיווט גלוי.",
+  "טסלה מייצרת יחידות בעלות איכות ייצור על קו בנפח גבוה ב-Fremont, במבנה של מודל S ומודל X לשעבר. לפי דיווח של Teslarati מאוקטובר, מוסק שואף לקצב של כ-20,000 רובוטים בשבוע.",
+  "מוסק שואף לזמינות ציבורית ולמסירות מסחריות חיצוניות עד סוף 2027, אך טסלה לא אישרה לוח זמנים. הסרטון מציין שהרובוט אינו זמין למכירה כרגע."
+ ],
+ "bullets_en": [
+  "The 159-second video shows robots playing soccer on a walled outdoor turf, doing a nutmeg, walking an office hallway and climbing a mulch slope.",
+  "Robots carry a blue couch across a factory floor, and one recovers its grip after missing a red ball knocked off a table.",
+  "The Gen 3 design replaces the exposed hardware of Gen 2 (December 2023) with a cleaner casing and no visible wiring.",
+  "Tesla is building production-quality units on a high-volume Fremont line in the former Model S/X space. Teslarati reported in October that Musk aims for roughly 20,000 robots per week.",
+  "Musk has targeted public availability and external commercial deliveries by late 2027, but Tesla has not confirmed a schedule. An on-screen disclaimer says the robot is not currently for sale."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

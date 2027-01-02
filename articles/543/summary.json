@@ -1,0 +1,34 @@
+{
+  "id": "543",
+  "title": "2027 Software Availability Predictions",
+  "source_url": "https://surfingcomplexity.blog/2026/12/31/2027-software-availability-predictions/",
+  "site": "surfingcomplexity.blog",
+  "pub_date": "2026-12-31",
+  "reading_time": "3 min",
+  "tags": [
+    "infra",
+    "security",
+    "ai"
+  ],
+  "tldr_he": "לורין הוכסטיין צופה ש-2027 תביא יותר השבתות שמקורן בבעיות אבטחה, כולל ארגונים שמורידים מרצונם אתרים בעת חדירה ועדכוני אבטחה שמפעילים תקלות בעצמם. לדבריו, הוכחות פורמליות וקוד שנכתב על ידי AI לא ישפרו את הזמינות באופן מורגש, אבל קצב השינויים המוגבר יגרום ליותר תקלות בתשתיות הפיתוח הפנימיות.",
+  "tldr_en": "Lorin Hochstein predicts 2027 will bring more outages driven by security issues, including organizations taking their own sites down when they detect an intrusion, and security patches that trigger availability incidents. He expects formal verification and AI-generated code written by software engineers to make no noticeable difference to availability, while higher change velocity will cause more incidents in internal dev infrastructure.",
+  "bullets_he": [
+    "המחבר מציין שהממשל של וירג'יניה הכריז על מצב חירום בשל מתקפות סייבר, ו-HashiCorp הורידה אתרים בעקבות חדירה לפני כחודש.",
+    "לפי הכותב, ההשבתות הצפויות נובעות פחות מתוקפים שמפילים אתרים ויותר מארגונים שמכבים שירותים בכוונה ומתיקוני אבטחה שמחוללים תקלות זמינות.",
+    "הוא סבור שהוכחות פורמליות יעזרו לזהות באגים מסוימים, אבל רוב ההשבתות נובעות ממצבי רוויה (saturation) שאינם ניתנים לזיהוי בשיטות אלה.",
+    "לדבריו, קוד שנכתב על ידי מהנדסים באמצעות AI לא ישנה את התפלגות התקלות, אם כי ככל שיגדל שיעור הקוד שנוצר על ידי AI, הוא יופיע יותר בתקלות שיתרחשו.",
+    "אנתרופיק נאלצה לבנות מערכת בקרת מקור חדשה כדי להתמודד עם קצב השינויים, וכותב הטקסט צופה עומס רב יותר על מערכות CI/CD ותקלות רוויה נוספות."
+  ],
+  "bullets_en": [
+    "The author notes Virginia's governor declared a state of emergency over cyberattacks, and HashiCorp took sites down after an intrusion earlier in the month.",
+    "He argues the expected outages come less from attackers taking sites offline and more from orgs deliberately shutting down after intrusions, and from security patches that trigger availability incidents.",
+    "He thinks formal verification will fix some real bugs but most outages are saturation failures that formal methods won't catch.",
+    "He expects AI-generated code written by software engineers won't change the incident distribution, though AI-generated code will show up in more incidents as its share grows.",
+    "Anthropic reportedly had to build a new source control system to handle the rate of change, and the author expects more saturation incidents in internal dev infrastructure."
+  ],
+  "logo_file": "logo.webp",
+  "hero_file": "",
+  "hero_caption_he": "",
+  "hero_caption_en": "",
+  "status": "ok"
+}

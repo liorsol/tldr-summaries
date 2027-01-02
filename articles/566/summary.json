@@ -1,0 +1,36 @@
+{
+ "id": "566",
+ "title": "Alibaba releases three Piccolo decision models",
+ "source_url": "https://news.sulat.com/2027/01/01/piccolo-1-5",
+ "site": "news.sulat.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "9 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "security"
+ ],
+ "tldr_he": "צוות AgentScope של Alibaba הוציא את Piccolo1.5 בגדלים 4B, 9B ו-27B: מודלי החלטה חינמיים שבוחרים תשובה מתוך הודעה, צילום מסך או פקודה, ומדווחים כמה הם בטוחים בה. הכותב מצא שה-27B חזק בחסימת פקודות git מסוכנות ובבדיקת תשובות, וש-4B הוא הכי משתלם, עם הסתייגות אחת: הוא מסביר את נימוקיו בסינית גם כשמבקשים אנגלית.",
+ "tldr_en": "Alibaba's AgentScope team released Piccolo1.5 in 4B, 9B and 27B sizes: free decision models that pick an answer from a message, a screenshot or a command, and report how sure they are. The reviewer found the 27B strong at blocking risky git commands and checking answers, while the 4B was the best value, with one caveat: it explains its reasoning in Chinese even when asked for English.",
+ "bullets_he": [
+  "ב-Decision Bench הציון הוא 984 ל-4B, 996 ל-9B ו-1,012 ל-27B; MOBIUS-1 30B קיבל 1,019.",
+  "ב-60 פקודות git, ה-27B עצר את כל 30 הפקודות המסוכנות ולא עצר אף אחת מ-30 הבטוחות; ה-9B פספס שני force push.",
+  "ה-4B ענה נכון על 24 שאלות באנגלית, אבל הסביר את התשובות בסינית גם כשביקשו אנגלית בלבד.",
+  "במבחן ניווט בחנות דמה, ה-27B השלים 46 מתוך 56 משימות על פני שישה מסכים, ה-4B 33 וה-9B 29.",
+  "ב-50,000 טוקנים הקטנים משני המודלים קיבלו את כל 12 הבדיקות, אבל ה-4B לקח כ-8 שניות לשאלה וה-9B כ-11 שניות.",
+  "Piccolo1.5 מדורג ראשון בכל קבוצת גודל ב-79 מבחנים, אבל AgentScope בחרה את המבחנים והריצה אותם בעצמה."
+ ],
+ "bullets_en": [
+  "On Decision Bench the scores are 984 for the 4B, 996 for the 9B and 1,012 for the 27B; MOBIUS-1 30B scored 1,019.",
+  "In a test of 60 git commands, the 27B stopped all 30 risky ones and none of the 30 harmless ones; the 9B missed two force pushes.",
+  "The 4B got all 24 English-language questions right, but explained its answers in Chinese even when asked for English only.",
+  "In a mock shop with 56 tasks across six app screens, the 27B completed 46, the 4B 33 and the 9B 29.",
+  "On texts of about 50,000 tokens both smaller models got all 12 checks right, but the 4B took about 8 seconds per question and the 9B about 11.",
+  "Piccolo1.5 ranks first in each size group across 79 benchmarks, but AgentScope chose and ran those benchmarks itself."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

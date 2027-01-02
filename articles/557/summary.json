@@ -1,0 +1,33 @@
+{
+ "id": "557",
+ "title": "I built and shut down an agent swarm harness (and then pivoted)",
+ "source_url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness",
+ "site": "blog.jyotiska.in",
+ "pub_date": "2026-12-31",
+ "reading_time": "10 min",
+ "tags": [
+  "ai",
+  "devtools"
+ ],
+ "tldr_he": "המחבר בנה מערכת לתיאום צוותי סוכני AI לכתיבת קוד, ובדצמבר 2026 ארכב אותה ומחק כ-10 אלף שורות קוד אחרי שנתקל בדפוסים חוזרים: סחיפה, הסכמה מהירה מדי ולולאות תכנון אינסופיות. במקומה בנה מערכת שבה מבקרים עצמאיים בוחנים את המסמכים בנפרד לפני השוואת ממצאים.",
+ "tldr_en": "The author built a harness for teams of AI agents that write code, then in December 2026 archived it and deleted about 10K lines after seeing recurring failures: drift, premature agreement and endless planning loops. In its place he built a system where independent reviewers check documents separately before comparing findings.",
+ "bullets_he": [
+  "שלושה כשלים חוזרים בצוותי קוד רב-סוכניים: סחיפה (ריצה אחת ביצעה 2,379 קריאות למודל ולא מיזגה אף commit), הסכמה מהירה (ציון שיתוף פעולה 20/20 לצד תשובה שגויה) ולולאת תכנון (3,723 קריאות בלי לצאת מהתכנון).",
+  "ניסוי של 240 הרצות, 30,293 קריאות API מתומחרות, ארבעה מודלים, שלושה מצבי עבודה ו-38 פגמים שהוטמעו במסמכים.",
+  "Blind Structured Council הגיע ל-96.6% recall, לעומת 91.1% לסוכן בודד ו-94.9% לדיון פתוח, והיה מהיר ב-24% מהדיון הפתוח (261 שניות לעומת 341).",
+  "בדוגמה של טריק חריגת שימוש רבעוני, מודל בודד זיהה את הפגם ב-9 מתוך 20 הרצות, ומועצה עיוורת זיהתה אותו ב-19 מתוך 20.",
+  "מודל Flash זול במועצה עיוורת ($0.072 להרצה) הקדים מודל דגל עם הנמקה שעבד לבד ($0.078), ב-recall, ב-precision וגם במחיר."
+ ],
+ "bullets_en": [
+  "Three recurring failures in multi-agent coding teams: drift (one run made 2,379 model calls and merged zero commits), premature agreement (a collaboration judge gave 20/20 while the answer was wrong), and planning loops (3,723 calls without leaving the planning stage).",
+  "The experiment: 240 sessions, 30,293 metered API calls, four models, three arms, and 38 planted flaws across four document sets.",
+  "The Blind Structured Council reached 96.6% recall, versus 91.1% for a solo agent and 94.9% for open chat, and finished 24% faster than open chat (261s vs. 341s).",
+  "On an annualized Q4 spot-overage trick, a single model caught the flaw in 9 of 20 runs (45%), while the blind council caught it in 19 of 20 (95%).",
+  "A cheap Flash model in a blind council ($0.072 per run) beat a flagship reasoning model solo ($0.078 per run) on recall, precision and cost."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

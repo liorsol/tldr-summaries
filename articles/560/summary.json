@@ -1,0 +1,34 @@
+{
+ "id": "560",
+ "title": "Meta's RML-Agent Checks Failed Experiments",
+ "source_url": "https://github.com/facebookresearch/rml-agent",
+ "site": "github.com",
+ "pub_date": "",
+ "reading_time": "",
+ "tags": [
+  "ai",
+  "devtools",
+  "science"
+ ],
+ "tldr_he": "ריפו ה-GitHub של Meta, RML-Agent, אוסף שיטות שמונעות מסוכני מחקר ב-ML להסיק מסקנות שגויות מניסוי בודד. השיטה הראשונה, DEC-MEM, מזהה את הסיבה לכישלון ניסוי (היפותזה שגויה, harness שבור, חוסר במשאבי חישוב או מטריקה שגויה) לפני שהכישלון נספר נגד רעיון, ומעדכנת את הזיכרון בהתאם. שיטה שנייה, REPRISE, עדיין בפיתוח.",
+ "tldr_en": "Meta's GitHub repo RML-Agent collects methods that keep ML research agents from drawing wrong conclusions from a single experiment. The first method, DEC-MEM, finds the cause of a failed run (wrong hypothesis, broken harness, too little compute, or wrong metric) before counting the failure against an idea, and updates memory accordingly. A second method, REPRISE, is still in progress.",
+ "bullets_he": [
+  "הריפו כולל שתי שיטות: DEC-MEM (פעילה, בתיקייה decmem/) ו-REPRISE (בתיקייה reprise/, בפיתוח).",
+  "DEC-MEM מסווג כישלון לארבע סיבות אפשריות: היפותזה שגויה, harness שבור, משאבי חישוב לא מספיקים או מטריקה שגויה.",
+  "השיטה מתוארת במאמר arXiv:2612.14007 ודורשת Python 3.10 ומעלה.",
+  "ההערכה הבקרתית (make smoke, scripts/run_controlled.py) מתבססת על טבלת אפקטים שעדיין לא נכללה בפרסום.",
+  "שילוב בסוכן משלך דורש מימוש של הממשק ProbeEnvironment, ואז קריאה ל-ProbeAttributor ול-build_decmem."
+ ],
+ "bullets_en": [
+  "The repo contains two methods: DEC-MEM (active, in the decmem/ directory) and REPRISE (in the reprise/ directory, in progress).",
+  "DEC-MEM classifies a failed experiment into four possible causes: wrong hypothesis, broken harness, too little compute, or wrong metric.",
+  "The method is described in arXiv:2612.14007 and requires Python 3.10 or later.",
+  "The controlled evaluation (make smoke, scripts/run_controlled.py) replays an effect table that is not yet included in this release.",
+  "Integrating it into your own agent means implementing the ProbeEnvironment interface, then calling ProbeAttributor and build_decmem."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "כרטיס הריפו של facebookresearch/rml-agent",
+ "hero_caption_en": "The facebookresearch/rml-agent repository card",
+ "status": "ok"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "565",
+ "title": "Gemini 4 Neon 2 spotted in a Linux kernel bug test",
+ "source_url": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel",
+ "site": "news.sulat.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "7 min",
+ "tags": [
+  "ai",
+  "security",
+  "devtools"
+ ],
+ "tldr_he": "מסמך תכנון של מהנדס גוגל, Roman Gushchin, מזכיר מודל בשם gemini-4-neon-2-high שגוגל עדיין לא הכריזה עליו. לפי המסמך, המודל מצא 4 מתוך 10 באגים בקרנל של לינוקס שכלי הביקורת Sashiko פספס, אבל הכותב מדגיש שאי אפשר עדיין להפריד בין תרומת המודל, השיטה החדשה ובודק ה-TLC.",
+ "tldr_en": "A Google engineer's design document names gemini-4-neon-2-high, a model Google has not announced. It says the model found 4 of 10 Linux kernel bugs that the Sashiko code reviewer had missed, but the pilot cannot yet separate the model's contribution from the new TLA+ checking step or from the checker itself.",
+ "bullets_he": [
+  "הפיילוט כלל 14 commits: 10 עם באג שידוע ש-Sashiko פספס ו-4 בלי באגים ידועים. המודל לא קיבל מידע על מי מהם מי.",
+  "המודל מצא 4 מתוך 10 הבאגים, דיווח על דברים אחרים ב-5, ולא מצא דבר באחד מהם.",
+  "בשלושה מתוך ארבעת ה-patches הנקיים לא דיווח על כלום; הרביעי כולל deadlock אמיתי בדרייבר שמע של Intel שטרם תוקן.",
+  "השלב החדש כותב מודל TLA+ של הקוד, מריץ את TLC שבודק כל סדר אפשרי של צעדים, ומאפשר עד שש ניסיונות לכל patch.",
+  "ניסוי השחזור על Gemini 4 Neon הציבורי, על באג ברקנל שתוקן בספטמבר, הצליח בכל 10 הריצות (5 עם הבודק ו-5 בלי); זו בדיקת עשן על באג אחד, עם פרומפט שמכוון לסוג הבאג."
+ ],
+ "bullets_en": [
+  "The pilot used 14 commits: 10 with a known bug that Sashiko had missed and 4 with no known bugs. The model was not told which was which.",
+  "The model found 4 of the 10 bugs, reported something else on 5, and found nothing on 1.",
+  "It reported nothing on three of the four clean patches; the fourth contains a real, unfixed deadlock in an Intel audio driver.",
+  "The new stage has the model write a TLA+ model of the code, runs TLC to try every step order, and allows up to six attempts per patch.",
+  "A smoke test with the public Gemini 4 Neon on a fixed kernel bug got all 10 runs right (5 with the checker, 5 without); it covers one bug and its prompt named the bug type."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

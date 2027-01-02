@@ -1,0 +1,34 @@
+{
+ "id": "550",
+ "title": "What Do People Do All Day?",
+ "source_url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+ "site": "bcantrill.dtrace.org",
+ "pub_date": "2026-12-31",
+ "reading_time": "5 min",
+ "tags": [
+  "ai",
+  "business",
+  "other"
+ ],
+ "tldr_he": "המאמר מגיב לתחושה הגוברת ש-AI יחסל את כל העבודות האנושיות, ומזכיר שמקצועות רבים שינו את פניהם אך לא נעלמו. הטיעון מבוסס על הספר \"What Do People Do All Day?\" של ריצ'ארד סקארי מ-1968, שבו לכל דמות בעיר Busytown יש תפקיד כלכלי.",
+ "tldr_en": "The article responds to the growing fear that AI will automate away all human work, noting that many professions have changed without disappearing. It builds the argument on Richard Scarry's 1968 book What Do People Do All Day?, where every character in Busytown has an economic role.",
+ "bullets_he": [
+  "טאו לין, שעובד בתחום בטיחות AI ב-Anthropic, טוען ש\"ההשפעה הצפויה ביותר היא שכולם יאבדו את משרותיהם\" וש\"אף אחד לא יוכל למצוא עבודה שוב\" לפי הכתבה.",
+  "מתוך שישה מקצועות בספר (רופא שיניים, רופא, רופא עיניים, תופרת, מכון יופי, משרד תיווך), רק התופרת נעלמה מ-Busytown, וגם זה בעיקר בגלל גלובליזציה ותעשייה.",
+  "מכון היופי השתנה בעקבות הרשתות החברתיות, ורופא השיניים בעקבות הדפסת תלת-ממד, אבל המקצוע נשאר.",
+  "סוכני הנדל\"ן שרדו למרות שמונופול המידע על הנכסים נשבר לפני עשרות שנים, כי התפקיד כולל אמון, תיווך ומומחיות שחורגים מהמידע.",
+  "הכתבה מזכירה שטכנולוגיה כן מבטלת מקצועות, למשל קירור שביטל את קציר הקרח, אבל גם יוצרת מקצועות חדשים."
+ ],
+ "bullets_en": [
+  "Tao Lin, who works on AI safety at Anthropic, is quoted saying the \"most predictable effect is everyone losing their current jobs\" and that people will be \"completely unemployable\".",
+  "Of the six professions in the book's snapshot (dentist, doctor, eye doctor, dressmaker, beauty parlor, real estate office), only the dressmaker has likely left Busytown, and that is attributed to globalization and industrialization.",
+  "The beauty parlor was reshaped by social media and the dentist by 3D printing, but neither profession disappeared.",
+  "Real estate agents survived even though their information monopoly on listings was broken decades ago, because the role includes trust and brokering that go beyond information.",
+  "The article notes technology does eliminate jobs (refrigeration ended ice harvesting) but also creates new ones."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

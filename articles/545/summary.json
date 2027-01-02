@@ -1,0 +1,33 @@
+{
+ "id": "545",
+ "title": "On the twilight of the last normal year",
+ "source_url": "https://steveklabnik.com/writing/on-the-twilight-of-the-last-normal-year/",
+ "site": "steveklabnik.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "16 min",
+ "tags": [
+  "ai",
+  "other"
+ ],
+ "tldr_he": "סטיב קלאבניק טוען ש-2026 עשויה להיות השנה הנורמלית האחרונה, בעיקר בגלל שיפור רקורסיבי של מודלים בכתיבת תוכנה. הוא מציע כמה תחזיות ל-2027, ומודה שהוא עצמו לא בטוח שהן מדויקות.",
+ "tldr_en": "Steve Klabnik argues that 2026 may be the last normal year, mainly because of recursive self-improvement in LLMs that write software. He makes a few predictions for 2027 and admits he is not sure they will hold.",
+ "bullets_he": [
+  "Opus 4.5 (נובמבר 2025) שינה את השיח: מהשאלה אם Claude יודע לכתוב קוד, לשאלה אם זה דבר טוב או רע.",
+  "2026 הביאה גם את Mythos/Fable, מודל חדש שמתמחה בסייבר. השנה כללה מספר עצום של פגיעויות אבטחה שנמצאו ותוקנו.",
+  "הכותב כבר לא קורא את הקוד בפרויקטים האישיים שלו, אבל בעבודה הוא עדיין בודק כל diff לפני merge.",
+  "התחזיות שלו ל-2027 כוללות שפת תכנות שתזכה לאימוץ בזכות התאמה לפיתוח סוכנים, ומעבדת AI שתפרסם הוכחה למודל ששיפר את אימון היורש שלו.",
+  "הוא מציין שהאינטרנט והנייד הוכיחו כיצד טכנולוגיה מאמצת נכנסת לחיי היומיום, ומביא דוגמה: סוכן AI שהזמין לו טיסה ומלון."
+ ],
+ "bullets_en": [
+  "Opus 4.5 (November 2025) shifted the debate from whether Claude can code to whether that is good or bad.",
+  "2026 also brought Mythos/Fable, a new model class strong at cybersecurity. The year saw a large number of security vulnerabilities found and patched.",
+  "The author no longer reads the code in his personal projects, but still reviews every diff before landing work changes.",
+  "His 2027 predictions include a language adopted because it suits agentic development, and a frontier lab publishing evidence of a model improving its successor's training.",
+  "He notes how fast consumer tech adoption happened with the internet and mobile, and cites an AI assistant that booked his flight and hotel."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}

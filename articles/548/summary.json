@@ -1,0 +1,34 @@
+{
+ "id": "548",
+ "title": "What I learnt from a year of building apps: I don't want to build apps",
+ "source_url": "https://edconway.substack.com/p/what-i-learnt-from-a-year-of-building",
+ "site": "edconway.substack.com",
+ "pub_date": "2026-12-31",
+ "reading_time": "9 min",
+ "tags": [
+  "ai",
+  "devtools",
+  "business"
+ ],
+ "tldr_he": "אד קונוויי בילה שנה בבניית אפליקציות עם Claude Code וכלי AI דומים, וגילה שהקידוד כמעט הפך לטריוויאלי, אבל הקשיים האמיתיים נשארו: חזון ברור, שיפור איטרטיבי ותיקון באגים, ועבודת UX וסנכרון. הוא הגיע למסקנה שהוא לא רוצה להיות מפתח אפליקציות, וחזר לשלם לאחרים על פיתוח.",
+ "tldr_en": "Ed Conway spent a year building apps with Claude Code and similar AI tools and found that coding has become almost trivial, but the hard parts remain: a clear vision, iterative polishing and bug-fixing, and UX and sync work. He concluded that he does not want to be an app developer and went back to paying others to build apps.",
+ "bullets_he": [
+  "לפני שנים הוא העביר חלק מהפיתוח למפתחים בהודו ובמקומות אחרים; זה היה יקר ומתסכל, והוא גילה שהזמנת עבודה דורשת מפרט מדויק שלא היה לו.",
+  "הוא בנה כמה אפליקציות: מפה של שדות נפט בשני צידי הים הצפוני, אפליקציה לאזורי חניה ומחירים בלונדון, אפליקציית מזג אוויר שמשווה את מזג האוויר הנוכחי לממוצע של חמש שנים, ואפליקציית משימות ל-Obsidian לטלפון ולשעון Apple Watch.",
+  "הדפוס החוזר: אב-טיפוס מרשים מהר, ואחריו תיקונים איטרטיביים (\"שני צעדים קדימה, צעד אחד אחורה\") שצורכים הרבה טוקנים.",
+  "הוא ויתר על מנהל המשימות שבנה ב-Obsidian וחזר לזה שהשתמש בו קודם, וכך נפטר מבעיות UX, backend וסנכרון.",
+  "המגבלה האמיתית, לדבריו, אינה הקוד אלא העובדה שהוא לא רוצה להיות מפתח; הוא מציע השוואה למדפסות תלת-ממד, שלא הפכו כל בית לבית מלאכה."
+ ],
+ "bullets_en": [
+  "Years earlier he had outsourced part of an app's development to developers in India and elsewhere; it was expensive and frustrating, and he realised commissioning work required a precise brief he did not have.",
+  "He built several apps: a map of oil fields on both sides of the North Sea, a London parking-zones and prices app, a weather app comparing current conditions with five-year averages, and an Obsidian task app for his phone and Apple Watch.",
+  "The recurring pattern: an impressive prototype arrives quickly, then iterative fixes (\"two steps forward and one back\") consume many tokens.",
+  "He gave up on the Obsidian task manager he built and returned to his previous one, escaping UX, backend and sync problems.",
+  "His point is that the real constraint is not the code but that he does not want to be a developer; he compares this to 3D printers, which never turned every household into a workshop."
+ ],
+ "logo_file": "logo.webp",
+ "hero_file": "hero.webp",
+ "hero_caption_he": "",
+ "hero_caption_en": "",
+ "status": "ok"
+}
